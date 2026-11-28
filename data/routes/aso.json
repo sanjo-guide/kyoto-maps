@@ -1,0 +1,1747 @@
+{
+ "id": "aso",
+ "course": "day",
+ "_note": "阿蘇（aso/ のページ専用。形は eizan-line.json と同じ）。福岡から日帰り。博多9:06→宮地11:32→阿蘇神社と門前町でお昼→宮地13:02→阿蘇13:07→13:25のバス（米塚は右側）→山上14:00→14:25→草千里14:30→15:45→阿蘇駅前16:13→夢の湯→阿蘇17:25→博多19:40。土日祝は大観峰に替えられる。写真は上色見熊野座神社・白川水源・南阿蘇鉄道などがオーナーの写真（2025-03）、ほかは Wikimedia Commons（scripts/aso_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_aso_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "福岡から",
+    "en": "From Fukuoka"
+   },
+   "title": {
+    "ja": "博多9:06→宮地11:32",
+    "en": "Hakata 9:06 → Miyaji 11:32"
+   }
+  },
+  {
+   "first": 2,
+   "last": 2,
+   "area": {
+    "ja": "宮地",
+    "en": "Miyaji"
+   },
+   "title": {
+    "ja": "阿蘇神社と門前町でお昼",
+    "en": "Aso Shrine and lunch"
+   }
+  },
+  {
+   "first": 3,
+   "last": 5,
+   "area": {
+    "ja": "阿蘇山",
+    "en": "Mt. Aso"
+   },
+   "title": {
+    "ja": "バスで米塚・山上・草千里",
+    "en": "By bus: Komezuka, the summit, Kusasenri"
+   }
+  },
+  {
+   "first": 6,
+   "last": 6,
+   "area": {
+    "ja": "北の外輪山",
+    "en": "Northern rim"
+   },
+   "title": {
+    "ja": "土日祝だけ",
+    "en": "Weekends and holidays only"
+   }
+  },
+  {
+   "first": 7,
+   "last": 7,
+   "area": {
+    "ja": "帰り",
+    "en": "Home"
+   },
+   "title": {
+    "ja": "夢の湯、博多19:40",
+    "en": "Yume-no-yu; Hakata 19:40"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 6
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ（大観峰は土日祝だけなので最初は外す）。出発・泊まる・帰りは自動で入る。米塚は山上か草千里を選ぶと入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   2,
+   4,
+   5
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "7": {
+    "always": true
+   },
+   "3": {
+    "any": [
+     4,
+     5
+    ]
+   }
+  },
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "any": [
+      6
+     ],
+     "none": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "大観峰に行けるのは土日祝だけです。阿蘇神社は外して、あそぼーい！を阿蘇（11:27）で降りる→11:50のバスで草千里（12:16、お昼もここで）→13:20発で阿蘇駅前13:48→14:25のバス（のりばC）で大観峰15:05→15:43発で阿蘇駅前16:23→夢の湯→阿蘇17:25か17:50の列車。",
+     "en": "You can only reach Daikanbo at weekends and on holidays. Skip Aso Shrine and get off the Aso Boy! at Aso (11:27) → 11:50 bus to Kusasenri (12:16, lunch there) → 13:20 back to Aso Station (13:48) → 14:25 bus (stop C) to Daikanbo (15:05) → 15:43 back to Aso Station (16:23) → Yume-no-yu → the 17:25 or 17:50 train."
+    }
+   },
+   {
+    "spot": 6,
+    "rule": {
+     "any": [
+      6
+     ],
+     "andAny": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "大観峰と阿蘇神社は、1日では両方回れません。どちらかを外してください。",
+     "en": "You cannot do both Daikanbo and Aso Shrine in one day. Drop one of them."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "any": [
+      5
+     ],
+     "none": [
+      4,
+      6
+     ]
+    },
+    "text": {
+     "ja": "山上に行かない日は、13:51に草千里で降りて15:45発まで。阿蘇火山博物館（40〜50分）にも入れます。",
+     "en": "Skipping the summit, get off at Kusasenri at 13:51 and stay until the 15:45. You have time for the Volcano Museum (40–50 minutes)."
+    }
+   },
+   {
+    "spot": 1,
+    "rule": {
+     "any": [
+      4,
+      5
+     ],
+     "none": [
+      2,
+      6
+     ]
+    },
+    "text": {
+     "ja": "阿蘇神社に行かない日は、あそぼーい！を阿蘇（11:27）で降りて、11:50のバス（のりばA）で草千里へ（12:16）。お昼は草千里で。",
+     "en": "Not going to Aso Shrine: get off the Aso Boy! at Aso (11:27) and take the 11:50 bus (stop A) to Kusasenri (12:16). Have lunch there."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/aso/",
+ "sources": [
+  {
+   "what": "博多→宮地（木曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%AE%AE%E5%9C%B0&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A",
+   "saw": "博多9:06 さくら741号→熊本9:44、9:57 特急あそぼーい！1号→阿蘇11:27発→宮地11:32。乗車券3,740円・特別料金4,920円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→宮地（土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%AE%AE%E5%9C%B0&y=2026&m=12&d=05&hh=09&m1=0&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A",
+   "saw": "木曜と同じ（9:06→11:32、3,740円＋4,920円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→阿蘇（木曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E9%98%BF%E8%98%87&y=2026&m=12&d=03&hh=08&m1=0&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A",
+   "saw": "9:06→阿蘇11:22（あそぼーい！1号）。普通なら熊本10:13→肥後大津10:47／11:22→阿蘇12:10（3,740円＋2,890円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "あそぼーい！の時刻と運転日",
+   "url": "https://www.jrkyushu.co.jp/trains/asoboy/",
+   "saw": "2026年3月14日改正。1号 熊本9:57→新水前寺10:04→肥後大津10:32→立野10:56→阿蘇11:27→宮地11:32。4号 宮地15:48→阿蘇15:56→立野16:26→熊本17:08。全車指定席。運転日カレンダー：2026年12月は毎日、2027年1月25〜28日・2月15〜19日は「かわせみ やませみ」を同じ停車駅で運転（時刻は時刻表で）、ほかの1・2月は運転。3月以降は2027年1月中旬に発表",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宮地→阿蘇（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E9%98%BF%E8%98%87&y=2026&m=12&d=03&hh=12&m1=4&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%AE%AE%E5%9C%B0",
+   "saw": "宮地13:02（普通）→阿蘇13:07、240円。13:51の九州横断特急4号→13:55",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇→博多（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=2&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E9%98%BF%E8%98%87",
+   "saw": "阿蘇17:25 九州横断特急6号→熊本18:48、19:02 さくら406号→博多19:40（3,740円＋3,640円）。17:50 普通→熊本19:21→19:38 さくら772号→博多20:16（3,740円＋2,890円）。18:42→21:07。19:52→熊本21:20→21:56→博多22:45",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇→博多（土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=05&hh=17&m1=2&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E9%98%BF%E8%98%87",
+   "saw": "木曜と同じ（17:25→19:40、17:50→20:16、18:42→21:07、19:52→22:45）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇→立野（2日目）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E7%AB%8B%E9%87%8E&y=2026&m=12&d=03&hh=09&m1=4&m2=0&type=4&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E9%98%BF%E8%98%87",
+   "saw": "阿蘇8:05（普通 肥後大津行）→立野8:33、450円。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "立野→博多（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=15&m1=0&m2=5&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E7%AB%8B%E9%87%8E",
+   "saw": "立野15:15→肥後大津15:36→熊本16:15、16:42 新幹線→博多17:21（3,300円＋2,890円）。16:26 あそぼーい！4号→熊本17:08→博多18:09（3,300円＋4,670円）。17:17→熊本18:21→18:41 みずほ610号→博多19:13",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→高森（南阿蘇だけの日帰り）",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E9%AB%98%E6%A3%AE&y=2026&m=12&d=03&hh=10&m1=1&m2=5&type=4&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A",
+   "saw": "高森10:15着の最終：博多7:24 つばめ311号→熊本8:12、8:25 九州横断特急1号→肥後大津9:03、9:26 普通（高森行）→立野9:42→高森10:15。乗車券3,850円＋特別料金3,390円。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "南阿蘇白川水源→博多",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=16&m1=4&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%97%E9%98%BF%E8%98%87%E7%99%BD%E5%B7%9D%E6%B0%B4%E6%BA%90",
+   "saw": "16:46→立野17:11、17:17→肥後大津17:29／17:44→熊本、新幹線→博多19:13。乗車券3,820円＋特別料金2,890円。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "SUGOCA が使える駅",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf?20260601",
+   "saw": "豊肥本線は熊本〜肥後大津まで。立野・阿蘇・宮地は入っていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR九州レールパス",
+   "url": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+   "saw": "北部九州 3日15,000円・5日17,000円。ASO BOY!・KAWASEMI YAMASEMI・KYUSHU ODAN TOKKYU に乗れる。北部九州は指定席6回まで。ほかの会社の鉄道とバスは対象外",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇登山線の時刻",
+   "url": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf",
+   "saw": "2026年5月11日現在、平日・土曜・日祝共通。阿蘇駅前9:40・10:25・11:50・12:45・13:25・14:10・14:35→草千里阿蘇火山博物館前（26分後）→阿蘇山上ターミナル（35分後）。山上ターミナル11:05・11:55・12:40・13:15・13:50・14:25・14:50・15:40・16:30→草千里（5分後）→阿蘇駅前（33分後）。混雑傾向は上りの9:40・10:25・11:50と下りの13:50〜16:30が「混雑」",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇登山線のページ",
+   "url": "https://www.sankobus.jp/bus/asosen/jikoku/",
+   "saw": "予約不要（座席定員制、先着順乗車）。混雑状況によっては希望の時間に乗れない場合がある。他のバスやJRとの乗り継ぎは設定していない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇登山線の運賃",
+   "url": "https://www.sankobus.jp/busportal/wp-content/uploads/tariff-asotozansen-20251001.pdf",
+   "saw": "2025年10月1日現在。阿蘇駅前〜草千里阿蘇火山博物館前・阿蘇山上ターミナル1,000円、草千里〜山上ターミナル330円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇駅前ののりば",
+   "url": "https://transfer.navitime.biz/sankobus/pc/diagram/BusDiagram?orvCode=00270031&course=0005301948&stopNo=2",
+   "saw": "のりばA：阿蘇山上ターミナル行き。のりばC：杖立行き（大観峰）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "産交バスの支払い",
+   "url": "https://www.sankobus.jp/news/20230306-credit-touch/",
+   "saw": "一部の高速バスを除く全線（コミュニティバスを含む）でクレジットカード等のタッチ決済（Visa・Mastercard・JCB・American Express）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "産交バスの乗りかた",
+   "url": "https://www.sankobus.jp/bus/howtoride/",
+   "saw": "全国相互利用交通系ICカードは2024年11月16日から利用できない。現金、タッチ決済、くまモンのICカード。1,000円札は両替できる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本〜阿蘇山上ターミナル線",
+   "url": "https://www.sankobus.jp/bus/asosanjo/jikoku/",
+   "saw": "2023年4月1日改正。熊本駅前9:33→草千里阿蘇火山博物館11:32→山上ターミナル11:39。山上16:00→草千里16:07→熊本駅前17:59",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "火口の規制（阿蘇火山防災会議協議会）",
+   "url": "https://www.aso-volcano.jp/info/",
+   "saw": "2026年11月29日2:37現在 1次規制。火口周辺警報（噴火警戒レベル2）発表中のため火口から概ね1kmの範囲内の立ち入りは禁止",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "噴火警戒レベル（気象庁）",
+   "url": "https://www.data.jma.go.jp/vois/data/tokyo/STOCK/activity_info/503.html",
+   "saw": "レベル2（火口周辺規制）、2026年9月1日16時発表。11月27日の解説情報：火口縁上700mの白色の噴煙、二酸化硫黄1日900トン",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇山火口シャトル",
+   "url": "https://www.sankobus.jp/site/aso/",
+   "saw": "阿蘇山公園道路が閉鎖中のため運休（2026.09.02更新）。ぜん息、気管支疾患、心臓疾患、体調不良の人は火口周辺は立入禁止。運行するときは山上ターミナル〜火口 片道約5分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "登山時の注意",
+   "url": "https://www.aso-volcano.jp/html/attention.html",
+   "saw": "ぜんそく・気管支・心臓に疾患のある人、体調不良の人の火口見学を禁止",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇山公園道路の通行時間",
+   "url": "https://www.aso-volcano.jp/html/hours.html",
+   "saw": "3/20〜10/31 8:30〜18:00、11/1〜11/30 8:30〜17:30、12/1〜3/19 9:00〜17:00。夜間は全面立入禁止",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇山上ターミナル",
+   "url": "https://www.sankobus.jp/site/aso/terminal/",
+   "saw": "営業時間9:00〜16:30。待合所・インフォメーション、土産店（阿蘇山上茶店）、多目的トイレ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇山上神社の工事",
+   "url": "https://asojinja.or.jp/wp-content/uploads/2026/09/54f814e3cad745720e405686d71b5a91.pdf",
+   "saw": "拝殿の解体と再建、2026年9月12日〜2028年3月末の予定。工事中は工事区域の外から火口に向かって遥拝",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇火山博物館",
+   "url": "https://asomuse.jp/guide/",
+   "saw": "9:00〜17:00、最終入館16:30、観覧所要時間約40〜50分。大人1,300円・小学生650円・シニア1,100円。メンテナンス休館 毎年1月14日・7月14日",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇市の観光ガイドブック（山上・阿蘇神社）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/3-4.pdf",
+   "saw": "山上広場は標高1150m。草千里ヶ浜では乗馬体験が可能。阿蘇神社は2021年に拝殿などが再建、楼門も2023年12月に復旧。火振り神事は3月中旬",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇神社",
+   "url": "https://asojinja.or.jp/",
+   "saw": "全国に約500社ある阿蘇神社の総本社。2023.12.23 楼門の災害復旧工事が完了。御札所9:00-17:00",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇神社へのアクセス",
+   "url": "https://asojinja.or.jp/access/",
+   "saw": "JR豊肥本線 宮地駅から徒歩15分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "門前町（阿蘇市の観光ガイドブック）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+   "saw": "水基（湧き水）が36か所。阿蘇とり宮 9:00〜17:50（揚げ物は10:00〜）水曜休。かんざらし結 10:00〜17:00 オーダーストップ 水曜休。丹波屋 8:00〜18:00（土日祝9:00〜）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "あか牛丼の店（阿蘇市の観光ガイドブック）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/13-14.pdf",
+   "saw": "阿蘇 はなびし（宮地）11:00〜16:00 オーダーストップ 火曜休。あか牛丼専門店 ごとう屋（宮地）11:00〜16:00（OS15:30）なくなり次第終了 火曜・第3月曜休。やよい（宮地）11:00〜21:00 木曜休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "夢の湯（阿蘇市の観光ガイドブック）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/9-10.pdf",
+   "saw": "阿蘇坊中温泉『夢の湯』阿蘇市黒川1538-3。10:00〜22:00（受付終了21:30）、400円（小学生200円）、第1・3月曜休（祝日の場合は翌日）。市営、屋根付きの露天風呂、サウナと水風呂、無料の足湯",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "米塚・雲海（阿蘇市の観光ガイドブック）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/11-12.pdf",
+   "saw": "米塚：高さ約80m、約3300年前の噴火でできた。大観峰は阿蘇北外輪山の最高峰、運が良ければ雲海。野焼きは2月下旬〜3月",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "野焼きの通行止め（2026年）",
+   "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf",
+   "saw": "2026年2月22日（日）9:00〜15:00 阿蘇パノラマライン、3月8日（日）北外輪山の県道など。雨の場合は延期",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "阿蘇地域の道路情報",
+   "url": "https://www.pref.kumamoto.jp/site/kenhoku/8335.html",
+   "saw": "積雪・凍結による道路規制情報（防災情報くまもと）、国道57号は阿蘇国道維持出張所",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大観峰を通るバス",
+   "url": "https://transfer.navitime.biz/sankobus/pc/diagram/BusDiagram?orvCode=00275449&course=0005302305&stopNo=36",
+   "saw": "大観峰 時刻表（2024年10月1日改定）：土曜・日祝だけ。杖立行き 11:40・15:05、阿蘇駅前行き 12:18・15:43",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大観峰を通るバス（停留所の時刻と運賃）",
+   "url": "https://transfer.navitime.biz/sankobus/pc/diagram/BusRouteTimetable?operation=81a20004&datetime=2026-11-28T11%3A00%3A00&node=00270031&course=0005302304&stop-no=1",
+   "saw": "土曜 阿蘇駅前11:00→内牧11:17→大観峰11:40、運賃860円。帰りの便は大観峰12:18→内牧12:41→阿蘇駅前12:58、15:43→内牧16:06→阿蘇駅前16:23",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "南阿蘇ゆるっとバス 白水ルート",
+   "url": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-comm_minamiaso-hakusui-20230716.pdf",
+   "saw": "2023年7月16日現在、平日・土曜・日祝共通。立野駅9:00→白川駅前9:31→白川水源入口9:32→高森駅前9:43",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ゆるっとバスの運賃",
+   "url": "https://www.sankobus.jp/busportal/wp-content/uploads/tariff-comm_minamiaso-hakusui-20251001.pdf",
+   "saw": "2025年10月1日改定。立野駅〜白川水源入口500円、立野駅〜高森駅前550円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "南阿蘇鉄道の時刻",
+   "url": "https://www.mt-torokko.com/wp-content/uploads/2026/10/17717d6e0e752c42ac1e0f939a7bb303.pdf",
+   "saw": "2026年12月1日ダイヤ改正。下り 肥後大津9:26→立野9:42→阿蘇白川10:07→白川水源10:09→高森10:15。上り 高森14:34→白川水源14:40→立野15:05、16:40→立野17:11。土休日だけの8002・8003列車",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "南阿蘇鉄道の運賃",
+   "url": "https://www.mt-torokko.com/wp-content/uploads/2026/09/11148b4d465881abc528853a36bfab01.pdf",
+   "saw": "2026年10月1日以降。高森〜南阿蘇白川水源230円、高森〜立野550円、白川水源〜立野520円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "南阿蘇鉄道のタッチ決済",
+   "url": "https://www.mt-torokko.com/2026/10/28/8319/",
+   "saw": "対象のバス・市電・鉄道でクレジットカード等のタッチ決済（2026年10月29日〜11月23日は半額キャンペーン）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "トロッコ列車 ゆうすげ号",
+   "url": "https://www.mt-torokko.com/trolley-train/",
+   "saw": "2026年3月14日〜11月30日の土・日・祝日。高森〜立野 大人1,560円（運賃＋料金）、乗車日の30日前〜3日前にネット予約",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高森町民バス 上色見熊野座神社線",
+   "url": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-comm_takamori-kamishikimi-20250701.pdf",
+   "saw": "2025年7月1日改正、毎日運行（1便は土日祝運休）。高森駅前7:23・10:30・13:40・16:27→休暇村南阿蘇7:35・10:42・13:52・16:39→上色見熊野座神社入口7:39・10:46・13:56・16:43→（洗川で折り返し）休暇村南阿蘇7:53・11:00・14:10・16:57→高森駅前8:04・11:14・14:24・17:11。運賃は乗車1回200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "休暇村南阿蘇の日帰り温泉",
+   "url": "https://www.qkamura.or.jp/aso/oneday/",
+   "saw": "800円（4歳以上）。11:30〜15:00（14:30受付終了）。夕方以降は利用できない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "休暇村南阿蘇（英語の公式ページ）",
+   "url": "https://hotel.qkamura.or.jp/en/minami-aso/",
+   "saw": "Lunch (Visitor) 11:30 a.m. ~ 2:00 p.m.、Shop 7:30 a.m. ~ 8:30 p.m.。タトゥーの記載なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "休暇村南阿蘇へのアクセス",
+   "url": "https://www.qkamura.or.jp/aso/access/",
+   "saw": "阿蘇郡高森町高森3219。高森駅から送迎バス約10分（予約制、14:15・15:48着の列車のみ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（熊本、12月）",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4412.html",
+   "saw": "2026年12月1日17:11、15日17:12",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "hakata",
+   "name": {
+    "ja": "博多駅から阿蘇へ",
+    "en": "Hakata to Aso"
+   },
+   "kind": {
+    "ja": "出発・電車",
+    "en": "Start: train"
+   },
+   "blurb": {
+    "ja": "博多9:06の新幹線で熊本へ、9:57の特急あそぼーい！で宮地11:32着。片道2時間半。",
+    "en": "The 9:06 shinkansen to Kumamoto, then the 9:57 Aso Boy! limited express to Miyaji at 11:32. Two and a half hours."
+   },
+   "caution": {
+    "ja": "あそぼーい！は全車指定席。ICカードは使えない区間",
+    "en": "Aso Boy! is all reserved seats. IC cards not valid this far"
+   },
+   "lat": 33.58976,
+   "lng": 130.42063,
+   "text": {
+    "ja": "博多駅から阿蘇へ\n\n阿蘇は、福岡からも熊本からも車で行く人が多いところですが、電車とバスでも回れます。この時間割は、福岡（博多〜天神）のホテルを9時前に出る1日です。\n\n博多9:06発の新幹線さくら741号で熊本9:44着。熊本9:57発の特急あそぼーい！1号に乗り換えて、肥後大津・立野を通り、阿蘇11:27発、宮地（みやじ）11:32着。あそぼーい！は観光列車で、全車指定席です。博多駅で「宮地まで」のきっぷと指定席を一緒に買います（乗車券3,740円＋特急券・指定席4,920円、乗換案内の金額）。JR九州レールパス（北部九州）なら、指定席の予約だけでOK。\n\n立野（たての）では、列車が坂を登るために進む向きを変える「スイッチバック」をします。立野から先は、阿蘇のカルデラの中を走ります。\n\nあそぼーい！が満席の日は、熊本10:13発の普通列車で肥後大津へ、乗り換えて阿蘇12:10着。熊本に泊まっているなら、熊本9:57に乗るだけです。熊本駅前9:33発で草千里に直接行く産交バス（11:32着、1日1往復）もあります。\n\nおすすめ出発時間：9:06（博多駅）",
+    "en": "Hakata to Aso\n\nMost people drive to Aso from Fukuoka or Kumamoto, but you can do it by train and bus. This timetable starts from a hotel in Fukuoka (Hakata–Tenjin) just before 9:00.\n\nTake the 9:06 Sakura 741 shinkansen from Hakata to Kumamoto (9:44), then the 9:57 Aso Boy! No. 1 limited express via Higo-Ozu and Tateno: Aso at 11:27, Miyaji at 11:32. The Aso Boy! is a sightseeing train with reserved seats only. At Hakata, buy a ticket to Miyaji together with the seat reservation (fare ¥3,740 + limited express and seat ¥4,920, per a route planner). With a JR Kyushu Rail Pass (Northern Kyushu) you only need the seat reservation.\n\nAt Tateno the train climbs by reversing direction on a switchback. Beyond Tateno it runs inside the Aso caldera.\n\nIf the Aso Boy! is full, take the 10:13 local from Kumamoto, change at Higo-Ozu, and arrive at Aso at 12:10. If you are staying in Kumamoto, just board the 9:57 there. There is also one Sanko bus a day from Kumamoto Station (9:33) straight to Kusasenri (11:32).\n\nRecommended departure time: 9:06 from Hakata"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "博多駅",
+      "en": "Hakata Station"
+     },
+     "lat": 33.58976,
+     "lng": 130.42063,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "特急あそぼーい！（運転日カレンダー）",
+      "en": "Aso Boy! limited express (operating days, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/trains/asoboy/",
+      "en": "https://www.jrkyushu.co.jp/trains/asoboy/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR九州レールパス",
+      "en": "JR Kyushu Rail Pass"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+      "en": "https://www.jrkyushu.co.jp/english/railpass/railpass.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（博多→宮地、12月3日）",
+      "en": "Route planner: Hakata to Miyaji (3 Dec, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/search/result?to=%E5%AE%AE%E5%9C%B0&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A",
+      "en": "https://transit.yahoo.co.jp/search/result?to=%E5%AE%AE%E5%9C%B0&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E5%8D%9A%E5%A4%9A"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ICカードは肥後大津まで",
+      "en": "IC cards only as far as Higo-Ozu"
+     },
+     "text": {
+      "ja": "SUGOCA・Suica などの交通系ICカードが使えるのは、豊肥本線では熊本〜肥後大津まで。立野・阿蘇・宮地は使えない駅です。博多駅で「宮地まで」の紙のきっぷ（新幹線と特急あそぼーい！の指定席つき）を買ってください。JR九州レールパス（北部九州）なら、あそぼーい！にも乗れます（指定席の予約を）。",
+      "en": "IC cards such as SUGOCA and Suica only work on the Hohi Line between Kumamoto and Higo-Ozu; Tateno, Aso and Miyaji are outside the area. At Hakata, buy a paper ticket to Miyaji (with the shinkansen and a reserved seat on the Aso Boy!). The JR Kyushu Rail Pass (Northern Kyushu) covers the Aso Boy! too; reserve a seat."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf?20260601"
+    },
+    {
+     "head": {
+      "ja": "あそぼーい！の3月からの運転日",
+      "en": "Aso Boy! operating days from March"
+     },
+     "text": {
+      "ja": "特急あそぼーい！は、2027年2月までは毎日走ります（1月25〜28日と2月15〜19日は、同じ停車駅で特急「かわせみ やませみ」。時刻は時刻表で確認を）。3月以降の運転日は、2027年1月中旬にJR九州が発表します。JR九州は3月ごろにダイヤ改正をすることが多いので、春からは時刻も確かめてください。",
+      "en": "The Aso Boy! runs every day until February 2027 (on 25–28 January and 15–19 February the Kawasemi Yamasemi limited express runs instead with the same stops; check its times). JR Kyushu will announce the days from March in mid-January 2027. JR Kyushu usually revises its timetable around March, so check the times from spring."
+     },
+     "from": "2026-12-20",
+     "to": "2027-04-30",
+     "url": "https://www.jrkyushu.co.jp/trains/asoboy/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "博多9:06（さくら741号）→熊本9:44、9:57（特急あそぼーい！1号）→阿蘇11:27→宮地11:32",
+       "en": "Hakata 9:06 (Sakura 741) → Kumamoto 9:44; 9:57 (Aso Boy! No. 1) → Aso 11:27 → Miyaji 11:32"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "博多→宮地 乗車券3,740円＋特急券・指定席4,920円（乗換案内）",
+       "en": "Hakata → Miyaji: fare ¥3,740 + limited express and seat ¥4,920 (route planner)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "あそぼーい！は2027年2月まで毎日（1月25〜28日・2月15〜19日は「かわせみ やませみ」）。3月以降は1月中旬に発表",
+       "en": "Aso Boy! runs daily until Feb 2027 (Kawasemi Yamasemi instead on 25–28 Jan and 15–19 Feb). Days from March announced in mid-January"
+      },
+      "until": "2027-02-28",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内（2026年12月3日・5日）、あそぼーい！の時刻と運転日はJR九州の公式ページで、2026年11月29日に確認しました。",
+     "en": "Times and fares checked on a route planner (3 and 5 December 2026); the Aso Boy! times and operating days on JR Kyushu’s page, 29 November 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "hakata-w1.jpg",
+     "credit": {
+      "author": "the.Firebottle",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Boy%21_2015-05-03.jpg"
+     }
+    },
+    "hakata-1.jpg",
+    {
+     "file": "hakata-w2.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JRK_Kiha183-1000_Aso-Boy%21.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "asojinja",
+   "name": {
+    "ja": "阿蘇神社（あそじんじゃ）と門前町",
+    "en": "Aso Shrine and Monzen-machi"
+   },
+   "kind": {
+    "ja": "神社・お昼",
+    "en": "Shrine & lunch"
+   },
+   "blurb": {
+    "ja": "2023年に元の姿に戻った楼門と、湧き水の出る門前町。お昼はあか牛丼を先に。",
+    "en": "The restored gate (2023) and the spring-water lanes of the shrine town. Eat first, then visit."
+   },
+   "caution": {
+    "ja": "門前町は火・水・木曜休みの店が多い",
+    "en": "Many shops close on Tue, Wed or Thu"
+   },
+   "lat": 32.94771,
+   "lng": 131.11612,
+   "text": {
+    "ja": "阿蘇神社（あそじんじゃ）と門前町\n\n阿蘇神社は、全国に約500社ある阿蘇神社の総本社です。2016年の熊本地震で倒れた楼門（ろうもん）は、7年半の工事を終えて2023年12月に元の姿に戻りました。拝殿は2021年に再建されています。御札所は9:00〜17:00。宮地駅から歩いて15分です。\n\n神社の前から続く門前町には、「水基（みずき）」と呼ばれる湧き水の出る所が36か所あります。手ですくって飲める所もあります。\n\nお昼は12時前に先に食べて、そのあと参拝すると、13:02の電車に余裕をもって間に合います。阿蘇市の観光ガイドブック（2024年11月）で時間を確かめた店：\n・あか牛丼：阿蘇 はなびし（11:00〜16:00、火曜休み）、あか牛丼専門店 ごとう屋（11:00〜16:00、ラストオーダー15:30、なくなり次第終了、火曜・第3月曜休み）、やよい（11:00〜21:00、木曜休み）\n・食べ歩き：阿蘇 とり宮の馬肉コロッケ「馬ロッケ」（揚げ物は10:00〜、水曜休み）\n・甘いもの：かんざらし 結（10:00〜17:00、水曜休み）\n門前町は火・水・木曜に休む店が多いので、その曜日は行く前に確かめてください。\n\n3月中旬には、火のついたかや束を振り回す「火振り神事」があります。\n\nおすすめ訪問時間：11:50〜12:45（先にお昼）",
+    "en": "Aso Shrine and Monzen-machi\n\nAso Shrine is the head shrine of about 500 Aso shrines around Japan. Its great two-storey gate fell in the 2016 Kumamoto earthquakes; after seven and a half years of work it was restored to its original form in December 2023. The worship hall was rebuilt in 2021. The amulet office is open 9:00–17:00. Fifteen minutes on foot from Miyaji Station.\n\nThe shrine town (monzen-machi) in front has 36 spring-water spouts called mizuki; at some you can drink from your hands.\n\nEat lunch first, before noon, then visit the shrine, and you will make the 13:02 train easily. Places whose hours were checked in Aso City’s tourist guidebook (November 2024):\n• Akaushi-don (rare-cooked Aso red beef on rice): Aso Hanabishi (11:00–16:00, closed Tuesdays), Gotoya (11:00–16:00, last order 15:30, until sold out, closed Tuesdays and the third Monday), Yayoi (11:00–21:00, closed Thursdays)\n• Street snack: horse-meat croquettes at Aso Torimiya (fried food from 10:00, closed Wednesdays)\n• Sweets: Kanzarashi Yui (10:00–17:00, closed Wednesdays)\nMany shops close on Tuesday, Wednesday or Thursday, so check before you go on those days.\n\nIn mid-March the shrine holds Hifuri Shinji, a festival where bundles of burning grass are swung in circles.\n\nRecommended visit time: 11:50–12:45 (lunch first)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "阿蘇神社",
+      "en": "Aso Shrine"
+     },
+     "lat": 32.94771,
+     "lng": 131.11612,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E7%A5%9E%E7%A4%BE%20%E9%98%BF%E8%98%87%E5%B8%82"
+    },
+    {
+     "label": {
+      "ja": "宮地駅",
+      "en": "Miyaji Station"
+     },
+     "lat": 32.93709,
+     "lng": 131.11778,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%9C%B0%E9%A7%85%20%E7%86%8A%E6%9C%AC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "阿蘇神社",
+      "en": "Aso Shrine"
+     },
+     "url": {
+      "ja": "https://asojinja.or.jp/",
+      "en": "https://asojinja.or.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門前町の店（阿蘇市の観光ガイドブック PDF）",
+      "en": "Monzen-machi shops (Aso City guidebook, PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+      "en": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "あか牛丼の店（同 PDF）",
+      "en": "Akaushi-don restaurants (guidebook PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/13-14.pdf",
+      "en": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/13-14.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "境内は自由に参拝できます。御札所9:00〜17:00",
+       "en": "Grounds open; amulet office 9:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "宮地13:02（普通）→阿蘇13:07、240円",
+       "en": "Miyaji 13:02 (local) → Aso 13:07, ¥240"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "food",
+      "text": {
+       "ja": "あか牛丼：はなびし（火曜休）、ごとう屋（火曜・第3月曜休）、やよい（木曜休）",
+       "en": "Akaushi-don: Hanabishi (closed Tue), Gotoya (closed Tue and 3rd Mon), Yayoi (closed Thu)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "阿蘇神社の公式サイト（2026年11月29日）、店の時間と休みは阿蘇市の観光ガイドブック（2024年11月発行）で確認しました。ガイドブックの発行から2年たつので、変わっていることがあります。",
+     "en": "Checked on Aso Shrine’s website (29 November 2026); shop hours and closing days from Aso City’s tourist guidebook (published November 2024), which is two years old, so details may have changed."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "asojinja-w1.jpg",
+     "credit": {
+      "author": "Totti",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Jinja_Romon_20251005-1.jpg"
+     }
+    },
+    {
+     "file": "asojinja-w2.jpg",
+     "credit": {
+      "author": "Totti",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Jinja_Romon_20251005-2.jpg"
+     }
+    },
+    {
+     "file": "asojinja-w3.jpg",
+     "credit": {
+      "author": "Immanuelle",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Shrine_Torii.jpg"
+     }
+    },
+    {
+     "file": "asojinja-w4.jpg",
+     "credit": {
+      "author": "ja:User:Sanjo",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Miyaji_Monzen-cho.JPG"
+     }
+    },
+    {
+     "file": "asojinja-w5.jpg",
+     "credit": {
+      "author": "Aso City Hall",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%A1%E5%89%8D%E8%BF%8E%E3%81%88_%E7%81%AB%E6%8C%AF%E3%82%8A%E6%A8%AA.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "komezuka",
+   "name": {
+    "ja": "米塚（こめづか）",
+    "en": "Komezuka"
+   },
+   "kind": {
+    "ja": "バスの窓から",
+    "en": "From the bus window"
+   },
+   "blurb": {
+    "ja": "お椀を伏せたような草の山。行きのバスの右側の窓に見えます。",
+    "en": "A grassy cone like an upturned rice bowl, on the right of the bus going up."
+   },
+   "lat": 32.90565,
+   "lng": 131.04441,
+   "text": {
+    "ja": "米塚（こめづか）\n\n米塚は、高さ約80mの小さな火山で、約3300年前の噴火でできたといわれています（阿蘇市の観光ガイドブック）。春から夏は緑一色、秋から冬は枯れ草の色になります。\n\n阿蘇駅前から草千里へ行くバスは、米塚の東側の坂道を登ります。行きは進む方向の右側、帰りは左側の窓に見えます。バスは米塚には止まらないので、右側の席に座っておくと見逃しません。\n\n阿蘇駅前ののりばはAです。運賃は阿蘇駅前から草千里まで1,000円。Suica などは使えず、現金かクレジットカードのタッチ決済です。\n\nおすすめ訪問時間：13:40ごろ（バスの右側）",
+    "en": "Komezuka\n\nKomezuka is a small volcano about 80 m high, said to have formed in an eruption about 3,300 years ago (Aso City guidebook). It is all green in spring and summer and straw-coloured in autumn and winter.\n\nThe bus from Aso Station climbs the slope on its east side: Komezuka is on the right going up and on the left coming down. The bus does not stop there, so sit on the right.\n\nThe bus leaves from stop A outside Aso Station. ¥1,000 to Kusasenri. No Suica: cash or a contactless credit card.\n\nRecommended visit time: About 13:40 (right side of the bus)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "米塚",
+      "en": "Komezuka"
+     },
+     "lat": 32.90565,
+     "lng": 131.04441,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%B1%B3%E5%A1%9A%20%E9%98%BF%E8%98%87"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "阿蘇登山線（阿蘇駅〜草千里・山上）時刻表",
+      "en": "Aso Mountain Line bus timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf",
+      "en": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "運賃表（PDF）",
+      "en": "Fare table (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/busportal/wp-content/uploads/tariff-asotozansen-20251001.pdf",
+      "en": "https://www.sankobus.jp/busportal/wp-content/uploads/tariff-asotozansen-20251001.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "バスは Suica など不可",
+      "en": "No Suica on the buses"
+     },
+     "text": {
+      "ja": "阿蘇・南阿蘇の産交バス（山上・草千里、大観峰、高森町民バス、ゆるっとバス）では、Suica などの交通系ICカードは2024年11月16日から使えません。現金か、クレジットカードのタッチ決済（Visa・Mastercard・JCB・American Express）で。車内で両替できるのは1,000円札まで。",
+      "en": "Sanko buses around Aso and Minami-Aso (to the summit and Kusasenri, to Daikanbo, the Takamori town bus and the Yurutto bus) have not accepted Suica or other transport IC cards since 16 November 2024. Pay cash or tap a contactless credit card (Visa, Mastercard, JCB, American Express). The change machine on board takes notes up to ¥1,000."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.sankobus.jp/bus/howtoride/"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2026-02-01",
+     "to": "2026-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2027-02-01",
+     "to": "2027-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2028-02-01",
+     "to": "2028-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "阿蘇駅前（のりばA）13:25 → 草千里13:51 → 阿蘇山上ターミナル14:00",
+       "en": "Aso Station (stop A) 13:25 → Kusasenri 13:51 → summit terminal 14:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "阿蘇駅前〜草千里・山上 1,000円、草千里〜山上 330円",
+       "en": "Aso Station to Kusasenri or the summit ¥1,000; Kusasenri to the summit ¥330"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は産交バスの公式の時刻表（2026年5月11日現在）と運賃表（2025年10月1日）で、2026年11月29日に確認しました。どちらの窓に見えるかは、地図（OpenStreetMap）の道の形から。",
+     "en": "Times and fares checked on Sanko Bus’s timetable (as of 11 May 2026) and fare table (1 October 2025) on 29 November 2026. Which side it appears on is worked out from the road on the map (OpenStreetMap)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "komezuka-w1.jpg",
+     "credit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Komezuka_green_hill_%2852132203507%29.jpg"
+     }
+    },
+    {
+     "file": "komezuka-w2.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Komezuka_%28%22rice_bowl%22%29_%285274097747%29.jpg"
+     }
+    },
+    {
+     "file": "komezuka-w3.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Komezuka_20230102.jpg"
+     }
+    },
+    {
+     "file": "komezuka-w4.jpg",
+     "credit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Komezuka_sunset_%2853000695098%29.jpg"
+     }
+    },
+    {
+     "file": "komezuka-w5.jpg",
+     "credit": {
+      "author": "690 Noda",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%B1%B3%E5%A1%9A_20150918_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "nakadake",
+   "name": {
+    "ja": "阿蘇山上（中岳の火口）",
+    "en": "Aso summit: Nakadake crater"
+   },
+   "kind": {
+    "ja": "火山",
+    "en": "Volcano"
+   },
+   "blurb": {
+    "ja": "今も噴煙を上げる中岳の火口。規制中は山上広場から約1km先の煙を見ます。",
+    "en": "Nakadake is still smoking. While the crater is closed you watch the plume from the summit plaza, about 1 km away."
+   },
+   "caution": {
+    "ja": "火口は規制中（レベル2、2026年11月29日）。ぜん息・心臓の病気の人は火口見学禁止",
+    "en": "Crater closed (level 2, 29 Nov 2026). No crater visits for people with asthma or heart conditions"
+   },
+   "lat": 32.87999,
+   "lng": 131.07449,
+   "text": {
+    "ja": "阿蘇山上（中岳の火口）\n\n阿蘇山は、中岳（なかだけ）・高岳（たかだけ）など5つの山の総称で、いまも活動しているのが中岳です。噴火警戒レベル1で火山ガスが少ない日は、山上ターミナルからシャトルバス（約5分）で火口の縁まで行き、エメラルド色の湯だまりをのぞき込めます。\n\n2026年9月1日から噴火警戒レベル2で、火口から約1kmは立ち入り禁止、シャトルバスは運休中です（2026年11月29日の時点）。それでも、バスの終点の山上ターミナル（標高約1,150mの山上広場）までは行けます。ここから火口までは約1km。中岳から上がる白い噴煙と、荒々しい山肌が目の前です。広場には西巌殿寺（さいがんでんじ）奥之院と、売店・お手洗いのある山上ターミナル（9:00〜16:30）があります。阿蘇山上神社は拝殿の建て替え工事中（2028年3月末まで）で、境内には入れません。\n\n時間割：13:25のバスに草千里で降りずに乗り続けて、山上14:00着。14:25発のバスで草千里へ下ります（14:30着）。火口へ行ける日は、ここで1本あとの14:50発にして、そのぶん草千里を短く。\n\n行く日の朝、阿蘇火山防災会議協議会の規制情報（下のリンク）を見てください。ぜん息・気管支や心臓の病気がある人、体調の悪い人は、規制がなくても火口の見学は禁止です。\n\nおすすめ訪問時間：14:00〜14:25",
+    "en": "Aso summit: Nakadake crater\n\nMount Aso is the name for five peaks, including Nakadake and Takadake; Nakadake is the active one. When the alert level is 1 and the gas is light, a shuttle bus (about 5 minutes) runs from the summit terminal to the crater rim, where you look down on a milky turquoise crater lake.\n\nSince 1 September 2026 the alert level has been 2: the area within about 1 km of the crater is off-limits and the shuttle is suspended (as of 29 November 2026). You can still ride the bus to its last stop, the summit terminal on the summit plaza (about 1,150 m), about 1 km from the crater, with the white plume rising from Nakadake and its raw, bare slopes right in front of you. The plaza has the Saigandenji Okunoin temple hall and the terminal building with a shop and toilets (9:00–16:30). The Aso Sanjo Shrine is being rebuilt (until the end of March 2028) and you cannot enter its grounds.\n\nTimetable: stay on the 13:25 bus past Kusasenri to the summit (14:00). Take the 14:25 down to Kusasenri (14:30). On days the crater is open, take the 14:50 instead and spend less time at Kusasenri.\n\nCheck the crater status page (link below) on the morning you go. People with asthma, bronchial or heart conditions, or who feel unwell, may not visit the crater even when it is open.\n\nRecommended visit time: 14:00–14:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "阿蘇山上ターミナル",
+      "en": "Aso summit terminal"
+     },
+     "lat": 32.87999,
+     "lng": 131.07449,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E5%B1%B1%E4%B8%8A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "阿蘇山 火口規制情報（毎朝更新）",
+      "en": "Crater access status (Japanese, updated each morning)"
+     },
+     "url": {
+      "ja": "https://www.aso-volcano.jp/",
+      "en": "https://www.aso-volcano.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "噴火警戒レベル（気象庁）",
+      "en": "Alert level (Japan Meteorological Agency)"
+     },
+     "url": {
+      "ja": "https://www.data.jma.go.jp/vois/data/tokyo/STOCK/activity_info/503.html",
+      "en": "https://www.data.jma.go.jp/vois/data/tokyo/STOCK/activity_info/503.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "阿蘇山火口シャトル",
+      "en": "Crater shuttle bus (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/site/aso/",
+      "en": "https://www.sankobus.jp/site/aso/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "阿蘇登山線（阿蘇駅〜草千里・山上）時刻表",
+      "en": "Aso Mountain Line bus timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf",
+      "en": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "火口は規制中（2026年11月29日の時点）",
+      "en": "The crater is closed (as of 29 Nov 2026)"
+     },
+     "text": {
+      "ja": "2026年9月1日から噴火警戒レベル2（火口周辺規制）で、中岳の火口から約1kmは立ち入り禁止。火口へのシャトルバスも運休しています。山上広場までは行けて、約1km先の噴煙が見えます。行く日の朝、阿蘇火山防災会議協議会の規制情報（下のリンク）を見てください。レベル1に戻り、火山ガスが少ない日だけ、火口の縁まで行けます。ぜん息・気管支や心臓の病気がある人、体調の悪い人は、火口の見学は禁止です。",
+      "en": "Since 1 September 2026 the volcanic alert level has been 2 (crater area restricted): the area within about 1 km of the Nakadake crater is off-limits, and the crater shuttle bus is suspended. You can still go up to the summit plaza and see the plume about 1 km away. Check the crater status page (link below) on the morning you go. Only when the level is back at 1 and the gas is light can you walk to the crater rim. People with asthma, bronchial or heart conditions, or who feel unwell, are not allowed near the crater."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.aso-volcano.jp/"
+    },
+    {
+     "head": {
+      "ja": "山上へのバスは混む",
+      "en": "The mountain bus fills up"
+     },
+     "text": {
+      "ja": "草千里・山上へのバスは予約できず、座席の数だけ先着順に乗ります。時刻表では、上りの9:40・10:25・11:50と、下りの山上13:50〜16:30発が「混雑」。混む便は乗れないことがあるので、乗りたい便の15分前にはバス停へ。最後の便（山上16:30、草千里16:35）をあてにしないで、1本前で下りる時間割にしてあります。",
+      "en": "You cannot book the bus to Kusasenri and the summit; it is first come, first seated, up to the number of seats. The timetable marks the 9:40, 10:25 and 11:50 up and the 13:50–16:30 down from the summit as crowded, and on busy runs you may not get on. Be at the stop 15 minutes early. This timetable uses the second-last bus down, so you are not relying on the last one (summit 16:30, Kusasenri 16:35)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.sankobus.jp/bus/asosen/jikoku/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2026-12-01",
+     "to": "2027-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2027-12-01",
+     "to": "2028-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2028-12-01",
+     "to": "2029-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "阿蘇駅前13:25 → 山上14:00。山上14:25 → 草千里14:30（火口へ行ける日は14:50 → 14:55）",
+       "en": "Aso Station 13:25 → summit 14:00. Summit 14:25 → Kusasenri 14:30 (on crater-open days 14:50 → 14:55)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "山上ターミナル9:00〜16:30。阿蘇山公園道路は12月1日〜3月19日 9:00〜17:00、3月20日〜10月31日 8:30〜18:00、11月 8:30〜17:30",
+       "en": "Summit terminal 9:00–16:30. Summit road open 9:00–17:00 (1 Dec–19 Mar), 8:30–18:00 (20 Mar–31 Oct), 8:30–17:30 (Nov)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "バス 阿蘇駅前〜山上1,000円、山上〜草千里330円",
+       "en": "Bus: Aso Station–summit ¥1,000; summit–Kusasenri ¥330"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火口は2026年9月1日から立ち入り禁止（噴火警戒レベル2）。阿蘇山上神社は2028年3月末まで工事",
+       "en": "Crater off-limits since 1 Sep 2026 (alert level 2). Aso Sanjo Shrine under rebuilding until end of Mar 2028"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "火口の規制は阿蘇火山防災会議協議会の規制情報と気象庁、シャトルバスと山上ターミナルは産交バス、阿蘇山上神社の工事は阿蘇神社のお知らせで、2026年11月29日に確認しました。",
+     "en": "Crater status from the Aso Volcano Disaster Prevention Council and the Japan Meteorological Agency; shuttle and terminal from Sanko Bus; shrine works from Aso Shrine’s notice; all checked on 29 November 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "nakadake-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Crater_of_Mount_Nakadake_from_Saigandenji.JPG"
+     }
+    },
+    {
+     "file": "nakadake-w5.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20240315_Mount_Naka_viewed_from_Kusasenrigahama_5.jpg"
+     }
+    },
+    {
+     "file": "nakadake-w4.jpg",
+     "credit": {
+      "author": "Suikotei",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saigandenji_Okunoin.jpg"
+     }
+    },
+    {
+     "file": "nakadake-w1.jpg",
+     "credit": {
+      "author": "Igorberger",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount-Aso-Naka-dake.jpg"
+     }
+    },
+    {
+     "file": "nakadake-w2.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Aso_2011-10_01.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "kusasenri",
+   "name": {
+    "ja": "草千里ヶ浜（くさせんりがはま）",
+    "en": "Kusasenri"
+   },
+   "kind": {
+    "ja": "草原",
+    "en": "Grassland"
+   },
+   "blurb": {
+    "ja": "烏帽子岳のふもとに広がる草原と池。馬に乗ることもできます。最後のバスの1本前、15:45発で下ります。",
+    "en": "A wide meadow and pond below Mt. Eboshi, with horse rides. Leave on the 15:45, one before the last bus."
+   },
+   "caution": {
+    "ja": "帰りは15:45発（最後の便は16:35）。冬は運休の日あり",
+    "en": "Leave on the 15:45 (last bus 16:35). Winter cancellations possible"
+   },
+   "lat": 32.884,
+   "lng": 131.053,
+   "text": {
+    "ja": "草千里ヶ浜（くさせんりがはま）\n\n草千里は、烏帽子岳（えぼしだけ）の北のふもとにある、大きな火口の跡の草原です。真ん中に池があり、その奥に中岳の噴煙が見えます。夏は一面の緑、秋から冬は枯れ草の金色、雪の日は真っ白。草原は、毎年の野焼きと放牧で千年以上守られてきたものです（阿蘇市の観光ガイドブック）。\n\nバス停の前の展望所から見下ろしたら、草原に下りて池のそばまで歩いてみてください。池までは片道500mほどです。乗馬体験もできます（料金と時間は要確認）。\n\nバス停の前の阿蘇火山博物館（9:00〜17:00、最終入館16:30、大人1,300円）は、火口のライブ映像と阿蘇の成り立ちの展示。見て回るのに40〜50分です。毎年1月14日と7月14日は休館。\n\n駐車場の向かいに、食堂やカフェ、土産物の店があります（時間は要確認）。\n\n帰りは15:45発のバスで阿蘇駅前16:13着。最後の便は16:35発ですが、混む便で、乗れないことがあります。\n\nおすすめ訪問時間：14:30〜15:45（山上に行かない日は13:51から）",
+    "en": "Kusasenri\n\nKusasenri is a grassland in an old crater at the northern foot of Mt. Eboshi, with a pond in the middle and Nakadake’s plume beyond. Green all over in summer, golden from autumn to winter, white after snow. The grassland has been kept open for over a thousand years by yearly burning and grazing (Aso City guidebook).\n\nLook down from the viewpoint in front of the bus stop, then walk out across the grass to the pond, about 500 m each way. Horse rides are available (prices and hours unconfirmed).\n\nThe Aso Volcano Museum by the bus stop (9:00–17:00, last entry 16:30, adults ¥1,300) shows live footage of the crater and how Aso formed; allow 40–50 minutes. Closed every 14 January and 14 July.\n\nAcross the car park are a restaurant, a café and souvenir shops (hours unconfirmed).\n\nLeave on the 15:45 bus (Aso Station 16:13). The last bus is at 16:35, but it is often crowded and you may not get on.\n\nRecommended visit time: 14:30–15:45 (from 13:51 if you skip the summit)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "草千里ヶ浜",
+      "en": "Kusasenri"
+     },
+     "lat": 32.88147,
+     "lng": 131.05355,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E5%8D%83%E9%87%8C%E3%83%B6%E6%B5%9C"
+    },
+    {
+     "label": {
+      "ja": "阿蘇火山博物館",
+      "en": "Aso Volcano Museum"
+     },
+     "lat": 32.88553,
+     "lng": 131.05214,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E7%81%AB%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "阿蘇火山博物館",
+      "en": "Aso Volcano Museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://asomuse.jp/guide/",
+      "en": "https://asomuse.jp/guide/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "阿蘇登山線（阿蘇駅〜草千里・山上）時刻表",
+      "en": "Aso Mountain Line bus timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf",
+      "en": "https://www.sankobus.jp/busportal/wp-content/uploads/tt-asotozansen-20260511.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "産交バスの運行状況",
+      "en": "Sanko Bus service status (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.sankobus.jp/unkojokyo/",
+      "en": "https://www.sankobus.jp/unkojokyo/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "山上へのバスは混む",
+      "en": "The mountain bus fills up"
+     },
+     "text": {
+      "ja": "草千里・山上へのバスは予約できず、座席の数だけ先着順に乗ります。時刻表では、上りの9:40・10:25・11:50と、下りの山上13:50〜16:30発が「混雑」。混む便は乗れないことがあるので、乗りたい便の15分前にはバス停へ。最後の便（山上16:30、草千里16:35）をあてにしないで、1本前で下りる時間割にしてあります。",
+      "en": "You cannot book the bus to Kusasenri and the summit; it is first come, first seated, up to the number of seats. The timetable marks the 9:40, 10:25 and 11:50 up and the 13:50–16:30 down from the summit as crowded, and on busy runs you may not get on. Be at the stop 15 minutes early. This timetable uses the second-last bus down, so you are not relying on the last one (summit 16:30, Kusasenri 16:35)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.sankobus.jp/bus/asosen/jikoku/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2026-12-01",
+     "to": "2027-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2027-12-01",
+     "to": "2028-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    },
+    {
+     "head": {
+      "ja": "冬：雪と凍結で山上のバスが止まる日",
+      "en": "Winter: snow and ice can stop the mountain bus"
+     },
+     "text": {
+      "ja": "12月〜3月は、雪や路面の凍結で阿蘇山上への道が通行止めになり、草千里・山上へのバスが運休したり途中までになったりする日があります。朝、産交バスの運行状況と、熊本県の道路情報（積雪・凍結）を見てから出てください。山の上は風が強く、街なかよりずっと寒いので、手袋と帽子を。12月の日の入りは17時過ぎで、草千里からの最後のバスは16:35です。",
+      "en": "From December to March, snow or ice can close the road up the mountain, and the bus to Kusasenri and the summit may be cancelled or turn back part way. Check Sanko Bus’s service status and Kumamoto Prefecture’s road information (snow and ice) in the morning. It is windy and much colder at the top than in town: bring gloves and a hat. In December the sun sets just after 17:00, and the last bus down from Kusasenri leaves at 16:35."
+     },
+     "from": "2028-12-01",
+     "to": "2029-03-19",
+     "url": "https://www.sankobus.jp/unkojokyo/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "帰り 草千里15:45 → 阿蘇駅前16:13（最後の便は16:35 → 17:03）",
+       "en": "Back: Kusasenri 15:45 → Aso Station 16:13 (last bus 16:35 → 17:03)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "阿蘇火山博物館 9:00〜17:00（最終入館16:30）。1月14日・7月14日休館",
+       "en": "Volcano Museum 9:00–17:00 (last entry 16:30). Closed 14 Jan and 14 Jul"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "草原は無料。博物館 大人1,300円・小学生650円・65歳以上1,100円",
+       "en": "Grassland free. Museum adults ¥1,300, primary pupils ¥650, 65+ ¥1,100"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "博物館は公式サイトのご利用案内、バスは産交バスの時刻表（2026年5月11日現在）で、2026年11月29日に確認しました。乗馬と食堂の料金・時間は確認できていません。",
+     "en": "Museum checked on its website and the bus on Sanko Bus’s timetable (as of 11 May 2026) on 29 November 2026. Horse-riding and restaurant prices and hours could not be confirmed."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "kusasenri-w1.jpg",
+     "credit": {
+      "author": "vault006",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8D%83%E9%87%8C%E3%83%B6%E6%B5%9C_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "kusasenri-w2.jpg",
+     "credit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Kusasenri_horses_%2852133462269%29.jpg"
+     }
+    },
+    {
+     "file": "kusasenri-w3.jpg",
+     "credit": {
+      "author": "sk01",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8D%83%E9%87%8C_-_panoramio_-_sk01.jpg"
+     }
+    },
+    {
+     "file": "kusasenri-w4.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Horses_in_Aso_%E9%98%BF%E8%98%87%E3%81%AE%E9%A6%AC_01.jpg"
+     }
+    },
+    {
+     "file": "kusasenri-w5.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kusasenrigahama_20230102-1.jpg"
+     }
+    },
+    {
+     "file": "kusasenri-w6.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Eboshidake_and_Kusasenrigahama_in_winter_1.JPG"
+     }
+    },
+    {
+     "file": "kusasenri-w7.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Aso_Volcano_Museum.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "daikanbo",
+   "name": {
+    "ja": "大観峰（だいかんぼう）",
+    "en": "Daikanbo"
+   },
+   "kind": {
+    "ja": "展望所・土日祝",
+    "en": "Viewpoint (weekends)"
+   },
+   "blurb": {
+    "ja": "北の外輪山のいちばん高い所から、カルデラと阿蘇五岳を見渡します。バスが近くまで行くのは土日祝だけ。",
+    "en": "The highest point of the northern caldera rim, looking over the caldera to the five peaks. The bus only goes close at weekends and on holidays."
+   },
+   "caution": {
+    "ja": "土日祝だけ（阿蘇駅前14:25発、帰りは15:43発）",
+    "en": "Weekends and holidays only (Aso Station 14:25, back 15:43)"
+   },
+   "lat": 32.99567,
+   "lng": 131.06709,
+   "text": {
+    "ja": "大観峰（だいかんぼう）\n\n大観峰は、阿蘇の北の外輪山のいちばん高い所（阿蘇市の観光ガイドブック）。眼下に田んぼと町の広がるカルデラ、その向こうに阿蘇五岳が横になって見えます。五岳の形は、お釈迦様が横たわった姿にたとえられます。\n\n展望所の近くまで行くバス（産交バス 杖立行き）は、土曜・日曜・祝日だけです。阿蘇駅前（のりばC）14:25発で大観峰15:05着、片道860円。展望所まではバス停から歩いて10分ほど。帰りは大観峰15:43発で、内牧16:06、阿蘇駅前16:23着。38分しかないので、展望所まで行ったらすぐ戻るつもりで。平日は、展望所から約2km下の「大観峰入口」までしかバスが行きません。\n\nこの日は阿蘇神社をやめて、阿蘇駅で降ります（11:27）。11:50のバスで草千里（12:16、お昼もここで）、13:20発で阿蘇駅13:48、14:25のバスで大観峰へ。\n\n大観峰の雲海は、秋から冬の晴れた朝のもの。このバスの時刻では見られません。\n\nおすすめ訪問時間：土日祝 15:05〜15:43",
+    "en": "Daikanbo\n\nDaikanbo is the highest point of Aso’s northern caldera rim (Aso City guidebook). Below you the caldera floor of rice fields and towns; beyond it the five peaks of Aso lie in a line, likened to the reclining Buddha.\n\nThe bus that goes close to the viewpoint (Sanko Bus for Tsuetate) runs only on Saturdays, Sundays and holidays: Aso Station (stop C) 14:25 → Daikanbo 15:05, ¥860. The viewpoint is about 10 minutes’ walk from the stop. Back at 15:43 (Uchinomaki 16:06, Aso Station 16:23). You only have 38 minutes, so walk out and come straight back. On weekdays the bus only goes to Daikanbo-iriguchi, about 2 km below.\n\nOn this day skip Aso Shrine and get off at Aso (11:27). Take the 11:50 bus to Kusasenri (12:16, have lunch there), the 13:20 back to Aso Station (13:48), then the 14:25 to Daikanbo.\n\nDaikanbo’s sea of clouds is a morning thing in autumn and winter; you will not see it at these bus times.\n\nRecommended visit time: Weekends/holidays 15:05–15:43"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大観峰 展望所",
+      "en": "Daikanbo viewpoint"
+     },
+     "lat": 32.99567,
+     "lng": 131.06709,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%A6%B3%E5%B3%B0%20%E9%98%BF%E8%98%87%E5%B8%82"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "大観峰のバス停の時刻表（産交バス）",
+      "en": "Daikanbo bus stop timetable (Sanko Bus, Japanese)"
+     },
+     "url": {
+      "ja": "https://transfer.navitime.biz/sankobus/pc/diagram/BusDiagram?orvCode=00275449&course=0005302305&stopNo=36",
+      "en": "https://transfer.navitime.biz/sankobus/pc/diagram/BusDiagram?orvCode=00275449&course=0005302305&stopNo=36"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "バスは Suica など不可",
+      "en": "No Suica on the buses"
+     },
+     "text": {
+      "ja": "阿蘇・南阿蘇の産交バス（山上・草千里、大観峰、高森町民バス、ゆるっとバス）では、Suica などの交通系ICカードは2024年11月16日から使えません。現金か、クレジットカードのタッチ決済（Visa・Mastercard・JCB・American Express）で。車内で両替できるのは1,000円札まで。",
+      "en": "Sanko buses around Aso and Minami-Aso (to the summit and Kusasenri, to Daikanbo, the Takamori town bus and the Yurutto bus) have not accepted Suica or other transport IC cards since 16 November 2024. Pay cash or tap a contactless credit card (Visa, Mastercard, JCB, American Express). The change machine on board takes notes up to ¥1,000."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.sankobus.jp/bus/howtoride/"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2026-02-01",
+     "to": "2026-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2027-02-01",
+     "to": "2027-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    },
+    {
+     "head": {
+      "ja": "2〜3月：野焼きの日は道路が通行止め",
+      "en": "February–March: roads close on field-burning days"
+     },
+     "text": {
+      "ja": "阿蘇の草原は、毎年2月下旬〜3月に野焼きをして守られています。野焼きの日（2026年は2月22日と3月8日の日曜、雨なら延期）は、米塚のまわりや北の外輪山の道路が9時ごろ〜15時ごろ通行止めになり、バスが迂回や運休になることがあります。日程は阿蘇市の公式サイトで発表されます。",
+      "en": "Aso’s grasslands are kept open by controlled burning every year from late February to March. On burning days (in 2026, Sundays 22 February and 8 March, postponed if it rained) the roads around Komezuka and on the northern rim close from about 9:00 to 15:00, and buses may detour or not run. Aso City announces the dates on its website."
+     },
+     "from": "2028-02-01",
+     "to": "2028-03-31",
+     "url": "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure-2.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "土日祝：阿蘇駅前（のりばC）14:25 → 大観峰15:05。帰り 大観峰15:43 → 内牧16:06 → 阿蘇駅前16:23",
+       "en": "Weekends/holidays: Aso Station (stop C) 14:25 → Daikanbo 15:05. Back 15:43 → Uchinomaki 16:06 → Aso Station 16:23"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "朝の便：阿蘇駅前11:00 → 大観峰11:40、帰り12:18 → 阿蘇駅前12:58",
+       "en": "Morning run: Aso Station 11:00 → Daikanbo 11:40, back 12:18 → Aso Station 12:58"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "阿蘇駅前〜大観峰 860円",
+       "en": "Aso Station–Daikanbo ¥860"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "バスの時刻と運賃は産交バスの時刻表検索（大観峰のバス停、2024年10月1日改定）で、2026年11月29日に確認しました。展望所までの歩く時間は地図（OpenStreetMap）から。",
+     "en": "Bus times and fare checked on Sanko Bus’s timetable search (Daikanbo stop, revised 1 October 2024) on 29 November 2026. The walk to the viewpoint is from the map (OpenStreetMap)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "daikanbo-w1.jpg",
+     "credit": {
+      "author": "Mass Ave 975",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso10.JPG"
+     }
+    },
+    {
+     "file": "daikanbo-w2.jpg",
+     "credit": {
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Daikanbo_04.jpg"
+     }
+    },
+    {
+     "file": "daikanbo-w3.jpg",
+     "credit": {
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt.Daikanbo_05.jpg"
+     }
+    },
+    {
+     "file": "daikanbo-w4.jpg",
+     "credit": {
+      "author": "Truth1974",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E8%98%87%E5%B1%B1%E3%81%AE%E9%9B%B2%E6%B5%B7.JPG"
+     }
+    },
+    {
+     "file": "daikanbo-w5.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Stele_of_Mount_Daikanbo_3.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "asoeki",
+   "name": {
+    "ja": "阿蘇駅で夢の湯、そして帰り",
+    "en": "Yume-no-yu at Aso Station, then home"
+   },
+   "kind": {
+    "ja": "温泉・帰り",
+    "en": "Onsen & return"
+   },
+   "blurb": {
+    "ja": "駅から3分の温泉「夢の湯」で1時間。17:25の特急なら博多19:40着。",
+    "en": "An hour at Yume-no-yu baths, three minutes from the station. The 17:25 gets you to Hakata at 19:40."
+   },
+   "caution": {
+    "ja": "夢の湯のタトゥーの決まりは要確認。第1・3月曜休み",
+    "en": "Yume-no-yu tattoo policy unconfirmed. Closed 1st and 3rd Mon"
+   },
+   "lat": 32.93651,
+   "lng": 131.07884,
+   "text": {
+    "ja": "阿蘇駅で夢の湯、そして帰り\n\n阿蘇駅から歩いて3分の阿蘇坊中（ぼうちゅう）温泉「夢の湯」は、阿蘇市の温泉館です。茶色がかった温泉で、屋根つきの露天風呂、サウナと水風呂、畳の休憩所があります。10:00〜22:00（受付21:30まで）、400円。第1・3月曜休み（祝日なら翌日）。無料の足湯もあります（阿蘇市の観光ガイドブック、2024年11月）。タトゥーの決まりは確認できていません。入る前に受付で聞いてください（電話0967-35-5777）。足湯なら誰でも入れます。\n\n16:13に阿蘇駅前に着いたら、お風呂に1時間。阿蘇駅の隣は、土産物の店がある道の駅です。\n\n帰りの列車（12月3日・5日の乗換案内）：\n・阿蘇17:25（九州横断特急6号）→熊本18:48、19:02の新幹線で博多19:40。乗車券3,740円＋特急券3,640円。\n・阿蘇17:50（普通、肥後大津で乗り換え）→熊本19:21、19:38の新幹線で博多20:16。3,740円＋2,890円。\n・18:42発なら博多21:07。最後は19:52発（博多22:45）。\n晩ごはんは、熊本駅で途中下車するか、博多に戻ってから。阿蘇・宮地はICカードが使えないので、帰りも紙のきっぷを買います。\n\nおすすめ訪問時間：16:15〜17:15、帰り17:25",
+    "en": "Yume-no-yu at Aso Station, then home\n\nYume-no-yu, Aso Botchu Onsen, three minutes from Aso Station, is Aso City’s public bathhouse: brownish iron-rich water, a covered outdoor bath, sauna and cold plunge, and a tatami rest room. 10:00–22:00 (last entry 21:30), ¥400. Closed on the first and third Monday (next day if a holiday). There is a free footbath too (Aso City guidebook, November 2024). Its tattoo policy could not be confirmed: ask at the desk before going in (tel. 0967-35-5777). Anyone can use the footbath.\n\nArriving at Aso Station at 16:13, you have an hour for a bath. Next to the station is a roadside station with souvenir shops.\n\nTrains back (route planner, 3 and 5 December):\n• Aso 17:25 (Kyushu Odan Tokkyu No. 6) → Kumamoto 18:48, 19:02 shinkansen → Hakata 19:40. Fare ¥3,740 + limited express ¥3,640.\n• Aso 17:50 (local, change at Higo-Ozu) → Kumamoto 19:21, 19:38 shinkansen → Hakata 20:16. ¥3,740 + ¥2,890.\n• The 18:42 reaches Hakata at 21:07. The last is the 19:52 (Hakata 22:45).\nEat dinner at Kumamoto Station on the way, or back in Hakata. IC cards do not work at Aso, so buy a paper ticket for the way back too.\n\nRecommended visit time: 16:15–17:15, train 17:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "阿蘇坊中温泉 夢の湯",
+      "en": "Yume-no-yu"
+     },
+     "lat": 32.93651,
+     "lng": 131.07884,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E5%9D%8A%E4%B8%AD%E6%B8%A9%E6%B3%89%20%E5%A4%A2%E3%81%AE%E6%B9%AF"
+    },
+    {
+     "label": {
+      "ja": "阿蘇駅",
+      "en": "Aso Station"
+     },
+     "lat": 32.9374,
+     "lng": 131.08006,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%98%87%E9%A7%85%20%E7%86%8A%E6%9C%AC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "温泉（阿蘇市の観光ガイドブック PDF）",
+      "en": "Hot springs (Aso City guidebook, PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/9-10.pdf",
+      "en": "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/9-10.pdf"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（阿蘇→博多、12月3日）",
+      "en": "Route planner: Aso to Hakata (3 Dec, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=2&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E9%98%BF%E8%98%87",
+      "en": "https://transit.yahoo.co.jp/search/result?to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=2&m2=0&type=1&ticket=normal&expkind=1&shin=1&ex=1&hb=1&lb=1&al=1&sr=1&s=0&userpass=1&ws=3&from=%E9%98%BF%E8%98%87"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "阿蘇17:25（九州横断特急6号）→熊本18:48→博多19:40。17:50→博多20:16。18:42→博多21:07。最終19:52→博多22:45",
+       "en": "Aso 17:25 (Odan Tokkyu 6) → Kumamoto 18:48 → Hakata 19:40. 17:50 → Hakata 20:16. 18:42 → 21:07. Last 19:52 → 22:45"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "夢の湯 10:00〜22:00（受付21:30まで）。第1・3月曜休み（祝日なら翌日）",
+       "en": "Yume-no-yu 10:00–22:00 (last entry 21:30). Closed 1st and 3rd Monday (next day if a holiday)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "夢の湯 400円（小学生200円）。足湯は無料",
+       "en": "Yume-no-yu ¥400 (primary pupils ¥200). Footbath free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "tattoo",
+      "text": {
+       "ja": "夢の湯：公式の記載なし（要確認）。足湯は誰でも",
+       "en": "Yume-no-yu: not stated (please check). Footbath: anyone"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "夢の湯は阿蘇市の観光ガイドブック（2024年11月発行）、列車は乗換案内（2026年12月3日・5日）で、2026年11月29日に確認しました。夢の湯の支払い方法とタトゥーの決まりは確認できていません。",
+     "en": "Yume-no-yu from Aso City’s tourist guidebook (published November 2024) and trains on a route planner (3 and 5 December 2026), checked 29 November 2026. Yume-no-yu’s payment methods and tattoo policy could not be confirmed."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "asoeki-w1.jpg",
+     "credit": {
+      "author": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aso_Station_20131103.jpg"
+     }
+    },
+    "asoeki-1.jpg"
+   ]
+  }
+ ]
+}

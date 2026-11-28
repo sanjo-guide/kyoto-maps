@@ -1,0 +1,162 @@
+{
+ "futami": [
+  {
+   "file": "futami-w1.jpg",
+   "author": "o331128",
+   "license": "CC BY-SA 2.0",
+   "title": "Fukuoka (49338973328).jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "futami-w2.jpg",
+   "author": "yuki5287 from Fukuoka city, Japan",
+   "license": "CC BY 2.0",
+   "title": "Futamigaura Beach and Meoto-iwa 2014-05-18 (14208278482).jpg",
+   "size": [
+    1600,
+    1060
+   ]
+  },
+  {
+   "file": "futami-w3.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 3.0",
+   "title": "Sakurai Futamigaura.jpg",
+   "size": [
+    1600,
+    858
+   ]
+  },
+  {
+   "file": "futami-w4.jpg",
+   "author": "そらみみ (Soramimi)",
+   "license": "CC BY-SA 4.0",
+   "title": "Meotoiwa Rocks of Futamigaura Beach 2.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "futami-w5.jpg",
+   "author": "yk",
+   "license": "CC BY-SA 3.0",
+   "title": "夕暮れの二見ヶ浦.jpg",
+   "size": [
+    1280,
+    764
+   ]
+  },
+  {
+   "file": "futami-w6.jpg",
+   "author": "淤能碁呂太郎",
+   "license": "CC BY-SA 4.0",
+   "title": "糸島二見ヶ浦と小呂島.jpg",
+   "size": [
+    1600,
+    1063
+   ]
+  }
+ ],
+ "keya": [
+  {
+   "file": "keya-w1.jpg",
+   "author": "Myuchiwa",
+   "license": "CC BY-SA 4.0",
+   "title": "芥屋の大門(1).jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "keya-w2.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 4.0",
+   "title": "Keya Beach.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "keya-w3.jpg",
+   "author": "水だらけのプール (cropped)",
+   "license": "CC BY-SA 4.0",
+   "title": "Keya no ooto.jpg",
+   "size": [
+    1492,
+    1119
+   ],
+   "note": "縦の写真を横長に切り抜き"
+  }
+ ],
+ "sakurai": [
+  {
+   "file": "sakurai-w1.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "title": "Sakurai Shrine Romon Main gate 001.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "sakurai-w2.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "title": "Sakurai Shrine Main Hall 001.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "sakurai-w3.jpg",
+   "author": "Naokijp",
+   "license": "CC BY-SA 4.0",
+   "title": "Sakurai Shrine Sando Torii Arched bridge＿001.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "shiraito": [
+  {
+   "file": "shiraito-w1.jpg",
+   "author": "sk01",
+   "license": "CC BY-SA 3.0",
+   "title": "前原白糸の滝 - panoramio.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "shiraito-w2.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 3.0",
+   "title": "Itoshima city view from Shiraito Falls.jpg",
+   "size": [
+    1600,
+    562
+   ]
+  },
+  {
+   "file": "shiraito-w3.jpg",
+   "author": "STA3816 (cropped)",
+   "license": "CC BY-SA 3.0",
+   "title": "Shiraito Falls.jpg",
+   "size": [
+    1600,
+    1200
+   ],
+   "note": "縦の写真を横長に切り抜き"
+  }
+ ]
+}

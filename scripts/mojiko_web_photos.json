@@ -1,0 +1,130 @@
+{
+ "akama": [
+  {
+   "file": "akama-w1.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "title": "Akama-jingu 20170223.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "akama-w2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Haiden of Akama Shrine.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "akama-w3.jpg",
+   "author": "nnh",
+   "license": "Public domain",
+   "title": "Akama-jingu suiten-mon.jpeg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "retro": [
+  {
+   "file": "retro-w1.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "title": "Former Moji Customs 20221023.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "retro-w2.jpg",
+   "author": "Project Kei",
+   "license": "CC BY-SA 4.0",
+   "title": "Blue Wing Moji and Kanmon Bridge 20200314.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "retro-w3.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Former Moji Mitsui Club in Mojiko Retro Area.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "retro-w4.jpg",
+   "author": "663highland",
+   "license": "CC BY-SA 4.0",
+   "title": "140721 Former Osaka Shosen Moji Branch Office Kitakyushu Japan02n.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "retro-w5.jpg",
+   "author": "STA3816",
+   "license": "CC BY-SA 4.0",
+   "title": "Blue Wing Moji bridge raising 02.jpg",
+   "size": [
+    1600,
+    943
+   ]
+  }
+ ],
+ "kyutetsu": [
+  {
+   "file": "kyutetsu-w1.jpg",
+   "author": "Rsa",
+   "license": "CC BY-SA 3.0",
+   "title": "20210408 Kyushu Railway History Museum.jpg",
+   "size": [
+    1600,
+    740
+   ]
+  },
+  {
+   "file": "kyutetsu-w2.jpg",
+   "author": "Hide-sp",
+   "license": "CC BY-SA 3.0",
+   "title": "Kyushu Railway History Museum 01.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "kyutetsu-w3.jpg",
+   "author": "Kirin7739",
+   "license": "CC0",
+   "title": "ED72-1 Kyushu railway history museum 2008.jpg",
+   "size": [
+    1600,
+    1066
+   ]
+  }
+ ],
+ "curry": [
+  {
+   "file": "curry-w1.jpg",
+   "author": "Nissy-KITAQ",
+   "license": "CC BY-SA 3.0",
+   "title": "Yaki carry of carry honpo.JPG",
+   "size": [
+    640,
+    480
+   ]
+  }
+ ]
+}

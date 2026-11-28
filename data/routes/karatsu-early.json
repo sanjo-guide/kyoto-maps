@@ -1,0 +1,1916 @@
+{
+ "id": "karatsu",
+ "course": "early",
+ "_note": "唐津と呼子（福岡から日帰り。karatsu/ のページ専用。形は eizan-line.json と同じ）。「早めに出発」。博多7:01（土日祝6:52）→唐津8:25→大手口8:50→呼子9:20。朝市→イカ丸10:30→河太郎11:30（土日祝は河太郎10:00→イカ丸）→呼子13:35（土日祝12:35）→午後は9時ごろのコースと同じ。写真はオーナーの写真（2022-09〜2025-03）と、呼子の朝市・七ツ釜・曳山展示場は Wikimedia Commons（一覧は scripts/karatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_karatsu_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "福岡 → 唐津",
+    "en": "Fukuoka → Karatsu"
+   },
+   "title": {
+    "ja": "海沿いの電車で唐津へ、バスで呼子へ",
+    "en": "A seaside train to Karatsu, then the bus to Yobuko"
+   }
+  },
+  {
+   "first": 3,
+   "last": 6,
+   "area": {
+    "ja": "呼子",
+    "en": "Yobuko"
+   },
+   "title": {
+    "ja": "朝市といかの活き造り",
+    "en": "The morning market and live squid"
+   }
+  },
+  {
+   "first": 7,
+   "last": 11,
+   "area": {
+    "ja": "唐津",
+    "en": "Karatsu"
+   },
+   "title": {
+    "ja": "城下町と、海の上の唐津城",
+    "en": "The old town and the castle above the sea"
+   }
+  },
+  {
+   "first": 12,
+   "last": 14,
+   "area": {
+    "ja": "唐津 → 福岡",
+    "en": "Karatsu → Fukuoka"
+   },
+   "title": {
+    "ja": "うなぎを食べて、福岡の夜へ",
+    "en": "Eel, then back to Fukuoka for the evening"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 14
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。博多・天神、唐津駅とバス乗り場、帰りの電車は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   12
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "14": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 10,
+    "rule": {
+     "any": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "風の見える丘を入れた日は、唐津に15:05着。旧唐津銀行と唐津神社は外して、先に城へ（最終入館16:40）。",
+     "en": "With the hilltop park you reach Karatsu at 15:05. Skip the bank and the shrine and go straight to the castle (last entry 16:40)."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "any": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "曳山展示場を入れた日は、唐津神社は鳥居の前だけにして城へ急ぎます（城の最終入館16:40）。",
+     "en": "With the float hall added, just look at the shrine gate and hurry on to the castle (last entry 16:40)."
+    }
+   },
+   {
+    "spot": 14,
+    "rule": {
+     "any": [
+      11
+     ],
+     "none": [
+      12
+     ]
+    },
+    "text": {
+     "ja": "虹の松原から帰る日は東唐津駅から。平日17:35発（博多18:52着）・18:02発（19:21着）、土日祝17:51発（19:10着）・18:25発（19:44着）。",
+     "en": "Coming from the pine grove, take the train from Higashi-Karatsu: weekdays 17:35 (Hakata 18:52) or 18:02 (19:21); weekends 17:51 (19:10) or 18:25 (19:44)."
+    }
+   },
+   {
+    "spot": 13,
+    "rule": {
+     "none": [
+      12
+     ]
+    },
+    "text": {
+     "ja": "竹屋に行かない日（水・木曜など）は、KARAE TABLEで軽く食べて、福岡の屋台へ向かうのもおすすめです。",
+     "en": "Not going to Takeya (e.g. on Wednesdays and Thursdays)? Have something light at KARAE TABLE and save room for the yatai in Fukuoka."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/karatsu/",
+ "sources": [
+  {
+   "what": "博多→唐津 平日 朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E5%94%90%E6%B4%A5&y=2026&m=12&d=03&hh=06&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多7:01（天神7:07）西唐津行き→唐津8:25、乗り換えなし、IC 1,290円。7:13→（筑前前原乗り換え）→8:35",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→唐津 土曜 朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E5%94%90%E6%B4%A5&y=2026&m=12&d=05&hh=06&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多6:52（天神6:57）西唐津行き→唐津8:25、乗り換えなし。次は7:27→8:58。日曜（12/6）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→唐津 平日 9時ごろ",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E5%94%90%E6%B4%A5&y=2026&m=12&d=03&hh=08&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多8:47（天神8:54）西唐津行き→唐津10:18、乗り換えなし。快速9:10（天神9:16）→10:29",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→唐津 土曜 9時ごろ",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E5%94%90%E6%B4%A5&y=2026&m=12&d=05&hh=08&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多8:44（天神8:50）筑前前原行き→筑前前原で乗り換え→唐津10:15。快速9:27→10:36。日曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大手口→呼子（昭和バス）平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E6%89%8B%E5%8F%A3%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&to=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=07&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "大手口7:50→8:20、8:50→9:20、9:40→10:10、10:40→11:10、11:40→12:10（呼子線、30分、850円）。唐津駅前のバス停は4分前（10:36など）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大手口→呼子（昭和バス）土曜・日曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E6%89%8B%E5%8F%A3%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&to=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=05&hh=07&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ時刻（12/6も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "呼子→大手口（昭和バス）平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&to=%E5%A4%A7%E6%89%8B%E5%8F%A3%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:35→13:05、13:35→14:05、14:35→15:05、15:35→16:05、16:35→17:05（30分）。毎時55分発の持山経由は40分。夕方は17:30・18:25・18:40・19:15",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "呼子→大手口（昭和バス）土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&to=%E5%A4%A7%E6%89%8B%E5%8F%A3%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=05&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:35・13:35・14:35・15:35・16:35・17:35・18:25・19:15発（日曜も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "加部島へのバス",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&to=%E7%89%87%E5%B3%B6%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=07&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "呼子乗換線は呼子18:07→片島18:16の1本だけ（土曜も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "呼子→風の見える丘公園 徒歩",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%A2%A8%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92&to=%E5%91%BC%E5%AD%90%E3%80%94%E6%98%AD%E5%92%8C%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=13&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "徒歩40分、3.2km",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐津→博多 平日 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%94%90%E6%B4%A5&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:57→19:21、18:20→19:55、18:44→20:17、19:20→20:52。最終22:01→23:23",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐津→博多 土曜 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%94%90%E6%B4%A5&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=05&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:46→19:10、18:20→19:44、18:41→20:12、19:12→20:39。最終22:01→23:27（日曜も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "東唐津→博多 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%B1%E5%94%90%E6%B4%A5&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日17:35→18:52、18:02→19:21。土曜17:51→19:10、18:25→19:44。1,170円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "昭和バス 呼子線運賃表（2026年10月1日改定）",
+   "url": "https://www.showa-bus.jp/wp-content/uploads/2026/09/yobuko20261001.pdf",
+   "saw": "唐津駅・大手口→呼子 850円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "昭和バス 交通系ICカード（2018年3月）",
+   "url": "https://www.showa-bus.jp/wp-content/uploads/2018/03/nimoca_saga.pdf",
+   "saw": "佐賀県内の一般路線でnimocaと全国相互利用の10種類のICカードが使える。呼子フィーダー路線（呼子・加部島線など）は対象外",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "SUGOCA 利用エリア（2026年6月）",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf",
+   "saw": "筑肥線は筑前前原〜唐津・西唐津までエリア内。福岡市地下鉄・はやかけん・Suicaなども使える",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐津城（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/181/HistoryAndCulture",
+   "saw": "9:00〜17:00（入館16:40まで、季節で変更あり）、一般500円・小中学生250円、12/29〜31休み。舞鶴公園エレベーター片道100円（小中学生50円、未就学児・70歳以上無料）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐津城（公式）",
+   "url": "https://karatsujo.com/",
+   "saw": "1602年から7年かけて完成、今の天守は昭和41年、中は郷土博物館、5階が展望フロア。桜は3月下旬、藤は4月下旬〜5月上旬。天守閣の中は階段のみ。唐津駅・大手口から昭和バス「からワンライン」で唐津城入口まで約10分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "曳山展示場（唐津市）",
+   "url": "https://www.city.karatsu.lg.jp/page/1225.html",
+   "saw": "2025年7月11日更新。新興町2881-1、9:00〜17:00（最終入館16:40）、一般310円・小中学生150円、12/29〜31休み、唐津駅から徒歩約5分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "曳山展示場（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/188/HistoryAndCulture",
+   "saw": "建て替えのため2021年10月1日からふるさと会館アルピノ旧多目的ホールで一時移転開業中。14台の曳山。11/3・4休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐津神社（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/189/HistoryAndCulture",
+   "saw": "無料、9:00〜17:00、休み無し、唐津くんちは11/2〜4、JR唐津駅から徒歩15分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "旧唐津銀行（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/194/HistoryAndCulture",
+   "saw": "1912年竣工、辰野金吾が設計監修、県重要文化財。9:00〜18:00、無料、12/29〜31休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "旧高取邸（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/195/HistoryAndCulture",
+   "saw": "国の重要文化財。9:30〜17:00（入館16:30）、一般520円、月曜休み（祝日なら翌日）、12/29〜1/3休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "鯨組主中尾家屋敷（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/224/HistoryAndCulture",
+   "saw": "8:45〜17:00（入館16:30）、一般210円、水曜休み、12/29〜1/3休み、呼子バスのりばから徒歩約5分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "呼子朝市（公式）",
+   "url": "https://yobuko-asaichi.saga.jp/",
+   "saw": "出店時間 7:30〜12:00、元旦休業",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "呼子朝市（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/spots/detail/52",
+   "saw": "元旦を除き毎日。出店業者により開店時間は異なる。呼子下車徒歩1分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "河太郎 呼子店（公式）",
+   "url": "https://www.kawataro.jp/yobuko/index.html",
+   "saw": "月〜金 11:00〜17:00（LO16:00、最終入店15:30）、土日祝 10:00〜19:00（LO18:00、最終入店17:30）。仕入れや予約状況で最終入店を繰り上げることあり。休み お盆・年末年始（12/30〜1/4）。予約は基本受け付けない。天候でいかが入荷しない場合あり。現金のみ。待ち時間はXで更新。「呼子」停留所から徒歩17分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "七ツ釜遊覧船イカ丸（公式）",
+   "url": "https://www.marinepal-yobuko.co.jp/ikamaru.html",
+   "saw": "所要40分。出航9:30〜16:30の毎時30分（多客時は増便）。大人2,200円・小学生1,100円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "マリンパル呼子 定休日カレンダー",
+   "url": "https://www.marinepal-yobuko.co.jp/schedule.html",
+   "saw": "4〜11月は定休日なし。12〜3月は定休日あり：2026年12月2・9・16・23日、2027年1月1・6・13・20・27日、2月・3月の水曜（3・10・17・24日）。海上不良時は欠航",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "マリンパル呼子 よくある質問",
+   "url": "https://www.marinepal-yobuko.co.jp/faq.html",
+   "saw": "元日休業。予約は10名以上から。出航10分前から乗船、5分前までに来る",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "七ツ釜（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/spots/detail/4",
+   "saw": "国の天然記念物。玄武岩の柱状節理、最大の海食洞は間口3m・奥行110m、波の状況により舟で中に入れる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "風の見える丘公園（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/spots/detail/399/",
+   "saw": "入場無料、9:00〜17:00、火曜と年末年始休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "虹の松原（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/spots/detail/1",
+   "saw": "唐津市東唐津〜浜玉町、自由散策、JR虹ノ松原駅下車すぐ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "うなぎ 竹屋（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/spots/detail/124",
+   "saw": "11:30〜19:00（OS18:30）、17:00以降は予約のみ。休み 毎週水・木曜、1/1〜1/3、8/15。うなぎ定食3,070円〜、うなぎ丼（肝吸付）2,910円〜。大正12年築の木造3階建て、登録有形文化財。大手口バスセンターから徒歩3分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大原老舗（唐津観光協会）",
+   "url": "https://www.karatsu-kankou.jp/products/detail/236/Products",
+   "saw": "本店 本町1513-17、9:00〜19:00、1/1・2休み、唐津駅から徒歩7分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "HOTEL KARAE（KARAEの施設）",
+   "url": "https://www.hotelkarae.com/",
+   "saw": "KARAE TABLE（KARAE1F）7:30〜18:00（L.O.17:00）、KARAE SHOP 10:00〜18:00、GALLERY唐重 10:00〜18:00。唐津駅北口から徒歩2分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html",
+   "saw": "12/1 17:10、12/15 17:12",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
+   "saw": "6/1 19:23、6/15 19:30",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "hakata",
+   "name": {
+    "ja": "博多駅・天神（出発）",
+    "en": "Hakata or Tenjin (start)"
+   },
+   "kind": {
+    "ja": "駅（地下鉄からJR筑肥線へ直通）",
+    "en": "Station (subway running through onto the JR Chikuhi Line)"
+   },
+   "blurb": {
+    "ja": "地下鉄空港線の電車が、そのままJR筑肥線に入って唐津まで走ります。乗り換えなしで1時間20〜30分。",
+    "en": "Airport Line subway trains run straight onto the JR Chikuhi Line to Karatsu: no change, about 1 hr 20–30 min."
+   },
+   "lat": 33.590041,
+   "lng": 130.419902,
+   "text": {
+    "ja": "博多駅・天神（出発）\n\n朝市が開いている朝のうちに呼子へ。平日は博多7:01発（天神7:07）の西唐津行きで唐津8:25着。土日祝は博多6:52発（天神6:57）で唐津8:25着。どちらも乗り換えなしです。平日は博多7:13発（筑前前原で乗り換え）でも唐津8:35に着きます。\n\n・博多・中洲川端・天神・赤坂・大濠公園・唐人町・西新から同じ電車に乗れます。行き先が「西唐津」なら唐津まで乗り換えなし、「筑前前原」行きなら筑前前原で唐津行きに乗り換えます。\n・運賃は博多→唐津1,290円。交通系ICカード（はやかけん・SUGOCA・nimoca・Suica など）でそのまま乗れます。筑肥線は唐津・西唐津までSUGOCAのエリアです。\n・筑前深江を過ぎると、線路が海のすぐそばを走ります。唐津へ向かうときは、進行方向の右側が海側です。浜崎〜東唐津では虹の松原の松林の中を走ります。\n\nおすすめ出発時間：博多7:01（土日祝6:52）",
+    "en": "Hakata or Tenjin (start)\n\nReach Yobuko while the morning market is in full swing. Weekdays: the 7:01 from Hakata (Tenjin 7:07) for Nishi-Karatsu arrives 8:25. Weekends and holidays: the 6:52 from Hakata (Tenjin 6:57) arrives 8:25. Both run through without a change. On weekdays the 7:13 from Hakata (change at Chikuzen-Maebaru) arrives 8:35.\n\n• Board the same train at Hakata, Nakasu-Kawabata, Tenjin, Akasaka, Ohori-koen, Tojinmachi or Nishijin. Trains for Nishi-Karatsu run through to Karatsu; on a train for Chikuzen-Maebaru, change there for Karatsu.\n• Hakata → Karatsu is ¥1,290. IC cards (Hayakaken, SUGOCA, nimoca, Suica and others) work all the way: the Chikuhi Line is in the SUGOCA area as far as Karatsu and Nishi-Karatsu.\n• After Chikuzen-Fukae the line runs right beside the sea. Heading to Karatsu, the sea is on the right. Between Hamasaki and Higashi-Karatsu you ride through the pines of Niji-no-Matsubara.\n\nRecommended departure time: Hakata 7:01 (weekends 6:52)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "博多駅（地下鉄空港線）",
+      "en": "Hakata Station (subway)"
+     },
+     "lat": 33.590041,
+     "lng": 130.419902,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%A7%85%20%E5%9C%B0%E4%B8%8B%E9%89%84%E7%A9%BA%E6%B8%AF%E7%B7%9A"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州 運行情報",
+      "en": "JR Kyushu service status"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/trains/info/",
+      "en": "https://www.jrkyushu.co.jp/trains/info/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "SUGOCA の利用エリア（PDF）",
+      "en": "SUGOCA area map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf",
+      "en": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "博多→唐津 1,290円（ICカード可）",
+       "en": "Hakata → Karatsu ¥1,290 (IC cards OK)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）・6日（日）のダイヤを確かめました（土曜と日曜は同じ）。JR九州は2027年3月ごろにダイヤ改正があるはずです。",
+     "en": "Times from a route planner for 3, 5 and 6 December 2026 (Saturday and Sunday are the same). JR Kyushu usually revises its timetable around March."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "hakata-1.jpg",
+    "hakata-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "eki",
+   "name": {
+    "ja": "唐津駅と大手口バスセンター（呼子行きのバス）",
+    "en": "Karatsu Station and Otemachi Bus Centre (bus to Yobuko)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus terminal"
+   },
+   "blurb": {
+    "ja": "唐津駅から歩いて7分の大手口バスセンターから、昭和バスで呼子まで30分、850円。",
+    "en": "Seven minutes’ walk from Karatsu Station, Otemachi Bus Centre has Showa buses to Yobuko: 30 minutes, ¥850."
+   },
+   "lat": 33.446272,
+   "lng": 129.96775,
+   "text": {
+    "ja": "唐津駅と大手口バスセンター（呼子行きのバス）\n\n唐津駅から大手口バスセンターまで歩いて7分。8:50発の呼子行きで、呼子9:20着（毎日同じ時刻）。唐津駅前のバス停からなら8:46ごろ発。\n\n・呼子行きの昭和バス（呼子線）は、大手口バスセンターを毎時40分ごろに出て、呼子まで30分（7:50・8:50・9:40・10:40・11:40・12:40発。平日も土日祝も同じ）。同じバスは唐津駅前のバス停をその4分ほど前に出ます。唐津駅前で乗り遅れそうなら、大手口バスセンターへ歩くのが確実です。\n・運賃は唐津駅・大手口→呼子850円（2026年10月1日からの運賃）。降りるときに払います。昭和バスの案内（2018年）では、呼子線では nimoca・SUGOCA・はやかけん・Suica など交通系ICカードが使えます（加部島などへの小さな路線「呼子フィーダー線」は使えません）。\n・帰りは呼子から毎時35分ごろ（12:35・13:35・14:35・15:35・16:35）に大手口行きがあり、30分です。毎時55分ごろの「持山」回りは40分かかります。\n・唐津城へは、唐津駅・大手口から昭和バス「からワンライン」で唐津城入口まで10分ほど（唐津城の公式サイト）。\n\nおすすめ移動時間：大手口8:50 → 呼子9:20",
+    "en": "Karatsu Station and Otemachi Bus Centre (bus to Yobuko)\n\nWalk 7 minutes to Otemachi Bus Centre for the 8:50 to Yobuko (9:20; same every day), or catch it at the station stop at about 8:46.\n\n• Showa buses to Yobuko (Yobuko Line) leave Otemachi Bus Centre at about 40 past the hour and take 30 minutes (7:50, 8:50, 9:40, 10:40, 11:40, 12:40, the same every day). The same bus calls at the Karatsu Station stop about 4 minutes earlier. If you’re cutting it fine, walk to the bus centre.\n• Karatsu Station or Otemachi → Yobuko is ¥850 (fare from 1 October 2026), paid when you get off. According to Showa Bus (2018), IC cards such as nimoca, SUGOCA, Hayakaken and Suica work on the Yobuko Line (not on the small “feeder” routes to Kabeshima and other places).\n• Back from Yobuko, buses for Otemachi leave at about 35 past the hour (12:35, 13:35, 14:35, 15:35, 16:35) and take 30 minutes; the ones at about 55 past go via Mochiyama and take 40.\n• For Karatsu Castle, Showa’s Karawan Line bus runs from the station and Otemachi to Karatsu-jo-iriguchi in about 10 minutes (castle website).\n\nRecommended travel time: Otemachi 8:50 → Yobuko 9:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR唐津駅",
+      "en": "JR Karatsu Station"
+     },
+     "lat": 33.446272,
+     "lng": 129.96775,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%94%90%E6%B4%A5%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "唐津大手口バスセンター",
+      "en": "Karatsu Otemachi Bus Centre"
+     },
+     "lat": 33.449402,
+     "lng": 129.969358,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E6%B4%A5%E5%A4%A7%E6%89%8B%E5%8F%A3%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "昭和バス 時刻・運賃検索",
+      "en": "Showa Bus timetable search"
+     },
+     "url": {
+      "ja": "https://transfer.navitime.biz/showa-bus/pc/top/Top",
+      "en": "https://transfer.navitime.biz/showa-bus-en/pc/top/Top"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "昭和バス 呼子線の運賃表（PDF）",
+      "en": "Yobuko Line fares (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.showa-bus.jp/wp-content/uploads/2026/09/yobuko20261001.pdf",
+      "en": "https://www.showa-bus.jp/wp-content/uploads/2026/09/yobuko20261001.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "昭和バス 交通系ICカードの案内（PDF、2018年）",
+      "en": "Showa Bus IC card notice (PDF, 2018, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.showa-bus.jp/wp-content/uploads/2018/03/nimoca_saga.pdf",
+      "en": "https://www.showa-bus.jp/wp-content/uploads/2018/03/nimoca_saga.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "大手口→呼子：7:50・8:50・9:40・10:40・11:40・12:40発（30分）",
+       "en": "Otemachi → Yobuko: 7:50, 8:50, 9:40, 10:40, 11:40, 12:40 (30 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "呼子→大手口：12:35・13:35・14:35・15:35・16:35発（30分）",
+       "en": "Yobuko → Otemachi: 12:35, 13:35, 14:35, 15:35, 16:35 (30 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "唐津駅・大手口→呼子 850円",
+       "en": "Karatsu Station / Otemachi → Yobuko ¥850"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻は乗換案内（2026年12月3日・5日・6日）、運賃は昭和バスの呼子線運賃表（2026年10月1日改定）で確かめました。",
+     "en": "Bus times from a route planner (3, 5 and 6 Dec 2026); fares from Showa Bus’s Yobuko Line fare table (from 1 Oct 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg",
+    "eki-3.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "asaichi",
+   "name": {
+    "ja": "呼子（よぶこ）朝市",
+    "en": "Yobuko morning market"
+   },
+   "kind": {
+    "ja": "朝市（7:30〜12:00）",
+    "en": "Morning market (7:30–12:00)"
+   },
+   "blurb": {
+    "ja": "元日のほかは毎朝、通りに干物やイカ、野菜の露店が並びます。港の町・呼子の朝の顔です。",
+    "en": "Every morning except New Year’s Day, stalls of dried fish, squid and vegetables line the street of this harbour town."
+   },
+   "caution": {
+    "ja": "朝市は7:30〜12:00。店ごとに開く時間が違います",
+    "en": "7:30–12:00; each stall keeps its own hours"
+   },
+   "lat": 33.537029,
+   "lng": 129.895091,
+   "text": {
+    "ja": "呼子（よぶこ）朝市\n\n店が出そろっている朝のうちに、通りをゆっくり。中尾家屋敷（8:45から）にも寄れます。土日祝は河太郎が10:00に開くので、9:45ごろ朝市を出て先に河太郎へ。\n\n・7:30〜12:00、元日のほかは毎日（呼子朝市の公式サイト）。店ごとに開く時間が違い、昼が近づくと片づけを始める店もあります。\n・バス停「呼子」から歩いて1分。通りの入口に「呼子朝市通り」の門があります。\n・干物やイカ、野菜、果物、漬物、お菓子などが並びます（唐津観光協会）。店の人と話しながら選ぶのが朝市の楽しみです。\n・すぐ近くに、江戸時代から明治にかけて捕鯨で栄えた鯨組主（くじらぐみぬし）中尾家屋敷があります（県の重要文化財、8:45〜17:00、入館16:30まで、一般210円、水曜休み。唐津観光協会の案内）。\n・河太郎までは、港に沿って北へ歩いて17分ほどです。\n\nおすすめ訪問時間：9:20〜10:15",
+    "en": "Yobuko morning market\n\nWalk the street slowly while the stalls are all out; Nakao House opens at 8:45. At weekends Kawataro opens at 10:00, so leave the market around 9:45 and eat first.\n\n• 7:30–12:00 every day except 1 January (market website). Stalls keep their own hours, and some start packing up as noon gets close.\n• One minute’s walk from the Yobuko bus stop, through the “Yobuko Morning Market Street” gate.\n• Dried fish, squid, vegetables, fruit, pickles and sweets (Karatsu Tourism Association). Half the fun is chatting with the stallholders as you choose.\n• Nearby is the Nakao House of the Whaling Group Chief, the mansion of a family that ran whaling here from the Edo period to early Meiji (prefectural cultural property; 8:45–17:00, last entry 16:30, ¥210, closed Wednesdays, per the Karatsu Tourism Association).\n• Kawataro is about 17 minutes’ walk north along the harbour.\n\nRecommended visit time: 9:20–10:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "呼子朝市通り",
+      "en": "Yobuko morning market street"
+     },
+     "lat": 33.537029,
+     "lng": 129.895091,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%91%BC%E5%AD%90%E6%9C%9D%E5%B8%82%E9%80%9A%E3%82%8A"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "呼子朝市通り",
+      "en": "Yobuko morning market (Japanese)"
+     },
+     "url": {
+      "ja": "https://yobuko-asaichi.saga.jp/",
+      "en": "https://yobuko-asaichi.saga.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "呼子朝市（唐津観光協会）",
+      "en": "Yobuko morning market (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/spots/detail/52",
+      "en": "https://www.karatsu-kankou.jp/spots/detail/52"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "鯨組主中尾家屋敷（唐津観光協会）",
+      "en": "Nakao House (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/224/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/history_and_culture/detail/224/HistoryAndCulture"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "7:30〜12:00（店ごとに違う）",
+       "en": "7:30–12:00 (varies by stall)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1日",
+       "en": "1 January"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "朝市の時間は呼子朝市の公式サイトと唐津観光協会、中尾家屋敷は唐津観光協会の案内で確かめました。写真は1枚目と3〜6枚目が Wikimedia Commons、2枚目（港と呼子大橋）は2024年9月。",
+     "en": "Market hours from its website and the Karatsu Tourism Association; Nakao House from the association. Photos 1 and 3–6 from Wikimedia Commons; photo 2 (the harbour and Yobuko Bridge) is from September 2024."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "asaichi-w1.jpg",
+     "credit": {
+      "author": "gtknj",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yobuko_Asa-ichi_%28Yobuko%2C_Karatsu%2C_Saga%2C_Japan%29.jpg"
+     }
+    },
+    "asaichi-1.jpg",
+    {
+     "file": "asaichi-w2.jpg",
+     "credit": {
+      "author": "nesnad",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Squid_on_a_line_near_Yobuko_asaichi_-_Nov_2017.jpg"
+     }
+    },
+    {
+     "file": "asaichi-w3.jpg",
+     "credit": {
+      "author": "さえぼー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yobuko_Asaichi_sign.jpg"
+     }
+    },
+    {
+     "file": "asaichi-w4.jpg",
+     "credit": {
+      "author": "nesnad",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yobuko_asaichi_-_Nov_2017.jpg"
+     }
+    },
+    {
+     "file": "asaichi-w5.jpg",
+     "credit": {
+      "author": "さえぼー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yobuko_Ohashi.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "ikamaru",
+   "name": {
+    "ja": "七ツ釜（ななつがま）遊覧船「イカ丸」",
+    "en": "Nanatsugama cruise on the Ikamaru"
+   },
+   "kind": {
+    "ja": "遊覧船（40分）",
+    "en": "Sightseeing boat (40 min)"
+   },
+   "blurb": {
+    "ja": "イカの形をした船で、玄武岩の柱が並ぶ七ツ釜の海の洞窟へ。国の天然記念物です。",
+    "en": "A squid-shaped boat to Nanatsugama, sea caves cut into basalt columns, a national natural monument."
+   },
+   "caution": {
+    "ja": "海が荒れると欠航。12〜3月は水曜休み",
+    "en": "Cancelled in rough seas. Closed Wednesdays, Dec–Mar"
+   },
+   "lat": 33.53823,
+   "lng": 129.893849,
+   "text": {
+    "ja": "七ツ釜（ななつがま）遊覧船「イカ丸」\n\n平日は河太郎が11:00に開くので、その前に10:30の便で七ツ釜へ（〜11:10）。土日祝は河太郎のあと、11:30か12:30の便に乗ります。\n\n・乗り場はマリンパル呼子（呼子朝市から歩いてすぐ）。出航は9:30〜16:30の毎時30分（多いときは増便）、所要40分。大人2,200円、小学生1,100円（公式サイト）。\n・予約は10人以上だけ。少人数なら当日、乗り場の窓口で買います。出航の10分前から乗れるので、5分前までに。\n・七ツ釜は、溶岩が冷えて固まるときにできた柱のような岩（柱状節理）が玄界灘の波に削られてできた海食洞。いちばん大きい洞窟は間口3m・奥行110mで、波が穏やかなら船で中に入れます（唐津観光協会）。\n・同じ乗り場から、海の中をのぞける海中展望船「ジーラ」も出ています（2,200円）。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：10:30〜11:10（土日祝は11:30〜12:10）",
+    "en": "Nanatsugama cruise on the Ikamaru\n\nOn weekdays Kawataro opens at 11:00, so take the 10:30 sailing first (back 11:10). At weekends, sail at 11:30 or 12:30 after lunch.\n\n• Boats leave from Marine Pal Yobuko, a short walk from the morning market, at 30 past every hour from 9:30 to 16:30 (extra sailings when busy) and take 40 minutes. ¥2,200, primary-school children ¥1,100 (official site).\n• Bookings only for groups of 10 or more; otherwise buy at the counter on the day. Boarding starts 10 minutes before departure, so be there 5 minutes before.\n• Nanatsugama is a row of sea caves where the waves of the Genkai Sea have cut into column-shaped basalt. The largest is 3 m wide and 110 m deep, and on calm days the boat goes inside (Karatsu Tourism Association).\n• The same pier runs the Zeela, an underwater viewing boat (¥2,200).\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 10:30–11:10 (weekends 11:30–12:10)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "マリンパル呼子（イカ丸乗り場）",
+      "en": "Marine Pal Yobuko (Ikamaru pier)"
+     },
+     "lat": 33.53823,
+     "lng": 129.893849,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%91%E3%83%AB%E5%91%BC%E5%AD%90"
+    },
+    {
+     "label": {
+      "ja": "七ツ釜",
+      "en": "Nanatsugama"
+     },
+     "lat": 33.548962,
+     "lng": 129.931957,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E3%83%84%E9%87%9C%20%E5%94%90%E6%B4%A5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "七ツ釜遊覧船イカ丸（マリンパル呼子）",
+      "en": "Ikamaru cruise (Marine Pal Yobuko, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.marinepal-yobuko.co.jp/ikamaru.html",
+      "en": "https://www.marinepal-yobuko.co.jp/ikamaru.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "本日の運航状況",
+      "en": "Today’s sailings (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.marinepal-yobuko.co.jp/today.html",
+      "en": "https://www.marinepal-yobuko.co.jp/today.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "定休日カレンダー",
+      "en": "Closing-day calendar (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.marinepal-yobuko.co.jp/schedule.html",
+      "en": "https://www.marinepal-yobuko.co.jp/schedule.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12〜3月は水曜が休み",
+      "en": "Closed Wednesdays, December–March"
+     },
+     "text": {
+      "ja": "マリンパル呼子は12〜3月に定休日があり、公式のカレンダーでは2026年12月〜2027年3月の水曜と1月1日が休みです。海が荒れると欠航します。",
+      "en": "Marine Pal Yobuko has closing days from December to March: its calendar shows Wednesdays from December 2026 to March 2027, plus 1 January. Boats are cancelled in rough seas."
+     },
+     "from": "2026-11-29",
+     "to": "2027-03-31",
+     "url": "https://www.marinepal-yobuko.co.jp/schedule.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜16:30の毎時30分に出航（40分）",
+       "en": "Departs at 30 past each hour, 9:30–16:30 (40 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人2,200円、小学生1,100円",
+       "en": "¥2,200; primary-school children ¥1,100"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1日。12〜3月は定休日あり（2026年12月〜2027年3月は水曜）。海が荒れると欠航",
+       "en": "1 January; closing days Dec–Mar (Wednesdays, Dec 2026–Mar 2027); cancelled in rough seas"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻・料金・定休日はマリンパル呼子の公式サイト、七ツ釜の説明は唐津観光協会の案内で確かめました。",
+     "en": "Times, fares and closing days from Marine Pal Yobuko’s website; the description of Nanatsugama from the Karatsu Tourism Association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "ikamaru-w1.jpg",
+     "credit": {
+      "author": "Yukiko Yamamoto",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yakataishi_no_Nanatsugama_on_the_sea_zoom.jpg"
+     }
+    },
+    {
+     "file": "ikamaru-w2.jpg",
+     "credit": {
+      "author": "Pekachu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nanatsugama_from_view_place_2016-09-06_01.jpg"
+     }
+    },
+    {
+     "file": "ikamaru-w3.jpg",
+     "credit": {
+      "author": "Yuko Hara",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nanatsugama_%282099125859%29.jpg"
+     }
+    },
+    {
+     "file": "ikamaru-w4.jpg",
+     "credit": {
+      "author": "Yukiko Yamamoto",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yakataishi_no_Nanatsugama_on_the_sea_around.jpg"
+     }
+    },
+    {
+     "file": "ikamaru-w5.jpg",
+     "credit": {
+      "author": "Wakuwaku99",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Yobuko_Port_20260504.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "kawataro",
+   "name": {
+    "ja": "河太郎（かわたろう）呼子店のいかの活き造り",
+    "en": "Squid ikizukuri at Kawataro, Yobuko"
+   },
+   "kind": {
+    "ja": "いか料理の店（お昼）",
+    "en": "Squid restaurant (lunch)"
+   },
+   "blurb": {
+    "ja": "呼子名物の「いかの活き造り」が食べられるお店です。透き通ったイカは、甘くてコリコリ。",
+    "en": "The place to try Yobuko’s famous ika no ikizukuri, live squid sashimi. The translucent squid is sweet and crunchy."
+   },
+   "caution": {
+    "ja": "現金のみ・予約なし。平日は最終入店15:30",
+    "en": "Cash only, no bookings. Weekdays: last entry 15:30"
+   },
+   "lat": 33.546714,
+   "lng": 129.891346,
+   "text": {
+    "ja": "河太郎（かわたろう）呼子店のいかの活き造り\n\n乗り場から港沿いに北へ歩いて20分ほど。昼どきは待つことがあるので、早めの時間に。帰りは呼子のバス停から13:35のバス（歩いて17分。土日祝は遊覧船のあと12:35のバス）。時間が余ったら、呼子大橋が見える港沿いをゆっくり歩いてバス停へ。\n\n食べ終わったあとのゲソなどは天ぷらにしてもらえて、これもおいしいです。窓からは呼子の港と呼子大橋が見えます。とても人気なので、着いたらまず受付をして順番を待つのがおすすめです。\n\n・月〜金 11:00〜17:00（ラストオーダー16:00、最終入店15:30）、土日祝 10:00〜19:00（ラストオーダー18:00、最終入店17:30）。仕入れや予約の状況で、最終入店が早まることがあります。\n・休みはお盆と年末年始。支払いは現金だけ（クレジットカード不可）。予約は基本的に受け付けていません。\n・天気によって、イカが入らない日もあります（公式サイト）。待ち時間は店の公式X（旧Twitter）で知らせています。\n・「いか活造り定食」は、活き造りに玄界灘の魚、名物のしゅうまい、吸い物、小鉢がつく定食です。\n・バス停「呼子」から歩いて17分（公式サイト）。写真は2024年9月。\n\nおすすめ訪問時間：11:30〜12:40（土日祝は10:00〜11:00）",
+    "en": "Squid ikizukuri at Kawataro, Yobuko\n\nAbout 20 minutes’ walk north from the pier. You may have to wait at lunchtime, so earlier is better. Walk back to the Yobuko bus stop (17 minutes) for the 13:35 bus (at weekends, the 12:35 after the boat). With time to spare, stroll along the harbour with Yobuko Bridge in view.\n\nAfterwards, the tentacles and the rest are made into tempura, which is delicious too. From the window you can see Yobuko harbour and Yobuko Bridge. It’s very popular, so put your name down as soon as you arrive and wait for your turn.\n\n• Mon–Fri 11:00–17:00 (last order 16:00, last entry 15:30); weekends and holidays 10:00–19:00 (last order 18:00, last entry 17:30). Last entry can come earlier depending on stock and bookings.\n• Closed during Obon and New Year. Cash only (no credit cards). As a rule they don’t take bookings.\n• On some days bad weather means no squid comes in (official site). Waiting times are posted on the restaurant’s X (Twitter) account.\n• The ika ikizukuri set comes with Genkai Sea fish, the house shumai dumplings, soup and small side dishes.\n• 17 minutes’ walk from the Yobuko bus stop (official site). Photos from September 2024.\n\nRecommended visit time: 11:30–12:40 (weekends 10:00–11:00)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "河太郎 呼子店",
+      "en": "Kawataro Yobuko"
+     },
+     "lat": 33.546714,
+     "lng": 129.891346,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B2%B3%E5%A4%AA%E9%83%8E%20%E5%91%BC%E5%AD%90%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "河太郎 呼子店",
+      "en": "Kawataro Yobuko (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kawataro.jp/yobuko/index.html",
+      "en": "https://www.kawataro.jp/yobuko/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "河太郎は年末年始が休み",
+      "en": "Kawataro closes over New Year"
+     },
+     "text": {
+      "ja": "公式サイトの案内では、12月30日〜1月4日が休みです。唐津城・旧唐津銀行・曳山展示場は12月29〜31日、竹屋は1月1〜3日が休み。",
+      "en": "According to its website, Kawataro closes 30 December–4 January. Karatsu Castle, the old Karatsu Bank and the float hall close 29–31 December, and Takeya 1–3 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://www.kawataro.jp/yobuko/index.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "月〜金 11:00〜17:00（最終入店15:30）、土日祝 10:00〜19:00（最終入店17:30）",
+       "en": "Mon–Fri 11:00–17:00 (last entry 15:30); weekends/holidays 10:00–19:00 (last entry 17:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "お盆・年末年始（12月30日〜1月4日）",
+       "en": "Obon and New Year (30 Dec–4 Jan)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "営業時間・休み・支払いは河太郎の公式サイトで確かめました。定食の値段は公式サイトに載っていなかったので書いていません。",
+     "en": "Hours, closing days and payment from Kawataro’s website. Set prices are not listed there, so they are not given here."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kawataro-1.jpg",
+    "kawataro-2.jpg",
+    "kawataro-3.jpg",
+    "kawataro-4.jpg",
+    "kawataro-5.jpg",
+    "kawataro-6.jpg",
+    "kawataro-7.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "kabeshima",
+   "name": {
+    "ja": "呼子大橋と風の見える丘公園",
+    "en": "Yobuko Bridge and Kaze-no-Mieru-Oka Park"
+   },
+   "kind": {
+    "ja": "展望の公園（加部島）",
+    "en": "Hilltop viewpoint (Kabeshima)"
+   },
+   "blurb": {
+    "ja": "呼子大橋を渡った先の加部島（かべしま）にある、丘の上の公園です。呼子大橋と青い海を見下ろす景色が本当にきれいです。",
+    "en": "A hilltop park on Kabeshima island, just across Yobuko Bridge. The view down over the bridge and the blue sea is beautiful."
+   },
+   "caution": {
+    "ja": "呼子から歩いて片道40分ほど。建物は火曜休み",
+    "en": "About 40 min on foot each way. Building closed Tuesdays"
+   },
+   "lat": 33.549496,
+   "lng": 129.881552,
+   "text": {
+    "ja": "呼子大橋と風の見える丘公園\n\n行くなら、河太郎のあと呼子大橋を歩いて渡ります（呼子のバス停から40分ほど）。帰りは14:35のバスで大手口15:05着。唐津では城（最終入館16:40）と竹屋に。\n\n売店では、加部島の甘夏を使ったシャーベットも売っていました（写真は2024年9月）。\n\n・入場無料。建物は9:00〜17:00、火曜と年末年始は休み（唐津観光協会）。\n・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を歩いて渡ります）。往復で1時間半はみておきます。\n・歩くのが大変なら、河太郎の窓や港からも呼子大橋が見えます。\n\nおすすめ訪問時間：12:40〜14:15（選んだとき）",
+    "en": "Yobuko Bridge and Kaze-no-Mieru-Oka Park\n\nIf you go, walk across Yobuko Bridge after lunch (about 40 minutes from the Yobuko bus stop). Take the 14:35 bus back (Otemachi 15:05) and do the castle (last entry 16:40) and Takeya.\n\nThe little shop there was selling sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n• Free. The building is open 9:00–17:00, closed Tuesdays and over New Year (Karatsu Tourism Association).\n• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge). Allow an hour and a half there and back.\n• If that’s too far, you can see Yobuko Bridge from Kawataro’s windows and from the harbour.\n\nRecommended visit time: 12:40–14:15 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "風の見える丘公園",
+      "en": "Kaze-no-Mieru-Oka Park"
+     },
+     "lat": 33.549496,
+     "lng": 129.881552,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "風の見える丘公園（唐津観光協会）",
+      "en": "Kaze-no-Mieru-Oka Park (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/spots/detail/399/",
+      "en": "https://www.karatsu-kankou.jp/spots/detail/399/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "呼子大橋（唐津観光協会）",
+      "en": "Yobuko Bridge (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/spots/detail/54",
+      "en": "https://www.karatsu-kankou.jp/spots/detail/54"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "建物 9:00〜17:00（入場無料）",
+       "en": "Building 9:00–17:00 (free)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜・年末年始",
+       "en": "Tuesdays; New Year"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休みは唐津観光協会、歩く時間とバスは乗換案内で確かめました。",
+     "en": "Hours from the Karatsu Tourism Association; walking time and buses from a route planner."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kabeshima-1.jpg",
+    "kabeshima-2.jpg",
+    "kabeshima-3.jpg",
+    "kabeshima-4.jpg"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "hikiyama",
+   "name": {
+    "ja": "唐津市曳山（ひきやま）展示場",
+    "en": "Karatsu Hikiyama float hall"
+   },
+   "kind": {
+    "ja": "展示（唐津くんちの曳山）",
+    "en": "Exhibition (Karatsu Kunchi floats)"
+   },
+   "blurb": {
+    "ja": "11月の唐津くんちで町を回る14台の曳山を、まとめて間近に見られます。赤い鯛、獅子、兜。",
+    "en": "See all 14 floats from the November Karatsu Kunchi festival up close: a red sea bream, lions, samurai helmets."
+   },
+   "caution": {
+    "ja": "最終入館16:40。11月3・4日は休み",
+    "en": "Last entry 16:40. Closed 3–4 November"
+   },
+   "lat": 33.445959,
+   "lng": 129.969919,
+   "text": {
+    "ja": "唐津市曳山（ひきやま）展示場\n\n大手口に13:05に着ける日（土日祝の早めのコースなど）に。大手口バスセンターから歩いて7分、最終入館16:40。14:05に着く日は、唐津神社の代わりに入れると時間が合います。\n\n・唐津くんち（毎年11月2〜4日、唐津神社の秋のお祭り）で使う14台の曳山を並べています。工芸品としても見ごたえがあり、県の文化財に指定されています（唐津観光協会）。\n・展示場の建て替えのため、2021年10月から唐津駅前のふるさと会館アルピノの中で公開しています（唐津観光協会）。唐津駅から歩いて5分。\n・9:00〜17:00（最終入館16:40）、一般310円・小中学生150円、12月29〜31日休み（唐津市の公式サイト）。くんちの曳山巡行がある11月3・4日も休みです（唐津観光協会）。\n・写真は Wikimedia Commons（今の展示場）。\n\nおすすめ訪問時間：13:15〜13:50（選んだとき）",
+    "en": "Karatsu Hikiyama float hall\n\nFor days you’re back at Otemachi by 13:05 (e.g. the early course at weekends): 7 minutes’ walk, last entry 16:40. If you arrive at 14:05, swap it for Karatsu Shrine.\n\n• The 14 floats used in Karatsu Kunchi (2–4 November every year, the autumn festival of Karatsu Shrine) stand side by side. Prized as works of craft, they are designated cultural properties of the prefecture (Karatsu Tourism Association).\n• While the hall is being rebuilt, they have been shown since October 2021 inside the Furusato Kaikan Arpino building in front of Karatsu Station (Karatsu Tourism Association), 5 minutes’ walk from the station.\n• 9:00–17:00 (last entry 16:40), ¥310, children ¥150, closed 29–31 December (City of Karatsu). Also closed on 3–4 November, when the floats are out in the streets (Karatsu Tourism Association).\n• Photos from Wikimedia Commons (the current hall).\n\nRecommended visit time: 13:15–13:50 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "曳山展示場（ふるさと会館アルピノ）",
+      "en": "Hikiyama float hall (Arpino)"
+     },
+     "lat": 33.445959,
+     "lng": 129.969919,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E6%B4%A5%E5%B8%82%E6%9B%B3%E5%B1%B1%E5%B1%95%E7%A4%BA%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "曳山展示場（唐津市）",
+      "en": "Hikiyama float hall (City of Karatsu, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.karatsu.lg.jp/page/1225.html",
+      "en": "https://www.city.karatsu.lg.jp/page/1225.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "曳山展示場（唐津観光協会）",
+      "en": "Hikiyama float hall (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/188/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/history_and_culture/detail/188/HistoryAndCulture"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "11月2〜4日は唐津くんち",
+      "en": "Karatsu Kunchi, 2–4 November"
+     },
+     "text": {
+      "ja": "唐津神社の秋のお祭りで、14台の曳山が町を回ります。町も電車も混み、曳山展示場は11月3・4日が休み（曳山が外に出るため）。",
+      "en": "Karatsu Shrine’s autumn festival: the 14 floats are pulled through the streets. The town and trains are crowded, and the float hall closes on 3–4 November while the floats are out."
+     },
+     "from": "2027-10-15",
+     "to": "2027-11-04",
+     "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/188/HistoryAndCulture"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（最終入館16:40）",
+       "en": "9:00–17:00 (last entry 16:40)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般310円、小中学生150円",
+       "en": "¥310; children ¥150"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29〜31日、11月3・4日",
+       "en": "29–31 Dec; 3–4 Nov"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は唐津市の公式サイト（2025年7月11日更新）、仮の展示場と11月の休みは唐津観光協会の案内で確かめました。",
+     "en": "Hours and fees from the City of Karatsu (updated 11 Jul 2025); the temporary hall and November closing from the Karatsu Tourism Association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "hikiyama-w1.jpg",
+     "credit": {
+      "author": "Ellif",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Alpino_hikiyama_1.jpg"
+     }
+    },
+    {
+     "file": "hikiyama-w2.jpg",
+     "credit": {
+      "author": "Ellif",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Alpino_hikiyama_2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "bank",
+   "name": {
+    "ja": "旧唐津銀行",
+    "en": "Former Karatsu Bank"
+   },
+   "kind": {
+    "ja": "明治の銀行建築（無料）",
+    "en": "Meiji-era bank building (free)"
+   },
+   "blurb": {
+    "ja": "唐津出身の建築家・辰野金吾（たつのきんご、東京駅を設計した人）が監修した、赤レンガの銀行建築です。",
+    "en": "A red-brick bank building supervised by Karatsu-born architect Tatsuno Kingo, who designed Tokyo Station."
+   },
+   "lat": 33.448711,
+   "lng": 129.971121,
+   "text": {
+    "ja": "旧唐津銀行\n\n呼子13:35発のバスで大手口14:05着（土日祝は12:35発で13:05着。曳山展示場にも寄れます）。旧唐津銀行は歩いて3分です。\n\n中に入ると、吹き抜けの営業室など、明治の終わりの華やかな空間が残っています。竹屋や松露饅頭のお店からも歩いてすぐです。\n\n・1912年（明治45年）完成、佐賀県の重要文化財。9:00〜18:00、無料、12月29〜31日休み（唐津観光協会）。\n・松露饅頭（しょうろまんじゅう）は、虹の松原に生えるきのこ「松露」に見立てた小さな丸い焼き菓子。大原老舗の本店がすぐ近く（9:00〜19:00、1月1・2日休み。唐津観光協会）。\n・写真は2022年9月と2023年8月（5枚目は大原老舗の店先、2024年9月）。\n\nおすすめ訪問時間：14:10〜14:30",
+    "en": "Former Karatsu Bank\n\nThe 13:35 bus from Yobuko reaches Otemachi at 14:05 (at weekends the 12:35 arrives 13:05, leaving time for the float hall). The old bank is 3 minutes’ walk.\n\nInside you can see the elegant late-Meiji interiors, like the open banking hall. It’s a short walk from Takeya and the shoro manju shop.\n\n• Completed in 1912; an Important Cultural Property of Saga Prefecture. 9:00–18:00, free, closed 29–31 December (Karatsu Tourism Association).\n• Shoro manju are small round cakes shaped like the shoro mushroom that grows in Niji-no-Matsubara. Ohara Roho’s main shop is close by (9:00–19:00, closed 1–2 January, per the Karatsu Tourism Association).\n• Photos from September 2022 and August 2023 (photo 5: Ohara Roho’s shop, September 2024).\n\nRecommended visit time: 14:10–14:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "旧唐津銀行",
+      "en": "Former Karatsu Bank"
+     },
+     "lat": 33.448711,
+     "lng": 129.971121,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%94%90%E6%B4%A5%E9%8A%80%E8%A1%8C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "旧唐津銀行",
+      "en": "Former Karatsu Bank (Japanese)"
+     },
+     "url": {
+      "ja": "http://karatsu-bank.jp/",
+      "en": "http://karatsu-bank.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "旧唐津銀行本店（唐津観光協会）",
+      "en": "Former Karatsu Bank (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/194/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/history_and_culture/detail/194/HistoryAndCulture"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大原老舗（唐津観光協会）",
+      "en": "Ohara Roho (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/products/detail/236/Products",
+      "en": "https://www.karatsu-kankou.jp/products/detail/236/Products"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜18:00（無料）",
+       "en": "9:00–18:00 (free)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29〜31日",
+       "en": "29–31 Dec"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休みは唐津観光協会の案内で確かめました。",
+     "en": "Hours from the Karatsu Tourism Association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "bank-1.jpg",
+    "bank-2.jpg",
+    "bank-3.jpg",
+    "bank-4.jpg",
+    "bank-5.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "jinja",
+   "name": {
+    "ja": "唐津神社と城下町",
+    "en": "Karatsu Shrine and the old town"
+   },
+   "kind": {
+    "ja": "神社・町歩き",
+    "en": "Shrine and old streets"
+   },
+   "blurb": {
+    "ja": "11月の「唐津くんち」で知られる神社。白い大鳥居の先に朱塗りの玉垣。まわりには昔ながらの町並みが残ります。",
+    "en": "The shrine behind the Karatsu Kunchi festival in November: a white torii, then red-lacquered fences. Old streets surround it."
+   },
+   "lat": 33.452179,
+   "lng": 129.96959,
+   "text": {
+    "ja": "唐津神社と城下町\n\n銀行から歩いて7分。神社のあとは呉服町のあたりを歩いて、城へ。\n\n巨大な曳山が町を練り歩くお祭りの時期は、唐津がとてもにぎやかになります。神社のまわりは昔ながらの町並みが残っていて、のんびり散歩するのが楽しいエリアです。\n\n・境内は無料（唐津観光協会の案内では9:00〜17:00）。\n・呉服町（ごふくまち）の「五福の縁結び通り」には唐津焼の店、京町には川島豆腐店。町田川沿いは朝の散歩にも。\n・炭鉱で財をなした高取伊好（たかとりこれよし）の屋敷・旧高取邸（国の重要文化財）は、神社から歩いて5分ほど。9:30〜17:00（入館16:30まで）、一般520円、月曜休み（唐津観光協会）。\n・写真は2023年8月と2024年9月。\n\nおすすめ訪問時間：14:40〜15:05",
+    "en": "Karatsu Shrine and the old town\n\nSeven minutes’ walk from the bank. Afterwards, wander through Gofukumachi towards the castle.\n\nWhen the giant floats are pulled through the streets at festival time, the whole town comes alive. The streets around the shrine still have an old-town feel and are nice for a slow walk.\n\n• The grounds are free (9:00–17:00 according to the Karatsu Tourism Association).\n• Gofukumachi’s “Gofuku no Enmusubi” street has Karatsu-ware shops; Kyomachi has the Kawashima tofu shop. The Machida River is lovely for a morning walk.\n• The former Takatori residence, home of a coal-mining magnate and a national Important Cultural Property, is about 5 minutes’ walk away: 9:30–17:00 (last entry 16:30), ¥520, closed Mondays (Karatsu Tourism Association).\n• Photos from August 2023 and September 2024.\n\nRecommended visit time: 14:40–15:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "唐津神社",
+      "en": "Karatsu Shrine"
+     },
+     "lat": 33.452179,
+     "lng": 129.96959,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E6%B4%A5%E7%A5%9E%E7%A4%BE"
+    },
+    {
+     "label": {
+      "ja": "旧高取邸",
+      "en": "Former Takatori residence"
+     },
+     "lat": 33.454335,
+     "lng": 129.97216,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%AB%98%E5%8F%96%E9%82%B8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "唐津神社",
+      "en": "Karatsu Shrine (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-jinja.org/",
+      "en": "https://www.karatsu-jinja.org/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "唐津神社（唐津観光協会）",
+      "en": "Karatsu Shrine (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/189/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/history_and_culture/detail/189/HistoryAndCulture"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "旧高取邸（唐津観光協会）",
+      "en": "Former Takatori residence (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/195/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/history_and_culture/detail/195/HistoryAndCulture"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "11月2〜4日は唐津くんち",
+      "en": "Karatsu Kunchi, 2–4 November"
+     },
+     "text": {
+      "ja": "唐津神社の秋のお祭りで、14台の曳山が町を回ります。町も電車も混み、曳山展示場は11月3・4日が休み（曳山が外に出るため）。",
+      "en": "Karatsu Shrine’s autumn festival: the 14 floats are pulled through the streets. The town and trains are crowded, and the float hall closes on 3–4 November while the floats are out."
+     },
+     "from": "2027-10-15",
+     "to": "2027-11-04",
+     "url": "https://www.karatsu-kankou.jp/history_and_culture/detail/188/HistoryAndCulture"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料",
+       "en": "Grounds free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "唐津神社と旧高取邸は唐津観光協会の案内で確かめました。",
+     "en": "Shrine and Takatori residence details from the Karatsu Tourism Association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "jinja-1.jpg",
+    "jinja-2.jpg",
+    "jinja-3.jpg",
+    "jinja-4.jpg",
+    "jinja-5.jpg",
+    "jinja-6.jpg"
+   ]
+  },
+  {
+   "no": 10,
+   "id": "castle",
+   "name": {
+    "ja": "唐津城と舞鶴公園",
+    "en": "Karatsu Castle and Maizuru Park"
+   },
+   "kind": {
+    "ja": "城（天守は博物館と展望台）",
+    "en": "Castle (museum and lookout)"
+   },
+   "blurb": {
+    "ja": "海に突き出た小さな山の上に建つお城です。天守閣の上からは、唐津湾と虹の松原を一望できます。",
+    "en": "A castle standing on a small hill that juts out into the sea. From the top of the keep you can see all of Karatsu Bay and the Niji-no-Matsubara pine forest."
+   },
+   "caution": {
+    "ja": "最終入館16:40。天守の中は階段だけ",
+    "en": "Last entry 16:40. Stairs only inside the keep"
+   },
+   "lat": 33.45686,
+   "lng": 129.9766,
+   "text": {
+    "ja": "唐津城と舞鶴公園\n\n神社から歩いて15分ほど。坂の下のエレベーター（片道100円）で本丸へ上がれます。最終入館16:40。\n\n城のまわりの舞鶴公園や、川をはさんで見る城の姿もきれいです。\n\n・1602年から7年かけて築かれた城。今の天守は1966年（昭和41年）に建てられ、中は唐津の歴史と唐津焼の博物館、5階が展望フロアです（公式サイト）。\n・9:00〜17:00（入館は16:40まで。季節で変わることあり）、一般500円・小中学生250円、12月29〜31日休み。坂の下から本丸へのエレベーターは片道100円（小中学生50円、未就学児と70歳以上は無料）。以上、唐津観光協会の案内。\n・天守の中は階段だけです。桜は3月下旬、藤は4月下旬〜5月上旬（公式サイト）。\n・唐津神社から歩いて15分ほど。唐津駅・大手口からは昭和バス「からワンライン」で唐津城入口まで10分ほど。\n・城の下の東城内からは、宝当（ほうとう）神社のある高島への定期船も出ています（公式サイトのアクセスのページに時刻）。\n・写真は2022年9月・2023年8月。\n\nおすすめ訪問時間：15:20〜16:20",
+    "en": "Karatsu Castle and Maizuru Park\n\nAbout 15 minutes’ walk from the shrine; the lift (¥100) takes you up the hill. Last entry 16:40.\n\nThe park around the castle, and the view of the castle from across the river, are lovely too.\n\n• Built over seven years from 1602. The present keep dates from 1966 and holds a museum of Karatsu’s history and Karatsu ware, with a lookout floor on the 5th floor (official site).\n• 9:00–17:00 (last entry 16:40; can vary by season), ¥500, children ¥250, closed 29–31 December. The lift from the foot of the hill to the top is ¥100 one way (children ¥50; free for under-6s and over-70s). All per the Karatsu Tourism Association.\n• Inside the keep there are only stairs. Cherry blossom in late March, wisteria from late April to early May (official site).\n• About 15 minutes’ walk from Karatsu Shrine, or 10 minutes by Showa’s Karawan Line bus from the station or Otemachi to Karatsu-jo-iriguchi.\n• Below the castle, ferries leave Higashi-Jonai for Takashima island and its Hoto Shrine (times on the castle website’s access page).\n• Photos from September 2022 and August 2023.\n\nRecommended visit time: 15:20–16:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "唐津城",
+      "en": "Karatsu Castle"
+     },
+     "lat": 33.45686,
+     "lng": 129.9766,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E6%B4%A5%E5%9F%8E"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "唐津城（公式）",
+      "en": "Karatsu Castle (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://karatsujo.com/",
+      "en": "https://karatsujo.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "アクセス・高島行き定期船",
+      "en": "Access and Takashima ferry (Japanese)"
+     },
+     "url": {
+      "ja": "https://karatsujo.com/access",
+      "en": "https://karatsujo.com/access"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "唐津城（唐津観光協会）",
+      "en": "Karatsu Castle (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/history_and_culture/detail/181/HistoryAndCulture",
+      "en": "https://www.karatsu-kankou.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（入館16:40まで）",
+       "en": "9:00–17:00 (last entry 16:40)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般500円、小中学生250円。エレベーター片道100円",
+       "en": "¥500; children ¥250. Lift ¥100 one way"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29〜31日",
+       "en": "29–31 Dec"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は唐津観光協会、城の説明と行き方は唐津城の公式サイトで確かめました。",
+     "en": "Hours and fees from the Karatsu Tourism Association; history and access from the castle’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "castle-1.jpg",
+    "castle-2.jpg",
+    "castle-3.jpg",
+    "castle-4.jpg",
+    "castle-5.jpg",
+    "castle-6.jpg"
+   ]
+  },
+  {
+   "no": 11,
+   "id": "niji",
+   "name": {
+    "ja": "虹の松原（にじのまつばら）",
+    "en": "Niji-no-Matsubara pine grove"
+   },
+   "kind": {
+    "ja": "松林と浜（自由に散策）",
+    "en": "Pine forest and beach (free)"
+   },
+   "blurb": {
+    "ja": "唐津湾に沿って、黒松の林が長く続く日本三大松原のひとつです。",
+    "en": "One of Japan’s three great pine groves: a long forest of black pines running along Karatsu Bay."
+   },
+   "lat": 33.4487,
+   "lng": 129.991,
+   "text": {
+    "ja": "虹の松原（にじのまつばら）\n\n竹屋に行かない日の夕方に。城から松浦橋を渡って浜まで歩いて25分ほど。帰りは東唐津駅から（平日17:35・18:02発、土日祝17:51・18:25発）。\n\n松林の中の道を歩いたり、海辺を歩いたり。電車からも松林の中を走る景色が見られます。\n\n・唐津城から松浦橋（まつうらばし）を渡って東唐津側の浜まで、歩いて25分ほど。浜から東唐津駅までは歩いて20分ほど。\n・冬は日が短く、福岡の日の入りは12月なら17時10分ごろ（6月は19時半ごろ。国立天文台）。暗くなる前に浜へ。\n・唐津城の天守からも、東に長く続く松林が見えます（1枚目）。\n・写真は2022年9月。\n\nおすすめ訪問時間：16:45〜17:20（選んだとき）",
+    "en": "Niji-no-Matsubara pine grove\n\nFor an evening without Takeya. From the castle, cross Matsuura Bridge to the beach (about 25 minutes). Go home from Higashi-Karatsu Station (weekdays 17:35 or 18:02, weekends 17:51 or 18:25).\n\nWalk the paths through the pines or along the shore. Even from the train you can see the pines rushing past.\n\n• From Karatsu Castle, cross Matsuura Bridge to the beach on the Higashi-Karatsu side: about 25 minutes on foot. From the beach to Higashi-Karatsu Station is about 20 minutes.\n• Winter days are short: sunset in Fukuoka is about 17:10 in December (about 19:30 in June; National Astronomical Observatory). Reach the beach before dark.\n• From the top of Karatsu Castle you can also see the pines stretching away to the east (photo 1).\n• Photos from September 2022.\n\nRecommended visit time: 16:45–17:20 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "虹の松原（東唐津側の浜）",
+      "en": "Niji-no-Matsubara (Higashi-Karatsu beach)"
+     },
+     "lat": 33.4487,
+     "lng": 129.991,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F%20%E6%9D%B1%E5%94%90%E6%B4%A5"
+    },
+    {
+     "label": {
+      "ja": "JR東唐津駅",
+      "en": "JR Higashi-Karatsu Station"
+     },
+     "lat": 33.439405,
+     "lng": 129.996848,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%9D%B1%E5%94%90%E6%B4%A5%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "虹の松原（唐津観光協会）",
+      "en": "Niji-no-Matsubara (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/spots/detail/1",
+      "en": "https://www.karatsu-kankou.jp/spots/detail/1"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "自由に散策できます",
+       "en": "Open any time"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "歩く時間は地図上の道のりから、日の入りは国立天文台の暦で確かめました。",
+     "en": "Walking times from map distances; sunset times from the National Astronomical Observatory."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "niji-1.jpg",
+    "niji-2.jpg",
+    "niji-3.jpg",
+    "niji-4.jpg"
+   ]
+  },
+  {
+   "no": 12,
+   "id": "takeya",
+   "name": {
+    "ja": "うなぎ 竹屋（たけや）",
+    "en": "Takeya eel restaurant"
+   },
+   "kind": {
+    "ja": "うなぎの店（早めの晩ごはん）",
+    "en": "Eel restaurant (early dinner)"
+   },
+   "blurb": {
+    "ja": "唐津に来たら寄ってほしい、うなぎのお店です。古い木造3階建ての建物で、うな丼をいただきます。",
+    "en": "An eel restaurant I recommend to anyone visiting Karatsu. You eat your unadon inside an old three-storey wooden building."
+   },
+   "caution": {
+    "ja": "水・木曜休み。17時からは予約のみ",
+    "en": "Closed Wed and Thu. Bookings only from 17:00"
+   },
+   "lat": 33.44844,
+   "lng": 129.96999,
+   "text": {
+    "ja": "うなぎ 竹屋（たけや）\n\n城から歩いて15分。17時からは予約だけなので、16時台に入ります。水・木曜は休み。\n\n香ばしく焼けたうなぎがたっぷりのった一杯は、大満足です。人気店なので、時間に余裕をもって行ってください。\n\n・明治創業。建物は大正12年の木造3階建てで、国の登録有形文化財（唐津観光協会）。\n・11:30〜19:00（オーダーストップ18:30）。17:00からは予約の人だけなので、予約しない日は16時台に入ります。休みは水曜と木曜、1月1〜3日、8月15日。\n・唐津観光協会の案内では、うなぎ定食3,070円から、うなぎ丼（肝吸い付き）2,910円から（いつの値段かは書かれていません。要確認）。支払い方法も要確認。\n・予約は電話（0955-73-3244、日本語）。大手口バスセンターから歩いて3分。\n・写真は2022年9月・2023年8月・2025年3月。\n\nおすすめ訪問時間：16:35〜17:35",
+    "en": "Takeya eel restaurant\n\nFifteen minutes’ walk from the castle. From 17:00 it’s bookings only, so arrive before then. Closed Wednesdays and Thursdays.\n\nThe bowl is generously topped with fragrant grilled eel, and it’s completely satisfying. It’s popular, so give yourself some extra time.\n\n• Founded in the Meiji era. The three-storey wooden building dates from 1923 and is a registered tangible cultural property (Karatsu Tourism Association).\n• 11:30–19:00 (last order 18:30). From 17:00 it is bookings only, so without a booking go in before 17:00. Closed Wednesdays and Thursdays, 1–3 January and 15 August.\n• The tourism association lists an eel set from ¥3,070 and unadon with liver soup from ¥2,910 (undated; please check). Payment methods: please check.\n• Bookings by phone (0955-73-3244, Japanese). Three minutes’ walk from Otemachi Bus Centre.\n• Photos from September 2022, August 2023 and March 2025.\n\nRecommended visit time: 16:35–17:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "うなぎ 竹屋",
+      "en": "Takeya"
+     },
+     "lat": 33.44844,
+     "lng": 129.96999,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B1%8B%20%E3%81%86%E3%81%AA%E3%81%8E%20%E5%94%90%E6%B4%A5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "うなぎ 竹屋（唐津観光協会）",
+      "en": "Takeya (Karatsu Tourism Association)"
+     },
+     "url": {
+      "ja": "https://www.karatsu-kankou.jp/spots/detail/124",
+      "en": "https://www.karatsu-kankou.jp/spots/detail/124"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "11:30〜19:00（17:00からは予約のみ）",
+       "en": "11:30–19:00 (bookings only from 17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜・木曜、1月1〜3日、8月15日",
+       "en": "Wed, Thu, 1–3 Jan, 15 Aug"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。",
+     "en": "Hours from the Karatsu Tourism Association (the restaurant has no website)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "takeya-1.jpg",
+    "takeya-2.jpg",
+    "takeya-3.jpg",
+    "takeya-4.jpg",
+    "takeya-5.jpg",
+    "takeya-6.jpg"
+   ]
+  },
+  {
+   "no": 13,
+   "id": "karae",
+   "name": {
+    "ja": "KARAE TABLE（カラエ テーブル）",
+    "en": "KARAE TABLE café"
+   },
+   "kind": {
+    "ja": "カフェ（唐津駅前）",
+    "en": "Café (by Karatsu Station)"
+   },
+   "blurb": {
+    "ja": "唐津駅前の「KARAE（からえ）」という建物の1階のカフェです。ひと休みにぴったりです。",
+    "en": "A café on the ground floor of KARAE, a building by Karatsu Station. A nice place for a break."
+   },
+   "caution": {
+    "ja": "ラストオーダー17:00",
+    "en": "Last order 17:00"
+   },
+   "lat": 33.44717,
+   "lng": 129.96899,
+   "text": {
+    "ja": "KARAE TABLE（カラエ テーブル）\n\n水・木曜で竹屋が休みの日や、甘いものでひと休みしたい日に。ラストオーダー17:00。\n\nコーヒーフロートや夏のかき氷が好きです。同じ建物には唐津焼の器を見られるコーナーもあります。\n\n・7:30〜18:00（ラストオーダー17:00）。同じ建物の唐津焼のギャラリー「GALLERY唐重」とKARAE SHOPは10:00〜18:00（HOTEL KARAEの公式サイト）。休みの日は要確認。\n・唐津駅北口から歩いて2分。竹屋が休みの水曜・木曜は、ここで軽く食べて早めに福岡へ戻るのも手です。\n・写真は2023年8月と2024年9月。\n\nおすすめ訪問時間：16:30〜17:15（選んだとき）",
+    "en": "KARAE TABLE café\n\nFor Wednesdays and Thursdays when Takeya is closed, or for a sweet break. Last order 17:00.\n\nI love their coffee float and, in summer, the kakigori shaved ice. The same building also has a corner where you can see Karatsu-ware pottery.\n\n• 7:30–18:00 (last order 17:00). The Karatsu-ware gallery and KARAE SHOP in the same building are open 10:00–18:00 (HOTEL KARAE website). Closing days: please check.\n• Two minutes from the north exit of Karatsu Station. On Wednesdays and Thursdays, when Takeya is closed, eat something light here and head back to Fukuoka early.\n• Photos from August 2023 and September 2024.\n\nRecommended visit time: 16:30–17:15 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "KARAE（KARAE TABLE）",
+      "en": "KARAE (KARAE TABLE)"
+     },
+     "lat": 33.44717,
+     "lng": 129.96899,
+     "url": "https://www.google.com/maps/search/?api=1&query=KARAE%20TABLE%20%E5%94%90%E6%B4%A5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "HOTEL KARAE（KARAEの施設と時間）",
+      "en": "HOTEL KARAE (facilities and hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hotelkarae.com/",
+      "en": "https://www.hotelkarae.com/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "7:30〜18:00（ラストオーダー17:00）",
+       "en": "7:30–18:00 (last order 17:00)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間はHOTEL KARAEの公式サイトで確かめました。",
+     "en": "Hours from the HOTEL KARAE website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "karae-1.jpg",
+    "karae-2.jpg",
+    "karae-3.jpg",
+    "karae-4.jpg",
+    "karae-5.jpg"
+   ]
+  },
+  {
+   "no": 14,
+   "id": "kaeri",
+   "name": {
+    "ja": "唐津駅から福岡へ（夜は中洲・天神）",
+    "en": "Back to Fukuoka from Karatsu (evening in Nakasu and Tenjin)"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "唐津から博多まで1時間20〜30分。福岡に戻ったら、川沿いの屋台で2軒目を。",
+    "en": "Karatsu to Hakata takes 1 hr 20–30 min. Back in Fukuoka, try a riverside yatai food stall."
+   },
+   "lat": 33.446272,
+   "lng": 129.96775,
+   "text": {
+    "ja": "唐津駅から福岡へ（夜は中洲・天神）\n\n竹屋から唐津駅まで歩いて6分。平日は17:57発（博多19:21着）、土日祝は17:46発（19:10着）か18:20発（19:44着）。\n\n・唐津→博多（乗り換えなし、または筑前前原で乗り換え）：平日は17:57→19:21、18:20→19:55、18:44→20:17、19:20→20:52。土日祝は17:46→19:10、18:20→19:44、18:41→20:12、19:12→20:39。1,290円。\n・最終は唐津22:01発（博多23:23着、土日祝は23:27着）。\n・天神・中洲で降りるなら、同じ電車でそのまま行けます。中洲の那珂川沿いの屋台は18時ごろから（雨の日や定休日は休むこともあります）。福岡のページに屋台の案内があります。\n\nおすすめ出発時間：平日17:57・土日祝18:20（博多19:21・19:44着）",
+    "en": "Back to Fukuoka from Karatsu (evening in Nakasu and Tenjin)\n\nSix minutes’ walk from Takeya to the station. Weekdays: the 17:57 (Hakata 19:21). Weekends: the 17:46 (19:10) or 18:20 (19:44).\n\n• Karatsu → Hakata (direct, or change at Chikuzen-Maebaru): weekdays 17:57→19:21, 18:20→19:55, 18:44→20:17, 19:20→20:52; weekends and holidays 17:46→19:10, 18:20→19:44, 18:41→20:12, 19:12→20:39. ¥1,290.\n• The last train leaves Karatsu at 22:01 (Hakata 23:23; 23:27 at weekends).\n• The same train continues to Tenjin and Nakasu-Kawabata. The yatai stalls along the Naka River in Nakasu open from around 18:00 (some close on rainy days or their days off). The Fukuoka page has more on the yatai.\n\nRecommended departure time: Weekdays 17:57, weekends 18:20 (Hakata 19:21 / 19:44)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR唐津駅",
+      "en": "JR Karatsu Station"
+     },
+     "lat": 33.446272,
+     "lng": 129.96775,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%94%90%E6%B4%A5%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "中洲の屋台（那珂川沿い）",
+      "en": "Nakasu yatai (Naka River)"
+     },
+     "lat": 33.591393,
+     "lng": 130.407063,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2%20%E5%B1%8B%E5%8F%B0"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州 運行情報",
+      "en": "JR Kyushu service status"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/trains/info/",
+      "en": "https://www.jrkyushu.co.jp/trains/info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "福岡のページ（中洲の屋台）",
+      "en": "Fukuoka page (Nakasu yatai)"
+     },
+     "url": {
+      "ja": "../fukuoka/",
+      "en": "../fukuoka/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "平日 17:57→博多19:21、18:20→19:55。土日祝 17:46→19:10、18:20→19:44。最終22:01",
+       "en": "Weekdays 17:57→Hakata 19:21, 18:20→19:55. Weekends 17:46→19:10, 18:20→19:44. Last 22:01"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "唐津→博多 1,290円",
+       "en": "Karatsu → Hakata ¥1,290"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）・6日（日）のダイヤを確かめました。",
+     "en": "Times from a route planner for 3, 5 and 6 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kaeri-1.jpg",
+    "kaeri-2.jpg"
+   ]
+  }
+ ]
+}

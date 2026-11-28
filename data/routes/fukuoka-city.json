@@ -1,0 +1,1713 @@
+{
+ "id": "fukuoka-city",
+ "course": "late",
+ "_note": "福岡市内の1日（fukuoka-city/ のページ専用。形は eizan-line.json と同じ）。「9〜10時に出る」。博多駅9:30→東長寺・承天寺→櫛田神社→ひらお（天神）→地下鉄→福岡城跡→大濠公園→地下鉄で西新→福岡市博物館→福岡タワー（夕日）→バスで祇園町→キャナルシティ→中洲の屋台。写真は images/fukuoka-city/（<id>-<n>.jpg はオーナーの写真＝fukuoka/img/ と同じ、<id>-w<n>.jpg は Wikimedia Commons。一覧は scripts/fukuoka_city_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_fukuoka_city_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "博多旧市街",
+    "en": "Old Hakata"
+   },
+   "title": {
+    "ja": "博多駅から歩いて、寺と神社の町へ",
+    "en": "On foot from Hakata Station to the temple quarter"
+   }
+  },
+  {
+   "first": 4,
+   "last": 4,
+   "area": {
+    "ja": "天神",
+    "en": "Tenjin"
+   },
+   "title": {
+    "ja": "揚げたての天ぷらでお昼",
+    "en": "Lunch: tempura from the fryer"
+   }
+  },
+  {
+   "first": 5,
+   "last": 6,
+   "area": {
+    "ja": "城内・大濠",
+    "en": "Castle and Ohori"
+   },
+   "title": {
+    "ja": "福岡城跡と大濠公園",
+    "en": "The castle ruins and Ohori Park"
+   }
+  },
+  {
+   "first": 7,
+   "last": 8,
+   "area": {
+    "ja": "ももち",
+    "en": "Momochi"
+   },
+   "title": {
+    "ja": "博物館と、タワーから夕日",
+    "en": "The museum and sunset from the tower"
+   }
+  },
+  {
+   "first": 9,
+   "last": 10,
+   "area": {
+    "ja": "中洲",
+    "en": "Nakasu"
+   },
+   "title": {
+    "ja": "噴水のショーと、川沿いの屋台",
+    "en": "Fountains and the riverside yatai"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 10
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。最初と最後（と能古島のコースの島）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "10": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "福岡城跡を外すなら、天神から地下鉄で大濠公園駅へ（4分）。浮見堂から池を回って、南の日本庭園へ。",
+     "en": "Skipping the castle? Take the subway from Tenjin straight to Ohori-koen (4 minutes), walk round the pond via Ukimido to the Japanese garden at the south end."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "none": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "博物館に寄らない日（月曜など）は、西新駅から歩いて20分ほどでももち浜へ。日の入りまで砂浜を散歩してからタワーへ。",
+     "en": "Not visiting the museum (it closes on Mondays)? Walk about 20 minutes from Nishijin Station to Momochi beach and stroll the sand until it is time to go up the tower."
+    }
+   },
+   {
+    "spot": 10,
+    "rule": {
+     "none": [
+      9
+     ]
+    },
+    "text": {
+     "ja": "キャナルシティに寄らない日は、タワーから西鉄バス302番かW1番で天神へ出て、歩いて中洲へ（15分ほど）。",
+     "en": "Skipping Canal City? Take Nishitetsu bus 302 or W1 from the tower to Tenjin and walk to Nakasu (about 15 minutes)."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/fukuoka-city/",
+ "sources": [
+  {
+   "what": "天神→大濠公園（地下鉄）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92&y=2026&m=12&d=03&hh=12&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:48→赤坂12:50→大濠公園12:52、210円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大濠公園→福岡タワー",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92&to=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&y=2026&m=12&d=03&hh=14&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "地下鉄 大濠公園→西新（2駅・4分・210円）、西新から歩いて19分。または藤崎から西鉄バス306で福岡タワー南口",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡タワー→キャナルシティ博多 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "福岡タワー南口17:52（西鉄バス312 博多駅行）→祇園町18:12、歩いて9分、18:23着、260円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡タワー→キャナルシティ博多 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=05&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "福岡タワー南口17:46（西鉄バス306 博多駅行）→祇園町18:12、歩いて9分、18:23着、260円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→能古渡船場 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A%E9%A7%85&to=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&y=2026&m=12&d=03&hh=10&m1=0&m2=5&type=4&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "地下鉄 博多9:25→姪浜9:45（300円）、姪浜駅北口9:51（西鉄バス98）→能古渡船場10:05（210円）。博多9:13発の西鉄バス312（直通）は9:53着、500円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→能古渡船場 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A%E9%A7%85&to=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&y=2026&m=12&d=05&hh=10&m1=0&m2=5&type=4&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "地下鉄 博多9:17→姪浜9:36、姪浜駅北口9:46（西鉄バス98）→能古渡船場10:02、510円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "天神→能古渡船場 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&y=2026&m=12&d=05&hh=10&m1=0&m2=5&type=4&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "地下鉄 天神9:25→姪浜9:39、バス98で10:02着、510円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "能古渡船場→福岡タワー 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&to=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&y=2026&m=12&d=03&hh=15&m1=1&m2=2&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:14（西鉄バス312）→福岡タワー南口15:30ごろ、240円。15:16発の300番も",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "能古渡船場→福岡タワー 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&to=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&y=2026&m=12&d=05&hh=15&m1=1&m2=2&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:17（西鉄バス312）→15:37着、240円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "能古渡船場→博物館北口 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&to=%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8C%97%E5%8F%A3&y=2026&m=12&d=03&hh=15&m1=1&m2=2&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:14→博物館北口15:29、240円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "能古渡船場→博物館北口 平日16時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&to=%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8C%97%E5%8F%A3&y=2026&m=12&d=03&hh=16&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:18（312）→16:33",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "能古渡船場→博物館北口 土曜16時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4&to=%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8C%97%E5%8F%A3&y=2026&m=12&d=05&hh=16&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:17（312）→16:33",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中洲川端→博多 終電 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%B8%AD%E6%B4%B2%E5%B7%9D%E7%AB%AF&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "最終 0:40→博多0:44、210円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中洲川端→博多 終電 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%B8%AD%E6%B4%B2%E5%B7%9D%E7%AB%AF&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=05&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "最終 0:40→博多0:44",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡市営渡船 時刻表・運賃",
+   "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
+   "saw": "2026年11月19日更新。能古〜姪浜は10分。姪浜発 9:15・10:15・11:15・12:15…（毎時15分）、17:15・17:45・18:15・18:45・19:45・20:30・21:00・22:00。能古発 13:00・14:00・15:00・16:00・17:00…。大人230円。運航状況は市営渡船のInstagramか姪浜旅客待合所 092-881-8709",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "のこのしまアイランドパーク 行きかた",
+   "url": "https://nokonoshima.com/access",
+   "saw": "渡船場前→アイランドパーク 7:57・8:45・9:39・10:35・11:32・13:00・13:46・14:39・15:39・16:39（13分）。アイランドパーク発 8:20・9:14・10:08・11:07・12:35・13:21・14:14・15:14・16:14・17:28。＊の18:05・18:35は日祝のみ（12/1からの冬季を除く）。2025年10月1日改正。博多駅・天神から能古渡船場行きの西鉄バス300・301・302・312、姪浜駅北口から98。券売機は現金とキャッシュレス、5か国語",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "のこのしまアイランドパーク ポスター用ページ",
+   "url": "https://nokonoshima.com/access_poster",
+   "saw": "島のバス 大人260円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "のこのしまアイランドパーク 利用案内",
+   "url": "https://nokonoshima.com/info",
+   "saw": "平日（月〜土）9:00〜17:30、日祝9:00〜18:30（冬季は日祝も17:30まで）、年中無休。入園料 大人1,500円・小中学生800円・幼児500円。留学生は学生証で1,000円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "レストラン防人",
+   "url": "https://nokonoshima.com/restaurant_and_cafe/sakimori",
+   "saw": "月〜土 11:00〜17:30（オーダーストップ16:30）、日祝（冬季を除く）11:00〜18:30（OS17:30）。現金・PayPay・クレジットカード",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "耕ちゃんうどん",
+   "url": "https://nokonoshima.com/restaurant_and_cafe/kochan_udon",
+   "saw": "12月1日〜2月28日は休み。期間中はレストラン防人でうどんのメニュー（一部を除く）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "アイランドパーク 季節の花",
+   "url": "https://nokonoshima.com/flowers",
+   "saw": "春：菜の花・サクラ・チューリップ・ポピーなど。夏：ひまわり・あじさいなど。秋：コスモス（早咲き・遅咲き）・紅葉など。冬：梅・日本水仙・椿・サザンカ・寒緋桜など",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "東長寺（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/12556",
+   "saw": "9:00〜17:00（大仏殿は16:45まで）。福岡大仏は高さ約16.1mの木造釈迦仏で、坐像として日本一の大きさ。806年頃に空海が建立と伝わる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "承天寺（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/11507",
+   "saw": "博多駅前1-29-9、祇園駅から徒歩約5分。石庭「洗濤庭」や川上音二郎の墓",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "櫛田神社（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/12510",
+   "saw": "開門 4:00〜22:00、社務 9:00〜17:00、無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "櫛田神社の特集（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/feature/kushidashrine",
+   "saw": "飾り山笠は6月を除く通年展示、高さ約13m、毎年7月1日に新しいものに。「櫛田の銀杏」は樹齢1,000年を超えるとされる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多町家ふるさと館",
+   "url": "https://hakatamachiya.com/access/",
+   "saw": "10:00〜18:00（入館17:30まで）、第4月曜休み（祝休日は翌平日）、一般200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "天麩羅処ひらお 営業時間",
+   "url": "https://www.hirao-foods.net/open-hour/open-hour-783/",
+   "saw": "2025-03-24。天神アクロス店 10:30〜20:00（オーダーストップ20:00、20:30閉店）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "天麩羅処ひらお 店舗一覧",
+   "url": "https://www.hirao-foods.net/shop/",
+   "saw": "天神アクロス店：アクロス福岡地下2F。全店舗予約不可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "アクロス福岡 ステップガーデン",
+   "url": "https://www.acros.or.jp/r_facilities/stepgarden.html",
+   "saw": "3〜10月 9:00〜18:00、11〜2月 9:00〜17:00、無料。屋上展望台は土日祝（10:00〜16:00）のみ。12/31〜1/2・雨天は利用不可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡城天守台 入場制限（2026-05-19）",
+   "url": "https://fukuokajyo.com/24704/",
+   "saw": "発掘調査のため2026年5月26日から12月末（予定）まで立ち入り不可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "鴻臚館跡展示館 休館（2026-09-18）",
+   "url": "https://fukuokajyo.com/24803/",
+   "saw": "展示リニューアルのため令和8年10月1日〜令和9年3月下旬（予定）休館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "潮見櫓 復元・公開",
+   "url": "https://fukuokajyo.com/restored-shiomiyagura",
+   "saw": "令和7年5月13日から通常公開、10時〜16時、月曜休館（祝日なら翌平日）、公開は1階。無料ガイドツアー10:00〜・13:00〜（休みの場合あり）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "三の丸スクエア",
+   "url": "https://fukuokajyo.com/facility/sannomaru-square/",
+   "saw": "9:00〜17:00（入館16:30まで）、年末年始12/29〜1/3休館、入館無料。着物レンタル（店休日 月曜ほか）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡城むかし探訪館",
+   "url": "https://fukuokajyo.com/facility/mukashi-tanboukan/",
+   "saw": "9:00〜17:00、年末年始12/29〜1/3休館、入館無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡城跡（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/12579",
+   "saw": "黒田長政が1601年から7年かけて築城。現存する多聞櫓（重要文化財）。入場無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大濠公園 概要",
+   "url": "https://www.ohorikouen.jp/about/",
+   "saw": "福岡城の外濠として利用。池の周辺約2kmの周遊道、浮見堂、日本庭園",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "大濠公園日本庭園",
+   "url": "https://www.ohoriteien.jp/",
+   "saw": "10〜4月 9:00〜17:00（入園16:45まで）、5〜9月 9:00〜18:00（17:45まで）。月曜休み（休日なら翌日）、12/29〜1/3休み。一般250円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡市博物館",
+   "url": "https://museum.city.fukuoka.jp/",
+   "saw": "9:30〜17:30（入館17:00まで）、月曜休館（祝休日なら翌平日）、年末年始12/28〜1/4。金印は展示ケースの調整のため2026年11月21日から当面レプリカ展示",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡市博物館 観覧料",
+   "url": "https://museum.city.fukuoka.jp/about/information.html",
+   "saw": "常設展示・企画展示 一般200円。カード・電子マネー・QR決済可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡タワー 料金・営業時間",
+   "url": "https://www.fukuokatower.co.jp/charge/",
+   "saw": "9:30〜22:00（最終入館21:30）、大人1,000円。休館日 2027年6月28日・29日。現金・クレジットカード・QRコード決済",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡タワー アクセス",
+   "url": "https://www.fukuokatower.co.jp/access/",
+   "saw": "博多バスターミナル6番のりばから西鉄バス306。天神バスセンター前1Aのりばから W1・302。帰りは天神方面 302・W2・W1ほか、博多方面 312・306・139",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "キャナルシティ博多 噴水ショー",
+   "url": "https://canalcity.co.jp/event/detail/40",
+   "saw": "11/13〜2/28：昼10:00〜17:30は毎時（17:30も）、夜18:00 ダンシングウォーター、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 ダンシングウォーター",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "福岡市 屋台Q&A",
+   "url": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html",
+   "saw": "料金は見やすい場所に明示、時価表示は不可。お通しや注文のしかたを事前に確認",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "よかなび 屋台特集",
+   "url": "https://yokanavi.com/features/257750",
+   "saw": "中洲・天神の屋台の例：営業時間18:00〜（閉店は24:00〜2:30など店ごと）、定休日は店ごと",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "地下鉄 1日乗車券",
+   "url": "https://subway.city.fukuoka.lg.jp/fare/card/",
+   "saw": "地下鉄全線1日乗り放題、大人640円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "地下鉄 ICカード",
+   "url": "https://subway.city.fukuoka.lg.jp/hayakaken/fare/norikata/",
+   "saw": "全国相互利用サービス対象カードも利用可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "SUGOCA 相互利用",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+   "saw": "SUGOCA1枚で福岡市地下鉄・西鉄電車・西鉄バス等に乗車可。Suica・ICOCA などのエリアとも相互利用",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html",
+   "saw": "12/1 17:10、12/15 17:12",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）3月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4103.html",
+   "saw": "3/1 18:15、3/15 18:26",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
+   "saw": "6/1 19:23、6/15 19:30",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）7月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4107.html",
+   "saw": "7/1 19:33",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）9月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4109.html",
+   "saw": "9/1 18:45、9/15 18:26",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "hakata",
+   "name": {
+    "ja": "博多駅（JR博多シティ）",
+    "en": "Hakata Station (JR Hakata City)"
+   },
+   "kind": {
+    "ja": "駅・スタート",
+    "en": "Station / start"
+   },
+   "blurb": {
+    "ja": "博多口から歩いて10分ほどで、古い寺の集まる博多旧市街。天神のホテルからは地下鉄で。",
+    "en": "Ten minutes’ walk from the Hakata exit brings you to the old temple quarter. From a Tenjin hotel, take the subway."
+   },
+   "caution": {
+    "ja": "月曜は日本庭園・潮見櫓・博物館が休み",
+    "en": "Japanese garden, Shiomi Turret and museum closed Mondays"
+   },
+   "lat": 33.58966,
+   "lng": 130.42063,
+   "text": {
+    "ja": "博多駅（JR博多シティ）\n\n朝は博多の古い寺町を歩き、天神で揚げたての天ぷら。午後は福岡城跡と大濠公園、博物館を見て、福岡タワーから夕日。夜はキャナルシティの噴水ショーから、川沿いの屋台へ。\n\n9:30に博多口を出て、北へ歩いて10分ほどで博多千年門（Googleマップの徒歩ルートで）。天神のホテルからは、地下鉄空港線で祇園駅へ（2駅、210円）。祇園駅から東長寺は歩いてすぐです。\n\n・地下鉄と西鉄バスは、Suica・SUGOCA・nimoca・はやかけんなどの交通系ICカードで乗れます。地下鉄に何度も乗る日は「1日乗車券」（大人640円、地下鉄全線）がお得です。\n・駅の中で実際に行ったお店：焼きたてのミニクロワッサンを量り売りする「イル・フォルノ・デル・ミニヨン」（写真6枚目）と、地下街の「名代ラーメン亭」（7枚目）。どちらも営業時間は公式では確かめられませんでした（要確認）。\n・冬は駅前広場がイルミネーションで明るくなります。\n\nおすすめ出発時間：9:30",
+    "en": "Hakata Station (JR Hakata City)\n\nMorning in Hakata’s old temple quarter, freshly fried tempura in Tenjin, then the castle ruins, Ohori Park and the city museum, and sunset from Fukuoka Tower. In the evening, the Canal City fountain show and the riverside yatai.\n\nLeave the Hakata exit at 9:30 and walk north for about ten minutes to the Sennen-mon gate (follow Google Maps on foot). From a Tenjin hotel, take the Kuko subway line to Gion (two stops, ¥210); Tochoji is right by the station.\n\n• The subway and Nishitetsu buses take IC cards such as Suica, SUGOCA, nimoca and Hayakaken. If you will ride the subway several times, the one-day pass (¥640, all subway lines) pays off.\n• Two places in the station I have been to: il FORNO del MIGNON, selling fresh mini croissants by weight (photo 6), and Nadai Ramen-tei in the underground mall (photo 7). Their hours could not be confirmed on an official site (please check).\n• In winter the station square is lit up with illuminations.\n\nRecommended departure time: 9:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR博多シティ",
+      "en": "JR Hakata City"
+     },
+     "lat": 33.58966,
+     "lng": 130.42063,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%8D%9A%E5%A4%9A%E3%82%B7%E3%83%86%E3%82%A3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "福岡市地下鉄 1日乗車券",
+      "en": "Fukuoka subway one-day pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://subway.city.fukuoka.lg.jp/fare/card/",
+      "en": "https://subway.city.fukuoka.lg.jp/fare/card/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "交通系ICカードの使える範囲（SUGOCA）",
+      "en": "Where IC cards work (JR Kyushu, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+      "en": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始は休む場所があります",
+      "en": "Some places close over New Year"
+     },
+     "text": {
+      "ja": "大濠公園日本庭園・三の丸スクエア・福岡城むかし探訪館は12月29日〜1月3日、福岡市博物館は12月28日〜1月4日が休みです。ステップガーデンは12月31日〜1月2日に入れません。屋台やお店の年末年始は店ごとに違います。",
+      "en": "The Ohori Japanese Garden, Sannomaru Square and the Fukuoka Castle history hall close 29 Dec–3 Jan, and the City Museum 28 Dec–4 Jan. The ACROS Step Garden is closed 31 Dec–2 Jan. Yatai and shops set their own New Year days."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://www.ohoriteien.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "地下鉄 1日乗車券 大人640円。博多〜天神・祇園・大濠公園などは1回210円",
+       "en": "Subway one-day pass ¥640. A single ride between Hakata and Tenjin, Gion or Ohori-koen is ¥210"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "1日乗車券は福岡市地下鉄、ICカードはJR九州（SUGOCA）と福岡市地下鉄のページ、運賃は乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Pass and IC card details from Fukuoka City Subway and JR Kyushu; fares from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "hakata-1.jpg",
+    "hakata-2.jpg",
+    "hakata-3.jpg",
+    "hakata-4.jpg",
+    "hakata-5.jpg",
+    "hakata-6.jpg",
+    "hakata-7.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "tochoji",
+   "name": {
+    "ja": "東長寺（とうちょうじ）と博多千年門",
+    "en": "Tochoji Temple and Hakata Sennen-mon Gate"
+   },
+   "kind": {
+    "ja": "寺・博多旧市街",
+    "en": "Temples / old Hakata"
+   },
+   "blurb": {
+    "ja": "朱色の五重塔と、木造の福岡大仏。手前の博多千年門をくぐると承天寺（じょうてんじ）。",
+    "en": "A vermilion pagoda and the wooden Fukuoka Daibutsu. Nearby, the Sennen-mon gate leads to Jotenji Temple."
+   },
+   "lat": 33.59523,
+   "lng": 130.41387,
+   "text": {
+    "ja": "東長寺（とうちょうじ）と博多千年門\n\n博多千年門から承天寺通りを歩いて、東長寺へ。\n\n東長寺は、唐から帰った空海（弘法大師）が806年ごろに建てたと伝わる寺です。大仏殿の「福岡大仏」は高さ約16.1mの木造の釈迦如来の座像で、座像としては日本一の大きさとされています。大仏殿は16:45まで。拝観の料金は公式では確かめられませんでした（要確認）。\n\n博多駅側から来ると、まず木造の博多千年門。くぐった先が承天寺で、石庭「洗濤庭（せんとうてい）」や、川上音二郎の墓がある寺です。境内に入るときは入口の掲示に従ってください。\n\nこのあたりは博多の古い寺が並ぶ地区で、門の前の承天寺通りは石畳と塀が続く静かな道。朝の早い時間は人も車も少なめです。\n\nおすすめ訪問時間：9:40〜10:35",
+    "en": "Tochoji Temple and Hakata Sennen-mon Gate\n\nThrough the Sennen-mon gate and along Jotenji-dori to Tochoji.\n\nTochoji is said to have been founded around 806 by Kukai (Kobo Daishi) on his return from China. In its Daibutsu hall sits the Fukuoka Daibutsu, a wooden seated Buddha about 16.1 m tall, said to be the largest seated wooden Buddha in Japan. The hall is open until 16:45. The fee could not be confirmed on an official site (please check).\n\nComing from Hakata Station you pass the wooden Hakata Sennen-mon gate first. Beyond it is Jotenji, a temple with a dry stone garden, Sentei, and the grave of the performer Kawakami Otojiro. Follow the signs at the entrance about where you may go.\n\nThis is Hakata’s old temple quarter. Jotenji-dori in front of the gate is a quiet street of stone paving and temple walls, with few people and cars in the morning.\n\nRecommended visit time: 9:40–10:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "東長寺",
+      "en": "Tochoji Temple"
+     },
+     "lat": 33.59523,
+     "lng": 130.41387,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E9%95%B7%E5%AF%BA%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA"
+    },
+    {
+     "label": {
+      "ja": "博多千年門",
+      "en": "Hakata Sennen-mon Gate"
+     },
+     "lat": 33.59441,
+     "lng": 130.41712,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%8D%83%E5%B9%B4%E9%96%80"
+    },
+    {
+     "label": {
+      "ja": "承天寺",
+      "en": "Jotenji Temple"
+     },
+     "lat": 33.59514,
+     "lng": 130.4171,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%89%BF%E5%A4%A9%E5%AF%BA%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "東長寺（福岡県の観光サイト）",
+      "en": "Tochoji (Fukuoka tourism site)"
+     },
+     "url": {
+      "ja": "https://www.crossroadfukuoka.jp/spot/12556",
+      "en": "https://www.crossroadfukuoka.jp/en/spot/12556"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "承天寺（福岡県の観光サイト）",
+      "en": "Jotenji (Fukuoka tourism site)"
+     },
+     "url": {
+      "ja": "https://www.crossroadfukuoka.jp/spot/11507",
+      "en": "https://www.crossroadfukuoka.jp/en/spot/11507"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "東長寺 9:00〜17:00（大仏殿は16:45まで）",
+       "en": "Tochoji 9:00–17:00 (Daibutsu hall until 16:45)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "東長寺・承天寺は福岡県の公式観光サイト「クロスロードふくおか」で確認しました（東長寺の公式サイトには拝観の案内がありません）。",
+     "en": "Checked on Crossroad Fukuoka, the prefecture’s official tourism site (the temple’s own site has no visiting information)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "tochoji-w1.jpg",
+     "credit": {
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tochoji_Temple%2C_Fukuoka%2C_Japan%2C_November_25%2C_2025.jpg"
+     }
+    },
+    {
+     "file": "tochoji-w2.jpg",
+     "credit": {
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hondo_Hall_and_Tahoto_Tower_of_Tochoji_Temple.JPG"
+     }
+    },
+    {
+     "file": "tochoji-w3.jpg",
+     "credit": {
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gate_and_Rokkakudo_Hall_of_Tochoji_Temple.JPG"
+     }
+    },
+    {
+     "file": "tochoji-w4.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hakata-Sennennomon_Gate_20170603.jpg"
+     }
+    },
+    {
+     "file": "tochoji-w5.jpg",
+     "credit": {
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hakata_Sennen-no_Mon_%28Hakata-ku%2C_Fukuoka%29_VLux5_hdsr_01.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "kushida",
+   "name": {
+    "ja": "櫛田神社（くしだじんじゃ）と川端通商店街",
+    "en": "Kushida Shrine and Kawabata shopping arcade"
+   },
+   "kind": {
+    "ja": "神社",
+    "en": "Shrine"
+   },
+   "blurb": {
+    "ja": "祭りで使う高さ約13mの飾り山笠が、6月をのぞいて一年中境内に。北へ続く古いアーケードも。",
+    "en": "A 13-metre festival float stands in the grounds all year except June. An old covered arcade runs north."
+   },
+   "lat": 33.59307,
+   "lng": 130.41068,
+   "text": {
+    "ja": "櫛田神社（くしだじんじゃ）と川端通商店街\n\n東長寺から歩いて7分ほど。\n\n博多の総鎮守で、地元では「お櫛田さん」。7月の博多祇園山笠で飾る「飾り山笠（かざりやま）」が、6月をのぞいて一年中境内に置かれています。高さ約13m、表と裏（見送り）で別の場面の人形が飾られていて、毎年7月1日に新しいものに替わります。\n\n楼門のそばの大イチョウ「櫛田の銀杏（ぎなん）」は、樹齢1,000年を超えるとされる御神木です。夜の境内も静かでいい雰囲気です（写真1枚目）。\n\n神社の北には昔からの川端通商店街のアーケード。神社の向かいの「博多町家ふるさと館」（10:00〜18:00、200円、第4月曜休み）では、明治・大正の博多の町家と暮らしを見られます。\n\nおすすめ訪問時間：10:45〜11:25",
+    "en": "Kushida Shrine and Kawabata shopping arcade\n\nAbout seven minutes’ walk from Tochoji.\n\nHakata’s guardian shrine, known locally as O-Kushida-san. A decorated float (kazariyama) from the July Hakata Gion Yamakasa festival stands in the grounds all year except June. It is about 13 m tall, with different scenes of dolls on the front and the back, and is replaced with a new one every 1 July.\n\nThe huge ginkgo by the gate, Kushida no Ginnan, is a sacred tree said to be over 1,000 years old. The grounds are quiet and lovely at night too (photo 1).\n\nNorth of the shrine runs the old Kawabata shopping arcade. Opposite the shrine, the Hakata Machiya Folk Museum (10:00–18:00, ¥200, closed fourth Monday) shows a Meiji–Taisho era merchant house and daily life.\n\nRecommended visit time: 10:45–11:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "櫛田神社",
+      "en": "Kushida Shrine"
+     },
+     "lat": 33.59307,
+     "lng": 130.41068,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1"
+    },
+    {
+     "label": {
+      "ja": "博多町家ふるさと館",
+      "en": "Hakata Machiya Folk Museum"
+     },
+     "lat": 33.59343,
+     "lng": 130.41123,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E7%94%BA%E5%AE%B6%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8"
+    },
+    {
+     "label": {
+      "ja": "川端通商店街",
+      "en": "Kawabata arcade"
+     },
+     "lat": 33.59496,
+     "lng": 130.40793,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E7%AB%AF%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "櫛田神社（福岡県の観光サイト）",
+      "en": "Kushida Shrine (Fukuoka tourism site)"
+     },
+     "url": {
+      "ja": "https://www.crossroadfukuoka.jp/spot/12510",
+      "en": "https://www.crossroadfukuoka.jp/en/spot/12510"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "博多町家ふるさと館",
+      "en": "Hakata Machiya Folk Museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://hakatamachiya.com/access/",
+      "en": "https://hakatamachiya.com/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "開門 4:00〜22:00（社務所 9:00〜17:00）",
+       "en": "Gates open 4:00–22:00 (shrine office 9:00–17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料。博多町家ふるさと館 200円",
+       "en": "Shrine grounds free. Hakata Machiya Folk Museum ¥200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と飾り山笠は福岡県の公式観光サイト、ふるさと館は館の公式サイトで確認しました。",
+     "en": "Hours and the float from the prefecture’s official tourism site; the folk museum from its own website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kushida-1.jpg",
+    {
+     "file": "kushida-w1.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kushida_Shrine_the_haiden_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20230801.jpg"
+     }
+    },
+    "kushida-2.jpg",
+    "kushida-3.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "hirao",
+   "name": {
+    "ja": "天麩羅処ひらお 天神アクロス店",
+    "en": "Tempura Hirao (Tenjin ACROS)"
+   },
+   "kind": {
+    "ja": "お昼：天ぷら定食",
+    "en": "Lunch: tempura set"
+   },
+   "blurb": {
+    "ja": "揚げたての天ぷらを、目の前のお皿に1品ずつ。食券を買ってカウンターへ。",
+    "en": "Tempura straight from the fryer, one piece at a time onto your plate. Buy a meal ticket and take a counter seat."
+   },
+   "caution": {
+    "ja": "予約はできません。昼どきは行列ができることも",
+    "en": "No reservations; expect a queue at lunchtime"
+   },
+   "lat": 33.59144,
+   "lng": 130.40234,
+   "text": {
+    "ja": "天麩羅処ひらお 天神アクロス店\n\n川端通商店街を抜けて、中洲を渡って天神へ（歩いて15〜20分）。11時台に着けば、昼のいちばん混む時間より少し前です。\n\n揚げたての天ぷらを、目の前のお皿に1品ずつ出してくれる天ぷら定食の店です。入口の券売機で食券を買って、カウンターへ。カウンターに置いてある「いかの塩辛」が白ごはんによく合います。\n\nアクロス福岡の地下2階。人気の店で、予約はできません（公式サイト）。昼どきは店の前に並ぶことがあります。\n\n食べたあとは、アクロス福岡の階段状の屋上庭園「ステップガーデン」へ（無料、11〜2月は9:00〜17:00、3〜10月は18:00まで）。天神中央公園側から緑の段を上がっていけます。いちばん上の屋上展望台は土日祝の10:00〜16:00だけ。雨の日は入れません。\n\nおすすめ訪問時間：11:45〜12:40（ステップガーデンを含む）",
+    "en": "Tempura Hirao (Tenjin ACROS)\n\nThrough the Kawabata arcade and across Nakasu to Tenjin (15–20 minutes on foot). Arriving before noon puts you a little ahead of the busiest lunch hour.\n\nA tempura set-meal shop that serves each piece straight from the fryer onto the plate in front of you. Buy a ticket at the machine by the door and sit at the counter. The squid shiokara set out on the counter goes very well with rice.\n\nIt is on the second basement floor of ACROS Fukuoka. It is popular and takes no reservations (official site). There can be a queue at lunchtime.\n\nAfter lunch, climb the ACROS Step Garden, the terraced green roof of the building (free; 9:00–17:00 from November to February, until 18:00 from March to October). The steps go up from the Tenjin Central Park side. The rooftop lookout at the very top opens only on weekends and holidays, 10:00–16:00. Closed in the rain.\n\nRecommended visit time: 11:45–12:40 (including the Step Garden)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひらお 天神アクロス店",
+      "en": "Hirao Tenjin ACROS"
+     },
+     "lat": 33.59144,
+     "lng": 130.40234,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%BA%A9%E7%BE%85%E5%87%A6%E3%81%B2%E3%82%89%E3%81%8A%20%E5%A4%A9%E7%A5%9E%E3%82%A2%E3%82%AF%E3%83%AD%E3%82%B9%E5%BA%97"
+    },
+    {
+     "label": {
+      "ja": "アクロス福岡 ステップガーデン",
+      "en": "ACROS Step Garden"
+     },
+     "lat": 33.59148,
+     "lng": 130.40244,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%AF%E3%83%AD%E3%82%B9%E7%A6%8F%E5%B2%A1%20%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "天麩羅処ひらお 営業時間",
+      "en": "Tempura Hirao hours (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hirao-foods.net/open-hour/open-hour-783/",
+      "en": "https://www.hirao-foods.net/open-hour/open-hour-783/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "アクロス福岡 ステップガーデン",
+      "en": "ACROS Step Garden (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.acros.or.jp/r_facilities/stepgarden.html",
+      "en": "https://www.acros.or.jp/r_facilities/stepgarden.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:30〜20:00（オーダーストップ20:00、20:30閉店）",
+       "en": "10:30–20:00 (last order 20:00, closes 20:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ステップガーデン 9:00〜17:00（3〜10月は18:00まで）、無料",
+       "en": "Step Garden 9:00–17:00 (until 18:00 Mar–Oct), free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "営業時間はひらおの公式サイト（2025年3月24日のお知らせ）、ステップガーデンはアクロス福岡の公式サイトで確認しました。",
+     "en": "Hours from Hirao’s official site (notice of 24 March 2025); the Step Garden from ACROS Fukuoka’s site."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "hirao-1.jpg",
+    "hirao-2.jpg",
+    "hirao-3.jpg",
+    "hirao-4.jpg",
+    "hirao-5.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "castle",
+   "name": {
+    "ja": "福岡城跡（ふくおかじょうあと）",
+    "en": "Fukuoka Castle ruins"
+   },
+   "kind": {
+    "ja": "城跡",
+    "en": "Castle ruins"
+   },
+   "blurb": {
+    "ja": "高い石垣と櫓が残る城跡。入場は無料。2025年から公開の潮見櫓（しおみやぐら）の中にも入れます。",
+    "en": "High stone walls and turrets, free to enter. The restored Shiomi Turret has been open inside since 2025."
+   },
+   "caution": {
+    "ja": "天守台は2026年12月末（予定）まで立ち入りできません",
+    "en": "Keep platform closed until end of Dec 2026 (planned)"
+   },
+   "lat": 33.58654,
+   "lng": 130.38048,
+   "text": {
+    "ja": "福岡城跡（ふくおかじょうあと）\n\n天神駅から地下鉄で大濠公園駅へ（2駅・4分・210円）。5番出口から歩いて10分ほどで三の丸スクエア。\n\n関ケ原の戦いのあと、黒田長政が1601年から7年かけて築いた城の跡です。建物の多くは明治のあとに失われましたが、石垣と縄張りはほぼ当時のまま残り、多聞櫓（たもんやぐら）は国の重要文化財です。\n\n・潮見櫓：大濠公園側の櫓で、2025年5月13日から1階を公開しています（10:00〜16:00、月曜休み）。10:00と13:00には無料のガイドツアーがあります（休みの日もあります）。\n・三の丸スクエア（9:00〜17:00、無料）：福岡城と鴻臚館の歴史の展示と休憩所。着物のレンタルもあります。\n・福岡城むかし探訪館（9:00〜17:00、無料）：古地図や再現模型で城の姿がわかります。\n・天守台は、2026年12月末（予定）まで発掘調査で入れません。鴻臚館跡展示館も2027年3月下旬（予定）まで休館です。\n\n春は桜の名所です（写真4枚目は4月）。\n\nおすすめ訪問時間：13:05〜13:50",
+    "en": "Fukuoka Castle ruins\n\nFrom Tenjin, the subway to Ohori-koen (two stops, 4 minutes, ¥210). Exit 5, then about ten minutes’ walk to Sannomaru Square.\n\nKuroda Nagamasa built this castle over seven years from 1601, after the Battle of Sekigahara. Most buildings were lost after the Meiji era, but the walls and layout survive almost unchanged, and the Tamon Turret is an Important Cultural Property.\n\n• Shiomi Turret: on the Ohori Park side, its ground floor has been open since 13 May 2025 (10:00–16:00, closed Mondays). Free guided tours start at 10:00 and 13:00 (sometimes cancelled).\n• Sannomaru Square (9:00–17:00, free): exhibits on the castle and the ancient Korokan guesthouse, a rest area and kimono rental.\n• Fukuoka Castle Mukashi Tanbokan (9:00–17:00, free): old maps and a model of the castle.\n• The keep platform is closed for excavation until the end of December 2026 (planned), and the Korokan exhibition hall until late March 2027 (planned).\n\nIn spring the grounds are full of cherry blossoms (photo 4, April).\n\nRecommended visit time: 13:05–13:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "三の丸スクエア",
+      "en": "Sannomaru Square"
+     },
+     "lat": 33.58654,
+     "lng": 130.38048,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E3%81%AE%E4%B8%B8%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%20%E7%A6%8F%E5%B2%A1%E5%9F%8E"
+    },
+    {
+     "label": {
+      "ja": "潮見櫓",
+      "en": "Shiomi Turret"
+     },
+     "lat": 33.5889,
+     "lng": 130.3795,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%9F%8E%20%E6%BD%AE%E8%A6%8B%E6%AB%93"
+    },
+    {
+     "label": {
+      "ja": "福岡城むかし探訪館",
+      "en": "Mukashi Tanbokan"
+     },
+     "lat": 33.58734,
+     "lng": 130.38476,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%9F%8E%E3%82%80%E3%81%8B%E3%81%97%E6%8E%A2%E8%A8%AA%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "福岡城・鴻臚館（公式）",
+      "en": "Fukuoka Castle & Korokan (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://fukuokajyo.com/",
+      "en": "https://fukuokajyo.com/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "潮見櫓の公開",
+      "en": "Shiomi Turret opening (Japanese)"
+     },
+     "url": {
+      "ja": "https://fukuokajyo.com/restored-shiomiyagura",
+      "en": "https://fukuokajyo.com/restored-shiomiyagura"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "天守台は2026年12月末まで入れません",
+      "en": "Castle keep platform closed until end of December 2026"
+     },
+     "text": {
+      "ja": "発掘調査のため、2026年5月26日から12月末（予定）まで天守台には立ち入りできません。石垣のまわりと潮見櫓、三の丸スクエアは見られます。2027年からの再開は公式サイトのお知らせで確かめてください。",
+      "en": "Because of an excavation, the keep platform is closed from 26 May to the end of December 2026 (planned). You can still walk around the walls and visit the Shiomi Turret and Sannomaru Square. Check the official site for the reopening."
+     },
+     "from": null,
+     "to": "2027-01-15",
+     "url": "https://fukuokajyo.com/24704/"
+    },
+    {
+     "head": {
+      "ja": "鴻臚館跡展示館は2027年3月下旬まで休館",
+      "en": "Korokan exhibition hall closed until late March 2027"
+     },
+     "text": {
+      "ja": "展示のリニューアルのため、2026年10月1日から2027年3月下旬（予定）まで休館です。",
+      "en": "Closed for renewal from 1 October 2026 until late March 2027 (planned)."
+     },
+     "from": null,
+     "to": "2027-03-31",
+     "url": "https://fukuokajyo.com/24803/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "潮見櫓 10:00〜16:00（月曜休み、祝日なら翌平日）。三の丸スクエア・むかし探訪館 9:00〜17:00",
+       "en": "Shiomi Turret 10:00–16:00 (closed Mondays, or the next weekday after a holiday). Sannomaru Square and Mukashi Tanbokan 9:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "福岡城・鴻臚館の公式サイト（天守台のお知らせは2026年5月19日、鴻臚館跡展示館は9月18日）と、福岡県の公式観光サイトで確認しました。",
+     "en": "From the official Fukuoka Castle & Korokan site (notices of 19 May and 18 September 2026) and the prefecture’s tourism site."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Nick-D",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Reconstructed_tower_at_Fukuoka_Castle_January_2019.jpg"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "Pontafon",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_castle_2006_01.jpg"
+     }
+    },
+    {
+     "file": "castle-w3.jpg",
+     "credit": {
+      "author": "Mukai",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Castle_Simonohasi_Otemon_gate.JPG"
+     }
+    },
+    {
+     "file": "castle-w4.jpg",
+     "credit": {
+      "author": "Masgatotkaca",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Castle_in_April.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "ohori",
+   "name": {
+    "ja": "大濠公園（おおほりこうえん）と日本庭園",
+    "en": "Ohori Park and its Japanese garden"
+   },
+   "kind": {
+    "ja": "公園",
+    "en": "Park"
+   },
+   "blurb": {
+    "ja": "城の外濠だった大きな池を、約2kmの道でぐるり。南の端に日本庭園（250円）。",
+    "en": "A big pond that was once the castle’s outer moat, with a 2 km path around it. A Japanese garden (¥250) at the south end."
+   },
+   "lat": 33.58612,
+   "lng": 130.37636,
+   "text": {
+    "ja": "大濠公園（おおほりこうえん）と日本庭園\n\n城跡から南へ歩いて日本庭園へ（10分ほど）。庭園を見たら池の西側を歩いて浮見堂へ、15:10ごろに大濠公園駅。\n\n福岡城を築くときに、博多湾の入江を外濠として使ったのが始まりの公園です。池のまわりに約2kmの周遊道があり、地元の人が散歩やジョギングをしています。池の中ほどの浮見堂（うきみどう）へは橋を渡って行けます。\n\n城跡から近い南の端の日本庭園は、池と滝、石を組んだ静かな庭（一般250円、月曜休み）。日本庭園を見てから、池の西側を歩いて浮見堂へ、最後に北東の大濠公園駅へ出ると、ちょうど一周の半分ほどです。\n\nおすすめ訪問時間：13:55〜15:10",
+    "en": "Ohori Park and its Japanese garden\n\nWalk south from the castle to the Japanese garden (about 10 minutes). Then up the west side of the pond to Ukimido, reaching Ohori-koen Station around 15:10.\n\nThe park began when the castle builders used an inlet of Hakata Bay as the outer moat. A path of about 2 km circles the pond, busy with locals walking and jogging. Bridges lead to Ukimido, a pavilion in the middle of the pond.\n\nAt the south end, close to the castle, the Japanese garden is a quiet garden of ponds, a waterfall and set stones (¥250, closed Mondays). See the garden, walk up the west side of the pond to Ukimido, then out to Ohori-koen Station in the north-east: about half the loop.\n\nRecommended visit time: 13:55–15:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大濠公園日本庭園",
+      "en": "Ohori Park Japanese Garden"
+     },
+     "lat": 33.58279,
+     "lng": 130.37875,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92"
+    },
+    {
+     "label": {
+      "ja": "浮見堂",
+      "en": "Ukimido"
+     },
+     "lat": 33.58777,
+     "lng": 130.37559,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%20%E6%B5%AE%E8%A6%8B%E5%A0%82"
+    },
+    {
+     "label": {
+      "ja": "地下鉄 大濠公園駅",
+      "en": "Ohori-koen Station"
+     },
+     "lat": 33.5901,
+     "lng": 130.37876,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "大濠公園日本庭園",
+      "en": "Ohori Park Japanese Garden (official)"
+     },
+     "url": {
+      "ja": "https://www.ohoriteien.jp/",
+      "en": "https://www.ohoriteien.jp/en/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "大濠公園",
+      "en": "Ohori Park (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.ohorikouen.jp/about/",
+      "en": "https://www.ohorikouen.jp/about/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日本庭園 9:00〜17:00（入園16:45まで）、5〜9月は18:00まで。月曜休み（休日なら翌日）",
+       "en": "Japanese garden 9:00–17:00 (last entry 16:45), until 18:00 May–Sep. Closed Mondays (or the next day after a holiday)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "公園は無料。日本庭園 一般250円",
+       "en": "Park free. Japanese garden ¥250"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "大濠公園と日本庭園の公式サイトで確認しました。",
+     "en": "Checked on the official sites of Ohori Park and its Japanese garden."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "ohori-w1.jpg",
+     "credit": {
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ukimido_Hall_of_Ohori_Park.JPG"
+     }
+    },
+    {
+     "file": "ohori-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%C5%8Chori_Park_The_fa%C3%A7ade_of_Ukimid%C5%8D_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260525_154650.jpg"
+     }
+    },
+    {
+     "file": "ohori-w3.jpg",
+     "credit": {
+      "author": "Tauceticentrum",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%C5%8Chori_park_boats.jpg"
+     }
+    },
+    {
+     "file": "ohori-w4.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ohori_Park_2011-11_03.jpg"
+     }
+    },
+    {
+     "file": "ohori-w5.jpg",
+     "credit": {
+      "author": "Rick888chen",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92_%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "museum",
+   "name": {
+    "ja": "福岡市博物館",
+    "en": "Fukuoka City Museum"
+   },
+   "kind": {
+    "ja": "博物館",
+    "en": "Museum"
+   },
+   "blurb": {
+    "ja": "国宝の金印「漢委奴国王」と、福岡・博多の歴史の常設展示。ももち浜のすぐ南。",
+    "en": "Home of the national-treasure Gold Seal and a permanent exhibition on Fukuoka’s history, just south of Momochi beach."
+   },
+   "caution": {
+    "ja": "月曜休館。金印は2026年11月21日から当面レプリカ",
+    "en": "Closed Mondays. Gold Seal shown as a replica from 21 Nov 2026"
+   },
+   "lat": 33.58973,
+   "lng": 130.35307,
+   "text": {
+    "ja": "福岡市博物館\n\n大濠公園駅から地下鉄で西新駅へ（2駅・4分・210円）。1番出口から北へ歩いて15分ほど。\n\n常設展示（一般200円）では、福岡・博多の歴史を時代を追って見られます。いちばんの目玉は国宝の金印「漢委奴国王（かんのわのなのこくおう）」ですが、展示ケースの調整のため、2026年11月21日から当面はレプリカの展示です。\n\n正面の大きな水盤に建物と空が映り、晴れた夕方はきれいです（写真1枚目は11月）。\n\n9:30〜17:30（入館は17:00まで）、月曜休館（祝休日なら翌平日）。カード・電子マネー・QRコード決済も使えます。\n\nおすすめ訪問時間：15:35〜16:30",
+    "en": "Fukuoka City Museum\n\nSubway from Ohori-koen to Nishijin (two stops, 4 minutes, ¥210). From exit 1, about 15 minutes’ walk north.\n\nThe permanent exhibition (¥200) walks you through the history of Fukuoka and Hakata. Its star is the national-treasure Gold Seal, but because the display case is being adjusted, a replica has been shown since 21 November 2026, for the time being.\n\nThe building is reflected in a large pool at the front, lovely on a clear late afternoon (photo 1, November).\n\nOpen 9:30–17:30 (last entry 17:00), closed Mondays (or the next weekday after a holiday). Cards, e-money and QR payment accepted.\n\nRecommended visit time: 15:35–16:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "福岡市博物館",
+      "en": "Fukuoka City Museum"
+     },
+     "lat": 33.58973,
+     "lng": 130.35307,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "福岡市博物館",
+      "en": "Fukuoka City Museum (official)"
+     },
+     "url": {
+      "ja": "https://museum.city.fukuoka.jp/",
+      "en": "https://museum.city.fukuoka.jp/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "金印は当面レプリカの展示",
+      "en": "The Gold Seal is shown as a replica for now"
+     },
+     "text": {
+      "ja": "国宝の金印「漢委奴国王」は、展示ケースの調整のため、2026年11月21日から当面のあいだレプリカが展示されています。本物に戻る日は博物館のサイトで。",
+      "en": "Because the display case is being adjusted, the national-treasure Gold Seal has been replaced by a replica since 21 November 2026, for the time being. Check the museum’s website for when the original returns."
+     },
+     "from": null,
+     "to": "2027-03-31",
+     "url": "https://museum.city.fukuoka.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:30（入館17:00まで）、月曜休館（祝休日なら翌平日）",
+       "en": "9:30–17:30 (last entry 17:00); closed Mondays, or the next weekday after a holiday"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "常設展示 一般200円（特別展は別料金）",
+       "en": "Permanent exhibition ¥200 (special exhibitions extra)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "福岡市博物館の公式サイトで確認しました。",
+     "en": "Checked on the museum’s official website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "museum-w1.jpg",
+     "credit": {
+      "author": "Nkmr844",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:FukuokaCity_Museum_2018.jpg"
+     }
+    },
+    {
+     "file": "museum-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_City_Museum_the_view_of_the_main_entrance_from_the_reflecting_pool_Sawara-ku_Fukuoka_20231121.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "tower",
+   "name": {
+    "ja": "福岡タワーとももち浜",
+    "en": "Fukuoka Tower and Momochi beach"
+   },
+   "kind": {
+    "ja": "展望タワー・海辺",
+    "en": "Observation tower / seaside"
+   },
+   "blurb": {
+    "ja": "海辺のタワーから、博多湾に沈む夕日と街の灯り。足もとは砂浜のももち浜。",
+    "en": "From the seaside tower, the sun sets over Hakata Bay and the city lights come on. Momochi beach lies at its foot."
+   },
+   "lat": 33.59327,
+   "lng": 130.35149,
+   "text": {
+    "ja": "福岡タワーとももち浜\n\n博物館から歩いて5分ほど。12月なら16:40に上がると、17:10ごろの日の入りに間に合います。春から秋は日の入りが遅いので、ももち浜でゆっくりしてから上がってください。帰りは17:46（土曜）か17:52（平日）のバスで祇園町へ（18:12着）。\n\n博多湾に面した、福岡でいちばん高いタワーです。展望室からは、海と能古島、街の向こうの山並みまで見渡せます。夕日の30分ほど前に上がると、明るい景色と夕焼けと夜景を続けて見られます。\n\nタワーの前は人工の砂浜「ももち浜」。上がる前か後に、海沿いを少し歩いてみてください（写真2枚目は1月の夕暮れ）。\n\n帰りは、福岡タワー南口のバス停から西鉄バスで。博多駅方面は306・312番（キャナルシティは「祇園町」で降りて歩いて9分）、天神方面は302・W1番です。\n\nおすすめ訪問時間：16:40〜17:45（12月の日の入りは17:10ごろ）",
+    "en": "Fukuoka Tower and Momochi beach\n\nAbout five minutes’ walk from the museum. In December, going up at 16:40 catches the sunset around 17:10. From spring to autumn the sun sets later, so spend longer on Momochi beach first. Back by the 17:46 (Saturday) or 17:52 (weekday) bus to Gionmachi (18:12).\n\nThe tallest tower in Fukuoka, right on Hakata Bay. From the observation deck you see the sea, Nokonoshima Island and the hills beyond the city. Go up about half an hour before sunset to see daylight, the sunset and the night view in one go.\n\nIn front of the tower is Momochi, a man-made sandy beach. Take a short walk along the water before or after (photo 2: a January dusk).\n\nBack to the centre by Nishitetsu bus from the Fukuoka Tower Minamiguchi stop: 306 or 312 towards Hakata Station (for Canal City, get off at Gionmachi and walk 9 minutes), or 302 / W1 towards Tenjin.\n\nRecommended visit time: 16:40–17:45 (December sunset around 17:10)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "福岡タワー",
+      "en": "Fukuoka Tower"
+     },
+     "lat": 33.59327,
+     "lng": 130.35149,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC"
+    },
+    {
+     "label": {
+      "ja": "福岡タワー南口バス停",
+      "en": "Fukuoka Tower Minamiguchi bus stop"
+     },
+     "lat": 33.59171,
+     "lng": 130.35165,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC%E5%8D%97%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "福岡タワー 料金・営業時間",
+      "en": "Fukuoka Tower hours and prices (official)"
+     },
+     "url": {
+      "ja": "https://www.fukuokatower.co.jp/charge/",
+      "en": "https://www.fukuokatower.co.jp/charge/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "福岡タワー アクセス（バス）",
+      "en": "Fukuoka Tower access by bus (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.fukuokatower.co.jp/access/",
+      "en": "https://www.fukuokatower.co.jp/access/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "6月28日・29日は福岡タワーが休館",
+      "en": "Fukuoka Tower closed 28–29 June"
+     },
+     "text": {
+      "ja": "2027年6月28日（月）・29日（火）は休館日です。",
+      "en": "The tower is closed on Monday 28 and Tuesday 29 June 2027."
+     },
+     "from": "2027-06-01",
+     "to": "2027-06-29",
+     "url": "https://www.fukuokatower.co.jp/charge/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜22:00（最終入館21:30）",
+       "en": "9:30–22:00 (last entry 21:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,000円（現金・クレジットカード・QRコード決済）",
+       "en": "Adults ¥1,000 (cash, credit card, QR payment)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日の入り（福岡）：12月1日17:10、1月1日17:21、3月1日18:15、5月1日19:01、6月15日19:30、7月1日19:33、9月1日18:45、11月1日17:27",
+       "en": "Sunset (Fukuoka): 1 Dec 17:10, 1 Jan 17:21, 1 Mar 18:15, 1 May 19:01, 15 Jun 19:30, 1 Jul 19:33, 1 Sep 18:45, 1 Nov 17:27"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "料金と時間は福岡タワーの公式サイト、日の入りは国立天文台（福岡）、バスは乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Prices and hours from the tower’s official site; sunsets from the National Astronomical Observatory (Fukuoka); buses from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "tower-w1.jpg",
+     "credit": {
+      "author": "新幹線",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside-momochi_20160731.jpg"
+     }
+    },
+    {
+     "file": "tower-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside_Momochi_Seaside_Park_Fukuoka_Tower_and_Marizon_at_sunset_Sawara-ku_Fukuoka_20240116.jpg"
+     }
+    },
+    {
+     "file": "tower-w4.jpg",
+     "credit": {
+      "author": "新幹線",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside-momochi_20180829_at_night.jpg"
+     }
+    },
+    {
+     "file": "tower-w3.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Tower_view_SW_from_Seaside_Momochi_Seaside_Park_3-26_Momochi-hama_2-ch%C5%8Dme_Sawara-ku_Fukuoka_City_20230703.jpg"
+     }
+    },
+    "tower-1.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "canal",
+   "name": {
+    "ja": "キャナルシティ博多",
+    "en": "Canal City Hakata"
+   },
+   "kind": {
+    "ja": "噴水ショー",
+    "en": "Fountain show"
+   },
+   "blurb": {
+    "ja": "建物の中を運河が流れるショッピングモール。夜は音楽に合わせた噴水と映像のショー。",
+    "en": "A shopping mall with a canal running through it. At night, fountains and projections dance to music."
+   },
+   "lat": 33.58967,
+   "lng": 130.41114,
+   "text": {
+    "ja": "キャナルシティ博多\n\n祇園町のバス停から歩いて9分。11月〜2月は19:00にアクアパノラマ（約10分）。\n\n建物に囲まれた運河の広場（サンプラザ）で、噴水ショーが毎時あります。夜は建物の壁とガラスに映像を映す「キャナルアクアパノラマ」も。地下1階から上の階の通路から見られます。\n\n2026年11月13日〜2027年2月28日の夜のスケジュール：18:00 噴水、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 噴水。3月からの時間は公式サイトで。\n\nショーが終わったら、運河の西側から中洲の屋台までは歩いて5分ほどです。雨の日は、ここでお店を見て過ごすのもいいと思います。\n\nおすすめ訪問時間：18:25〜19:10",
+    "en": "Canal City Hakata\n\nNine minutes’ walk from the Gionmachi stop. From November to February, the Aqua Panorama starts at 19:00 (about 10 minutes).\n\nThere is a fountain show every hour in Sun Plaza, the canal-side court in the middle of the buildings. At night the Canal Aqua Panorama adds projections on the walls and glass. Watch from the walkways from B1 upward.\n\nEvening schedule from 13 November 2026 to 28 February 2027: 18:00 fountains, 18:30 / 19:30 / 20:30 / 21:30 illumination show, 19:00 and 21:00 Aqua Panorama (about 10 min), 20:00 Aqua Panorama (about 5 min), 22:00 fountains. Check the official site for March onward.\n\nAfter the show, the yatai in Nakasu are about five minutes’ walk from the west side of the canal. On a rainy evening, the shops here are a good place to spend time.\n\nRecommended visit time: 18:25–19:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "キャナルシティ博多",
+      "en": "Canal City Hakata"
+     },
+     "lat": 33.58967,
+     "lng": 130.41114,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "噴水ショーのスケジュール",
+      "en": "Fountain show schedule (official)"
+     },
+     "url": {
+      "ja": "https://canalcity.co.jp/event/detail/40",
+      "en": "https://canalcity.co.jp/event/detail/40"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "キャナルシティ博多",
+      "en": "Canal City Hakata (official)"
+     },
+     "url": {
+      "ja": "https://canalcity.co.jp/",
+      "en": "https://canalcity.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "夜のショー 18:00〜22:00（30分ごと。19:00・21:00 がアクアパノラマ）",
+       "en": "Evening shows 18:00–22:00 every 30 min (Aqua Panorama at 19:00 and 21:00)"
+      },
+      "until": "2027-02-28",
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "ショーの時間はキャナルシティ博多の公式サイト（11月13日〜2月28日のスケジュール）で確認しました。予告なく変わることがあります。",
+     "en": "Show times from Canal City’s official site (schedule for 13 November–28 February); they can change without notice."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "canal-1.jpg",
+    "canal-2.jpg",
+    "canal-3.jpg",
+    "canal-4.jpg"
+   ]
+  },
+  {
+   "no": 10,
+   "id": "yatai",
+   "name": {
+    "ja": "中洲の屋台",
+    "en": "Nakasu yatai food stalls"
+   },
+   "kind": {
+    "ja": "晩ごはん：屋台",
+    "en": "Dinner: yatai"
+   },
+   "blurb": {
+    "ja": "那珂川に中洲のネオンが映る川沿いに、夕方から屋台が並びます。",
+    "en": "In the evening, food stalls line the river where Nakasu’s neon shines on the water."
+   },
+   "caution": {
+    "ja": "雨の日や定休日は休む店も。座る前に料金と注文のしかたを確認",
+    "en": "Some close in rain or on their day off. Check prices and how ordering works before you sit"
+   },
+   "lat": 33.58985,
+   "lng": 130.4078,
+   "text": {
+    "ja": "中洲の屋台\n\nキャナルシティから川の方へ歩いて5分ほど。\n\n夜の福岡らしさをいちばん感じられる場所です。夕方、那珂川（なかがわ）沿いに屋台が並びはじめます。ラーメンやおでん、焼き鳥を、小さな屋台でほかのお客さんと肩を並べて。1軒で長居せず、軽く食べて次へ行くのが屋台の楽しみ方です。\n\n・開く時間は店ごとに違いますが、福岡市の観光サイトで紹介されている屋台は18:00ごろから。閉店は24時〜深夜2時台までさまざまです。\n・福岡市の条例で、屋台は料金を見やすい場所に表示することになっています（「時価」は不可）。「お通し」や注文のしかたは店ごとなので、座る前に確かめると安心です。\n・支払い方法も店ごとに違うので、現金も持っておくと困りません。\n・天神のあたりにも屋台が並んでいます。\n\n帰りは、中洲川端駅から地下鉄で博多駅・天神へ。博多行きの最終は0:40です（2026年12月の平日・土曜）。\n\nおすすめ訪問時間：19:15〜21:30",
+    "en": "Nakasu yatai food stalls\n\nAbout five minutes’ walk from Canal City towards the river.\n\nThis is where Fukuoka’s nights feel most like Fukuoka. In the evening the yatai stalls set up along the Naka River. Sit shoulder to shoulder with other customers for ramen, oden or yakitori. Don’t settle in at one stall: eat a little and move on.\n\n• Opening times vary, but the stalls on the city’s tourism site open from about 18:00 and close anywhere from midnight to after 2:00.\n• By city rules, every stall must show its prices where you can see them (no “market price”). Table charges and how to order differ, so check before you sit down.\n• Payment methods vary too, so carry some cash.\n• There are also yatai around Tenjin.\n\nTo get back, take the subway from Nakasu-Kawabata to Hakata or Tenjin. The last train to Hakata leaves at 0:40 (weekdays and Saturdays, December 2026).\n\nRecommended visit time: 19:15–21:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "中洲 清流公園の屋台",
+      "en": "Nakasu yatai (Seiryu Park)"
+     },
+     "lat": 33.58985,
+     "lng": 130.4078,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2%20%E5%B1%8B%E5%8F%B0%20%E6%B8%85%E6%B5%81%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "屋台の利用について（福岡市）",
+      "en": "Using the yatai (Fukuoka City, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html",
+      "en": "https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "屋台の紹介（よかなび）",
+      "en": "Yatai guide (Yokanavi)"
+     },
+     "url": {
+      "ja": "https://yokanavi.com/features/257750",
+      "en": "https://yokanavi.com/features/257750"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "多くは18:00ごろから深夜まで（店ごとに違う）",
+       "en": "Most open from about 18:00 until late (varies by stall)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "地下鉄 中洲川端→博多 最終0:40",
+       "en": "Subway: last train Nakasu-Kawabata → Hakata 0:40"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "屋台のルールは福岡市の屋台Q&A、時間はよかなび（福岡市の観光サイト）、最終の地下鉄は乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Rules from Fukuoka City’s yatai Q&A; hours from Yokanavi (the city’s tourism site); last train from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "yatai-1.jpg",
+    {
+     "file": "yatai-w1.jpg",
+     "credit": {
+      "author": "Yoshikazu TAKADA from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nakasu_Yatai_Stalls_%2819979437930%29.jpg"
+     }
+    },
+    "yatai-2.jpg",
+    {
+     "file": "yatai-w2.jpg",
+     "credit": {
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hakata_yatai_and_yatai_food_-_2024_Sept_24_various.jpeg"
+     }
+    },
+    "yatai-3.jpg",
+    "yatai-4.jpg",
+    {
+     "file": "yatai-w3.jpg",
+     "credit": {
+      "author": "Jacklee",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Skewers_of_meat_at_a_yatai_beside_Naka-gawa%2C_Fukuoka%2C_Japan_-_20110525.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

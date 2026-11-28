@@ -1,0 +1,1510 @@
+{
+ "id": "mojiko",
+ "course": "late",
+ "_note": "門司港と下関（福岡から日帰り。mojiko/ のページ専用。形は eizan-line.json と同じ）。「金・土・日・祝」。博多9:15→門司港9:59→船10:10→唐戸市場（馬関街）→赤間神宮→船12:40→門司港レトロ→九州鉄道記念館→潮風号16:00→和布刈神社の夕方→焼きカレー→展望室→門司港19:48（博多20:30）。写真はオーナーの写真（2024-12-22）と Wikimedia Commons（一覧は scripts/mojiko_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_mojiko_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "博多 → 門司港 → 唐戸",
+    "en": "Hakata → Mojiko → Karato"
+   },
+   "title": {
+    "ja": "新幹線と船で、朝の下関へ",
+    "en": "Shinkansen and ferry to Shimonoseki"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "下関・唐戸",
+    "en": "Shimonoseki · Karato"
+   },
+   "title": {
+    "ja": "市場の寿司と赤間神宮",
+    "en": "Market sushi and Akama Shrine"
+   }
+  },
+  {
+   "first": 5,
+   "last": 7,
+   "area": {
+    "ja": "門司港",
+    "en": "Mojiko"
+   },
+   "title": {
+    "ja": "レトロな港町とトロッコ列車",
+    "en": "Retro harbour streets and the trolley"
+   }
+  },
+  {
+   "first": 8,
+   "last": 9,
+   "area": {
+    "ja": "和布刈",
+    "en": "Mekari"
+   },
+   "title": {
+    "ja": "関門橋の下で夕方を",
+    "en": "Dusk under Kanmon Bridge"
+   }
+  },
+  {
+   "first": 10,
+   "last": 12,
+   "area": {
+    "ja": "門司港の夜",
+    "en": "Mojiko at night"
+   },
+   "title": {
+    "ja": "焼きカレーと夜景、19:48の電車で",
+    "en": "Yaki-curry, the night view and the 19:48"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 12
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。門司港駅・関門連絡船・帰りは自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "12": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "none": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "赤間神宮に行かない日は、隣の海響館（9:30〜17:30）か、唐戸の海沿いをゆっくり。12:20か12:40の船で門司港へ。",
+     "en": "Not going to Akama Shrine? Try the Kaikyokan aquarium next door (9:30–17:30) or a slow walk along the Karato waterfront, then the 12:20 or 12:40 boat."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "none": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "潮風号に乗らない日（1月1〜3日など）は、九州鉄道記念館から海沿いを歩いて30分ほど。15:40ごろに出ます。",
+     "en": "Without the trolley (e.g. 1–3 January), walk along the shore from the railway museum (about 30 minutes), leaving about 15:40."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/mojiko/",
+ "sources": [
+  {
+   "what": "博多→門司港 新幹線 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E9%96%80%E5%8F%B8%E6%B8%AF&y=2026&m=12&d=03&hh=09&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多9:15 のぞみ16号（自由席）→小倉9:30、9:45発→門司港9:59。乗車券1,440円＋特別料金990円＝2,430円。9:00 のぞみ128号→門司港9:40もある（平日・土曜）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→門司港 新幹線 土曜・日曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E9%96%80%E5%8F%B8%E6%B8%AF&y=2026&m=12&d=06&hh=09&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "日曜も9:15→9:59（のぞみ128号は日曜の結果に出ない）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→門司港 在来線のみ",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E9%96%80%E5%8F%B8%E6%B8%AF&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=0&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "博多9:02 普通 門司港行き→10:56（1,730円）、9:28 区間快速→11:13",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "門司港→博多 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%96%80%E5%8F%B8%E6%B8%AF&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=19&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "門司港19:48 快速→小倉→のぞみ45号→博多20:30（2,430円）。土曜・日曜も同じ。20:19→20:59、21:20→21:59",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "門司港→博多 在来線のみ",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%96%80%E5%8F%B8%E6%B8%AF&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=19&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=0&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "門司港19:48 快速 荒木行き→博多21:12（乗り換えなし、1,730円）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "門司港→博多 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%96%80%E5%8F%B8%E6%B8%AF&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "新幹線経由 門司港23:04→博多23:51。在来線のみは22:24→0:15（平日・土曜）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "関門トンネル人道口→門司港駅前（西鉄バス）平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E4%BA%BA%E9%81%93%E5%8F%A3%E3%80%94%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9%E3%80%95&to=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%E5%89%8D%E3%80%94%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=15&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:58→16:11、16:58→17:11、17:58→18:11、19:03→19:15。280円。和布刈神社前にも止まる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "関門トンネル人道口→門司港駅前（西鉄バス）土曜・日曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E4%BA%BA%E9%81%93%E5%8F%A3%E3%80%94%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9%E3%80%95&to=%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85%E5%89%8D%E3%80%94%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=05&hh=15&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:02→16:16、17:02→17:16、18:14→18:27（日曜も同じ。この日の最終）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "和布刈神社→門司港 徒歩",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%92%8C%E5%B8%83%E5%88%88%E7%A5%9E%E7%A4%BE&to=%E9%96%80%E5%8F%B8%E6%B8%AF&y=2026&m=12&d=03&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "徒歩28分、2.2km",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐戸→御裳川（サンデン交通）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%94%90%E6%88%B8&to=%E5%BE%A1%E8%A3%B3%E5%B7%9D&y=2026&m=12&d=03&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "唐戸から御裳川まで4〜5分、230円。いくつもの系統が通り、本数が多い（赤間神宮前にも止まる）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "関門連絡船（関門汽船）",
+   "url": "https://www.kanmon-kisen.co.jp/route/kanmon.html",
+   "saw": "下関（唐戸）⇔門司港 5分。唐戸発は7〜18時台の毎時00・20・40分、門司港発は毎時10・30・50分（6時台・19〜21時台は本数が減る）。大人片道400円・小人200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "関門汽船 よくあるご質問",
+   "url": "https://www.kanmon-kisen.co.jp/faq/",
+   "saw": "乗船の際は、あらかじめ券売所の券売機で乗船券を買う",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐戸市場 よくあるご質問",
+   "url": "https://www.karatoichiba.com/faq/",
+   "saw": "卸売市場は月〜土 午前4時〜。活きいき馬関街（海鮮屋台など）は金・土・日・祝のみ。金・土 8:00〜15:00、日・祝 7:00〜15:00",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "唐戸市場 営業カレンダー（トップページ）",
+   "url": "https://www.karatoichiba.com/",
+   "saw": "休場日：2026年12月2・9・16・23日（いずれも水曜）。馬関街は月〜木の開催なし。なくなり次第終了",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "活きいき馬関街",
+   "url": "https://www.karatoichiba.com/bakangai/",
+   "saw": "毎週金・土・日曜・祝日。2階休憩スペースあり。下関駅⇔唐戸のバス 大人220円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "赤間神宮（山口県観光サイト）",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_10467.html",
+   "saw": "安徳天皇をまつる。竜宮城をイメージした水天門。耳なし芳一の芳一堂。宝物殿 9:00〜16:30・100円、無休。JR下関駅からバス9分「赤間神宮前」",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日清講和記念館（山口県観光サイト）",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_10485.html",
+   "saw": "無料、9:00〜17:00、無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "海響館（公式）",
+   "url": "https://www.kaikyokan.com/",
+   "saw": "営業時間 9:30〜17:30",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "門司港レトロガイドマップ（2026年6月現在）",
+   "url": "https://www.mojiko.info/images/spot/guidemap.pdf",
+   "saw": "門司港駅：1914年開業、木造駅舎として初の国の重要文化財、2019年に復原。旧門司三井倶楽部 9:00〜17:00・無休・2階 大人150円。旧大阪商船 9:00〜17:00・わたせせいぞうギャラリー 大人150円。旧門司税関 9:00〜17:00・無休・無料。九州鉄道記念館 9:00〜17:00（最終入館16:30）・不定休（年10回程）・大人500円 小中250円。門司港レトロ展望室 10:00〜22:00・年4回不定休・大人600円 小中300円。ブルーウィングもじ 1日6回（10・11・13・14・15・16時00〜20分）開閉。関門トンネル人道 6:00〜22:00・歩行者無料、約780m。伽哩本舗 門司港レトロ店（港町9-2 阿波屋ビル2階）11:00〜20:00（OS19:30）、夏季21:00（OS20:30）。海人（港町3-3）11:30〜15:00・17:00〜21:00、水曜定休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "潮風号 運行日・時刻表（2026年度）",
+   "url": "https://www.retro-line.net/jikoku/",
+   "saw": "土・日・祝日運行（1/1〜3は運休）。九州鉄道記念館駅発 10:00〜16:40の40分ごと、関門海峡めかり駅発 10:20〜17:00の40分ごと、所要10分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "潮風号 運賃",
+   "url": "https://www.retro-line.net/goriyou/",
+   "saw": "大人片道500円・小児250円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "和布刈神社（北九州市）",
+   "url": "https://www.city.kitakyushu.lg.jp/moji/file_0075.html",
+   "saw": "旧暦元日の未明に和布刈神事",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "SUGOCA 利用エリア（2026年6月）",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/pdf/area_202606.pdf",
+   "saw": "門司港・小倉・下関はエリア内（新幹線は別）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html",
+   "saw": "12/1 17:10、12/15 17:12",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（福岡）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
+   "saw": "6/1 19:23、6/15 19:30",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "門司港駅（博多から新幹線と在来線で）",
+    "en": "Mojiko Station (from Hakata)"
+   },
+   "kind": {
+    "ja": "駅（国の重要文化財）",
+    "en": "Station (Important Cultural Property)"
+   },
+   "blurb": {
+    "ja": "1914年に開業した木造の駅舎。2019年に、開業したころの姿に戻されました。",
+    "en": "The wooden station building opened in 1914 and was restored to its original look in 2019."
+   },
+   "lat": 33.945112,
+   "lng": 130.961481,
+   "text": {
+    "ja": "門司港駅（博多から新幹線と在来線で）\n\n金・土・日・祝のコース。朝は船で下関へ渡って市場の寿司、午後は門司港の町とトロッコ列車、夕方は関門橋の下の神社。博多9:15発ののぞみ16号で小倉へ、乗り換えて門司港9:59着。\n\n大正時代に建てられた木造の門司港駅をはじめ、明治・大正の洋館が残るレトロな港町です。駅舎の中も昔の雰囲気のまま残されています。\n\n・博多から門司港へは、新幹線で小倉へ行き、在来線に乗り換えるのが早道です。博多9:15発ののぞみ16号（自由席）で小倉9:30、9:45発の門司港行きで門司港9:59着（平日・土日とも）。運賃は乗車券1,440円＋自由席の特急料金990円で2,430円。駅の券売機で「門司港まで」の乗車券と「小倉まで」の自由席特急券を買います。\n・在来線だけなら、博多から乗り換えなしの普通・快速で1時間半〜2時間、1,730円（交通系ICカード可。SUGOCAのエリアは門司港まで）。\n・駅の中は、木の窓口や大きな時計が残る大正時代の造り。写真は2024年12月。\n\nおすすめ出発時間：博多9:15（門司港9:59着）",
+    "en": "Mojiko Station (from Hakata)\n\nThe Friday-to-Sunday and holiday course: sushi at the market across the water in the morning, Mojiko’s streets and the trolley train in the afternoon, and the shrine under Kanmon Bridge at dusk. Take the 9:15 Nozomi 16 to Kokura and change for Mojiko (9:59).\n\nA retro port town with Western-style buildings from the Meiji and Taisho eras, starting with the wooden Mojiko Station built in the Taisho era. Inside, the station keeps its old-time atmosphere.\n\n• The quickest way from Hakata is the shinkansen to Kokura and a local train on. The 9:15 Nozomi 16 (unreserved seats) reaches Kokura at 9:30; the 9:45 for Mojiko arrives 9:59 (weekdays and weekends). Fare ¥1,440 plus a ¥990 unreserved express ticket: ¥2,430. At the machine, buy a ticket to Mojiko and an unreserved express ticket to Kokura.\n• Local trains only: 1.5–2 hours with no change, ¥1,730 (IC cards OK; the SUGOCA area runs to Mojiko).\n• Inside the station: Taisho-era wooden ticket windows and fittings. Photos from December 2024.\n\nRecommended departure time: Hakata 9:15 (Mojiko 9:59)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR門司港駅",
+      "en": "JR Mojiko Station"
+     },
+     "lat": 33.945112,
+     "lng": 130.961481,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州 運行情報",
+      "en": "JR Kyushu service status"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/trains/info/",
+      "en": "https://www.jrkyushu.co.jp/trains/info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "博多9:15（のぞみ16号）→小倉9:30／9:45→門司港9:59",
+       "en": "Hakata 9:15 (Nozomi 16) → Kokura 9:30 / 9:45 → Mojiko 9:59"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "新幹線経由2,430円（自由席）。在来線のみ1,730円",
+       "en": "Via shinkansen ¥2,430 (unreserved). Local trains only ¥1,730"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）・6日（日）のダイヤを確かめました。駅舎の説明は門司港レトロガイドマップ（2026年6月現在）。",
+     "en": "Times and fares from a route planner for 3, 5 and 6 December 2026; station history from the Mojiko Retro guide map (June 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg",
+    "eki-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "ferry",
+   "name": {
+    "ja": "関門連絡船（門司港→唐戸）",
+    "en": "Kanmon ferry (Mojiko → Karato)"
+   },
+   "kind": {
+    "ja": "船（5分）",
+    "en": "Ferry (5 min)"
+   },
+   "blurb": {
+    "ja": "九州の門司港と本州の下関・唐戸（からと）を5分で結ぶ船。東に関門橋、西に巌流島。",
+    "en": "A 5-minute boat between Mojiko in Kyushu and Karato in Shimonoseki, Honshu: Kanmon Bridge to the east, Ganryujima to the west."
+   },
+   "lat": 33.946019,
+   "lng": 130.960764,
+   "text": {
+    "ja": "関門連絡船（門司港→唐戸）\n\n駅から歩いて3分のマリンゲートもじへ。10:10の船で唐戸10:15着。\n\n・門司港側の乗り場はマリンゲートもじ（門司港駅から歩いて3分）。門司港発は7〜18時台の毎時10・30・50分、唐戸発は毎時00・20・40分（19時以降は本数が減ります）。\n・大人片道400円、子ども200円。乗る前に券売機で乗船券を買います（交通系ICカードが使えるかは要確認）。\n・天気などで時刻が変わることがあります。唐戸側の桟橋から唐戸市場までは歩いて5分ほど。\n・写真は2024年12月。\n\nおすすめ移動時間：門司港10:10 → 唐戸10:15",
+    "en": "Kanmon ferry (Mojiko → Karato)\n\nWalk 3 minutes to Marine Gate Moji for the 10:10 boat (Karato 10:15).\n\n• On the Mojiko side, boats leave from Marine Gate Moji (3 minutes’ walk from the station) at 10, 30 and 50 past the hour from 7:00 to 18:00; from Karato at :00, :20 and :40 (fewer after 19:00).\n• ¥400 one way, children ¥200. Buy a ticket from the machine before boarding (IC cards: please check).\n• Times can change with the weather. From the Karato pier it is about 5 minutes’ walk to the market.\n• Photos from December 2024.\n\nRecommended travel time: Mojiko 10:10 → Karato 10:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "マリンゲートもじ（関門連絡船）",
+      "en": "Marine Gate Moji (Kanmon ferry)"
+     },
+     "lat": 33.946019,
+     "lng": 130.960764,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%88%E3%82%82%E3%81%98"
+    },
+    {
+     "label": {
+      "ja": "唐戸桟橋",
+      "en": "Karato pier"
+     },
+     "lat": 33.955822,
+     "lng": 130.94232,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%A2%E9%96%80%E6%B1%BD%E8%88%B9%20%E5%94%90%E6%88%B8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "関門汽船 関門連絡船（時刻・運賃）",
+      "en": "Kanmon Kisen ferry (times and fares)"
+     },
+     "url": {
+      "ja": "https://www.kanmon-kisen.co.jp/route/kanmon.html",
+      "en": "https://www.kanmon-kisen.co.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "門司港発 毎時10・30・50分、唐戸発 毎時00・20・40分（7〜18時台）",
+       "en": "From Mojiko :10, :30, :50; from Karato :00, :20, :40 (7:00–18:59)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人400円、子ども200円",
+       "en": "¥400; children ¥200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻・運賃は関門汽船の公式サイトで確かめました。",
+     "en": "Times and fares from Kanmon Kisen’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "ferry-1.jpg",
+    "ferry-2.jpg",
+    "ferry-3.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "karato",
+   "name": {
+    "ja": "唐戸市場（からといちば）",
+    "en": "Karato Market"
+   },
+   "kind": {
+    "ja": "魚市場（金・土・日・祝は海鮮屋台）",
+    "en": "Fish market (seafood stalls Fri–Sun & holidays)"
+   },
+   "blurb": {
+    "ja": "関門海峡をはさんだ下関側、門司港から船で数分の魚市場です。ふく（ふぐ）の刺身など、新鮮な海の幸をその場で買って、海を見ながら食べられます。",
+    "en": "Shimonoseki’s fish market, just across the strait from Mojiko by ferry. Buy fresh seafood such as fugu (pufferfish) sashimi and eat it right there by the sea."
+   },
+   "caution": {
+    "ja": "寿司の屋台「馬関街」は金・土・日・祝だけ。水曜に休場日あり",
+    "en": "Sushi stalls Fri–Sun and holidays only. Closed some Wednesdays"
+   },
+   "lat": 33.956624,
+   "lng": 130.945817,
+   "text": {
+    "ja": "唐戸市場（からといちば）\n\n馬関街は金・土は8:00から、日・祝は7:00から。昼に近づくほど混み、売り切れも出るので、着いたらすぐに。\n\n・金・土・日・祝日は「活きいき馬関街（ばかんがい）」として、お寿司や海鮮の屋台が市場の中にずらりと並びます。金・土 8:00〜15:00、日・祝 7:00〜15:00。なくなり次第終わります（唐戸市場の公式サイト）。月〜木はありません。\n・買ったものは、2階の休憩スペースや、海沿いのデッキで食べられます。\n・月〜木は寿司の屋台はなく、鮮魚店や加工品の店が中心です。店ごとに時間が違い、昼すぎに閉まる店も多いので、平日は早めの時間に。\n・休場日は主に水曜（2026年12月は2・9・16・23日）。公式サイトのカレンダーで確かめてください。\n・隣は水族館の海響館（9:30〜17:30）。ふくの仲間の展示で知られています。\n・写真は2024年12月（日曜）。\n\nおすすめ訪問時間：10:20〜11:30",
+    "en": "Karato Market\n\nBakangai starts at 8:00 on Fridays and Saturdays, 7:00 on Sundays and holidays. It gets busier and sells out towards midday, so go straight in.\n\n• On Fridays, weekends and holidays the Bakangai food event fills the market floor with sushi and seafood stalls: Fri & Sat 8:00–15:00, Sun & holidays 7:00–15:00, ending early when food sells out (market website). None Monday to Thursday.\n• Eat what you buy in the 2nd-floor rest area or on the seaside deck.\n• Monday to Thursday there are no sushi stalls, just fishmongers and food shops. Each keeps its own hours and many close in the early afternoon, so go early on weekdays.\n• Closing days are mostly Wednesdays (2, 9, 16 and 23 December 2026). Check the calendar on the market’s website.\n• Next door is the Kaikyokan aquarium (9:30–17:30), known for its pufferfish.\n• Photos from December 2024 (a Sunday).\n\nRecommended visit time: 10:20–11:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "唐戸市場",
+      "en": "Karato Market"
+     },
+     "lat": 33.956624,
+     "lng": 130.945817,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%94%90%E6%88%B8%E5%B8%82%E5%A0%B4"
+    },
+    {
+     "label": {
+      "ja": "海響館",
+      "en": "Kaikyokan aquarium"
+     },
+     "lat": 33.954431,
+     "lng": 130.942432,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%97%E3%82%82%E3%81%AE%E3%81%9B%E3%81%8D%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E6%B5%B7%E9%9F%BF%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "唐戸市場（営業カレンダー）",
+      "en": "Karato Market (calendar, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.karatoichiba.com/",
+      "en": "https://www.karatoichiba.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "活きいき馬関街",
+      "en": "Bakangai food event (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.karatoichiba.com/bakangai/",
+      "en": "https://www.karatoichiba.com/bakangai/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "海響館",
+      "en": "Kaikyokan aquarium"
+     },
+     "url": {
+      "ja": "https://www.kaikyokan.com/",
+      "en": "https://www.kaikyokan.com/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "馬関街：金・土 8:00〜15:00、日・祝 7:00〜15:00（なくなり次第終了）",
+       "en": "Bakangai: Fri–Sat 8:00–15:00, Sun & holidays 7:00–15:00 (until sold out)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "休場日あり（主に水曜）",
+       "en": "Some closing days (mostly Wednesdays)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と休場日は唐戸市場の公式サイト（よくあるご質問・営業カレンダー）、海響館の時間は公式サイトで確かめました。",
+     "en": "Hours and closing days from the market’s website (FAQ and calendar); the aquarium’s hours from its website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "karato-1.jpg",
+    "karato-2.jpg",
+    "karato-3.jpg",
+    "karato-4.jpg",
+    "karato-5.jpg",
+    "karato-6.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "akama",
+   "name": {
+    "ja": "赤間神宮（あかまじんぐう）",
+    "en": "Akama Shrine"
+   },
+   "kind": {
+    "ja": "神社",
+    "en": "Shrine"
+   },
+   "blurb": {
+    "ja": "壇ノ浦の戦いで、8歳で海に沈んだ安徳天皇をまつる神社。竜宮城をイメージした白と朱の水天門。",
+    "en": "The shrine of Emperor Antoku, who drowned at eight in the Battle of Dan-no-ura. Its white-and-vermilion gate is modelled on the Dragon Palace under the sea."
+   },
+   "lat": 33.959702,
+   "lng": 130.948692,
+   "text": {
+    "ja": "赤間神宮（あかまじんぐう）\n\n市場から歩いて7分。お参りのあとは唐戸の桟橋へ戻ります（15分ほど）。\n\n・水天門をくぐると、安徳天皇の御陵や宝物殿があります。前身のお寺・阿弥陀寺は、小泉八雲の怪談「耳なし芳一」の舞台で、境内の芳一堂には琵琶を弾く芳一の像があります（山口県の観光サイト）。\n・宝物殿は9:00〜16:30、100円。境内に入る時間は要確認。\n・隣の日清講和記念館（1895年の講和会議の資料、無料、9:00〜17:00）にも寄れます。\n・唐戸市場から歩いて7分ほど。写真は Wikimedia Commons。\n\nおすすめ訪問時間：11:40〜12:20",
+    "en": "Akama Shrine\n\nSeven minutes’ walk from the market; afterwards walk back to the Karato pier (about 15 minutes).\n\n• Through the Suiten-mon gate are the emperor’s tomb and a treasure hall. The temple that stood here before, Amida-ji, is the setting of Lafcadio Hearn’s ghost story “Hoichi the Earless”, and a small hall holds a statue of Hoichi playing his biwa (Yamaguchi tourism site).\n• Treasure hall 9:00–16:30, ¥100. Opening hours of the grounds: please check.\n• Next door, the Sino-Japanese Peace Memorial Hall (1895 peace talks; free, 9:00–17:00).\n• About 7 minutes’ walk from Karato Market. Photos from Wikimedia Commons.\n\nRecommended visit time: 11:40–12:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "赤間神宮",
+      "en": "Akama Shrine"
+     },
+     "lat": 33.959702,
+     "lng": 130.948692,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%B5%A4%E9%96%93%E7%A5%9E%E5%AE%AE"
+    },
+    {
+     "label": {
+      "ja": "日清講和記念館",
+      "en": "Sino-Japanese Peace Memorial Hall"
+     },
+     "lat": 33.95904,
+     "lng": 130.948352,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%B8%85%E8%AC%9B%E5%92%8C%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "赤間神宮（山口県の観光サイト）",
+      "en": "Akama Shrine (Yamaguchi tourism)"
+     },
+     "url": {
+      "ja": "https://yamaguchi-tourism.jp/spot/detail_10467.html",
+      "en": "https://yamaguchi-tourism.jp/spot/detail_10467.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "日清講和記念館（山口県の観光サイト）",
+      "en": "Peace Memorial Hall (Yamaguchi tourism)"
+     },
+     "url": {
+      "ja": "https://yamaguchi-tourism.jp/spot/detail_10485.html",
+      "en": "https://yamaguchi-tourism.jp/spot/detail_10485.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "宝物殿 9:00〜16:30（境内は要確認）",
+       "en": "Treasure hall 9:00–16:30 (grounds: please check)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "宝物殿 100円",
+       "en": "Treasure hall ¥100"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "宝物殿の時間・料金と日清講和記念館は、山口県の観光サイト「おいでませ山口へ」で確かめました。",
+     "en": "Treasure hall and memorial hall details from Yamaguchi Prefecture’s tourism site."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "akama-w1.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Akama-jingu_20170223.jpg"
+     }
+    },
+    {
+     "file": "akama-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Haiden_of_Akama_Shrine.JPG"
+     }
+    },
+    {
+     "file": "akama-w3.jpg",
+     "credit": {
+      "author": "nnh",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Akama-jingu_suiten-mon.jpeg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "retro",
+   "name": {
+    "ja": "門司港レトロの町並み",
+    "en": "Mojiko Retro streets"
+   },
+   "kind": {
+    "ja": "明治・大正の建物（多くは無料）",
+    "en": "Meiji and Taisho buildings (mostly free)"
+   },
+   "blurb": {
+    "ja": "赤レンガの旧門司税関、アインシュタインが泊まった旧門司三井倶楽部、八角形の塔の旧大阪商船。港を囲んで歩けます。",
+    "en": "The red-brick old customs house, the Mitsui Club where Einstein stayed, and the octagonal-towered Osaka Shosen building, all around the harbour."
+   },
+   "lat": 33.947729,
+   "lng": 130.963586,
+   "text": {
+    "ja": "門司港レトロの町並み\n\n唐戸12:40発の船で門司港12:45着。はね橋は13:00と14:00に上がります。\n\n・旧門司税関（1912年、無料、9:00〜17:00、無休）：赤レンガの庁舎。1階に税関のコーナー。\n・ブルーウィングもじ：日本最大級の歩行者専用のはね橋。1日6回（10・11・13・14・15・16時ちょうどから20分）上がります。\n・旧門司三井倶楽部（1921年、国の重要文化財、9:00〜17:00）：2階のアインシュタインの部屋と林芙美子の資料室は大人150円。\n・旧大阪商船（1917年）：オレンジ色の外壁と八角形の塔。わたせせいぞうギャラリーは大人150円。\n・夕方からは建物がライトアップされます。以上、門司港レトロガイドマップ（2026年6月現在）。\n・3・4枚目（旧日本郵船の建物と、夕方の港）は2024年12月。ほかは Wikimedia Commons。\n\nおすすめ訪問時間：12:50〜14:20",
+    "en": "Mojiko Retro streets\n\nThe 12:40 boat from Karato reaches Mojiko at 12:45. The drawbridge rises at 13:00 and 14:00.\n\n• Former Moji Customs (1912; free, 9:00–17:00, open daily): a red-brick building with a customs corner on the ground floor.\n• Blue Wing Moji: a large pedestrian drawbridge that rises six times a day, for 20 minutes from 10:00, 11:00, 13:00, 14:00, 15:00 and 16:00.\n• Former Moji Mitsui Club (1921, Important Cultural Property, 9:00–17:00): the Einstein room and the Hayashi Fumiko room upstairs are ¥150.\n• Former Osaka Shosen (1917): orange walls and an octagonal tower; the Seizo Watase gallery is ¥150.\n• The buildings are lit up from dusk. All from the Mojiko Retro guide map (June 2026).\n• Photos 3–4 (the old NYK building and the harbour at dusk) are from December 2024; the rest from Wikimedia Commons.\n\nRecommended visit time: 12:50–14:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "旧門司税関",
+      "en": "Former Moji Customs"
+     },
+     "lat": 33.947729,
+     "lng": 130.963586,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%96%80%E5%8F%B8%E7%A8%8E%E9%96%A2"
+    },
+    {
+     "label": {
+      "ja": "旧門司三井倶楽部",
+      "en": "Former Moji Mitsui Club"
+     },
+     "lat": 33.945723,
+     "lng": 130.962575,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%96%80%E5%8F%B8%E4%B8%89%E4%BA%95%E5%80%B6%E6%A5%BD%E9%83%A8"
+    },
+    {
+     "label": {
+      "ja": "ブルーウィングもじ",
+      "en": "Blue Wing Moji"
+     },
+     "lat": 33.947815,
+     "lng": 130.962742,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%82%E3%81%98"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "門司港レトロ総合インフォメーション",
+      "en": "Mojiko Retro information"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/",
+      "en": "https://www.mojiko.info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "旧門司税関・旧門司三井倶楽部・旧大阪商船 9:00〜17:00",
+       "en": "Customs house, Mitsui Club, Osaka Shosen 9:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "旧門司税関は無料。三井倶楽部2階・大阪商船のギャラリー 各150円",
+       "en": "Customs house free; Mitsui Club upstairs and Osaka Shosen gallery ¥150 each"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・はね橋の時刻は門司港レトロガイドマップ（門司港レトロ総合インフォメーション、2026年6月現在）で確かめました。",
+     "en": "Hours, fees and drawbridge times from the Mojiko Retro guide map (June 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "retro-w1.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Former_Moji_Customs_20221023.jpg"
+     }
+    },
+    {
+     "file": "retro-w2.jpg",
+     "credit": {
+      "author": "Project Kei",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blue_Wing_Moji_and_Kanmon_Bridge_20200314.jpg"
+     }
+    },
+    "retro-1.jpg",
+    "retro-2.jpg",
+    {
+     "file": "retro-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Former_Moji_Mitsui_Club_in_Mojiko_Retro_Area.JPG"
+     }
+    },
+    {
+     "file": "retro-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:140721_Former_Osaka_Shosen_Moji_Branch_Office_Kitakyushu_Japan02n.jpg"
+     }
+    },
+    {
+     "file": "retro-w5.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blue_Wing_Moji_bridge_raising_02.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "kyutetsu",
+   "name": {
+    "ja": "九州鉄道記念館",
+    "en": "Kyushu Railway History Museum"
+   },
+   "kind": {
+    "ja": "鉄道の博物館",
+    "en": "Railway museum"
+   },
+   "blurb": {
+    "ja": "1891年の九州鉄道の本社の赤レンガの建物に、本物の車両がずらり。運転のシミュレーターやミニ鉄道も。",
+    "en": "Real trains lined up beside the 1891 red-brick head office of the Kyushu Railway, with a driving simulator and a mini railway."
+   },
+   "caution": {
+    "ja": "最終入館16:30。不定休（年10回ほど）",
+    "en": "Last entry 16:30. Irregular closing days (about 10 a year)"
+   },
+   "lat": 33.943266,
+   "lng": 130.961775,
+   "text": {
+    "ja": "九州鉄道記念館\n\n門司港駅の裏手、歩いて6分。\n\n・9:00〜17:00（最終入館16:30）、大人500円・小中学生250円。休みは不定休（年10回ほどメンテナンスで休み。ホームページか電話で確認）。以上、門司港レトロガイドマップ（2026年6月現在）。\n・門司港駅から歩いて6分。潮風号の始発の九州鉄道記念館駅はすぐ隣です。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：14:30〜15:50",
+    "en": "Kyushu Railway History Museum\n\nSix minutes’ walk, behind Mojiko Station.\n\n• 9:00–17:00 (last entry 16:30), ¥500, children ¥250. Closed on irregular days (about 10 a year for maintenance; check the website or phone). From the Mojiko Retro guide map (June 2026).\n• Six minutes’ walk from Mojiko Station. The Shiokaze trolley starts from the stop right next door.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 14:30–15:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "九州鉄道記念館",
+      "en": "Kyushu Railway History Museum"
+     },
+     "lat": 33.943266,
+     "lng": 130.961775,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（最終入館16:30）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人500円、小中学生250円",
+       "en": "¥500; children ¥250"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "不定休（年10回ほど）",
+       "en": "Irregular (about 10 days a year)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "門司港レトロガイドマップ（2026年6月現在）で確かめました。",
+     "en": "From the Mojiko Retro guide map (June 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "kyutetsu-w1.jpg",
+     "credit": {
+      "author": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20210408_Kyushu_Railway_History_Museum.jpg"
+     }
+    },
+    {
+     "file": "kyutetsu-w2.jpg",
+     "credit": {
+      "author": "Hide-sp",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kyushu_Railway_History_Museum_01.JPG"
+     }
+    },
+    {
+     "file": "kyutetsu-w3.jpg",
+     "credit": {
+      "author": "Kirin7739",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:ED72-1_Kyushu_railway_history_museum_2008.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "shiokaze",
+   "name": {
+    "ja": "トロッコ列車「潮風号」",
+    "en": "Shiokaze trolley train"
+   },
+   "kind": {
+    "ja": "観光列車（土・日・祝だけ、10分）",
+    "en": "Trolley train (weekends & holidays, 10 min)"
+   },
+   "blurb": {
+    "ja": "門司港から、窓の大きなトロッコ列車「潮風号」に乗って関門橋のふもとへ。",
+    "en": "From Mojiko, ride the Shiokaze trolley train with its big open windows to the foot of Kanmon Bridge."
+   },
+   "caution": {
+    "ja": "土・日・祝だけ運行（1月1〜3日は運休）",
+    "en": "Weekends and holidays only (not 1–3 Jan)"
+   },
+   "lat": 33.944534,
+   "lng": 130.962587,
+   "text": {
+    "ja": "トロッコ列車「潮風号」\n\n16:00発に乗って、関門海峡めかり駅16:10着。金曜は走っていないので、九州鉄道記念館から海沿いを歩いて30分ほど（15:40ごろに出ます）。\n\n・九州鉄道記念館駅から関門海峡めかり駅まで10分。九州鉄道記念館駅発は10:00〜16:40の40分ごと、めかり駅発は10:20〜17:00の40分ごと。大人片道500円、子ども250円（公式サイト、2026年度）。\n・平日は走っていません。平日は海沿いを歩くか（和布刈神社まで30分ほど）、西鉄バスで。\n・関門海峡めかり駅の前には、古い客車を使ったパン屋さんのカフェと電気機関車があります。\n・写真は2024年12月。\n\nおすすめ移動時間：16:00 → めかり16:10",
+    "en": "Shiokaze trolley train\n\nTake the 16:00 to Kanmon-Kaikyo-Mekari (16:10). It doesn’t run on Fridays: walk along the shore from the railway museum instead (about 30 minutes; leave around 15:40).\n\n• Ten minutes from Kyushu Railway History Museum station to Kanmon-Kaikyo-Mekari. From the museum every 40 minutes, 10:00–16:40; from Mekari every 40 minutes, 10:20–17:00. ¥500 one way, children ¥250 (official site, 2026–27 season).\n• No trains on weekdays: walk along the shore (about 30 minutes to Mekari Shrine) or take a Nishitetsu bus.\n• At Mekari station there is a bakery café in an old railway carriage, and an old electric locomotive.\n• Photos from December 2024.\n\nRecommended travel time: 16:00 → Mekari 16:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "九州鉄道記念館駅（潮風号）",
+      "en": "Kyushu Railway History Museum station (Shiokaze)"
+     },
+     "lat": 33.944534,
+     "lng": 130.962587,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8%E9%A7%85%20%E6%BD%AE%E9%A2%A8%E5%8F%B7"
+    },
+    {
+     "label": {
+      "ja": "関門海峡めかり駅",
+      "en": "Kanmon-Kaikyo-Mekari station"
+     },
+     "lat": 33.960699,
+     "lng": 130.967911,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1%E3%82%81%E3%81%8B%E3%82%8A%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "潮風号 運行日・時刻表",
+      "en": "Shiokaze timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.retro-line.net/jikoku/",
+      "en": "https://www.retro-line.net/jikoku/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "潮風号 運賃・ご利用案内",
+      "en": "Shiokaze fares (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.retro-line.net/goriyou/",
+      "en": "https://www.retro-line.net/goriyou/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "潮風号は1月1〜3日運休",
+      "en": "No Shiokaze trolley 1–3 January"
+     },
+     "text": {
+      "ja": "この3日間は九州鉄道記念館から和布刈まで、海沿いを歩くか（30分ほど）、西鉄バスで。",
+      "en": "On those days walk along the shore from the railway museum to Mekari (about 30 minutes) or take a Nishitetsu bus."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-03",
+     "url": "https://www.retro-line.net/jikoku/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "九州鉄道記念館駅発 10:00〜16:40、めかり駅発 10:20〜17:00（40分ごと）",
+       "en": "From the museum 10:00–16:40, from Mekari 10:20–17:00 (every 40 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人片道500円、子ども250円",
+       "en": "¥500 one way; children ¥250"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月〜金（祝日は運行）、1月1〜3日",
+       "en": "Mon–Fri (runs on holidays); 1–3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "運行日・時刻・運賃は潮風号の公式サイト（2026年度の運行カレンダーと時刻表）で確かめました。",
+     "en": "Days, times and fares from the Shiokaze website (2026–27 calendar and timetable)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "shiokaze-1.jpg",
+    "shiokaze-2.jpg"
+   ]
+  },
+  {
+   "no": 8,
+   "id": "mekari",
+   "name": {
+    "ja": "関門海峡と和布刈（めかり）神社",
+    "en": "The Kanmon Strait and Mekari Shrine"
+   },
+   "kind": {
+    "ja": "神社・海峡の眺め",
+    "en": "Shrine and strait view"
+   },
+   "blurb": {
+    "ja": "関門橋の真下、海に面した古い神社。12月に行ったときは、海の中に立つ鳥居と関門橋のあいだに夕日が沈みました。",
+    "en": "An old shrine right under Kanmon Bridge, facing the strait. When I went in December, the sun set between the torii by the sea and the bridge."
+   },
+   "lat": 33.960659,
+   "lng": 130.962289,
+   "text": {
+    "ja": "関門海峡と和布刈（めかり）神社\n\nめかり駅から歩いて5分ほど。12月は17時10分ごろが日の入り。帰りは17:02のバス（門司港駅前17:16着）か、日の入りまで見て海沿いを歩いて30分。\n\n・海峡がいちばん狭い早鞆（はやとも）の瀬戸に面していて、目の前を大きな船が行き来します。旧暦の元日の未明には、神職が海に入ってワカメを刈る和布刈神事があります（北九州市）。\n・福岡の日の入りは12月なら17時10分ごろ、6月なら19時半ごろ（国立天文台）。\n・門司港へは、海沿いを歩いて30分ほど（約2.2km）か、西鉄バス（関門トンネル人道口・和布刈神社前から門司港駅前まで13分、280円）。バスは平日16:58・17:58・19:03、土日17:02・18:14（土日はこれが最終）。\n・写真は2024年12月（夕日は12月22日）。\n\nおすすめ訪問時間：16:15〜17:10",
+    "en": "The Kanmon Strait and Mekari Shrine\n\nAbout 5 minutes’ walk from Mekari station. In December the sun sets around 17:10. Back by the 17:02 bus (Mojiko 17:16), or stay for sunset and walk along the shore (30 minutes).\n\n• It faces the Hayatomo narrows, the tightest point of the strait, where big ships pass close by. Before dawn on the lunar New Year, priests wade into the sea to cut wakame seaweed in the Mekari ritual (City of Kitakyushu).\n• Sunset in Fukuoka is about 17:10 in December and about 19:30 in June (National Astronomical Observatory).\n• Back to Mojiko: about 30 minutes on foot along the shore (2.2 km), or a Nishitetsu bus from Kanmon-Tunnel-Jindo-guchi / Mekari-jinja-mae to Mojiko-ekimae (13 minutes, ¥280): weekdays 16:58, 17:58, 19:03; weekends 17:02, 18:14 (the last).\n• Photos from December 2024 (the sunset on 22 December).\n\nRecommended visit time: 16:15–17:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "和布刈神社",
+      "en": "Mekari Shrine"
+     },
+     "lat": 33.960659,
+     "lng": 130.962289,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E5%B8%83%E5%88%88%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "和布刈神社（北九州市）",
+      "en": "Mekari Shrine (City of Kitakyushu, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.kitakyushu.lg.jp/moji/file_0075.html",
+      "en": "https://www.city.kitakyushu.lg.jp/moji/file_0075.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西鉄バス",
+      "en": "Nishitetsu bus"
+     },
+     "url": {
+      "ja": "https://www.nishitetsu.jp/bus/",
+      "en": "https://www.nishitetsu.jp/bus/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "関門トンネル人道口→門司港駅前：平日16:58・17:58・19:03、土日祝17:02・18:14",
+       "en": "Jindo-guchi → Mojiko: weekdays 16:58, 17:58, 19:03; weekends 17:02, 18:14"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスと歩く時間は乗換案内（2026年12月3日・5日・6日）、日の入りは国立天文台の暦で確かめました。",
+     "en": "Bus and walking times from a route planner (3, 5 and 6 Dec 2026); sunset from the National Astronomical Observatory."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "mekari-1.jpg",
+    "mekari-2.jpg",
+    "mekari-3.jpg",
+    "mekari-4.jpg",
+    "mekari-5.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "jindo",
+   "name": {
+    "ja": "関門トンネル人道（海の下を歩いて本州と九州へ）",
+    "en": "Kanmon Tunnel footpath (walk under the sea)"
+   },
+   "kind": {
+    "ja": "海底の歩行者トンネル（無料）",
+    "en": "Undersea footpath (free)"
+   },
+   "blurb": {
+    "ja": "海の下、約780mを歩いて下関から門司へ。まん中には山口県と福岡県の県境の線。",
+    "en": "Walk about 780 m under the sea between Shimonoseki and Moji, with the prefectural border painted halfway."
+   },
+   "lat": 33.965531,
+   "lng": 130.955801,
+   "text": {
+    "ja": "関門トンネル人道（海の下を歩いて本州と九州へ）\n\n入れるなら、和布刈神社のあと門司側の入口から下関側まで歩いて往復（30分ほど）。そのときは帰りのバスが18:14になります。\n\n・6:00〜22:00、歩く人は無料（門司港レトロガイドマップ）。両側の入口からエレベーターで下ります。歩いて15分ほど。\n・下関側の入口は、壇ノ浦の古戦場跡のみもすそ川公園の前。唐戸から歩いて20分ほど、またはサンデン交通のバスで「御裳川（みもすそがわ）」まで4〜5分（230円、本数が多い）。\n・門司側の入口から和布刈神社までは歩いてすぐです。\n・写真は2024年12月。\n\nおすすめ訪問時間：17:10〜17:45（選んだとき）",
+    "en": "Kanmon Tunnel footpath (walk under the sea)\n\nIf you add it, walk from the Moji entrance by the shrine to Shimonoseki and back (about 30 minutes). The bus back is then the 18:14.\n\n• 6:00–22:00, free on foot (Mojiko Retro guide map). Lifts take you down at each end; the walk takes about 15 minutes.\n• The Shimonoseki entrance faces Mimosusogawa Park, the site of the Battle of Dan-no-ura: about 20 minutes’ walk from Karato, or 4–5 minutes by Sanden bus to Mimosusogawa (¥230, frequent).\n• On the Moji side, Mekari Shrine is just a short walk from the exit.\n• Photos from December 2024.\n\nRecommended visit time: 17:10–17:45 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "関門トンネル人道（下関側）",
+      "en": "Kanmon Tunnel footpath (Shimonoseki side)"
+     },
+     "lat": 33.965531,
+     "lng": 130.955801,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E4%BA%BA%E9%81%93%20%E4%B8%8B%E9%96%A2"
+    },
+    {
+     "label": {
+      "ja": "関門トンネル人道（門司側）",
+      "en": "Kanmon Tunnel footpath (Moji side)"
+     },
+     "lat": 33.961286,
+     "lng": 130.963047,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%A2%E9%96%80%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E4%BA%BA%E9%81%93%20%E9%96%80%E5%8F%B8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "6:00〜22:00（歩く人は無料）",
+       "en": "6:00–22:00 (free on foot)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と料金は門司港レトロガイドマップ（2026年6月現在）、バスは乗換案内で確かめました。",
+     "en": "Hours and fees from the Mojiko Retro guide map (June 2026); buses from a route planner."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "jindo-1.jpg",
+    "jindo-2.jpg",
+    "jindo-3.jpg"
+   ]
+  },
+  {
+   "no": 10,
+   "id": "curry",
+   "name": {
+    "ja": "門司港の焼きカレー（伽哩本舗 門司港レトロ店）",
+    "en": "Mojiko yaki-curry (Curry Honpo)"
+   },
+   "kind": {
+    "ja": "焼きカレーの店",
+    "en": "Baked-curry restaurant"
+   },
+   "blurb": {
+    "ja": "ごはんにカレーとチーズをのせてオーブンで焼く、門司港の名物。焼きカレーの専門店です。",
+    "en": "Mojiko’s local dish: curry and cheese on rice, baked in the oven. This is a yaki-curry specialist."
+   },
+   "lat": 33.945924,
+   "lng": 130.961531,
+   "text": {
+    "ja": "門司港の焼きカレー（伽哩本舗 門司港レトロ店）\n\n門司港に戻って晩ごはん。ラストオーダー19:30。\n\n・伽哩本舗（かりーほんぽ）門司港レトロ店：港町9-2 阿波屋ビル2階。11:00〜20:00（ラストオーダー19:30、夏は21:00まで）。常に10種類以上の焼きカレーがあり、トッピングも足せます（門司港レトロガイドマップ、2026年6月現在）。休みの日は要確認。\n・門司港駅から歩いてすぐ。\n・写真は Wikimedia Commons（伽哩本舗の焼きカレー、2007年）。\n\nおすすめ訪問時間：17:30〜18:30",
+    "en": "Mojiko yaki-curry (Curry Honpo)\n\nBack in Mojiko for dinner; last order 19:30.\n\n• Curry Honpo Mojiko Retro: 2nd floor, Awaya Building, Minatomachi 9-2. 11:00–20:00 (last order 19:30; until 21:00 in summer). Always more than ten kinds of yaki-curry, plus toppings (Mojiko Retro guide map, June 2026). Closing days: please check.\n• A short walk from Mojiko Station.\n• Photo from Wikimedia Commons (Curry Honpo’s yaki-curry, 2007).\n\nRecommended visit time: 17:30–18:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "伽哩本舗 門司港レトロ店",
+      "en": "Curry Honpo Mojiko Retro"
+     },
+     "lat": 33.945924,
+     "lng": 130.961531,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%BD%E5%93%A9%E6%9C%AC%E8%88%97%20%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "11:00〜20:00（LO19:30）",
+       "en": "11:00–20:00 (last order 19:30)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間は門司港レトロガイドマップ（2026年6月現在）で確かめました。",
+     "en": "Hours from the Mojiko Retro guide map (June 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "curry-w1.jpg",
+     "credit": {
+      "author": "Nissy-KITAQ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yaki_carry_of_carry_honpo.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "id": "tenbo",
+   "name": {
+    "ja": "門司港レトロ展望室",
+    "en": "Mojiko Retro Observation Room"
+   },
+   "kind": {
+    "ja": "展望室（31階、22時まで）",
+    "en": "Observation deck (31st floor, until 22:00)"
+   },
+   "blurb": {
+    "ja": "黒川紀章が設計した高層マンションの31階。関門海峡と門司港の町を見下ろします。",
+    "en": "The 31st floor of a tower designed by Kurokawa Kisho, looking down over the strait and the town."
+   },
+   "caution": {
+    "ja": "年4回不定休",
+    "en": "Closed four irregular days a year"
+   },
+   "lat": 33.948431,
+   "lng": 130.964143,
+   "text": {
+    "ja": "門司港レトロ展望室\n\n晩ごはんのあと、31階から夜の海峡を。\n\n港を見下ろす「門司港レトロ展望室」からの夕景もすてき。夕方になると駅舎がライトアップされます。\n\n・10:00〜22:00、大人600円・小中学生300円、年4回の不定休（門司港レトロガイドマップ、2026年6月現在）。\n・夕暮れと夜景のどちらもおすすめ。中にはカフェがあります。\n・旧門司税関のすぐ隣。写真は2024年12月の夕方。\n\nおすすめ訪問時間：18:40〜19:30",
+    "en": "Mojiko Retro Observation Room\n\nAfter dinner, the strait at night from the 31st floor.\n\nThe sunset from the Mojiko Retro Observation Room above the harbour is lovely, and the station is lit up in the evening.\n\n• 10:00–22:00, ¥600, children ¥300; closed four irregular days a year (Mojiko Retro guide map, June 2026).\n• Good at dusk and after dark. There is a café inside.\n• Right next to the old customs house. Photos from a December 2024 evening.\n\nRecommended visit time: 18:40–19:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "門司港レトロ展望室",
+      "en": "Mojiko Retro Observation Room"
+     },
+     "lat": 33.948431,
+     "lng": 130.964143,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD%E5%B1%95%E6%9C%9B%E5%AE%A4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜22:00",
+       "en": "10:00–22:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人600円、小中学生300円",
+       "en": "¥600; children ¥300"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "門司港レトロガイドマップ（2026年6月現在）で確かめました。",
+     "en": "From the Mojiko Retro guide map (June 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "tenbo-1.jpg",
+    "tenbo-2.jpg"
+   ]
+  },
+  {
+   "no": 12,
+   "id": "kaeri",
+   "name": {
+    "ja": "夜の門司港駅から博多へ",
+    "en": "Back to Hakata from Mojiko at night"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "ライトアップされた駅舎を見てから、19:48の電車へ。小倉で新幹線に乗り換えると博多20:30着。",
+    "en": "See the station lit up, then take the 19:48. Changing to the shinkansen at Kokura gets you to Hakata at 20:30."
+   },
+   "lat": 33.945112,
+   "lng": 130.961481,
+   "text": {
+    "ja": "夜の門司港駅から博多へ\n\n・門司港19:48発の快速で小倉へ、のぞみ45号に乗り換えて博多20:30着（2,430円、自由席）。乗り換えずにそのまま快速で博多21:12着（1,730円）。平日・土日とも同じ時刻です。\n・もっと遅くなら、門司港20:19発（博多20:59着）、21:20発（21:59着）。新幹線に乗り換える最終は門司港23:04発（博多23:51着）、在来線だけなら22:24発（0:15着）。\n・晩ごはんは焼きカレーのほか、仲卸の店が営むすし・ふく料理の海人（あまんちゅ。港町3-3、17:00〜21:00、水曜休み。門司港レトロガイドマップ）など。\n・写真は2024年12月。\n\nおすすめ出発時間：19:48（博多20:30着）",
+    "en": "Back to Hakata from Mojiko at night\n\n• The 19:48 rapid to Kokura, then Nozomi 45 to Hakata (20:30; ¥2,430, unreserved). Or stay on the rapid all the way to Hakata (21:12; ¥1,730). Same times on weekdays and weekends.\n• Later: 20:19 (Hakata 20:59) or 21:20 (21:59). The last connection to the shinkansen leaves Mojiko at 23:04 (Hakata 23:51); by local trains only, 22:24 (0:15).\n• For dinner besides yaki-curry, Amanchu at Minatomachi 3-3 serves sushi and pufferfish from a fish wholesaler (17:00–21:00, closed Wednesdays; Mojiko Retro guide map).\n• Photos from December 2024.\n\nRecommended departure time: 19:48 (Hakata 20:30)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR門司港駅",
+      "en": "JR Mojiko Station"
+     },
+     "lat": 33.945112,
+     "lng": 130.961481,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%96%80%E5%8F%B8%E6%B8%AF%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州 運行情報",
+      "en": "JR Kyushu service status"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/trains/info/",
+      "en": "https://www.jrkyushu.co.jp/trains/info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "門司港レトロガイドマップ（PDF）",
+      "en": "Mojiko Retro guide map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mojiko.info/images/spot/guidemap.pdf",
+      "en": "https://www.mojiko.info/images/spot/en.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "門司港19:48→小倉→のぞみ45号→博多20:30。快速のままなら博多21:12",
+       "en": "Mojiko 19:48 → Kokura → Nozomi 45 → Hakata 20:30; on the rapid only, Hakata 21:12"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "新幹線経由2,430円、在来線のみ1,730円",
+       "en": "Via shinkansen ¥2,430; local only ¥1,730"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）・6日（日）のダイヤを確かめました。",
+     "en": "Times from a route planner for 3, 5 and 6 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kaeri-1.jpg",
+    "kaeri-2.jpg",
+    "kaeri-3.jpg",
+    "kaeri-4.jpg"
+   ]
+  }
+ ]
+}

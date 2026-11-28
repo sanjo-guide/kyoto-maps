@@ -1,0 +1,1149 @@
+{
+ "id": "kumamoto",
+ "_note": "熊本（福岡から日帰り。kumamoto/ のページ専用。形は eizan-line.json と同じ）。博多9:06→熊本9:44→市電→熊本城→城彩苑→市電→水前寺成趣園→市電→上通・下通・市役所14階→桂花ラーメン→熊本19:56か20:35→博多。写真はオーナーの写真（2025年3月）と、上通・下通と城彩苑の一部が Wikimedia Commons（scripts/kumamoto_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kumamoto_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "博多→熊本",
+    "en": "Hakata → Kumamoto"
+   },
+   "title": {
+    "ja": "9:06の新幹線と市電で",
+    "en": "The 9:06 Shinkansen and the tram"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "熊本城",
+    "en": "Kumamoto Castle"
+   },
+   "title": {
+    "ja": "天守閣と、城下でお昼",
+    "en": "The keep, then lunch below it"
+   }
+  },
+  {
+   "first": 5,
+   "last": 5,
+   "area": {
+    "ja": "水前寺",
+    "en": "Suizenji"
+   },
+   "title": {
+    "ja": "市電で庭園へ",
+    "en": "By tram to the garden"
+   }
+  },
+  {
+   "first": 6,
+   "last": 8,
+   "area": {
+    "ja": "街なか",
+    "en": "Downtown"
+   },
+   "title": {
+    "ja": "商店街、夕方の城、熊本ラーメン",
+    "en": "Arcades, the castle at dusk, Kumamoto ramen"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 8
+ },
+ "plan": {
+  "_note": "博多駅・熊本駅・帰りはいつも入る。最初は全部選んである。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "8": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "any": [
+      3
+     ],
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "水前寺成趣園に行かない日は、熊本城をゆっくり。土日祝なら北口から出て加藤神社へ。午後は城彩苑から歩いて上通・下通へ（10分ほど）。",
+     "en": "Skipping Suizenji Garden? Take your time at the castle; on weekends and holidays leave by the North Gate for Kato Shrine. In the afternoon walk from Johsaien to the arcades (about 10 minutes)."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "any": [
+      5
+     ],
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "熊本城に行かない日は、熊本駅前から水前寺公園まで市電で直接（40分ほど）。8:30から開いているので、午前中にゆっくり回れます。",
+     "en": "Not going to the castle? Ride the tram straight from Kumamoto-ekimae to Suizenji-koen (about 40 minutes). The garden opens at 8:30, so you can take the morning there."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "any": [
+      5
+     ],
+     "none": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "晩ごはんを熊本で食べない日は、水前寺公園から熊本駅前まで市電で35分ほど。17時台の新幹線で博多へ戻れます。",
+     "en": "Not eating dinner in Kumamoto? The tram from Suizenji-koen to the station takes about 35 minutes, and you can be on a Shinkansen back to Hakata in the 17:00 hour."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/kumamoto/",
+ "sources": [
+  {
+   "what": "博多→熊本 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E7%86%8A%E6%9C%AC&y=2026&m=12&d=03&hh=08&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "8:51 つばめ315号→9:40、9:06 さくら741号→9:44。5,310円（乗車券2,420円＋自由席特急料金2,890円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "博多→熊本 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E7%86%8A%E6%9C%AC&y=2026&m=12&d=05&hh=08&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（9:06→9:44）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本→博多 夜 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=19&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "19:56 つばめ334号→20:44、20:35 みずほ614号→21:07、20:38 つばめ336号→21:27。5,310円（土曜も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本→博多 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "23:16 さくら410号→博多23:54（土曜も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "天神→博多（地下鉄）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=08&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "空港線で5分、210円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本駅前→熊本城・市役所前（市電）平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC%E9%A7%85%E5%89%8D&to=%E7%86%8A%E6%9C%AC%E5%9F%8E%E3%83%BB%E5%B8%82%E5%BD%B9%E6%89%80%E5%89%8D&y=2026&m=12&d=03&hh=09&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:52→10:10、9:59→10:16、10:07→10:25（A系統）、200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本駅前→熊本城・市役所前（市電）土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC%E9%A7%85%E5%89%8D&to=%E7%86%8A%E6%9C%AC%E5%9F%8E%E3%83%BB%E5%B8%82%E5%BD%B9%E6%89%80%E5%89%8D&y=2026&m=12&d=05&hh=09&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:50→10:05、9:57→10:15、10:05→10:20",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本城・市役所前→水前寺公園（市電）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC%E5%9F%8E%E3%83%BB%E5%B8%82%E5%BD%B9%E6%89%80%E5%89%8D&to=%E6%B0%B4%E5%89%8D%E5%AF%BA%E5%85%AC%E5%9C%92&y=2026&m=12&d=03&hh=13&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日 13:45→14:04、13:52→14:11。土曜 13:40→13:59、13:45→14:04。200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "水前寺公園→通町筋（市電）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B0%B4%E5%89%8D%E5%AF%BA%E5%85%AC%E5%9C%92&to=%E9%80%9A%E7%94%BA%E7%AD%8B&y=2026&m=12&d=03&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日 15:35→15:51、15:42→16:00。土曜 15:30→15:46、15:35→15:51",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "花畑町→熊本駅前（市電）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%8A%B1%E7%95%91%E7%94%BA&to=%E7%86%8A%E6%9C%AC%E9%A7%85%E5%89%8D&y=2026&m=12&d=03&hh=19&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=0&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日 19:19→19:36。土曜 19:16→19:33、19:21→19:38",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本市交通局 運賃",
+   "url": "https://www.kotsu-kumamoto.jp/",
+   "saw": "均一運賃 大人200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本市交通局 お支払方法",
+   "url": "https://www.kotsu-kumamoto.jp/one_html3/pub/Default.aspx?c_id=62",
+   "saw": "現金、交通系ICカード（Kitaca・PASMO・Suica・manaca・TOICA・PiTaPa・ICOCA・はやかけん・nimoca・SUGOCA ほか）、タッチ決済（Visa・JCB・Amex・Diners・Discover・銀聯・Mastercard。降りるときに降車口の読み取り部へ）、QRコード決済",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本市電1日乗車券",
+   "url": "https://www.kotsu-kumamoto.jp/kihon/pub/detail.aspx?c_id=66&id=1433&pg=1",
+   "saw": "モバイル（QUICK TRIP はブラウザで購入、アプリ不要）大人500円、紙の券 大人700円。バスには使えない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR九州 SUGOCA のエリア",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+   "saw": "SUGOCA のチャージ残額では、九州新幹線および西九州新幹線には乗車できない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR九州レールパス",
+   "url": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+   "saw": "北部九州 3日間15,000円・5日間17,000円。九州新幹線（博多〜熊本）に乗れる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本城 観覧案内",
+   "url": "https://castle.kumamoto-guide.jp/info/",
+   "saw": "9〜翌6月 9:00〜17:00（最終入園16:00、天守閣の最終登閣16:30）、7〜8月は19:00まで。休園12月29日。平日は南口からの入出場のみ、土日祝は北口・南口。高校生以上800円。2館共通券（熊本城・わくわく座）850円。有料区域内に大型荷物のロッカーなし（二の丸お休み処前か城彩苑の観光案内所前）。天守閣にキャスター付きの荷物は持ち込めない。WEBで電子チケットの事前購入可。熊本市役所14階展望ロビー：平日8:00〜22:00、土日祝9:00〜22:00、年末年始は休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本城 2館・3館共通券の販売再開（2026-11-24）",
+   "url": "https://castle.kumamoto-guide.jp/news/detail/1493",
+   "saw": "わくわく座が12月1日から再開するのに合わせ、同日から2館・3館共通券の販売を再開",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本城の無料開放（2026-11-27）",
+   "url": "https://castle.kumamoto-guide.jp/news/detail/1495",
+   "saw": "2026年12月19日（土）・20日（日）は「令和8年熊本地震 心の復興事業」で熊本城を無料開放",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本市 心の復興事業の無料開放",
+   "url": "https://www.city.kumamoto.jp/kiji00373712/index.html",
+   "saw": "12月19日・20日、熊本城や動植物園など市内14施設を無料開放（居住地を問わず）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "加藤神社周辺の交通規制の解除（2026-11-18）",
+   "url": "https://castle.kumamoto-guide.jp/news/detail/1491",
+   "saw": "令和8年熊本地震の影響で行っていた加藤神社周辺の片側通行規制を、11月18日15時に解除",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "桜の馬場 城彩苑",
+   "url": "https://sakuranobaba-johsaien.jp/about",
+   "saw": "桜の小路：お土産処9:00〜18:00、お食事処11:00〜18:00（店ごとに異なる）、定休日なし。総合観光案内所9:00〜17:30、12月30〜31日休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "わくわく座",
+   "url": "https://sakuranobaba-johsaien.jp/about_wakuwakuza",
+   "saw": "9:00〜17:30（入館17:00まで）、大人300円。12月29日休館、12月30・31日は臨時開館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "わくわく座の開館（2026-11-17）",
+   "url": "https://sakuranobaba-johsaien.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e7%86%8a%e6%9c%ac%e5%9f%8e%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0-%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%e5%ba%a7%e3%81%ae%e9%96%8b%e9%a4%a8%e3%81%ab/",
+   "saw": "令和8年熊本地震の影響で臨時休館していたが、2026年12月1日（火）から開館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "水前寺成趣園 ご利用案内",
+   "url": "https://www.suizenji.or.jp/guide/",
+   "saw": "年中無休、8:30〜17:00（最終入園16:30）、大人（16歳以上）500円。園内案内ガイド（月・火・木・金、1名1,000円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "Lux Night KUMAMOTO 2026（水前寺成趣園）",
+   "url": "https://www.suizenji.or.jp/event/luxnight-kumamoto-2026/",
+   "saw": "2026年11月6日〜12月6日、18:00〜21:00（最終入園20:30）、一般2,000円（WEB1,800円）、当日券は現金・クレジットカード",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "くまモンスクエア",
+   "url": "https://kumamon-land.jp/squares/",
+   "saw": "手取本町8-2 テトリアくまもとビル1階、10時〜19時。くまモンのステージはほぼ毎日（時間はカレンダーで）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（熊本）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4412.html",
+   "saw": "12月1日 17:11（国立天文台 暦計算室）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "熊本→博多 21時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%86%8A%E6%9C%AC&to=%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=21&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=0&al=0&hb=0&sr=0&s=0&userpass=0&ws=3",
+   "saw": "21:11→博多21:50、21:56→22:45",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "桂花ラーメン 熊本の店舗",
+   "url": "https://keika-raumen.co.jp/shop_kmkt.html",
+   "saw": "本店（花畑町11-9）月〜木11:00〜24:00（LO23:50）、金・土11:00〜25:00（LO24:50）、日・祝日11:00〜16:30（LO16:20）。新幹線口（FC店、春日3-15-1）11:00〜22:00（LO21:30）。サクラマチクマモト（FC店）11:00〜21:00",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "hakata",
+   "name": {
+    "ja": "博多駅（スタート）",
+    "en": "Hakata Station (start)"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "九州新幹線で熊本まで38分。「さくら」なら乗り換えなしで熊本に着きます。",
+    "en": "38 minutes to Kumamoto on the Kyushu Shinkansen; the Sakura goes straight there."
+   },
+   "lat": 33.58975,
+   "lng": 130.42063,
+   "text": {
+    "ja": "博多駅（スタート）\n\n9:06の新幹線で熊本へ。市電で熊本城に上がり、城彩苑でお昼。午後は水前寺成趣園の庭を歩き、上通・下通をぶらぶらして、日の入りのころに市役所14階から城を見下ろします。熊本ラーメンを食べて、20時ごろの新幹線で博多へ戻ります。\n\n・9:06発のさくら741号で、熊本9:44着（平日も土曜も同じ）。その前は8:51発のつばめ315号（9:40着）。\n・運賃と料金は、自由席で5,310円（乗車券2,420円＋自由席特急券2,890円）。\n・九州新幹線は、SUGOCA などの交通系ICカードのチャージでは乗れません。券売機か窓口できっぷを買います。JR九州レールパス（北部九州、3日間15,000円）なら乗れます。\n・天神からは地下鉄空港線で博多まで5分（210円）。\n\nおすすめ出発時間：9:06（博多駅に8:50ごろ）",
+    "en": "Hakata Station (start)\n\nTake the 9:06 Shinkansen to Kumamoto. Ride the tram up to the castle and have lunch at Johsaien. In the afternoon, walk Suizenji Garden, wander the Kamitori and Shimotori arcades, and look down on the castle from the 14th floor of City Hall around sunset. Then Kumamoto ramen and a Shinkansen back to Hakata around 20:00.\n\n• The 9:06 Sakura 741 reaches Kumamoto at 9:44 (same on weekdays and Saturdays). An earlier option is the 8:51 Tsubame 315 (9:40).\n• Unreserved seat: ¥5,310 (fare ¥2,420 + unreserved express ticket ¥2,890).\n• You cannot ride the Kyushu Shinkansen on IC card credit such as SUGOCA; buy a ticket from a machine or the ticket office. The JR Kyushu Rail Pass (Northern Kyushu, 3 days ¥15,000) covers it.\n• From Tenjin, the Kuko subway line takes 5 minutes to Hakata (¥210).\n\nRecommended departure time: 9:06 (be at Hakata Station by about 8:50)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR博多駅",
+      "en": "JR Hakata Station"
+     },
+     "lat": 33.58975,
+     "lng": 130.42063,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%8D%9A%E5%A4%9A%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州",
+      "en": "JR Kyushu"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/",
+      "en": "https://www.jrkyushu.co.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "JR九州レールパス",
+      "en": "JR Kyushu Rail Pass"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/english/railpass/railpass.html",
+      "en": "https://www.jrkyushu.co.jp/english/railpass/railpass.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "博多9:06（さくら741号）→熊本9:44",
+       "en": "Hakata 9:06 (Sakura 741) → Kumamoto 9:44"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "自由席5,310円（交通系ICカードでは乗れません）",
+       "en": "Unreserved ¥5,310 (IC cards not accepted)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "新幹線の時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）のダイヤを、ICカードとレールパスはJR九州の公式サイトで確認しました。JR九州は春にダイヤ改正があります。",
+     "en": "Shinkansen times and fares from a route planner for 3 and 5 December 2026; IC cards and the rail pass from JR Kyushu. JR Kyushu revises its timetable in spring."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "hakata-1.jpg",
+    "hakata-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "eki",
+   "name": {
+    "ja": "熊本駅と市電",
+    "en": "Kumamoto Station and the tram"
+   },
+   "kind": {
+    "ja": "駅・市電",
+    "en": "Station and tram"
+   },
+   "blurb": {
+    "ja": "駅前から市電に乗れば、熊本城の近くまで17分。1日に4回乗るなら、1日乗車券が得です。",
+    "en": "From the station square the tram reaches the castle in 17 minutes. Riding four times today, a day pass pays off."
+   },
+   "lat": 32.7898,
+   "lng": 130.6886,
+   "text": {
+    "ja": "熊本駅と市電\n\n9:44着。白川口（東口）を出て、熊本駅前9:59発の市電に（土曜は9:57発）。\n\n・市電の「熊本駅前」電停は、白川口（東口）を出た駅前広場にあります。A系統（健軍町・交通局前行き）で「熊本城・市役所前」まで17分ほど。\n・運賃は1回200円。交通系ICカード（Suica・SUGOCA など）、クレジットカードのタッチ決済（降りるときに降車口の読み取り機へ）、QRコード決済、現金で払えます。\n・この日は4回乗るので、1日乗車券が得です。ブラウザで買える「QUICK TRIP」のモバイル券なら500円（アプリ不要）、紙の券は700円。\n・電車は数分おきに来ます。\n\nおすすめ移動時間：9:44着、市電で10:16に熊本城・市役所前",
+    "en": "Kumamoto Station and the tram\n\nArrive 9:44. Leave by the Shirakawa (east) exit and take the 9:59 tram from Kumamoto-ekimae (Saturdays 9:57).\n\n• The Kumamoto-ekimae tram stop is on the square outside the Shirakawa (east) exit. Take line A (for Kengun-machi or Kotsukyoku-mae) about 17 minutes to Kumamotojo/Shiyakusho-mae.\n• Each ride is ¥200. Pay with a transit IC card (Suica, SUGOCA and so on), a contactless credit card (tap the reader at the exit door when you get off), a QR code app or cash.\n• You ride four times today, so a day pass pays off: the QUICK TRIP mobile pass, bought in your browser with no app, is ¥500; the paper pass is ¥700.\n• Trams come every few minutes.\n\nRecommended travel time: arrive 9:44; tram to Kumamotojo/Shiyakusho-mae by 10:16"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "熊本駅前電停",
+      "en": "Kumamoto-ekimae tram stop"
+     },
+     "lat": 32.7896,
+     "lng": 130.6902,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E9%A7%85%E5%89%8D%20%E9%9B%BB%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "熊本市電（運賃・時刻）",
+      "en": "Kumamoto City Tram (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotsu-kumamoto.jp/",
+      "en": "https://www.kotsu-kumamoto.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "市電の払い方（ICカード・タッチ決済）",
+      "en": "Paying on the tram (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotsu-kumamoto.jp/one_html3/pub/Default.aspx?c_id=62",
+      "en": "https://www.kotsu-kumamoto.jp/one_html3/pub/Default.aspx?c_id=62"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "市電1日乗車券",
+      "en": "Tram day pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotsu-kumamoto.jp/kihon/pub/detail.aspx?c_id=66&id=1433&pg=1",
+      "en": "https://www.kotsu-kumamoto.jp/kihon/pub/detail.aspx?c_id=66&id=1433&pg=1"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "市電 熊本駅前9:59→熊本城・市役所前10:16（土曜9:57→10:15）",
+       "en": "Tram: Kumamoto-ekimae 9:59 → Kumamotojo/Shiyakusho-mae 10:16 (Sat 9:57 → 10:15)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "市電 1回200円、1日乗車券 モバイル500円・紙700円",
+       "en": "Tram ¥200 a ride; day pass ¥500 (mobile) or ¥700 (paper)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "運賃・払い方・1日乗車券は熊本市交通局の公式サイト、時刻は乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Fares, payment and the day pass from the Kumamoto City Transportation Bureau; times from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "jo",
+   "name": {
+    "ja": "熊本城（くまもとじょう）",
+    "en": "Kumamoto Castle"
+   },
+   "kind": {
+    "ja": "城",
+    "en": "Castle"
+   },
+   "blurb": {
+    "ja": "加藤清正（かとうきよまさ）が築いた、黒い板壁と反りの強い石垣の城。地震からの復旧の途中を、見学通路から見られます。",
+    "en": "Kato Kiyomasa’s castle of black walls and steeply curving stone ramparts. Visitor walkways let you see the earthquake repairs in progress."
+   },
+   "caution": {
+    "ja": "平日の出入りは南口だけ。最終入園16:00",
+    "en": "Weekdays: South Gate only. Last entry 16:00"
+   },
+   "lat": 32.8063,
+   "lng": 130.7058,
+   "text": {
+    "ja": "熊本城（くまもとじょう）\n\n10:16に電停を降りて、南口から入ります。天守閣の上まで上がって、12:15ごろに南口を出ます。\n\n・電停「熊本城・市役所前」から南口まで歩いて10分ほど。平日は南口からしか出入りできません（土日祝は北口も。工事で北口が使えない日もあります）。\n・天守閣の中は博物館で、最上階からは熊本の街が見渡せます。最終入園は16:00、天守閣に上がれるのは16:30まで。\n・地震で崩れた石垣や建物の復旧が、今も続いています。崩れた石垣を、そのままの姿で見られる場所もあります。\n・入園料800円。12月1日からは、城彩苑のわくわく座との2館共通券（850円）が使えます。WEBで日時を決めて電子チケットを買っておくこともできます。\n・有料区域の中にはコインロッカーがなく、天守閣にはキャスター付きの荷物を持ち込めません。大きな荷物は、二の丸お休み処の前か城彩苑の観光案内所の前のロッカーへ。\n・土日祝に北口から出ると、すぐ北の加藤神社から天守閣を見られます。\n\nおすすめ訪問時間：10:30〜12:15",
+    "en": "Kumamoto Castle\n\nOff the tram at 10:16 and in through the South Gate. Climb to the top of the keep and leave by the South Gate around 12:15.\n\n• About 10 minutes on foot from the Kumamotojo/Shiyakusho-mae tram stop to the South Gate. On weekdays you can only enter and leave by the South Gate (the North Gate also opens on weekends and holidays, unless works close it).\n• Inside the keep is a museum; the top floor looks out over the city. Last entry 16:00; the keep until 16:30.\n• Repairs to walls and buildings damaged by earthquakes are still going on. In places you can still see collapsed ramparts as they fell.\n• Entry ¥800. From 1 December, a ¥850 combined ticket also covers the Wakuwakuza museum at Johsaien. You can buy a timed e-ticket online in advance.\n• There are no lockers inside the paid area, and wheeled luggage is not allowed in the keep. Use the lockers outside the Ninomaru rest house or the Johsaien tourist information centre.\n• On weekends and holidays, leave by the North Gate and look back at the keep from Kato Shrine just to the north.\n\nRecommended visit time: 10:30–12:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "熊本城 天守閣",
+      "en": "Kumamoto Castle keep"
+     },
+     "lat": 32.8063,
+     "lng": 130.7058,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%9F%8E%20%E5%A4%A9%E5%AE%88%E9%96%A3"
+    },
+    {
+     "label": {
+      "ja": "熊本城 南口",
+      "en": "Kumamoto Castle South Gate"
+     },
+     "lat": 32.8039,
+     "lng": 130.7057,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%9F%8E%20%E5%8D%97%E5%8F%A3%E5%88%B8%E5%A3%B2%E6%89%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "熊本城 観覧案内（時間・料金）",
+      "en": "Kumamoto Castle: hours and fees"
+     },
+     "url": {
+      "ja": "https://castle.kumamoto-guide.jp/info/",
+      "en": "https://castle.kumamoto-guide.jp/en/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月19日・20日は熊本城が無料",
+      "en": "Kumamoto Castle is free on 19–20 December"
+     },
+     "text": {
+      "ja": "2026年7月の地震（令和8年熊本地震）からの「心の復興」事業で、2026年12月19日（土）・20日（日）は熊本城が無料です（だれでも）。市の動植物園など、ほかの13施設も無料になります。",
+      "en": "As part of the recovery programme after the July 2026 earthquake, Kumamoto Castle is free for everyone on Saturday 19 and Sunday 20 December 2026, along with 13 other city facilities."
+     },
+     "from": null,
+     "to": "2026-12-20",
+     "url": "https://castle.kumamoto-guide.jp/news/detail/1495"
+    },
+    {
+     "head": {
+      "ja": "わくわく座は12月1日から",
+      "en": "Wakuwakuza reopens on 1 December"
+     },
+     "text": {
+      "ja": "城彩苑の熊本城ミュージアム わくわく座は、2026年7月の地震のあと休館していて、12月1日（火）に開きます。熊本城との2館共通券（850円）も同じ日から売られます。",
+      "en": "The Wakuwakuza museum at Johsaien closed after the July 2026 earthquake and reopens on Tuesday 1 December. The combined ticket with the castle (¥850) goes back on sale the same day."
+     },
+     "from": null,
+     "to": "2026-11-30",
+     "url": "https://sakuranobaba-johsaien.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e7%86%8a%e6%9c%ac%e5%9f%8e%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0-%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%e5%ba%a7%e3%81%ae%e9%96%8b%e9%a4%a8%e3%81%ab/"
+    },
+    {
+     "head": {
+      "ja": "年末年始",
+      "en": "New Year"
+     },
+     "text": {
+      "ja": "熊本城とわくわく座は12月29日が休み（わくわく座は30・31日は開館）。城彩苑の観光案内所は12月30・31日が休み、市役所14階の展望ロビーは年末年始が休みです。水前寺成趣園は年中無休です。",
+      "en": "Kumamoto Castle and Wakuwakuza close on 29 December (Wakuwakuza opens on the 30th and 31st). The Johsaien tourist information centre closes 30–31 December, and the City Hall observation lobby over New Year. Suizenji Garden is open every day."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://castle.kumamoto-guide.jp/info/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（最終入園16:00、天守閣は16:30まで）。7・8月は19:00まで",
+       "en": "9:00–17:00 (last entry 16:00; keep until 16:30). Until 19:00 in July and August"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29日",
+       "en": "29 December"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "800円（わくわく座との共通券850円）",
+       "en": "¥800 (¥850 with Wakuwakuza)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・入口・ロッカーは熊本城の公式サイトで確認しました。",
+     "en": "Hours, fees, gates and lockers from the castle’s official website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "jo-1.jpg",
+    "jo-2.jpg",
+    "jo-3.jpg",
+    "jo-4.jpg",
+    "jo-5.jpg",
+    "jo-6.jpg",
+    "jo-7.jpg",
+    "jo-8.jpg",
+    "jo-9.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "josaien",
+   "name": {
+    "ja": "桜の馬場 城彩苑（じょうさいえん）",
+    "en": "Sakuranobaba Johsaien"
+   },
+   "kind": {
+    "ja": "お昼・みやげ",
+    "en": "Lunch and shops"
+   },
+   "blurb": {
+    "ja": "城の南のふもとに、江戸の城下町をまねた通りと、食事やみやげの店が23軒。熊本城のことが分かるわくわく座もここにあります。",
+    "en": "At the south foot of the castle, a street built like an Edo-period castle town with 23 places to eat and shop, plus the Wakuwakuza castle museum."
+   },
+   "lat": 32.80356,
+   "lng": 130.70356,
+   "text": {
+    "ja": "桜の馬場 城彩苑（じょうさいえん）\n\n南口から坂を下りて城彩苑へ。お昼のあと、12月からはわくわく座へ。13:40ごろ電停へ戻ります。\n\n・お食事処は11:00〜18:00、お土産処は9:00〜18:00（店によって違います）。定休日はありません。\n・熊本城ミュージアム わくわく座（9:00〜17:30、入館17:00まで、300円）は、2026年7月の地震のあと休館していて、12月1日に開きます。\n・総合観光案内所（9:00〜17:30）とコインロッカーがあります。\n\nおすすめ訪問時間：12:20〜13:40",
+    "en": "Sakuranobaba Johsaien\n\nWalk down from the South Gate to Johsaien. After lunch, Wakuwakuza (from December). Head back to the tram stop around 13:40.\n\n• Restaurants 11:00–18:00, shops 9:00–18:00 (it varies by shop). No closing days.\n• The Wakuwakuza museum (9:00–17:30, last entry 17:00, ¥300) closed after the July 2026 earthquake and reopens on 1 December.\n• There is a tourist information centre (9:00–17:30) with coin lockers.\n\nRecommended visit time: 12:20–13:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "桜の馬場 城彩苑",
+      "en": "Sakuranobaba Johsaien"
+     },
+     "lat": 32.80356,
+     "lng": 130.70356,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%9C%E3%81%AE%E9%A6%AC%E5%A0%B4%20%E5%9F%8E%E5%BD%A9%E8%8B%91"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "城彩苑（店と時間）",
+      "en": "Johsaien (Japanese)"
+     },
+     "url": {
+      "ja": "https://sakuranobaba-johsaien.jp/about",
+      "en": "https://sakuranobaba-johsaien.jp/about"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "わくわく座",
+      "en": "Wakuwakuza (Japanese)"
+     },
+     "url": {
+      "ja": "https://sakuranobaba-johsaien.jp/about_wakuwakuza",
+      "en": "https://sakuranobaba-johsaien.jp/about_wakuwakuza"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "わくわく座は12月1日から",
+      "en": "Wakuwakuza reopens on 1 December"
+     },
+     "text": {
+      "ja": "城彩苑の熊本城ミュージアム わくわく座は、2026年7月の地震のあと休館していて、12月1日（火）に開きます。熊本城との2館共通券（850円）も同じ日から売られます。",
+      "en": "The Wakuwakuza museum at Johsaien closed after the July 2026 earthquake and reopens on Tuesday 1 December. The combined ticket with the castle (¥850) goes back on sale the same day."
+     },
+     "from": null,
+     "to": "2026-11-30",
+     "url": "https://sakuranobaba-johsaien.jp/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e7%86%8a%e6%9c%ac%e5%9f%8e%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0-%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%e5%ba%a7%e3%81%ae%e9%96%8b%e9%a4%a8%e3%81%ab/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "お食事処11:00〜18:00、お土産処9:00〜18:00",
+       "en": "Restaurants 11:00–18:00, shops 9:00–18:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "わくわく座300円（熊本城との共通券850円）",
+       "en": "Wakuwakuza ¥300 (¥850 with the castle)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と料金は城彩苑の公式サイトで確認しました。",
+     "en": "Hours and fees from the Johsaien website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "josaien-1.jpg",
+    {
+     "file": "josaien-w1.jpg",
+     "credit": {
+      "author": "Jdjuice",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Johsaien_57T3202small.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "suizenji",
+   "name": {
+    "ja": "水前寺成趣園（すいぜんじじょうじゅえん）",
+    "en": "Suizenji Jojuen Garden"
+   },
+   "kind": {
+    "ja": "庭園",
+    "en": "Garden"
+   },
+   "blurb": {
+    "ja": "阿蘇の伏流水がわく池のまわりに、築山が続く大名庭園。富士山の形の小山がいちばんの見どころです。",
+    "en": "A daimyo garden of rolling mounds around a pond fed by spring water from Aso. The little Mt. Fuji is the highlight."
+   },
+   "lat": 32.79074,
+   "lng": 130.7349,
+   "text": {
+    "ja": "水前寺成趣園（すいぜんじじょうじゅえん）\n\n熊本城・市役所前13:45発の市電で水前寺公園14:04着（土曜は13:40発→13:59も）。15:30ごろまで。\n\n・電停「水前寺公園」から、みやげ物屋の並ぶ参道を歩いて5分ほど。\n・築山は東海道五十三次を表したといわれます。池の飛び石や、茶屋の古今伝授の間（こきんでんじゅのま）からの眺めも。\n・園内の出水神社（いずみじんじゃ）には、細川家の殿さまがまつられています。\n・8:30〜17:00（最終入園16:30）、年中無休、大人500円。月・火・木・金曜は園内案内のガイド（1人1,000円）もあります。\n\nおすすめ訪問時間：14:10〜15:30",
+    "en": "Suizenji Jojuen Garden\n\nThe 13:45 tram from Kumamotojo/Shiyakusho-mae reaches Suizenji-koen at 14:04 (on Saturdays also 13:40 → 13:59). Stay until about 15:30.\n\n• About 5 minutes on foot from the Suizenji-koen tram stop, along a street of souvenir shops.\n• The mounds are said to depict the 53 stations of the old Tokaido road. The stepping stones across the pond and the view from the Kokin-denju-no-ma teahouse are lovely too.\n• Izumi Shrine in the garden enshrines the Hosokawa lords.\n• 8:30–17:00 (last entry 16:30), open every day, adults ¥500. Garden guides are available on Monday, Tuesday, Thursday and Friday (¥1,000 per person).\n\nRecommended visit time: 14:10–15:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "水前寺成趣園",
+      "en": "Suizenji Jojuen"
+     },
+     "lat": 32.79074,
+     "lng": 130.7349,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%88%90%E8%B6%A3%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "水前寺成趣園 ご利用案内",
+      "en": "Suizenji Jojuen: visiting"
+     },
+     "url": {
+      "ja": "https://www.suizenji.or.jp/guide/",
+      "en": "https://www.suizenji.or.jp/guide/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月6日までは夜のライトアップ",
+      "en": "Evening light show until 6 December"
+     },
+     "text": {
+      "ja": "水前寺成趣園で「Lux Night KUMAMOTO 2026」（2026年11月6日〜12月6日、18:00〜21:00、最終入園20:30、一般2,000円・WEB1,800円）。見て帰るなら、熊本21:11発（博多21:50着）か、その次の新幹線で。",
+      "en": "‘Lux Night KUMAMOTO 2026’ lights up Suizenji Garden from 6 November to 6 December 2026 (18:00–21:00, last entry 20:30, ¥2,000 or ¥1,800 online). If you stay for it, take the 21:11 Shinkansen (Hakata 21:50) or a later one."
+     },
+     "from": null,
+     "to": "2026-12-06",
+     "url": "https://www.suizenji.or.jp/event/luxnight-kumamoto-2026/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "8:30〜17:00（最終入園16:30）、年中無休",
+       "en": "8:30–17:00 (last entry 16:30), open daily"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人500円",
+       "en": "Adults ¥500"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と料金は水前寺成趣園の公式サイトで確認しました。写真は2025年3月です。",
+     "en": "Hours and fees from the garden’s website. Photos from March 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "suizenji-1.jpg",
+    "suizenji-2.jpg",
+    "suizenji-3.jpg",
+    "suizenji-4.jpg",
+    "suizenji-5.jpg",
+    "suizenji-6.jpg",
+    "suizenji-7.jpg",
+    "suizenji-8.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "machi",
+   "name": {
+    "ja": "上通・下通とくまモンスクエア",
+    "en": "Kamitori and Shimotori arcades, Kumamon Square"
+   },
+   "kind": {
+    "ja": "商店街・夕方の眺め",
+    "en": "Arcades and an evening view"
+   },
+   "blurb": {
+    "ja": "屋根のある商店街が通町筋の北と南に続きます。夕方は市役所の14階から、城を見下ろしてから晩ごはんへ。",
+    "en": "Covered shopping streets run north and south of Torichosuji. Towards evening, look down on the castle from the 14th floor of City Hall before dinner."
+   },
+   "lat": 32.8027,
+   "lng": 130.7096,
+   "text": {
+    "ja": "上通・下通とくまモンスクエア\n\n水前寺公園15:35発の市電で通町筋15:51着。上通・下通とくまモンスクエアを歩き、17時ごろ市役所の14階へ（12月の日の入りは17:11ごろ）。\n\n・電停「通町筋」の北が上通（かみとおり）、南が下通（しもとおり）。雨の日も歩けます。\n・くまモンスクエア（10:00〜19:00）は、通町筋の東のテトリアくまもとビル1階。くまモンのステージはほとんど毎日あり、時間は公式サイトのカレンダーで分かります。\n・熊本市役所の14階は展望ロビーで、だれでも無料で入れます（平日8:00〜22:00、土日祝9:00〜22:00、年末年始は休み）。天守閣と本丸御殿を上から見られるので、日の入りのころに（熊本の日の入りは12月1日が17:11。夏は19時すぎ）。土日祝と、平日の18時以降は南側の玄関から入ります。\n\nおすすめ訪問時間：16:00〜17:40",
+    "en": "Kamitori and Shimotori arcades, Kumamon Square\n\nThe 15:35 tram from Suizenji-koen reaches Torichosuji at 15:51. Walk the arcades and Kumamon Square, then go up to the 14th floor of City Hall around 17:00 (in December the sun sets around 17:11).\n\n• North of the Torichosuji tram stop is Kamitori, south is Shimotori. Both are covered, so they work in the rain.\n• Kumamon Square (10:00–19:00) is on the ground floor of the Tetoria Kumamoto building, east of Torichosuji. Kumamon appears on stage almost every day; times are on the website’s calendar.\n• The 14th floor of Kumamoto City Hall is a free observation lobby (weekdays 8:00–22:00, weekends and holidays 9:00–22:00, closed over New Year). It looks down on the keep and the palace, so go around sunset (17:11 on 1 December in Kumamoto; after 19:00 in summer). On weekends, holidays and weekdays after 18:00, use the south entrance.\n\nRecommended visit time: 16:00–17:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "下通",
+      "en": "Shimotori"
+     },
+     "lat": 32.80098,
+     "lng": 130.70877,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E9%80%9A%20%E7%86%8A%E6%9C%AC"
+    },
+    {
+     "label": {
+      "ja": "くまモンスクエア",
+      "en": "Kumamon Square"
+     },
+     "lat": 32.80185,
+     "lng": 130.71244,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%81%BE%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2"
+    },
+    {
+     "label": {
+      "ja": "熊本市役所（14階 展望ロビー）",
+      "en": "Kumamoto City Hall (14F lobby)"
+     },
+     "lat": 32.8033,
+     "lng": 130.70803,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E6%9C%AC%E5%B8%82%E5%BD%B9%E6%89%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "くまモンスクエア",
+      "en": "Kumamon Square (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumamon-land.jp/squares/",
+      "en": "https://kumamon-land.jp/squares/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "市役所14階展望ロビー（熊本城の公式サイト）",
+      "en": "City Hall observation lobby (castle website, Japanese)"
+     },
+     "url": {
+      "ja": "https://castle.kumamoto-guide.jp/info/",
+      "en": "https://castle.kumamoto-guide.jp/info/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "くまモンスクエア10:00〜19:00、市役所展望ロビー22:00まで",
+       "en": "Kumamon Square 10:00–19:00; City Hall lobby until 22:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "くまモンスクエアは公式サイト、市役所の展望ロビーは熊本城の公式サイトで確認しました。",
+     "en": "Kumamon Square from its website; the City Hall lobby from the castle’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "machi-w1.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shimotori_Shintengai_2026-03_ac_%281%29.jpg"
+     }
+    },
+    {
+     "file": "machi-w2.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shimotori_ac_%283%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "ramen",
+   "name": {
+    "ja": "熊本ラーメンと晩ごはん",
+    "en": "Kumamoto ramen for dinner"
+   },
+   "kind": {
+    "ja": "晩ごはん",
+    "en": "Dinner"
+   },
+   "blurb": {
+    "ja": "焦がしにんにくの油（マー油）を浮かべた豚骨スープが熊本ラーメン。桂花は昭和30年からの店です。",
+    "en": "Kumamoto ramen: pork-bone broth with a slick of burnt-garlic oil, mayu. Keika has been serving it since 1955."
+   },
+   "caution": {
+    "ja": "桂花の本店は日曜・祝日は16:30まで",
+    "en": "Keika’s main shop closes at 16:30 on Sundays and holidays"
+   },
+   "lat": 32.80185,
+   "lng": 130.70749,
+   "text": {
+    "ja": "熊本ラーメンと晩ごはん\n\n市役所から本店まで歩いて5分ほど。19時すぎに店を出て、花畑町の電停へ。\n\n・桂花ラーメン 本店（花畑町、市役所と下通のあいだ）：月〜木11:00〜24:00、金・土11:00〜25:00、日・祝日は11:00〜16:30。電停「花畑町」まで歩いて3分ほどです。\n・日曜・祝日や、新幹線の時間が近いときは、熊本駅の新幹線口の店（11:00〜22:00、注文21:30まで）へ。\n・馬刺しも熊本の名物です。出す店は多いので、休みと時間を店ごとに確かめてから。\n\nおすすめ訪問時間：17:45〜19:10",
+    "en": "Kumamoto ramen for dinner\n\nAbout five minutes on foot from City Hall to the main shop. Leave soon after 19:00 for the Hanabatacho tram stop.\n\n• Keika Ramen main shop (Hanabatacho, between City Hall and Shimotori): Mon–Thu 11:00–24:00, Fri–Sat 11:00–25:00, Sundays and holidays 11:00–16:30. The Hanabatacho tram stop is about 3 minutes away.\n• On Sundays and holidays, or if your train is close, go to the Keika at Kumamoto Station’s Shinkansen exit (11:00–22:00, last order 21:30).\n• Basashi (horse-meat sashimi) is the other Kumamoto speciality. Many places serve it; check each one’s hours and closing days first.\n\nRecommended visit time: 17:45–19:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "桂花ラーメン 本店",
+      "en": "Keika Ramen main shop"
+     },
+     "lat": 32.80185,
+     "lng": 130.70749,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%82%E8%8A%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%9C%AC%E5%BA%97%20%E7%86%8A%E6%9C%AC"
+    },
+    {
+     "label": {
+      "ja": "桂花ラーメン 熊本駅新幹線口店",
+      "en": "Keika Ramen, Kumamoto Station Shinkansen exit"
+     },
+     "lat": 32.78985,
+     "lng": 130.68798,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%82%E8%8A%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E7%86%8A%E6%9C%AC%E9%A7%85%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "桂花ラーメン 熊本の店（時間）",
+      "en": "Keika Ramen Kumamoto shops (Japanese)"
+     },
+     "url": {
+      "ja": "https://keika-raumen.co.jp/shop_kmkt.html",
+      "en": "https://keika-raumen.co.jp/shop_kmkt.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "福岡のおすすめ（このサイト）",
+      "en": "Fukuoka guide (this site)"
+     },
+     "url": {
+      "ja": "../fukuoka/",
+      "en": "../fukuoka/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "本店 月〜木24:00まで・金土25:00まで・日祝16:30まで。新幹線口の店 11:00〜22:00",
+       "en": "Main shop: until 24:00 Mon–Thu, 25:00 Fri–Sat, 16:30 Sun/holidays. Station shop 11:00–22:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間は桂花ラーメンの公式サイトの店舗一覧で確認しました。写真は熊本駅の店です（2025年3月）。",
+     "en": "Hours from Keika Ramen’s shop list. Photos: the station shop, March 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "ramen-1.jpg",
+    "ramen-2.jpg"
+   ]
+  },
+  {
+   "no": 8,
+   "id": "kaeri",
+   "name": {
+    "ja": "熊本駅から新幹線で博多へ",
+    "en": "Back to Hakata by Shinkansen"
+   },
+   "kind": {
+    "ja": "帰り",
+    "en": "Return"
+   },
+   "blurb": {
+    "ja": "市電で熊本駅前へ戻って、新幹線で博多まで32〜49分。最終は23:16発です。",
+    "en": "The tram back to the station, then 32–49 minutes to Hakata by Shinkansen. The last one leaves at 23:16."
+   },
+   "lat": 32.7898,
+   "lng": 130.6886,
+   "text": {
+    "ja": "熊本駅から新幹線で博多へ\n\n花畑町19:19発（土曜19:16発）の市電で熊本駅前へ。19:56のつばめか、20:35のみずほで博多へ。\n\n・市電「花畑町」から「熊本駅前」まで17分ほど（平日19:19発→19:36、土曜19:16発→19:33など）。\n・新幹線：19:56つばめ334号→博多20:44、20:35みずほ614号→21:07、20:38つばめ336号→21:27。最終は23:16さくら410号→23:54。\n・帰りも自由席で5,310円。駅の券売機か窓口できっぷを買ってから改札へ。\n\nおすすめ出発時間：19:56（博多20:44着）か20:35（21:07着）",
+    "en": "Back to Hakata by Shinkansen\n\nThe 19:19 tram from Hanabatacho (Saturdays 19:16) to Kumamoto-ekimae, then the 19:56 Tsubame or the 20:35 Mizuho to Hakata.\n\n• From the Hanabatacho tram stop to Kumamoto-ekimae takes about 17 minutes (weekdays 19:19 → 19:36, Saturdays 19:16 → 19:33 and so on).\n• Shinkansen: 19:56 Tsubame 334 → Hakata 20:44, 20:35 Mizuho 614 → 21:07, 20:38 Tsubame 336 → 21:27. The last is the 23:16 Sakura 410 → 23:54.\n• ¥5,310 unreserved again. Buy the ticket from a machine or the office before the gates.\n\nRecommended departure time: 19:56 (Hakata 20:44) or 20:35 (21:07)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR熊本駅",
+      "en": "JR Kumamoto Station"
+     },
+     "lat": 32.7898,
+     "lng": 130.6886,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E7%86%8A%E6%9C%AC%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR九州",
+      "en": "JR Kyushu"
+     },
+     "url": {
+      "ja": "https://www.jrkyushu.co.jp/",
+      "en": "https://www.jrkyushu.co.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "熊本市電（運賃・時刻）",
+      "en": "Kumamoto City Tram (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotsu-kumamoto.jp/",
+      "en": "https://www.kotsu-kumamoto.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "熊本19:56→博多20:44、20:35→21:07。最終23:16→23:54",
+       "en": "Kumamoto 19:56 → Hakata 20:44, 20:35 → 21:07. Last 23:16 → 23:54"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確認しました（土曜も同じ時刻）。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (the same on Saturdays)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kaeri-1.jpg"
+   ]
+  }
+ ]
+}
