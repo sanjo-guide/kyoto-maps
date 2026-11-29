@@ -308,11 +308,11 @@ S = dict(
         lat=33.549496, lng=129.881552,
         body=T("売店では、加部島の甘夏を使ったシャーベットも売っていました（写真は2024年9月）。\n\n"
                "・入場無料。建物は9:00〜17:00、火曜と年末年始は休み（唐津観光協会）。\n"
-               "・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を歩いて渡ります）。往復で1時間半はみておきます。\n"
+               "・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を渡ります。橋に歩道があるかは要確認）。往復で1時間半はみておきます。\n"
                "・歩くのが大変なら、河太郎の窓や港からも呼子大橋が見えます。",
                "The little shop there was selling sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n"
                "• Free. The building is open 9:00–17:00, closed Tuesdays and over New Year (Karatsu Tourism Association).\n"
-               "• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge). Allow an hour and a half there and back.\n"
+               "• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge; whether the bridge has a footpath is unconfirmed). Allow an hour and a half there and back.\n"
                "• If that’s too far, you can see Yobuko Bridge from Kawataro’s windows and from the harbour."),
         gmaps=[gm("風の見える丘公園", "Kaze-no-Mieru-Oka Park", 33.549496, 129.881552, "風の見える丘公園")],
         links=[link("info", "風の見える丘公園（唐津観光協会）", "Kaze-no-Mieru-Oka Park (Karatsu Tourism Association)", U["kk_kaze"]),
@@ -448,20 +448,21 @@ S = dict(
         body=T("香ばしく焼けたうなぎがたっぷりのった一杯は、大満足です。人気店なので、時間に余裕をもって行ってください。\n\n"
                "・明治創業。建物は大正12年の木造3階建てで、国の登録有形文化財（唐津観光協会）。\n"
                "・11:30〜19:00（オーダーストップ18:30）。17:00からは予約の人だけなので、予約しない日は16時台に入ります。休みは水曜と木曜、1月1〜3日、8月15日。\n"
-               "・唐津観光協会の案内では、うなぎ定食3,070円から、うなぎ丼（肝吸い付き）2,910円から（いつの値段かは書かれていません。要確認）。支払い方法も要確認。\n"
+               "・唐津観光協会の案内では、うなぎ定食3,070円から、うなぎ丼（肝吸い付き）2,910円から（いつの値段かは書かれていません。要確認）。**現金のみ**です。\n"
                "・予約は電話（0955-73-3244、日本語）。大手口バスセンターから歩いて3分。\n"
                "・写真は2022年9月・2023年8月・2025年3月。",
                "The bowl is generously topped with fragrant grilled eel, and it’s completely satisfying. It’s popular, so give yourself some extra time.\n\n"
                "• Founded in the Meiji era. The three-storey wooden building dates from 1923 and is a registered tangible cultural property (Karatsu Tourism Association).\n"
                "• 11:30–19:00 (last order 18:30). From 17:00 it is bookings only, so without a booking go in before 17:00. Closed Wednesdays and Thursdays, 1–3 January and 15 August.\n"
-               "• The tourism association lists an eel set from ¥3,070 and unadon with liver soup from ¥2,910 (undated; please check). Payment methods: please check.\n"
+               "• The tourism association lists an eel set from ¥3,070 and unadon with liver soup from ¥2,910 (undated; please check). Cash only.\n"
                "• Bookings by phone (0955-73-3244, Japanese). Three minutes’ walk from Otemachi Bus Centre.\n"
                "• Photos from September 2022, August 2023 and March 2025."),
         gmaps=[gm("うなぎ 竹屋", "Takeya", 33.44844, 129.96999, "竹屋 うなぎ 唐津")],
         links=[link("info", "うなぎ 竹屋（唐津観光協会）", "Takeya (Karatsu Tourism Association)", U["kk_takeya"])],
         rows=[row("hours", "11:30〜19:00（17:00からは予約のみ）", "11:30–19:00 (bookings only from 17:00)"),
-              row("closed", "水曜・木曜、1月1〜3日、8月15日", "Wed, Thu, 1–3 Jan, 15 Aug")],
-        tip=T("時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。", "Hours from the Karatsu Tourism Association (the restaurant has no website).")),
+              row("closed", "水曜・木曜、1月1〜3日、8月15日", "Wed, Thu, 1–3 Jan, 15 Aug"),
+              row("pay", "現金のみ", "Cash only")],
+        tip=T("時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。現金のみは、実際に行ったときのことです（2026年11月に確認）。", "Hours from the Karatsu Tourism Association (the restaurant has no website). Cash only is from my own visit (confirmed November 2026).")),
 
     karae=dict(
         name=T("KARAE TABLE（カラエ テーブル）", "KARAE TABLE café"), kind=T("カフェ（唐津駅前）", "Café (by Karatsu Station)"),
