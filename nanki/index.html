@@ -26,7 +26,7 @@
     <a class="brand" href="#top"><span class="b-jp">南紀</span><span class="b-en">NANKI</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="#city" data-view-tab="city" data-t="nav_city">Shirahama</a>
-      <a href="#trips" data-view-tab="trips" data-t="nav_trips">Kumano</a>
+      <a href="#trips" data-view-tab="trips" data-t="nav_trips">Katsuura &amp; Kumano</a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -41,7 +41,7 @@
   <div class="hero-in">
     <p class="kicker"><span>南紀</span> SHIRAHAMA, NACHI, KUMANO &amp; KUSHIMOTO</p>
     <h1 id="h1" data-t="title">My Nanki Picks</h1>
-    <p class="hero-sub" data-t="subtitle">Sunset at Engetsu Island, the Sandanbeki cliffs, the cedar-lined Daimonzaka steps and Nachi Falls, fresh tuna in Katsuura, and Tsuboyu by the river.</p>
+    <p class="hero-sub" data-t="subtitle">Two bases: Shirahama for sunset at Engetsu Island and the Sandanbeki cliffs; Kii-Katsuura for the cedar-lined Daimonzaka steps, Nachi Falls, fresh tuna and Tsuboyu by the river.</p>
   </div>
 </section>
 
@@ -49,9 +49,9 @@
   <section class="intro" aria-label="Introduction">
     <div class="intro-text" id="intro"></div>
     <ul class="jump two">
-      <li><a href="#city" data-view-tab="city"><b id="n-city">0</b><span data-t="jump_city">places in Shirahama</span></a></li>
-      <li hidden><a href="#food" data-view-tab="city"><b id="n-food">0</b><span data-t="jump_food">places I've eaten</span></a></li>
-      <li><a href="#trips" data-view-tab="trips"><b id="n-trips">0</b><span data-t="jump_trips">areas further east</span></a></li>
+      <li><a href="#city" data-view-tab="city"><b id="n-city">0</b><span data-t="jump_city">places from a Shirahama base</span></a></li>
+      <li hidden><a href="#food" data-view-tab="city"><b id="n-food">0</b><span data-t="jump_food">places to eat</span></a></li>
+      <li><a href="#trips" data-view-tab="trips"><b id="n-trips">0</b><span data-t="jump_trips">areas from a Kii-Katsuura base</span></a></li>
     </ul>
     <div class="howto-box">
       <p class="howto-h" data-t="howto_h">このページの使い方</p>
@@ -70,7 +70,7 @@
     </div>
     <div class="tabs" role="tablist" aria-label="Map">
       <button type="button" role="tab" id="tab-city" data-map="city" aria-selected="true" data-t="tab_city">Shirahama</button>
-      <button type="button" role="tab" id="tab-trips" data-map="trips" aria-selected="false" data-t="tab_trips">Nachi, Kumano &amp; more</button>
+      <button type="button" role="tab" id="tab-trips" data-map="trips" aria-selected="false" data-t="tab_trips">Katsuura, Nachi &amp; Kumano</button>
     </div>
     <div class="lmap" id="lmap" role="tabpanel" aria-labelledby="tab-city"></div>
     <div class="svgmap" id="svgmap" hidden></div>
@@ -81,7 +81,7 @@
   <section class="sec" id="city" aria-labelledby="city-h">
     <div class="sec-head">
       <p class="sec-kick">01 · SHIRAHAMA</p>
-      <h2 id="city-h" data-t="city_h">Places to see in Shirahama</h2>
+      <h2 id="city-h" data-t="city_h">Stay in Shirahama</h2>
       <p class="sec-sub" data-t="city_sub">The beach, Engetsu Island and the sea cliffs</p>
     </div>
     <div class="grid" id="grid-city"></div>
@@ -90,17 +90,17 @@
   <section class="sec" id="food" aria-labelledby="food-h" hidden>
     <div class="sec-head">
       <p class="sec-kick">02 · FOOD</p>
-      <h2 id="food-h" data-t="food_h">Okonomiyaki I’ve eaten</h2>
-      <p class="sec-sub" data-t="food_sub">Only places I have actually been to.</p>
+      <h2 id="food-h" data-t="food_h">Places to eat</h2>
+      <p class="sec-sub" data-t="food_sub"></p>
     </div>
     <div class="grid" id="grid-food"></div>
   </section>
 
   <section class="sec" id="trips" aria-labelledby="trips-h">
     <div class="sec-head">
-      <p class="sec-kick">02 · NACHI, KUMANO &amp; MORE</p>
-      <h2 id="trips-h" data-t="trips_h">Nachi, Katsuura, Kumano and Kushimoto</h2>
-      <p class="sec-sub" data-t="trips_sub">Further east along the coast and into the mountains.</p>
+      <p class="sec-kick">02 · KII-KATSUURA, NACHI &amp; KUMANO</p>
+      <h2 id="trips-h" data-t="trips_h">Stay in Kii-Katsuura: Nachi, Katsuura, Kumano Hongu and Kushimoto</h2>
+      <p class="sec-sub" data-t="trips_sub">Not day trips from Shirahama: base yourself in Kii-Katsuura.</p>
     </div>
     <div class="grid" id="grid-trips"></div>
   </section>
@@ -129,7 +129,7 @@
 <script src="../vendor/maplibre/maplibre-gl-csp.js"></script>
 <script src="../vendor/maplibre/leaflet-maplibre-gl.js"></script>
 <script src="../assets/basemap.js?v=3"></script>
-<script src="js/data.js?v=6"></script>
-<script src="js/app.js?v=6"></script>
+<script src="js/data.js?v=7"></script>
+<script src="js/app.js?v=7"></script>
 </body>
 </html>

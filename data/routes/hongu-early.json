@@ -1,0 +1,1290 @@
+{
+ "id": "hongu",
+ "course": "early",
+ "_note": "熊野本宮と湯の峰温泉（紀伊勝浦に泊まって1日。hongu/ のページ専用。形は eizan-line.json と同じ）。「早めに出発」。JR紀伊勝浦7:40→新宮8:03→新宮駅8:40のバス→本宮大社前9:39→本宮大社→大斎原→大日越→湯の峰温泉でお昼・つぼ湯→14:34のバス→速玉大社前15:40→熊野速玉大社→（神倉神社）→速玉大社前17:34のバス→紀伊勝浦駅18:09。写真はオーナーの写真（湯の峰 2024-09-24〜25、紀伊勝浦駅、新宮駅）と、ほかは Wikimedia Commons（一覧は scripts/hongu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_hongu_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "勝浦 → 本宮",
+    "en": "Katsuura → Hongu"
+   },
+   "title": {
+    "ja": "JRとバスで本宮へ",
+    "en": "JR and bus to Hongu"
+   }
+  },
+  {
+   "first": 2,
+   "last": 4,
+   "area": {
+    "ja": "本宮",
+    "en": "Hongu"
+   },
+   "title": {
+    "ja": "朝の本宮大社から、熊野古道の大日越",
+    "en": "Morning at Hongu Taisha, then the Dainichi-goe trail"
+   }
+  },
+  {
+   "first": 5,
+   "last": 5,
+   "area": {
+    "ja": "湯の峰",
+    "en": "Yunomine"
+   },
+   "title": {
+    "ja": "お昼とつぼ湯",
+    "en": "Lunch and Tsuboyu"
+   }
+  },
+  {
+   "first": 6,
+   "last": 8,
+   "area": {
+    "ja": "新宮 → 勝浦",
+    "en": "Shingu → Katsuura"
+   },
+   "title": {
+    "ja": "熊野速玉大社に寄って勝浦へ",
+    "en": "Hayatama Taisha on the way back"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 5
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。紀伊勝浦駅と帰りの新宮駅は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "8": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 5,
+    "rule": {
+     "none": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "大日越を歩かない日は、本宮でお昼を食べてから、本宮大社前12:57発の龍神バスで湯の峰温泉13:21着（310円）。帰りは同じく14:34発。",
+     "en": "Not walking Dainichi-goe? Have lunch in Hongu, then take the 12:57 Ryujin bus from Hongu Taisha-mae to Yunomine Onsen (13:21, ¥310). Leave on the same 14:34 bus."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "any": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "神倉神社に上った日は、JR新宮19:03発（紀伊勝浦19:28着）か、新宮駅19:00発のバス（19:35着）。平日はJR18:04発も。",
+     "en": "After Kamikura Shrine, take JR from Shingu at 19:03 (Kii-Katsuura 19:28) or the 19:00 bus from Shingu Station (19:35). On weekdays there is also JR at 18:04."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/hongu/",
+ "sources": [
+  {
+   "what": "熊野御坊南海バス 新宮〜勝浦（2026年4月1日、田辺市熊野ツーリズムビューローの時刻表）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Katsuura-Nachi-Shingu-bus.pdf",
+   "saw": "紀伊勝浦駅発 平日・土日祝とも 7:30（16系統）→新宮駅8:18、9:00（26）→速玉大社前9:48、9:30（12）→速玉大社前10:03・新宮駅10:07。運賃 紀伊勝浦駅→速玉大社前580円・→新宮駅630円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "同 新宮→勝浦",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Shingu-Nachi-Katsuura-bus.pdf",
+   "saw": "新宮駅発 平日・土日祝とも 17:30→速玉大社前17:34→紀伊勝浦駅18:09、18:30→19:05、19:00→19:35、20:00→20:35、21:00→21:37（土日祝21:35）。運賃 新宮駅→紀伊勝浦駅630円、速玉大社前→紀伊勝浦駅580円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR 紀伊勝浦→新宮 平日朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&to=%E6%96%B0%E5%AE%AE&y=2026&m=12&d=03&hh=06&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "7:18→7:42、7:40→8:03（240円）。土曜（12/5）も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR 紀伊勝浦→新宮 9時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&to=%E6%96%B0%E5%AE%AE&y=2026&m=12&d=03&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:00→9:22（240円）、10:06→10:29。特急南紀4号 8:54→9:11（自由席で1,000円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR 新宮→紀伊勝浦 平日夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%AE%AE&to=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&y=2026&m=12&d=03&hh=17&m1=5&m2=8&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:04→18:26、19:03→19:28（240円）。最終22:23→22:45",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR 新宮→紀伊勝浦 土曜夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%AE%AE&to=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&y=2026&m=12&d=05&hh=17&m1=5&m2=8&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:04発はなし。19:03→19:28（240円）。バス18:26（新宮駅前）→19:09",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野御坊南海バス 川丈線 時刻表（2026年4月1日改正）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%80%BB2026R8.4.1-%E5%B7%9D%E4%B8%88%E7%B7%9A%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.pdf",
+   "saw": "新宮駅発 51系統（本宮大社前ゆき、温泉は通らない）7:10・8:40・10:50・12:10・13:25・14:50・17:05。8:40→速玉大社前8:44→大日越登り口9:37→大斎原前9:38→本宮大社前9:39。10:50→速玉大社前10:54→本宮大社前11:49。53系統（温泉経由）15:55・18:15（川湯温泉16:53・湯の峰温泉17:01→本宮大社前17:12）。本宮大社前発 52系統（新宮駅ゆき）7:25・10:00・12:15・13:25・14:45・16:10・17:35（17:35→速玉大社前18:30→新宮駅18:34）。54系統（温泉経由）6:35・8:20",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "川丈線 運賃表（2020年10月1日改定）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/fare_kawatake-1.pdf",
+   "saw": "新宮駅→本宮大社前1,560円、→湯の峰温泉1,570円。速玉大社前→本宮大社前1,450円、→湯の峰温泉1,570円。湯の峰温泉→本宮大社前310円、→大日越登り口280円。川湯温泉→本宮大社前310円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "新宮→本宮（奈良交通を含む。田辺市熊野ツーリズムビューロー 2026年7月21日）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Shingu-to-Hongu-Totsukawa-Gojo-bus.pdf",
+   "saw": "奈良交通302（新宮駅発）5:53・7:46・平日9:59・土日祝10:18（湯の峰温泉 平日11:09・土日祝11:28、本宮大社前11:20・11:39）。運賃 新宮駅→本宮大社1,560円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "本宮→新宮（奈良交通を含む。同 2026年7月21日）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Gojo-Totsukawa-Hongu-to-Shingu-bus.pdf",
+   "saw": "奈良交通301 本宮大社前14:23→湯の峰温泉14:34→川湯温泉14:44→速玉大社前15:40→新宮駅15:47。平日16:58→湯の峰17:09→川湯17:19→新宮駅18:24。土日祝16:23→湯の峰16:34→川湯16:44→新宮駅17:49。18:58→湯の峰19:09→川湯19:19→新宮駅20:22（毎日）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 湯の峰温泉→新宮（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B9%AF%E3%81%AE%E5%B3%B0%E6%B8%A9%E6%B3%89&to=%E6%96%B0%E5%AE%AE&y=2026&m=12&d=03&hh=16&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日 湯の峰温泉17:09（奈良交通301）→新宮、1,570円。土曜は16:34発。14:34発は両日",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "本宮大社⇔湯の峰温泉（田辺市熊野ツーリズムビューロー 2026年4月1日）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Hongu-Kawayu-Yunomine-bus.pdf",
+   "saw": "本宮大社前→湯の峰温泉：14:23（奈良交通）→14:34。運賃 本宮大社前⇔温泉郷 310円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紀伊田辺⇔本宮⇔発心門王子（龍神バスほか、2026年9月19日）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Hongu-Hosshinmon-oji-bus.pdf",
+   "saw": "本宮大社前→湯の峰温泉（龍神80系統、川湯・渡瀬経由）12:57→13:21、15:05→15:29、16:40→17:04。本宮大社前→発心門王子 9:30→9:45、10:30→10:45、12:15→12:30（4/1〜11/30は7:20・15:11も）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野御坊南海バス タッチ決済",
+   "url": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+   "saw": "全路線バスでVisa・Mastercard・JCBなどのタッチ決済が使える。Suica・PASMOなどの交通系ICカードは使えない",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "悠遊フリー乗車券（2026年10月1日改正）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/tickets/free-pass-ticket/",
+   "saw": "1日3,600円・2日4,200円。熊野御坊南海バスの路線バスの乗車区間（紀伊勝浦駅・那智山・新宮・本宮・湯の峰・渡瀬・川湯）で乗り降り自由。新宮駅前きっぷ売り場8:30〜17:00、紀伊勝浦駅前8:00〜10:30・11:30〜17:00、乗換案内アプリ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野御坊南海バス 運賃変更認可申請（2026年10月21日）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/news/%E3%80%9010%E6%9C%8821%E6%97%A5%E3%80%91%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%81%AE%E9%81%8B%E8%B3%83%E5%A4%89%E6%9B%B4%E8%AA%8D%E5%8F%AF%E7%94%B3%E8%AB%8B%E3%81%AB%E3%81%A4%E3%81%8D%E3%81%BE/",
+   "saw": "実施予定日 2027年2月25日（認可後に正式決定）、平均改定率 約13.2％",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR西日本 紀勢本線 新宮・白浜間の利用促進（2026年7月10日）",
+   "url": "https://www.westjr.co.jp/press/article/2026/07/10/items/260710_00_press_kiseihonsen.pdf",
+   "saw": "新宮・紀伊勝浦などの駅から ICOCA を利用して乗車する人が対象のポイント還元（2026年8月1日〜9月30日）。ICOCA 通勤定期券の助成も",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野速玉大社（公式 よくあるご質問）",
+   "url": "https://kumanohayatama.jp/",
+   "saw": "開門 午前6時〜午後5時、授与所8:00〜17:00、熊野神宝館9:00〜16:00（祭礼や催事で変わることあり）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "神倉神社（熊野速玉大社の公式）",
+   "url": "https://kumanohayatama.jp/gotobiki/",
+   "saw": "538段の急な石段「男坂」。なだらかな女坂もある。スニーカーなど歩きやすい靴で、歩きながらの撮影はやめること。毎年2月6日に御燈祭り",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮大社（公式）",
+   "url": "https://www.hongutaisha.jp/",
+   "saw": "参拝時間 午前8:00〜午後5:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮大社 宝物殿（公式）",
+   "url": "https://www.hongutaisha.jp/tresure",
+   "saw": "土日祝だけ開館、9:00〜16:00（12:00〜13:30は閉館）、大人300円・小人100円（2026-11-24 の確認）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 熊野本宮大社",
+   "url": "https://www.hongu.jp/kumanokodo/hongu-taisya/",
+   "saw": "本殿へと続く158段の石段",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 大斎原",
+   "url": "https://www.hongu.jp/kumanokodo/hongu-taisya/ooyunohara/",
+   "saw": "本宮大社から500mほど、大鳥居は高さ約34m・幅約42m、本宮大社から徒歩10分ほど",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 つぼ湯",
+   "url": "https://www.hongu.jp/onsen/yunomine/tuboyu/",
+   "saw": "6:00〜21:00（20:30受付終了）、不定休。大人800円・12歳未満400円、30分交代制、公衆浴場の番台で番号札。2〜3人まで。つぼ湯の券で一般湯かくすり湯に1回入れる。公衆浴場 一般湯400円・くすり湯600円（6:00〜21:00）。タトゥーの記載なし（更新 2026-01-05）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 食べる",
+   "url": "https://www.hongu.jp/eat/",
+   "saw": "茶房 珍重庵 本宮店 9:00〜16:00 水曜休み（夏・秋・GWは無休）／お食事しもじ 9:00〜14:00（食事は11時から）水曜休み／喫茶きっちん 9:30〜15:30 第四日曜休み／茶房 靖 9:00〜17:30（LO17:00）水曜休み（不定休）／B&B Cafe ほんぐう ランチ11:00〜15:00（LO14:30）不定休／湯の峰温泉売店食堂 11:00〜20:30（15〜17時は休憩の場合あり）月曜休み／喫茶こぶち（川湯）11:00〜14:00・17:00〜20:00（LO19:30）不定休／御食事処ときわや（川湯）17:00〜22:30（LO22:00）不定休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 仙人風呂",
+   "url": "https://www.hongu.jp/onsen/kawayu/senninburo/",
+   "saw": "期間 12月〜2月末日（天候で開湯が遅れることあり）、6:30〜22:00（最終入場21:30）、無料、更衣室あり。天候・川の水位・水温で入れない日あり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 川湯温泉",
+   "url": "https://www.hongu.jp/onsen/kawayu/",
+   "saw": "仙人風呂は12月から翌年2月まで。水着着用。宿泊者以外は川原を掘るスコップを持参",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 川湯温泉公衆浴場",
+   "url": "https://www.hongu.jp/onsen/kawayu/kawayu-kousyuu/",
+   "saw": "6:30〜20:00（19:30受付まで）、火曜休み、大人300円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野本宮観光協会 渡瀬温泉",
+   "url": "https://www.hongu.jp/onsen/wataze/",
+   "saw": "わたらせ温泉 大露天風呂 6:00〜22:00（最終受付21:30）大人1,000円。家族専用貸切露天風呂 8:00〜19:00 大人1,800円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "田辺市熊野ツーリズムビューロー 大日越",
+   "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/dainichi-goe/",
+   "saw": "熊野本宮大社〜湯の峰温泉、約2km、1〜2時間、上り約250m・下り約190m。鼻欠地蔵、月見ヶ丘神社。両端にバスがある",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "田辺市熊野ツーリズムビューロー 発心門王子〜本宮大社",
+   "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/hosshinmon-oji-to-kumano-hongu-taisha/",
+   "saw": "約7.5km、2〜3時間、上り約190m・下り約460m。伏拝王子に休憩所",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html",
+   "saw": "12/1 16:50、12/15 16:51",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3106.html",
+   "saw": "6/1 19:06、6/15 19:13",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "紀伊勝浦駅（新宮へ）",
+    "en": "Kii-Katsuura Station (to Shingu)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus stop"
+   },
+   "blurb": {
+    "ja": "新宮までは、JRで20分ほど（240円）か、駅前からバスで35〜50分（630円）。新宮から本宮へは、川沿いを1時間ほどバスで上ります。",
+    "en": "To Shingu: about 20 minutes by JR (¥240) or 35–50 minutes by bus from in front of the station (¥630). From Shingu, the bus climbs along the river to Hongu in about an hour."
+   },
+   "caution": {
+    "ja": "バスは現金かクレジットカードのタッチ決済。交通系ICカードは使えません",
+    "en": "Buses: cash or contactless credit card. IC cards don’t work"
+   },
+   "lat": 33.628108,
+   "lng": 135.941826,
+   "text": {
+    "ja": "紀伊勝浦駅（新宮へ）\n\nJR紀伊勝浦7:40発で新宮8:03着（240円）。新宮駅前8:40発のバス（51系統、本宮大社前ゆき）で本宮大社前9:39着（1,560円）。バスだけなら、紀伊勝浦駅7:30発で新宮駅8:18着。朝ごはんは、宿で早めにとるか、本宮の茶店（珍重庵は9:00から）で。\n\n・勝浦から新宮へ：JR（ICOCA などの交通系ICカードで乗れます）か、駅前から熊野御坊南海バス（30分ごと、新宮駅まで630円、熊野速玉大社前まで580円）。\n・新宮から本宮へ：熊野御坊南海バスの川丈線（51〜54系統）と、奈良交通の八木新宮線（301・302系統）。どちらも本宮大社前まで1時間ほど（新宮駅から1,560円）。1日に数本なので、乗る便を先に決めておきます。\n・熊野御坊南海バスは、現金かクレジットカードのタッチ決済（Visa・Mastercard・JCB など）。交通系ICカードは使えません。奈良交通・龍神バスの支払い方法は要確認なので、現金も持って。\n・熊野御坊南海バスだけで回る日は「悠遊フリー乗車券」（1日3,600円・2日4,200円）も。勝浦・那智山・新宮・本宮・湯の峰・川湯の路線で乗り降り自由です（奈良交通・龍神バスは使えません）。勝浦駅前・新宮駅前のバスのきっぷ売り場か「乗換案内」アプリで。\n・熊野古道の中辺路（なかへち）を何日も歩く人の多くは、紀伊田辺からバスで山に入り、本宮まで歩いて、本宮からバスで新宮へ出ます。このマップは、その終わりの部分（本宮・湯の峰・新宮）を、勝浦の宿から1日で回る形です。\n\nおすすめ出発時間：7:40（JR紀伊勝浦駅）",
+    "en": "Kii-Katsuura Station (to Shingu)\n\nJR from Kii-Katsuura at 7:40 to Shingu (8:03, ¥240). The 8:40 bus from Shingu Station (route 51, for Hongu Taisha) arrives at Hongu Taisha-mae at 9:39 (¥1,560). By bus only: 7:30 from Kii-Katsuura Station, Shingu Station 8:18. Eat breakfast early at your hotel, or at a tea house in Hongu (Chinchoan opens at 9:00).\n\n• Katsuura to Shingu: JR (IC cards such as ICOCA work) or the Kumano Gobo Nankai bus from in front of the station (every 30 minutes; ¥630 to Shingu Station, ¥580 to Hayatama Taisha-mae).\n• Shingu to Hongu: Kumano Gobo Nankai’s Kawatake Line (routes 51–54) and Nara Kotsu’s Yagi–Shingu Line (routes 301/302). Both take about an hour to Hongu Taisha-mae (¥1,560 from Shingu Station). There are only a few a day, so decide which bus you’ll take first.\n• Kumano Gobo Nankai buses take cash or contactless credit cards (Visa, Mastercard, JCB and others); IC cards don’t work. For Nara Kotsu and Ryujin buses, check how to pay and carry cash.\n• If you ride only Kumano Gobo Nankai buses, the Yuyu Free Pass (¥3,600 for 1 day, ¥4,200 for 2) covers its routes around Katsuura, Mt. Nachi, Shingu, Hongu, Yunomine and Kawayu (not Nara Kotsu or Ryujin). Buy it at the bus ticket windows at Katsuura or Shingu station, or in the Norikae Annai app.\n• Most people walking the Nakahechi route of the Kumano Kodo over several days take a bus from Kii-Tanabe into the mountains, walk to Hongu, then ride the bus from Hongu down to Shingu. This map covers the end of that journey (Hongu, Yunomine and Shingu) as a day out from a hotel in Katsuura.\n\nRecommended departure time: 7:40 (JR Kii-Katsuura)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR紀伊勝浦駅",
+      "en": "JR Kii-Katsuura Station"
+     },
+     "lat": 33.628108,
+     "lng": 135.941826,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "勝浦〜新宮のバス（PDF）",
+      "en": "Katsuura–Shingu buses (PDF)"
+     },
+     "url": {
+      "ja": "https://www2.tb-kumano.jp/en/transport/pdf/Katsuura-Nachi-Shingu-bus.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Katsuura-Nachi-Shingu-bus.pdf"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "川丈線の時刻表（PDF、2026年4月1日改正）",
+      "en": "Shingu–Hongu buses (PDF, English)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%80%BB2026R8.4.1-%E5%B7%9D%E4%B8%88%E7%B7%9A%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Shingu-to-Hongu-Totsukawa-Gojo-bus.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "悠遊フリー乗車券",
+      "en": "Yuyu Free Pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/tickets/free-pass-ticket/",
+      "en": "https://kumanogobobus.nankai-nanki.jp/tickets/free-pass-ticket/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "タッチ決済の案内（熊野御坊南海バス）",
+      "en": "Contactless payment (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+      "en": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "熊野古道 中辺路（田辺市熊野ツーリズムビューロー）",
+      "en": "Kumano Kodo Nakahechi (Tanabe City Kumano Tourism Bureau)"
+     },
+     "url": {
+      "ja": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
+      "en": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "2027年2月25日から運賃が上がる予定",
+      "en": "Bus fares due to rise on 25 Feb 2027"
+     },
+     "text": {
+      "ja": "熊野御坊南海バスは、2027年2月25日から運賃を上げる予定です（国に申請中。平均で約13％）。",
+      "en": "Kumano Gobo Nankai Bus plans to raise fares from 25 February 2027 (awaiting approval; about 13% on average)."
+     },
+     "from": "2026-11-30",
+     "to": "2027-03-31",
+     "url": "https://kumanogobobus.nankai-nanki.jp/news/%E3%80%9010%E6%9C%8821%E6%97%A5%E3%80%91%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%81%AE%E9%81%8B%E8%B3%83%E5%A4%89%E6%9B%B4%E8%AA%8D%E5%8F%AF%E7%94%B3%E8%AB%8B%E3%81%AB%E3%81%A4%E3%81%8D%E3%81%BE/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "勝浦→新宮 JR240円・バス630円。新宮駅→本宮大社前 バス1,560円",
+       "en": "Katsuura → Shingu: JR ¥240, bus ¥630. Shingu Sta. → Hongu Taisha-mae: bus ¥1,560"
+      },
+      "until": "2027-02-24",
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "バスは現金かタッチ決済（ICカード不可）。JRはICOCAなどOK",
+       "en": "Buses: cash or contactless card (no IC cards). JR: ICOCA etc. OK"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻と運賃は熊野御坊南海バスの時刻表・運賃表と田辺市熊野ツーリズムビューローの時刻表、JRは乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Bus times and fares from Kumano Gobo Nankai Bus and the Tanabe City Kumano Tourism Bureau; JR from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "hongu",
+   "name": {
+    "ja": "熊野本宮大社（くまのほんぐうたいしゃ）とお昼",
+    "en": "Kumano Hongu Taisha, and lunch"
+   },
+   "kind": {
+    "ja": "神社（熊野三山の中心）",
+    "en": "Shrine (the heart of Kumano)"
+   },
+   "blurb": {
+    "ja": "のぼりが並ぶ158段の石段を上ると、檜皮葺（ひわだぶき）の社殿。全国の熊野神社の総本宮で、熊野古道の目的地です。",
+    "en": "Climb 158 steps lined with banners to halls roofed in cypress bark. This is the head shrine of all Kumano shrines in Japan, and the goal of the Kumano Kodo."
+   },
+   "caution": {
+    "ja": "参拝は8:00〜17:00。宝物殿は土日祝だけ",
+    "en": "Open 8:00–17:00. Treasure hall weekends and holidays only"
+   },
+   "lat": 33.840351,
+   "lng": 135.773633,
+   "text": {
+    "ja": "熊野本宮大社（くまのほんぐうたいしゃ）とお昼\n\n本宮大社前9:39着。団体のバスが来る前の、静かな時間です。\n\n杉木立の中の石段を上りきると神門があり、その奥に社殿が並びます。お参りのあとは、国道を渡って10分ほどの大斎原へ。\n\n・参拝は8:00〜17:00（公式サイト）。宝物殿は土日祝だけ、9:00〜16:00（12:00〜13:30は閉館）、大人300円。\n・バス停「本宮大社前」は、鳥居のすぐ前（世界遺産熊野本宮館の前）。\n・お昼は鳥居のまわりで（熊野本宮観光協会の案内）：茶房 珍重庵（9:00〜16:00、水曜休み、もうで餅・めはり寿し・そば）、お食事しもじ（食事は11:00〜14:00、水曜休み）、喫茶きっちん（9:30〜15:30、第4日曜休み、から揚げ定食・うどん）、B&B Cafe ほんぐう（ランチ11:00〜15:00、不定休、ビーガン対応のカレー）。水曜は、きっちんかB&B Cafeへ。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：9:40〜10:20",
+    "en": "Kumano Hongu Taisha, and lunch\n\nArrive 9:39, before the tour buses, while it is quiet.\n\nAt the top of the steps through the cedars is the shrine gate, with the halls beyond. After your visit, cross the main road and walk 10 minutes to Oyunohara.\n\n• Open 8:00–17:00 (shrine website). Treasure hall on weekends and holidays only, 9:00–16:00 (closed 12:00–13:30), ¥300.\n• The Hongu Taisha-mae bus stop is right in front of the torii (outside the Kumano Hongu Heritage Center).\n• Lunch near the torii (Kumano Hongu Tourist Association): Chinchoan (9:00–16:00, closed Wednesdays; mode-mochi, mehari-zushi, soba), Shimoji (meals 11:00–14:00, closed Wednesdays), Kissa Kitchen (9:30–15:30, closed the 4th Sunday; fried chicken set, udon), B&B Cafe Hongu (lunch 11:00–15:00, irregular closing days; vegan curry). On Wednesdays, go to Kitchen or B&B Cafe.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 9:40–10:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "熊野本宮大社",
+      "en": "Kumano Hongu Taisha"
+     },
+     "lat": 33.840351,
+     "lng": 135.773633,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E9%87%8E%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE"
+    },
+    {
+     "label": {
+      "ja": "バス停 本宮大社前",
+      "en": "Bus stop Hongu Taisha-mae"
+     },
+     "lat": 33.838631,
+     "lng": 135.775364,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "熊野本宮大社",
+      "en": "Kumano Hongu Taisha (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hongutaisha.jp/",
+      "en": "https://www.hongutaisha.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "本宮の食事処（熊野本宮観光協会）",
+      "en": "Places to eat in Hongu (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hongu.jp/eat/",
+      "en": "https://www.hongu.jp/eat/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "熊野本宮観光協会",
+      "en": "Kumano Hongu Tourist Association"
+     },
+     "url": {
+      "ja": "https://www.hongu.jp/",
+      "en": "https://www.hongu.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "参拝 8:00〜17:00",
+       "en": "Open 8:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料。宝物殿300円（土日祝）",
+       "en": "Grounds free; treasure hall ¥300 (weekends/holidays)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "参拝時間は熊野本宮大社の公式サイト、石段の数とお店は熊野本宮観光協会の案内で確かめました。",
+     "en": "Hours from the shrine’s website; the steps and restaurants from the Kumano Hongu Tourist Association."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hongu-w1.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tanabe_Kumano_Hongu-Taisha_Shin-mon_South_Side_1.jpg"
+     }
+    },
+    {
+     "file": "hongu-w2.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tanabe_Kumano_Hongu-Taisha_Stairs_05.jpg"
+     }
+    },
+    {
+     "file": "hongu-w3.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Kumano_Hongu_Taisha_World_heritage_%E7%86%8A%E9%87%8E%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE75.JPG"
+     }
+    },
+    {
+     "file": "hongu-w4.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tanabe_Kumano_Hongu-Taisha_Ichi-no-Torii.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "oyunohara",
+   "name": {
+    "ja": "大斎原（おおゆのはら）",
+    "en": "Oyunohara"
+   },
+   "kind": {
+    "ja": "本宮大社のもとの場所・大鳥居",
+    "en": "Original site of Hongu Taisha, great torii"
+   },
+   "blurb": {
+    "ja": "田んぼの中のまっすぐな道の先に、高さ約34mの大鳥居。近づくほど、その大きさがわかります。",
+    "en": "At the end of a straight path through the rice fields stands a torii about 34 metres tall. The closer you get, the bigger it feels."
+   },
+   "lat": 33.834654,
+   "lng": 135.774411,
+   "text": {
+    "ja": "大斎原（おおゆのはら）\n\n本宮大社から歩いて10分。\n\n熊野本宮大社がもともとあった、川の中州です。1889年（明治22年）の大水害で社殿の多くが流され、残った社殿がいまの場所に移されました。鳥居の奥の森の中には、石の祠が静かに残っています。\n\n・本宮大社から歩いて10分ほど。大鳥居は高さ約34m・幅約42m（熊野本宮観光協会）。\n・自由に歩けます（無料）。春は桜がきれいです。\n・すぐ横のバス停「大日越登り口」から、湯の峰温泉へ山を越える熊野古道「大日越」が始まります。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：10:25〜10:50",
+    "en": "Oyunohara\n\nTen minutes’ walk from the shrine.\n\nThis river island is where Kumano Hongu Taisha originally stood. Most of its halls were swept away in the great flood of 1889, and the surviving ones were moved to today’s site. In the woods behind the torii, stone shrines still stand quietly.\n\n• About 10 minutes’ walk from Hongu Taisha. The great torii is about 34 m tall and 42 m wide (Kumano Hongu Tourist Association).\n• Open any time, free. Lovely with cherry blossom in spring.\n• Right by the Dainichi-goe Nobori-guchi bus stop, the Dainichi-goe trail of the Kumano Kodo starts its climb over the hill to Yunomine Onsen.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 10:25–10:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大斎原",
+      "en": "Oyunohara"
+     },
+     "lat": 33.834654,
+     "lng": 135.774411,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%96%8E%E5%8E%9F"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大斎原（熊野本宮観光協会）",
+      "en": "Oyunohara (Kumano Hongu Tourist Association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hongu.jp/kumanokodo/hongu-taisya/ooyunohara/",
+      "en": "https://www.hongu.jp/kumanokodo/hongu-taisya/ooyunohara/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "自由に歩けます（無料）",
+       "en": "Open any time (free)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "大鳥居の大きさと歩く時間は熊野本宮観光協会の案内で確かめました。",
+     "en": "Torii size and walking time from the Kumano Hongu Tourist Association."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "oyunohara-w1.jpg",
+     "credit": {
+      "author": "Douglas Perkins",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torii_at_Oyunohara_01.jpg"
+     }
+    },
+    {
+     "file": "oyunohara-w2.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Dainichigoe_World_heritage01.JPG"
+     }
+    },
+    {
+     "file": "oyunohara-w3.jpg",
+     "credit": {
+      "author": "Yanajin33",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano-hong%C3%BB-taisha_Shrine_-_Torii_at_%C3%94yunohara.jpg"
+     }
+    },
+    {
+     "file": "oyunohara-w4.jpg",
+     "credit": {
+      "author": "baggio4ever",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%86%8A%E9%87%8E%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE_%E5%A4%A7%E6%96%8E%E5%8E%9F4_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "dainichi",
+   "name": {
+    "ja": "熊野古道 大日越（だいにちごえ）",
+    "en": "Kumano Kodo: the Dainichi-goe trail"
+   },
+   "kind": {
+    "ja": "山道（1〜2時間）",
+    "en": "Mountain trail (1–2 hours)"
+   },
+   "blurb": {
+    "ja": "大斎原から山をひとつ越えて、湯の峰温泉へ下りる熊野古道。杉林の石段と木の根の道を、1〜2時間。",
+    "en": "A Kumano Kodo trail over one hill from Oyunohara down to Yunomine Onsen: stone steps and root-laced paths through the cedars, 1–2 hours."
+   },
+   "caution": {
+    "ja": "上り下りのある山道。暗くなる前に歩き終える",
+    "en": "A real mountain path: finish before dark"
+   },
+   "lat": 33.83221,
+   "lng": 135.76908,
+   "text": {
+    "ja": "熊野古道 大日越（だいにちごえ）\n\n大斎原の横から山道へ。休みながら歩いて、湯の峰温泉に12:40ごろ。\n\n昔の人も、本宮にお参りしたあと、この道で湯の峰へ湯垢離（ゆごり）に向かいました。尾根には鼻欠地蔵（はなかけじぞう）、斜面の古い森の中には月見ヶ丘神社があります。\n\n・約2km、1〜2時間、上り約250m・下り約190m（田辺市熊野ツーリズムビューロー）。本宮側はバス停「大日越登り口」（大斎原のすぐ横）から。\n・山道なので、歩きやすい靴と飲み物を。雨のあとは石と木の根がすべります。\n・冬は日が短く、12月の日の入りは16時50分ごろ（和歌山市。国立天文台）。山の中はそれより早く暗くなるので、15時ごろまでには歩き始めます。\n・もっと歩きたい人は、本宮大社前から龍神バスで発心門王子（ほっしんもんおうじ）へ上がり（9:30・10:30・12:15発、15分）、本宮大社まで下る道（約7.5km、2〜3時間）も。途中の伏拝王子（ふしおがみおうじ）には休憩所があります。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：10:55〜12:40",
+    "en": "Kumano Kodo: the Dainichi-goe trail\n\nFrom beside Oyunohara into the hills, reaching Yunomine Onsen around 12:40 with breaks.\n\nPilgrims of old took this path after visiting Hongu, heading to Yunomine to purify themselves in the hot water. On the ridge stands the Hanakake Jizo, and in an old grove on the slope is Tsukimigaoka Shrine.\n\n• About 2 km, 1–2 hours, about 250 m up and 190 m down (Tanabe City Kumano Tourism Bureau). On the Hongu side it starts by the Dainichi-goe Nobori-guchi bus stop, next to Oyunohara.\n• It is a mountain path: wear good shoes and carry water. After rain the stones and roots get slippery.\n• Winter days are short: sunset in December is about 16:50 (Wakayama City, National Astronomical Observatory), and it gets dark earlier in the hills, so start by about 15:00.\n• Want a longer walk? Take the Ryujin bus from Hongu Taisha-mae up to Hosshinmon-oji (9:30, 10:30, 12:15; 15 minutes) and walk back down to Hongu Taisha (about 7.5 km, 2–3 hours), passing a rest stop at Fushiogami-oji.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 10:55–12:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大日越（本宮側の入口）",
+      "en": "Dainichi-goe (Hongu end)"
+     },
+     "lat": 33.83221,
+     "lng": 135.76908,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%97%A5%E8%B6%8A%20%E7%99%BB%E3%82%8A%E5%8F%A3%20%E6%9C%AC%E5%AE%AE"
+    },
+    {
+     "label": {
+      "ja": "発心門王子",
+      "en": "Hosshinmon-oji"
+     },
+     "lat": 33.861746,
+     "lng": 135.7206,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BA%E5%BF%83%E9%96%80%E7%8E%8B%E5%AD%90"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大日越（田辺市熊野ツーリズムビューロー）",
+      "en": "Dainichi-goe (Tanabe City Kumano Tourism Bureau)"
+     },
+     "url": {
+      "ja": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/dainichi-goe/",
+      "en": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/dainichi-goe/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "発心門王子〜本宮大社",
+      "en": "Hosshinmon-oji to Hongu Taisha"
+     },
+     "url": {
+      "ja": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/hosshinmon-oji-to-kumano-hongu-taisha/",
+      "en": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/hosshinmon-oji-to-kumano-hongu-taisha/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "発心門王子へのバス（PDF）",
+      "en": "Buses to Hosshinmon-oji (PDF)"
+     },
+     "url": {
+      "ja": "https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Hongu-Hosshinmon-oji-bus.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Hongu-Hosshinmon-oji-bus.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "約2km・1〜2時間（無料）",
+       "en": "About 2 km, 1–2 hours (free)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "距離・時間・高低差は田辺市熊野ツーリズムビューロー、日の入りは国立天文台の暦で確かめました。",
+     "en": "Distance, time and climb from the Tanabe City Kumano Tourism Bureau; sunset from the National Astronomical Observatory."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "dainichi-w1.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Dainichigoe_World_heritage33.JPG"
+     }
+    },
+    {
+     "file": "dainichi-w2.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Dainichigoe_World_heritage22.JPG"
+     }
+    },
+    {
+     "file": "dainichi-w3.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Dainichigoe_World_heritage48.JPG"
+     }
+    },
+    {
+     "file": "dainichi-w4.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_Dainichigoe_World_heritage65.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "yunomine",
+   "name": {
+    "ja": "湯の峰温泉のつぼ湯",
+    "en": "Tsuboyu at Yunomine Onsen"
+   },
+   "kind": {
+    "ja": "温泉（世界遺産の湯、30分交代）",
+    "en": "Hot spring (World Heritage bath, 30-minute turns)"
+   },
+   "blurb": {
+    "ja": "川のほとりの小さな小屋の中に、岩をくりぬいたような湯船。世界遺産の一部で、実際に入れる温泉です。",
+    "en": "Inside a small hut by the stream is a bath that looks hollowed out of the rock. It is part of a World Heritage Site, and you can actually bathe in it."
+   },
+   "caution": {
+    "ja": "30分交代で、混むと待ちます。タトゥーの決まりは公式に記載なし（要確認）",
+    "en": "30-minute turns; you may wait. Tattoo rules not stated (please check)"
+   },
+   "lat": 33.829189,
+   "lng": 135.757721,
+   "text": {
+    "ja": "湯の峰温泉のつぼ湯\n\nお昼は湯の峰温泉売店食堂（月曜休み）で。そのあと、公衆浴場の番台でつぼ湯の番号札を。帰りは湯の峰温泉14:34発の奈良交通バスで、熊野速玉大社前15:40着（新宮駅まで1,570円）。\n\n谷あいの小さな温泉地で、川のあちこちから湯けむりが上がります。湯の色は日によって変わるといわれます。\n\n・つぼ湯：6:00〜21:00（受付20:30まで）、不定休。大人800円・12歳未満400円。貸し切りで30分ずつ交代、2〜3人まで（熊野本宮観光協会）。\n・受付は近くの公衆浴場の番台で、番号札をもらって順番を待ちます。つぼ湯の券で、公衆浴場の一般湯かくすり湯にも1回入れます（シャンプーと石けんは一般湯だけ）。\n・つぼ湯のタトゥーの決まりは、公式の案内に書かれていません（要確認）。\n・川沿いの「湯筒（ゆづつ）」では、92℃の源泉で卵や野菜をゆでられます（材料は近くの店で）。\n・食事は湯の峰温泉売店食堂（11:00〜20:30、15〜17時は休むことあり、月曜休み。熊野本宮観光協会）。\n・人目が気になる人には、バスで10分ほどの渡瀬温泉に、家族専用の貸切露天風呂もあります（わたらせ温泉、8:00〜19:00、大人1,800円。タトゥーの決まりは要確認）。\n・写真は2024年9月24〜25日。\n\nおすすめ訪問時間：12:40〜14:30",
+    "en": "Tsuboyu at Yunomine Onsen\n\nLunch at the Yunomine Onsen shop canteen (closed Mondays), then get a Tsuboyu number at the public bath. Leave on the 14:34 Nara Kotsu bus, arriving at Hayatama Taisha-mae at 15:40 (¥1,570 to Shingu Station).\n\nA small hot-spring village in a narrow valley, with steam rising from the stream here and there. The water is said to change colour from day to day.\n\n• Tsuboyu: 6:00–21:00 (last entry 20:30), irregular closing days. ¥800, under-12s ¥400. Private use in 30-minute turns, up to 2–3 people (Kumano Hongu Tourist Association).\n• Get a numbered ticket at the counter of the public bath nearby and wait for your turn. The Tsuboyu ticket also gets you one bath at the public bath (shampoo and soap only in the general bath).\n• Tsuboyu’s tattoo rules are not stated in the official information (please check).\n• At the yuzutsu by the stream you can boil eggs and vegetables in the 92°C spring water (buy them at the shops nearby).\n• Food: Yunomine Onsen Baiten Shokudo (11:00–20:30, may break 15:00–17:00, closed Mondays; Kumano Hongu Tourist Association).\n• If you’d rather bathe out of sight, Watarase Onsen, about 10 minutes away by bus, has private family open-air baths (Watarase Onsen, 8:00–19:00, ¥1,800; tattoo rules: please check).\n• Photos from 24–25 September 2024.\n\nRecommended visit time: 12:40–14:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "つぼ湯",
+      "en": "Tsuboyu"
+     },
+     "lat": 33.829189,
+     "lng": 135.757721,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%BC%E6%B9%AF%20%E6%B9%AF%E3%81%AE%E5%B3%B0%E6%B8%A9%E6%B3%89"
+    },
+    {
+     "label": {
+      "ja": "バス停 湯の峰温泉",
+      "en": "Bus stop Yunomine Onsen"
+     },
+     "lat": 33.828724,
+     "lng": 135.757448,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E3%81%AE%E5%B3%B0%E6%B8%A9%E6%B3%89%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "つぼ湯・公衆浴場（熊野本宮観光協会）",
+      "en": "Tsuboyu and public bath (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hongu.jp/onsen/yunomine/tuboyu/",
+      "en": "https://www.hongu.jp/onsen/yunomine/tuboyu/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "渡瀬温泉（貸切露天風呂）",
+      "en": "Watarase Onsen (private baths, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hongu.jp/onsen/wataze/",
+      "en": "https://www.hongu.jp/onsen/wataze/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "本宮・湯の峰・川湯のバス（PDF）",
+      "en": "Hongu–Yunomine–Kawayu buses (PDF)"
+     },
+     "url": {
+      "ja": "https://www2.tb-kumano.jp/en/transport/pdf/Hongu-Kawayu-Yunomine-bus.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Hongu-Kawayu-Yunomine-bus.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "つぼ湯 6:00〜21:00（受付20:30まで）",
+       "en": "Tsuboyu 6:00–21:00 (last entry 20:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "つぼ湯 大人800円（公衆浴場にも1回入れる）",
+       "en": "Tsuboyu ¥800 (includes one public bath)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "湯の峰温泉→本宮大社前 310円",
+       "en": "Yunomine Onsen → Hongu Taisha-mae ¥310"
+      },
+      "until": "2027-02-24",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は熊野本宮観光協会の案内（2026年1月5日更新）で確かめました。タトゥーの決まりは見つかりませんでした。",
+     "en": "Hours and fees from the Kumano Hongu Tourist Association (updated 5 Jan 2026). No tattoo policy found."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "yunomine-1.jpg",
+    "yunomine-2.jpg",
+    "yunomine-3.jpg",
+    "yunomine-4.jpg",
+    "yunomine-5.jpg",
+    "yunomine-6.jpg",
+    "yunomine-7.jpg",
+    "yunomine-8.jpg",
+    "yunomine-9.jpg",
+    "yunomine-10.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "hayatama",
+   "name": {
+    "ja": "熊野速玉大社（くまのはやたまたいしゃ）",
+    "en": "Kumano Hayatama Taisha"
+   },
+   "kind": {
+    "ja": "神社（熊野三山のひとつ）",
+    "en": "Shrine (one of the three grand shrines of Kumano)"
+   },
+   "blurb": {
+    "ja": "新宮の町なかにある、朱塗りの社殿の神社。熊野三山のうち、ここだけが海に近い町の中にあります。",
+    "en": "A shrine of vermilion halls in the middle of Shingu town: of the three grand shrines of Kumano, the only one in a town near the sea."
+   },
+   "caution": {
+    "ja": "門は6:00〜17:00。熊野神宝館は9:00〜16:00",
+    "en": "Gates 6:00–17:00; treasure museum 9:00–16:00"
+   },
+   "lat": 33.732297,
+   "lng": 135.983682,
+   "text": {
+    "ja": "熊野速玉大社（くまのはやたまたいしゃ）\n\n速玉大社前15:40着。門は17:00、神宝館は16:00まで。\n\n朱色の鳥居と太鼓橋をくぐると、白い砂利の境内に朱塗りの社殿が並びます。境内には、大きな梛（なぎ）の木があります。\n\n・門は6:00〜17:00、授与所は8:00〜17:00、熊野神宝館は9:00〜16:00（祭りや行事で変わることあり。神社のよくある質問）。神宝館の料金は要確認。\n・バス停「速玉大社前」から歩いて5分ほど。新宮駅からは歩いて15分ほど。\n・那智（熊野那智大社）、本宮（熊野本宮大社）とあわせて熊野三山。那智山は別のマップ「那智山と勝浦」にあります。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：15:45〜16:30",
+    "en": "Kumano Hayatama Taisha\n\nArrive at Hayatama Taisha-mae at 15:40. Gates close at 17:00, the museum at 16:00.\n\nPass under the vermilion torii and over the arched bridge, and vermilion halls stand on a courtyard of white gravel. In the grounds is a great nagi tree.\n\n• Gates 6:00–17:00, amulet counter 8:00–17:00, Kumano Treasure Museum 9:00–16:00 (can change for festivals; shrine FAQ). Museum fee: please check.\n• About 5 minutes’ walk from the Hayatama Taisha-mae bus stop, or 15 minutes from Shingu Station.\n• With Kumano Nachi Taisha and Kumano Hongu Taisha it forms the three grand shrines of Kumano. Mt. Nachi has its own map, “Mt. Nachi & Katsuura”.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 15:45–16:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "熊野速玉大社",
+      "en": "Kumano Hayatama Taisha"
+     },
+     "lat": 33.732297,
+     "lng": 135.983682,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E9%87%8E%E9%80%9F%E7%8E%89%E5%A4%A7%E7%A4%BE"
+    },
+    {
+     "label": {
+      "ja": "バス停 速玉大社前",
+      "en": "Bus stop Hayatama Taisha-mae"
+     },
+     "lat": 33.731557,
+     "lng": 135.984881,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%80%9F%E7%8E%89%E5%A4%A7%E7%A4%BE%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "熊野速玉大社",
+      "en": "Kumano Hayatama Taisha (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanohayatama.jp/",
+      "en": "https://kumanohayatama.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "門 6:00〜17:00。熊野神宝館 9:00〜16:00",
+       "en": "Gates 6:00–17:00; museum 9:00–16:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料",
+       "en": "Grounds free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間は熊野速玉大社の公式サイトで確かめました。",
+     "en": "Hours from the shrine’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hayatama-w1.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_pilgrimage_route_Kumano_Hayatama_Taisha_World_heritage_%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93_%E7%86%8A%E9%87%8E%E9%80%9F%E7%8E%89%E5%A4%A7%E7%A4%BE02.JPG"
+     }
+    },
+    {
+     "file": "hayatama-w2.jpg",
+     "credit": {
+      "author": "Tetsuhiro Terada",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Entrance%2C_Kumano_Hayatama_Shrine_-_May_23%2C_2019.jpg"
+     }
+    },
+    {
+     "file": "hayatama-w3.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_pilgrimage_route_Kumano_Hayatama_Taisha_World_heritage_%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93_%E7%86%8A%E9%87%8E%E9%80%9F%E7%8E%89%E5%A4%A7%E7%A4%BE01.JPG"
+     }
+    },
+    {
+     "file": "hayatama-w4.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shingu_Kumano_Hayatama-taisha_Haiden_Exterior_11.jpg"
+     }
+    },
+    {
+     "file": "hayatama-w5.jpg",
+     "credit": {
+      "author": "Nekosuki",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_pilgrimage_route_Kumano_Hayatama_Taisha_World_heritage_%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93_%E7%86%8A%E9%87%8E%E9%80%9F%E7%8E%89%E5%A4%A7%E7%A4%BE08.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "kamikura",
+   "name": {
+    "ja": "神倉神社（かみくらじんじゃ）とゴトビキ岩",
+    "en": "Kamikura Shrine and Gotobiki-iwa"
+   },
+   "kind": {
+    "ja": "神社（538段の石段の上）",
+    "en": "Shrine (at the top of 538 steps)"
+   },
+   "blurb": {
+    "ja": "538段の急な石段の上に、大きな岩「ゴトビキ岩」と小さな社。新宮の町と海を見下ろします。",
+    "en": "At the top of 538 steep steps, a huge rock, Gotobiki-iwa, and a small shrine, looking down over Shingu and the sea."
+   },
+   "caution": {
+    "ja": "急な石段。暗くなってからは登らない",
+    "en": "Very steep steps: don’t climb after dark"
+   },
+   "lat": 33.72425,
+   "lng": 135.98411,
+   "text": {
+    "ja": "神倉神社（かみくらじんじゃ）とゴトビキ岩\n\n昼の長い季節（4〜9月ごろ）だけ。速玉大社から歩いて15〜20分、石段を上り下りして1時間ほど。\n\n熊野の神々が最初に降りたと伝わる岩です。源頼朝が寄進したと伝わる、自然石を積んだ急な石段「男坂」を上ります。\n\n・石段はとても急です。スニーカーなど歩きやすい靴で、歩きながらの撮影はやめましょう（熊野速玉大社の案内）。なだらかな「女坂」もあります。\n・熊野速玉大社から歩いて15〜20分ほど。\n・冬（11〜2月ごろ）は16時台に暗くなるので、速玉大社のあとでは時間が足りません。昼の長い季節に。\n・毎年2月6日の夜は「御燈祭り（おとうまつり）」。松明を持った白装束の人たちが石段を駆け下ります。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：16:35〜17:40（選んだとき）",
+    "en": "Kamikura Shrine and Gotobiki-iwa\n\nOnly in the long days (about April to September): 15–20 minutes’ walk from Hayatama Taisha, then about an hour up and down the steps.\n\nThe rock where, it is said, the gods of Kumano first came down to earth. You climb the Otoko-zaka, a steep stair of natural stones said to have been donated by Minamoto no Yoritomo.\n\n• The steps are very steep. Wear trainers or similar, and don’t take photos while climbing (Kumano Hayatama Taisha). There is a gentler path, Onna-zaka, too.\n• About 15–20 minutes’ walk from Kumano Hayatama Taisha.\n• In winter (roughly November to February) it gets dark before 17:00, so there isn’t time after Hayatama Taisha. Go in the long days of the year.\n• On the night of 6 February every year is the Oto Matsuri fire festival, when men in white race down the steps with torches.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 16:35–17:40 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "神倉神社",
+      "en": "Kamikura Shrine"
+     },
+     "lat": 33.72425,
+     "lng": 135.98411,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%80%89%E7%A5%9E%E7%A4%BE%20%E6%96%B0%E5%AE%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "神倉神社（熊野速玉大社）",
+      "en": "Kamikura Shrine (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanohayatama.jp/gotobiki/",
+      "en": "https://kumanohayatama.jp/gotobiki/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "石段と注意は熊野速玉大社の公式サイトで確かめました。歩く時間は地図上の道のりからの目安です。",
+     "en": "Steps and safety notes from Kumano Hayatama Taisha’s website; the walking time is estimated from map distances."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kamikura-w1.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kamikura-jinja%2C_shaden.jpg"
+     }
+    },
+    {
+     "file": "kamikura-w2.jpg",
+     "credit": {
+      "author": "helohelon",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E5%80%89%E7%A5%9E%E7%A4%BE_%E7%9F%B3%E6%AE%B5_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "kamikura-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Kamikura-jinja08s1680.jpg"
+     }
+    },
+    {
+     "file": "kamikura-w4.jpg",
+     "credit": {
+      "author": "ikedas",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E5%80%89%E7%A5%9E%E7%A4%BE_-_panoramio_%281%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "kaeri",
+   "name": {
+    "ja": "新宮駅から勝浦へ（夜は勝浦で）",
+    "en": "Back from Shingu to Katsuura (evening in Katsuura)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus stop"
+   },
+   "blurb": {
+    "ja": "新宮駅から紀伊勝浦駅まで、JRで20分ほどか、バスで35〜50分。晩ごはんは勝浦の駅のまわりで。",
+    "en": "From Shingu Station to Kii-Katsuura: about 20 minutes by JR, or 35–50 minutes by bus. Dinner near Katsuura station."
+   },
+   "lat": 33.725606,
+   "lng": 135.99415,
+   "text": {
+    "ja": "新宮駅から勝浦へ（夜は勝浦で）\n\n速玉大社前17:34発のバスで紀伊勝浦駅18:09着（580円、毎日）。神倉神社に上った日は、JR新宮19:03発（19:28着）か新宮駅19:00発のバス（19:35着）。\n\n・JR 新宮→紀伊勝浦（240円）：平日 18:04→18:26、毎日 19:03→19:28、最終22:23→22:45（土日祝は18:04発がありません）。\n・バス 新宮駅→紀伊勝浦駅（630円、速玉大社前からは580円）：毎日 17:30・18:30・19:00・20:00・21:00発。速玉大社前は4分あと。\n・勝浦の晩ごはんと温泉は、別のマップ「那智山と勝浦」の「勝浦の夜」に。\n・写真は2024年9月（1枚目は新宮駅の川丈線のバス）。\n\nおすすめ出発時間：17:34（速玉大社前のバス）",
+    "en": "Back from Shingu to Katsuura (evening in Katsuura)\n\nThe 17:34 bus from Hayatama Taisha-mae reaches Kii-Katsuura Station at 18:09 (¥580, daily). After Kamikura Shrine, take JR at 19:03 from Shingu (19:28) or the 19:00 bus from Shingu Station (19:35).\n\n• JR Shingu → Kii-Katsuura (¥240): weekdays 18:04→18:26; daily 19:03→19:28; last 22:23→22:45 (no 18:04 at weekends).\n• Bus Shingu Station → Kii-Katsuura Station (¥630; ¥580 from Hayatama Taisha-mae): daily at 17:30, 18:30, 19:00, 20:00, 21:00. It passes Hayatama Taisha-mae 4 minutes later.\n• For dinner and baths in Katsuura, see “Evening in Katsuura” on the separate map “Mt. Nachi & Katsuura”.\n• Photos from September 2024 (photo 1: a Kawatake Line bus at Shingu Station).\n\nRecommended departure time: 17:34 (Hayatama Taisha-mae bus)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR新宮駅",
+      "en": "JR Shingu Station"
+     },
+     "lat": 33.725606,
+     "lng": 135.99415,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%AE%E9%A7%85%20%E5%92%8C%E6%AD%8C%E5%B1%B1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "新宮→勝浦のバス（PDF）",
+      "en": "Shingu → Katsuura buses (PDF)"
+     },
+     "url": {
+      "ja": "https://www2.tb-kumano.jp/en/transport/pdf/Shingu-Nachi-Katsuura-bus.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Shingu-Nachi-Katsuura-bus.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "那智山と勝浦のマップ（勝浦の夜）",
+      "en": "Mt. Nachi & Katsuura map (evening)"
+     },
+     "url": {
+      "ja": "../nachi/",
+      "en": "../nachi/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "JR 平日18:04、毎日19:03・22:23発（25分）",
+       "en": "JR weekdays 18:04; daily 19:03, 22:23 (25 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "新宮駅 17:30・18:30・19:00・20:00・21:00発",
+       "en": "From Shingu Sta. 17:30, 18:30, 19:00, 20:00, 21:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "JRは乗換案内（2026年12月3日・5日）、バスは田辺市熊野ツーリズムビューローの時刻表（2026年4月1日）で確かめました。",
+     "en": "JR from a route planner (3 and 5 Dec 2026); buses from the Tanabe City Kumano Tourism Bureau (1 Apr 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "kaeri-1.jpg",
+    "kaeri-2.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1252 @@
+{
+ "id": "nachi",
+ "course": "late",
+ "_note": "那智山と勝浦（紀伊勝浦に泊まって1日。nachi/ のページ専用。形は eizan-line.json と同じ）。「9時ごろに出発」。勝浦駅9:05→大門坂9:23→大社→青岸渡寺・三重塔→那智の滝→那智の滝前12:34→紀伊勝浦駅12:58→にぎわい市場→ホテル浦島の忘帰洞→勝浦の夜。写真はオーナーの写真（2024-09・2025-07。nanki/img と写真アプリ）と、忘帰洞は Wikimedia Commons（一覧は scripts/nachi_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_nachi_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "紀伊勝浦",
+    "en": "Kii-Katsuura"
+   },
+   "title": {
+    "ja": "駅前からバスで那智山へ",
+    "en": "The bus to Mt. Nachi"
+   }
+  },
+  {
+   "first": 2,
+   "last": 5,
+   "area": {
+    "ja": "那智山",
+    "en": "Mt. Nachi"
+   },
+   "title": {
+    "ja": "大門坂を上って、大社・お寺・滝へ",
+    "en": "Up Daimonzaka to the shrine, temple and falls"
+   }
+  },
+  {
+   "first": 6,
+   "last": 8,
+   "area": {
+    "ja": "勝浦",
+    "en": "Katsuura"
+   },
+   "title": {
+    "ja": "まぐろのお昼、洞窟の温泉、港町の夜",
+    "en": "Tuna for lunch, a cave bath, an evening by the harbour"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 8
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ（全部）。紀伊勝浦駅は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "none": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "大門坂を歩かない日は、そのままバスで終点の「那智山」へ（9:05発なら9:31着）。バス停から大社とお寺までは、石段を473段、10〜15分です（田辺市熊野ツーリズムビューローの案内）。",
+     "en": "Not walking Daimonzaka? Stay on the bus to the last stop, Nachisan (9:05 bus arrives 9:31). From there it is 473 steps, 10–15 minutes, to the shrine and temple (Tanabe City Kumano Tourism Bureau)."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "none": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "忘帰洞に行かない日のお風呂は、公衆浴場「はまゆ」（15:00〜21:00、日・火曜休み、490円）か、駅前と市場の横の無料の足湯へ。",
+     "en": "Skipping Bokido? Bathe at the Hamayu public bath (15:00–21:00, closed Sun and Tue, ¥490), or use the free footbaths by the station and the market."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/nachi/",
+ "sources": [
+  {
+   "what": "熊野御坊南海バス 那智山線 時刻表（2026年4月1日改正）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%98%852026R8.4.1-%E9%82%A3%E6%99%BA%E5%B1%B1%E6%99%82%E5%88%BB%E8%A1%A8.pdf",
+   "saw": "紀伊勝浦駅発 6:45・7:35・8:25・9:05・9:50・10:25・11:05・11:50・12:20・(12:40は3/1〜11/30だけ)・13:05・13:50・14:25・15:05・15:50・16:35・17:35。大門坂は18分後（9:05→9:23、7:35→7:53）、那智山は26分後（9:05→9:31）。那智山発 7:16・8:10・9:07・9:47・10:32・11:07・11:42・12:32・13:02・(13:27は3/1〜11/30)・13:57・14:32・15:07・15:42・16:27・17:12・18:04。那智の滝前は2分後（12:32→12:34）、紀伊勝浦駅着は26分後（12:34→12:58、10:34→10:58）。通年・毎日同じ時刻",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智山線 運賃表（2023年10月1日改正）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/20241106_%E9%82%A3%E6%99%BA%E5%B1%B1%E7%B7%9AHP%E7%94%A8%E9%81%8B%E8%B3%83%E8%A1%A8.pdf",
+   "saw": "紀伊勝浦駅→大門坂 480円、→那智山 630円。那智駅→大門坂 350円、→那智山 510円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "田辺市熊野ツーリズムビューロー 那智山行きバス（2026年4月1日）",
+   "url": "https://www2.tb-kumano.jp/en/transport/pdf/Nachi-Kii-Katsuura-bus.pdf",
+   "saw": "時刻は上と同じ。運賃 勝浦駅→大門坂480円・那智山/那智の滝前630円。那智山のバス停から熊野那智大社・青岸渡寺へ473段、徒歩10〜15分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野御坊南海バス タッチ決済",
+   "url": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+   "saw": "全路線バスでVisa・Mastercard・JCB・American Express・Diners Club・Discover・銀聯のタッチ決済が使える。Suica・PASMOなどの全国共通ICカード、電子マネーは使えない",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智エリア世界遺産フリー乗車券",
+   "url": "https://kumanogobobus.nankai-nanki.jp/tickets/%E9%82%A3%E6%99%BA%E3%82%A8%E3%83%AA%E3%82%A2%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%83%95%E3%83%AA%E3%83%BC%E4%B9%97%E8%BB%8A%E5%88%B8-2/",
+   "saw": "大人1,260円・こども630円、当日限り。紀伊勝浦駅から乗って那智駅〜那智山は乗り降り自由。紀伊勝浦駅前きっぷ売り場 8:00〜10:30・11:30〜17:00（年中無休、PayPay可）、乗換案内アプリでも",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野御坊南海バス 運賃変更認可申請（2026年10月21日）",
+   "url": "https://kumanogobobus.nankai-nanki.jp/news/%E3%80%9010%E6%9C%8821%E6%97%A5%E3%80%91%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%81%AE%E9%81%8B%E8%B3%83%E5%A4%89%E6%9B%B4%E8%AA%8D%E5%8F%AF%E7%94%B3%E8%AB%8B%E3%81%AB%E3%81%A4%E3%81%8D%E3%81%BE/",
+   "saw": "上限運賃の変更を申請。実施予定日 2027年2月25日（認可後に正式決定）、平均改定率 約13.2％、熊野エリア・御坊エリアの一般乗合バス全路線（一部を除く）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野那智大社 よくあるご質問",
+   "url": "https://kumanonachitaisha.or.jp/faq/",
+   "saw": "受付時間は熊野那智大社・飛瀧神社ともに概ね8:00〜16:30。日没後の参拝は遠慮を。飛瀧神社から大社まで徒歩で階段を登って15〜20分。大社から青岸渡寺は徒歩1分、三重塔まで3分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野那智大社 宝物殿",
+   "url": "https://kumanonachitaisha.or.jp/pavilion/houmotsuden/",
+   "saw": "大人300円・小人200円、8:30〜15:30、毎週水曜休館（ほかに臨時休館あり）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熊野那智大社 御瀧拝所舞台",
+   "url": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
+   "saw": "受付8:00〜16:00、参入料 大人500円・小中学生200円・未就学児無料。片道3分ほど",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "青岸渡寺 拝観案内",
+   "url": "https://seigantoji.or.jp/services/",
+   "saw": "境内は拝観無料、開門7:00〜16:30（年末年始・毎月1日は変わることあり）。三重塔 大人500円・小中学生300円、9:00〜15:40（天候で変わることあり）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 紀伊勝浦駅前観光案内所",
+   "url": "https://nachikan.jp/",
+   "saw": "JR紀伊勝浦駅前、9:00〜18:00（年中無休）、0735-52-5311。大門坂駐車場の休憩所前にも観光案内所（不定休）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 生まぐろ市場競りガイドツアー",
+   "url": "https://nachikan.jp/activity/4482",
+   "saw": "勝浦地方卸売市場の第1または第2売場の2階から、公認ガイドとイヤホンガイドで競りを見学。通年、市場の休みの日と毎週火曜はなし。ガイドのみのツアーは毎週水・木・金曜、前日7:00まで予約。朝食/試食付きは大人2名以上、終了8:30ごろ。料金は予約ページ（文中に記載なし）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "和歌山県「県民の友」2024年11月号（勝浦漁港にぎわい市場）",
+   "url": "https://www.pref.wakayama.lg.jp/bcms/prefg/000200/kenmin/web/202411/kiichan.html",
+   "saw": "8:00〜16:00（食堂LO15:30）、火曜休み",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 市場ごはんしげ",
+   "url": "https://nachikan.jp/restaurant/2917/",
+   "saw": "にぎわい市場内。8:00〜16:00（LO15:30）、火曜・にぎわい市場の定休日と同じ。英語メニューあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 足湯 滝乃湯",
+   "url": "https://nachikan.jp/spa/578/",
+   "saw": "紀伊勝浦駅前（築地6丁目）、6:00〜22:00、無料、無休（メンテナンスで休むことあり）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 足湯 海乃湯",
+   "url": "https://nachikan.jp/spa/2084/",
+   "saw": "築地7丁目12-12（にぎわい市場のとなり）、6:00〜22:00、無料、無休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 天然温泉公衆浴場はまゆ",
+   "url": "https://nachikan.jp/spa/2609/",
+   "saw": "勝浦970。15:00〜21:00（開始時間は変わることあり）、日曜・火曜休み。大人490円・小学生170円。シャンプー等なし（番台で販売）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 お食事処かいはみ",
+   "url": "https://nachikan.jp/restaurant/2951/",
+   "saw": "那智山712。11:00〜15:00、不定休。まぐろ丼、熊野そば・めはり定食。英語メニューあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 那智黒亭みむろ",
+   "url": "https://nachikan.jp/restaurant/5223/",
+   "saw": "那智山195。8:30〜16:30、不定休。那智黒ソフトクリーム、めはりのセットなど。現金・カード・PayPay",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 ハーバー食堂 日の出丸",
+   "url": "https://nachikan.jp/restaurant/4380/",
+   "saw": "築地4-4-1。7:00〜13:30、17:00〜21:30（LO20:40）、月曜・不定休。現金・PayPay",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 まぐろ料理 ますだや",
+   "url": "https://nachikan.jp/restaurant/2725/",
+   "saw": "築地5-2-14。11:00〜14:00、17:00〜21:00、火曜休み。JCB・VISA・AMEX。英語メニューあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 まぐろお食事 竹原",
+   "url": "https://nachikan.jp/restaurant/2730/",
+   "saw": "築地4-3-23。11:00〜14:00、17:00〜21:00、不定休。カウンター席のみ。英語メニューあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 まぐろ三昧那智",
+   "url": "https://nachikan.jp/restaurant/2739/",
+   "saw": "築地2-3-10。11:00〜20:00（LO19:30）、不定休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 ほんまもんまぐろ丼の店 山賀",
+   "url": "https://nachikan.jp/restaurant/2713/",
+   "saw": "築地5-2-6。11:00〜19:00、不定休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 鮪十屋",
+   "url": "https://nachikan.jp/restaurant/9363/",
+   "saw": "築地8-6-5。11:00〜14:00、火曜休み。現金・カード・PayPay",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "那智勝浦観光機構 川柳",
+   "url": "https://nachikan.jp/restaurant/1580/",
+   "saw": "築地4-3-27。8:00〜16:00、不定休。鉄火丼など。英語メニューあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル浦島 日帰り温泉（公式）",
+   "url": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/spa/day/",
+   "saw": "大人2,500円・子ども1,250円（3歳〜小学生）、タオル・バスタオル付き。受付9:00〜18:00（最終利用19:00）。4か所の温泉。清掃時間 忘帰洞10:00〜13:00、ハマユウの湯・滝の湯12:00〜15:00、玄武洞12:00〜16:00、磯の湯9:00〜12:00。年間計画休館日・臨時休館あり。タトゥーの記載は見つからない（よくあるご質問にもなし）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル浦島 アクセス（公式）",
+   "url": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/access/",
+   "saw": "観光桟橋から送迎船。午前は7:30〜10:20、午後は15:10から15分間隔、桟橋発最終18:40。10:30〜14:50は桟橋発の送迎バス（20分ごと）、18:50以降もバス。代表電話0735-52-1011",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "nicori（Retty。公式サイトなし）",
+   "url": "https://retty.me/restaurant/100001630610/",
+   "saw": "kitchen nicori。昼11:30〜13:30、夜18:00〜21:30、日曜・第3月曜休み、紀伊勝浦駅から徒歩3分、PayPay可（Retty の情報）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html",
+   "saw": "12/1 16:50、12/15 16:51",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3106.html",
+   "saw": "6/1 19:06、6/15 19:13",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "紀伊勝浦駅（バスで那智山へ）",
+    "en": "Kii-Katsuura Station (bus to Mt. Nachi)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus stop"
+   },
+   "blurb": {
+    "ja": "駅前から那智山行きのバス。大門坂まで18分、480円。改札を出てすぐのところに、無料の足湯もあります。",
+    "en": "Buses for Mt. Nachi leave from in front of the station: 18 minutes and ¥480 to Daimonzaka. There is a free footbath just outside the gates, too."
+   },
+   "caution": {
+    "ja": "バスは現金かクレジットカードのタッチ決済。交通系ICカードは使えません",
+    "en": "Bus: cash or contactless credit card. IC cards (Suica, ICOCA) don’t work"
+   },
+   "lat": 33.628108,
+   "lng": 135.941826,
+   "text": {
+    "ja": "紀伊勝浦駅（バスで那智山へ）\n\n宿で朝ごはんを食べてから。勝浦駅9:05発のバスで、大門坂9:23着。乗り遅れたら次は9:50発（大門坂10:08着）で、あとの時間を45分ずつずらします。\n\n・那智山行きは熊野御坊南海バスの「那智山線」。駅前のバス乗り場（バス停の名前は「勝浦駅」）から出て、大門坂まで18分・480円、那智の滝前・那智山まで23〜26分・630円です。毎日同じ時刻（2026年4月1日改正）。\n・行き（勝浦駅発）：7:35・8:25・9:05・9:50・10:25・11:05…。帰り（那智の滝前発）：10:34・11:09・11:44・12:34・13:04・13:59・14:34・15:09・15:44・16:29・17:14、最終18:06。\n・運賃は降りるときに払います。現金か、クレジットカードのタッチ決済（Visa・Mastercard・JCB・アメックスなど）。Suica・ICOCA などの交通系ICカードは使えません（バス会社の案内）。\n・「那智エリア世界遺産フリー乗車券」（1,260円、その日だけ、那智駅〜那智山は乗り降り自由）もあります。駅前のバスのきっぷ売り場（8:00〜10:30・11:30〜17:00）か「乗換案内」アプリで。大門坂で降りて那智山から帰るだけなら、片道ずつ（480円と630円）払えば足ります。\n・駅前の観光案内所は9:00〜18:00（年中無休）。改札を出てすぐの足湯「滝乃湯」は6:00〜22:00、無料（那智勝浦観光機構）。\n・熊野本宮大社と湯の峰温泉のつぼ湯へは、新宮で乗り換えて1時間半ほど。別のマップ「熊野本宮と湯の峰温泉」にしてあります。\n\nおすすめ出発時間：9:05（勝浦駅のバス乗り場）",
+    "en": "Kii-Katsuura Station (bus to Mt. Nachi)\n\nAfter breakfast at your hotel, take the 9:05 bus from Katsuura-eki to Daimonzaka (9:23). If you miss it, the next is 9:50 (Daimonzaka 10:08); shift the rest of the day by 45 minutes.\n\n• Buses for Mt. Nachi are Kumano Gobo Nankai Bus’s Nachisan Line. They leave from the bus stop in front of the station (the stop is called “Katsuura-eki”): 18 minutes and ¥480 to Daimonzaka, 23–26 minutes and ¥630 to Nachi-no-Taki-mae (the falls) and Nachisan. Same times every day (timetable from 1 April 2026).\n• Out (from Katsuura-eki): 7:35, 8:25, 9:05, 9:50, 10:25, 11:05… Back (from Nachi-no-Taki-mae): 10:34, 11:09, 11:44, 12:34, 13:04, 13:59, 14:34, 15:09, 15:44, 16:29, 17:14, last 18:06.\n• Pay when you get off: cash or a contactless credit card (Visa, Mastercard, JCB, Amex and others). IC cards such as Suica and ICOCA are not accepted (bus company).\n• There is also a Nachi Area World Heritage day pass (¥1,260, hop on and off between Nachi Station and Nachisan), sold at the bus ticket window by the station (8:00–10:30, 11:30–17:00) or in the Norikae Annai app. If you only ride up to Daimonzaka and back from Nachisan, single fares (¥480 and ¥630) are enough.\n• The tourist information office by the station is open 9:00–18:00 every day. The free footbath Takinoyu, just outside the gates, is open 6:00–22:00 (Nachikatsuura Tourism Organization).\n• Kumano Hongu Taisha and the Tsuboyu bath are about 1½ hours away via Shingu: see the separate map “Kumano Hongu and Yunomine Onsen”.\n\nRecommended departure time: 9:05 (Katsuura-eki bus stop)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR紀伊勝浦駅",
+      "en": "JR Kii-Katsuura Station"
+     },
+     "lat": 33.628108,
+     "lng": 135.941826,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "那智山線の時刻表（PDF、2026年4月1日改正）",
+      "en": "Nachisan Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%98%852026R8.4.1-%E9%82%A3%E6%99%BA%E5%B1%B1%E6%99%82%E5%88%BB%E8%A1%A8.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Nachi-Kii-Katsuura-bus.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "タッチ決済の案内（熊野御坊南海バス）",
+      "en": "Contactless payment (bus company, Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+      "en": "https://kumanogobobus.nankai-nanki.jp/tickets/%E3%82%AF%E3%83%AC%E3%82%B8%E3%83%83%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%80%80%E3%82%BF%E3%83%83%E3%83%81%E6%B1%BA%E6%B8%88%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "那智エリア世界遺産フリー乗車券",
+      "en": "Nachi Area World Heritage day pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/tickets/%E9%82%A3%E6%99%BA%E3%82%A8%E3%83%AA%E3%82%A2%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%83%95%E3%83%AA%E3%83%BC%E4%B9%97%E8%BB%8A%E5%88%B8-2/",
+      "en": "https://kumanogobobus.nankai-nanki.jp/tickets/%E9%82%A3%E6%99%BA%E3%82%A8%E3%83%AA%E3%82%A2%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%83%95%E3%83%AA%E3%83%BC%E4%B9%97%E8%BB%8A%E5%88%B8-2/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "那智勝浦観光機構（観光案内所）",
+      "en": "Nachikatsuura Tourism Organization"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/",
+      "en": "https://nachikan.jp/en/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "2027年2月25日から運賃が上がる予定",
+      "en": "Bus fares due to rise on 25 Feb 2027"
+     },
+     "text": {
+      "ja": "熊野御坊南海バスは、2027年2月25日から運賃を上げる予定です（国に申請中。平均で約13％）。決まったらバス会社のお知らせに出ます。",
+      "en": "Kumano Gobo Nankai Bus plans to raise fares from 25 February 2027 (awaiting approval; about 13% on average). Check the company’s notices nearer the time."
+     },
+     "from": "2026-11-30",
+     "to": "2027-03-31",
+     "url": "https://kumanogobobus.nankai-nanki.jp/news/%E3%80%9010%E6%9C%8821%E6%97%A5%E3%80%91%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E3%81%AE%E9%81%8B%E8%B3%83%E5%A4%89%E6%9B%B4%E8%AA%8D%E5%8F%AF%E7%94%B3%E8%AB%8B%E3%81%AB%E3%81%A4%E3%81%8D%E3%81%BE/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "勝浦駅→大門坂：7:35・8:25・9:05・9:50・10:25（18分）",
+       "en": "Katsuura-eki → Daimonzaka: 7:35, 8:25, 9:05, 9:50, 10:25 (18 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "那智の滝前→勝浦駅：10:34・11:09・12:34・13:04・13:59・14:34…最終18:06（24分）",
+       "en": "Nachi-no-Taki-mae → Katsuura-eki: 10:34, 11:09, 12:34, 13:04, 13:59, 14:34… last 18:06 (24 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "勝浦駅→大門坂 480円、→那智の滝前・那智山 630円",
+       "en": "Katsuura-eki → Daimonzaka ¥480; → Nachi-no-Taki-mae / Nachisan ¥630"
+      },
+      "until": "2027-02-24",
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "現金かクレジットカードのタッチ決済（交通系ICカードは不可）",
+       "en": "Cash or contactless credit card (no IC cards)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は熊野御坊南海バスの時刻表（2026年4月1日改正）・運賃表と、田辺市熊野ツーリズムビューローの時刻表で確かめました。",
+     "en": "Times and fares from Kumano Gobo Nankai Bus’s timetable (from 1 April 2026) and fare table, and the Tanabe City Kumano Tourism Bureau’s timetable."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg",
+    "eki-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "daimonzaka",
+   "name": {
+    "ja": "大門坂（だいもんざか）",
+    "en": "Daimonzaka"
+   },
+   "kind": {
+    "ja": "熊野古道の石段",
+    "en": "Stone steps of the Kumano Kodo"
+   },
+   "blurb": {
+    "ja": "2本の大きな杉「夫婦杉（めおとすぎ）」の間から、苔むした石段が杉並木の中をまっすぐ上っていきます。",
+    "en": "Between a pair of giant cedars, the “Meoto-sugi”, mossy stone steps climb straight up through an avenue of cedars."
+   },
+   "caution": {
+    "ja": "石段はすべりやすい。歩きやすい靴で",
+    "en": "Slippery steps: wear good shoes"
+   },
+   "lat": 33.670609,
+   "lng": 135.896504,
+   "text": {
+    "ja": "大門坂（だいもんざか）\n\n大門坂9:23着。夫婦杉をくぐって、休みながら石段を上ります。\n\n熊野古道の一部で、那智山へ上る参詣道です。バスで那智山まで行くこともできますが、ここから歩いて上ると、杉の香りと石の冷たさの中で、少しずつ山に入っていくのがわかります。\n\n・バス停「大門坂」で降りて、坂の入口へ。入口の朱色の小さな橋を渡ると、夫婦杉です。\n・休みながら上って40分ほどで、熊野那智大社の参道の石段につながります。上りが続くので、飲み物を持って。\n・雨のあとは石段がとてもすべりやすくなります。底のしっかりした靴で。\n・入口近くの大門坂駐車場の休憩所前に、観光案内所があります（不定休。那智勝浦観光機構）。\n・写真は2024年9月と2025年7月。\n\nおすすめ訪問時間：9:25〜10:10",
+    "en": "Daimonzaka\n\nArrive 9:23. Pass between the twin cedars and climb the steps at your own pace.\n\nIt is part of the Kumano Kodo, the pilgrims’ way up to Mt. Nachi. You can ride the bus all the way to the top, but walking up from here you feel yourself entering the mountain step by step, in the smell of cedar and the cool of the stone.\n\n• Get off at the Daimonzaka bus stop and walk to the foot of the slope. Cross the little vermilion bridge and you are at the twin cedars.\n• Taking breaks, it is about 40 minutes to the steps leading up to Kumano Nachi Taisha. It is uphill all the way, so bring something to drink.\n• After rain the stones get very slippery. Wear shoes with a good grip.\n• There is a small tourist information point by the rest area of the Daimonzaka car park near the start (irregular hours; Nachikatsuura Tourism Organization).\n• Photos from September 2024 and July 2025.\n\nRecommended visit time: 9:25–10:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大門坂（入口）",
+      "en": "Daimonzaka (start)"
+     },
+     "lat": 33.670609,
+     "lng": 135.896504,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%96%80%E5%9D%82%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "那智山線の時刻表（PDF、2026年4月1日改正）",
+      "en": "Nachisan Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%98%852026R8.4.1-%E9%82%A3%E6%99%BA%E5%B1%B1%E6%99%82%E5%88%BB%E8%A1%A8.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Nachi-Kii-Katsuura-bus.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "自由に歩けます（無料）",
+       "en": "Open any time (free)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "歩く時間は、休みながら上ったときの目安です。",
+     "en": "The walking time allows for breaks."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "daimonzaka-1.jpg",
+    "daimonzaka-2.jpg",
+    "daimonzaka-3.jpg",
+    "daimonzaka-4.jpg",
+    "daimonzaka-5.jpg",
+    "daimonzaka-6.jpg",
+    "daimonzaka-7.jpg",
+    "daimonzaka-8.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "taisha",
+   "name": {
+    "ja": "熊野那智大社（くまのなちたいしゃ）",
+    "en": "Kumano Nachi Taisha"
+   },
+   "kind": {
+    "ja": "神社（熊野三山のひとつ）",
+    "en": "Shrine (one of the three grand shrines of Kumano)"
+   },
+   "blurb": {
+    "ja": "長い石段を上りきると、朱色の社殿。境内から那智の山々と、その先の海の方まで見渡せます。",
+    "en": "At the top of the long steps stand vermilion halls, with a view across the Nachi mountains toward the sea."
+   },
+   "caution": {
+    "ja": "宝物殿は水曜休み",
+    "en": "Treasure hall closed on Wednesdays"
+   },
+   "lat": 33.66843,
+   "lng": 135.89044,
+   "text": {
+    "ja": "熊野那智大社（くまのなちたいしゃ）\n\n大門坂の上から、さらに石段を上って大社へ。\n\n熊野三山（熊野本宮大社・熊野速玉大社・熊野那智大社）のひとつです。境内には、樹齢850年といわれる大きな楠（くすのき）があります。\n\n・境内は自由にお参りできます。社務所・授与所の受付は、だいたい8:00〜16:30。日が沈んでからの参拝は遠慮してほしい、とのことです（神社のよくある質問）。\n・宝物殿：8:30〜15:30、大人300円、水曜休み（臨時休館あり）。\n・となりの青岸渡寺までは歩いて1分、三重塔までは3分。\n・写真は2024年9月と2025年7月。\n\nおすすめ訪問時間：10:15〜10:50",
+    "en": "Kumano Nachi Taisha\n\nFrom the top of Daimonzaka, a few more flights of steps lead up to the shrine.\n\nIt is one of the three grand shrines of Kumano (with Kumano Hongu Taisha and Kumano Hayatama Taisha). In the grounds stands a great camphor tree said to be about 850 years old.\n\n• The grounds are open to visit. The shrine office and amulet counter are open roughly 8:00–16:30, and the shrine asks people not to visit after dark (shrine FAQ).\n• Treasure hall: 8:30–15:30, ¥300, closed Wednesdays (and occasionally on other days).\n• Seiganto-ji next door is a minute’s walk; the pagoda is three minutes.\n• Photos from September 2024 and July 2025.\n\nRecommended visit time: 10:15–10:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "熊野那智大社",
+      "en": "Kumano Nachi Taisha"
+     },
+     "lat": 33.66843,
+     "lng": 135.89044,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%86%8A%E9%87%8E%E9%82%A3%E6%99%BA%E5%A4%A7%E7%A4%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "熊野那智大社",
+      "en": "Kumano Nachi Taisha (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanonachitaisha.or.jp/",
+      "en": "https://kumanonachitaisha.or.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "よくあるご質問（受付時間）",
+      "en": "FAQ (hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanonachitaisha.or.jp/faq/",
+      "en": "https://kumanonachitaisha.or.jp/faq/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "宝物殿",
+      "en": "Treasure hall (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanonachitaisha.or.jp/pavilion/houmotsuden/",
+      "en": "https://kumanonachitaisha.or.jp/pavilion/houmotsuden/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "境内は自由。社務所・授与所 8:00〜16:30ごろ",
+       "en": "Grounds open; office and amulets about 8:00–16:30"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料。宝物殿 300円（8:30〜15:30）",
+       "en": "Grounds free; treasure hall ¥300 (8:30–15:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "宝物殿は水曜休み",
+       "en": "Treasure hall closed Wednesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "受付時間は神社のよくある質問、宝物殿は神社の公式サイトで確かめました。",
+     "en": "Hours from the shrine’s FAQ; treasure hall from the shrine’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "taisha-1.jpg",
+    "taisha-2.jpg",
+    "taisha-3.jpg",
+    "taisha-4.jpg",
+    "taisha-5.jpg",
+    "taisha-6.jpg",
+    "taisha-7.jpg",
+    "taisha-8.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "seigantoji",
+   "name": {
+    "ja": "青岸渡寺（せいがんとじ）と三重塔",
+    "en": "Seiganto-ji and the three-storey pagoda"
+   },
+   "kind": {
+    "ja": "お寺（西国三十三所の第一番）",
+    "en": "Temple (No. 1 of the Saigoku pilgrimage)"
+   },
+   "blurb": {
+    "ja": "朱色の三重塔の奥に、まっすぐ落ちる那智の滝。南紀でいちばん有名な眺めは、このお寺の先にあります。",
+    "en": "Behind the vermilion pagoda, Nachi Falls drops straight down: the most famous view in Nanki is just past this temple."
+   },
+   "caution": {
+    "ja": "三重塔は9:00〜15:40",
+    "en": "Pagoda open 9:00–15:40"
+   },
+   "lat": 33.66931,
+   "lng": 135.88992,
+   "text": {
+    "ja": "青岸渡寺（せいがんとじ）と三重塔\n\n大社のすぐとなり。三重塔に上るなら、ここでゆっくり。\n\n熊野那智大社のすぐとなりにある、西国三十三所の第一番札所のお寺です。本堂の横の道を少し下りると、三重塔と滝が一緒に見える場所に出ます。\n\n・境内は拝観無料、7:00〜16:30（年末年始や毎月1日は変わることあり）。\n・三重塔は中に入れて、上の階から滝が見えます。9:00〜15:40、大人500円（天気で変わることあり）。\n・本堂の秘仏のご本尊が開かれるのは、2月3日・4月第2日曜・8月17日（お寺の案内）。\n・写真は2025年7月（2024年9月は三重塔が工事の覆いの中でした）。\n\nおすすめ訪問時間：10:50〜11:35",
+    "en": "Seiganto-ji and the three-storey pagoda\n\nRight next to the shrine. If you want to go up the pagoda, take your time here.\n\nIt stands right next to Kumano Nachi Taisha and is the first temple of the Saigoku 33-temple pilgrimage. Walk a little way down the path beside the main hall and you reach the spot where the pagoda and the falls line up.\n\n• The grounds are free, 7:00–16:30 (may change over New Year and on the 1st of each month).\n• You can go inside the pagoda and see the falls from the upper floor: 9:00–15:40, ¥500 (may change with the weather).\n• The hidden main image of the hall is shown on 3 February, the second Sunday of April and 17 August (temple website).\n• Photos from July 2025 (in September 2024 the pagoda was under scaffolding).\n\nRecommended visit time: 10:50–11:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "那智山青岸渡寺",
+      "en": "Seiganto-ji"
+     },
+     "lat": 33.66931,
+     "lng": 135.88992,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E6%99%BA%E5%B1%B1%E9%9D%92%E5%B2%B8%E6%B8%A1%E5%AF%BA"
+    },
+    {
+     "label": {
+      "ja": "青岸渡寺 三重塔",
+      "en": "Seiganto-ji pagoda"
+     },
+     "lat": 33.671068,
+     "lng": 135.888867,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E5%B2%B8%E6%B8%A1%E5%AF%BA%20%E4%B8%89%E9%87%8D%E5%A1%94"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "青岸渡寺（拝観案内）",
+      "en": "Seiganto-ji (visiting, Japanese)"
+     },
+     "url": {
+      "ja": "https://seigantoji.or.jp/services/",
+      "en": "https://seigantoji.or.jp/services/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "境内 7:00〜16:30。三重塔 9:00〜15:40",
+       "en": "Grounds 7:00–16:30; pagoda 9:00–15:40"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料。三重塔 大人500円",
+       "en": "Grounds free; pagoda ¥500"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は青岸渡寺の公式サイトで確かめました。",
+     "en": "Hours and fees from the temple’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "seigantoji-1.jpg",
+    "seigantoji-2.jpg",
+    "seigantoji-3.jpg",
+    "seigantoji-4.jpg",
+    "seigantoji-5.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "taki",
+   "name": {
+    "ja": "那智の滝と飛瀧神社（ひろうじんじゃ）",
+    "en": "Nachi Falls and Hiro Shrine"
+   },
+   "kind": {
+    "ja": "滝（飛瀧神社のご神体）",
+    "en": "Waterfall (the deity of Hiro Shrine)"
+   },
+   "blurb": {
+    "ja": "落差133m、一段の滝としては日本一の高さ。杉の森の石段を下りると、鳥居の向こうに真っ白な滝。",
+    "en": "A 133-metre single drop, the tallest in Japan. Walk down the steps through the cedars and the white falls appear beyond a torii gate."
+   },
+   "caution": {
+    "ja": "御瀧拝所舞台は8:00〜16:00",
+    "en": "Viewing stage 8:00–16:00"
+   },
+   "lat": 33.674188,
+   "lng": 135.887666,
+   "text": {
+    "ja": "那智の滝と飛瀧神社（ひろうじんじゃ）\n\n三重塔から石段の道を下りて、飛瀧神社へ（10〜15分）。帰りは「那智の滝前」12:34発のバスで、紀伊勝浦駅12:58着（次は13:04発・13:28着）。\n\n滝そのものがご神体で、滝の下の飛瀧神社にお参りします。滝の近くの「御瀧拝所舞台」まで行くと、しぶきを感じるほどの近さです。\n\n・三重塔から石段の道を下りて、飛瀧神社の鳥居まで10〜15分ほど（逆に上ると、神社の案内では15〜20分）。\n・御瀧拝所舞台：受付8:00〜16:00、大人500円・小中学生200円。社務所の横から片道3分ほど（熊野那智大社の公式サイト）。\n・帰りのバスは、鳥居を出て坂を下りた国道沿いの「那智の滝前」から。\n・那智山でお昼にするなら、「お食事処かいはみ」（11:00〜15:00、不定休、まぐろ丼やめはり定食）。ひと休みは、那智黒総本舗の直営店「那智黒亭みむろ」（8:30〜16:30、不定休、黒糖を練りこんだ那智黒ソフトクリーム）。どちらも那智勝浦観光機構の案内です。\n・写真は2024年9月と2025年7月。\n\nおすすめ訪問時間：11:45〜12:30",
+    "en": "Nachi Falls and Hiro Shrine\n\nWalk down the stepped path from the pagoda to Hiro Shrine (10–15 minutes). Then take the 12:34 bus from Nachi-no-Taki-mae, arriving at Kii-Katsuura Station at 12:58 (next: 13:04, arriving 13:28).\n\nThe falls themselves are the deity, worshipped at Hiro Shrine below. From the Otaki-haisho viewing stage close to the falls you can feel the spray.\n\n• From the pagoda, walk down the stepped path to the torii of Hiro Shrine: 10–15 minutes (15–20 minutes going up, according to the shrine).\n• Otaki-haisho viewing stage: 8:00–16:00, ¥500 (children ¥200), about 3 minutes’ walk from the shrine office (Kumano Nachi Taisha website).\n• The bus back leaves from Nachi-no-Taki-mae, on the main road below the torii.\n• For lunch on the mountain, Kaihami (11:00–15:00, irregular closing days) serves tuna bowls and mehari-zushi. For a break, Nachiguro-tei Mimuro (8:30–16:30, irregular closing days), run by the Nachiguro candy maker, has a brown-sugar soft-serve. Both per the Nachikatsuura Tourism Organization.\n• Photos from September 2024 and July 2025.\n\nRecommended visit time: 11:45–12:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "飛瀧神社（那智の滝）",
+      "en": "Hiro Shrine (Nachi Falls)"
+     },
+     "lat": 33.674188,
+     "lng": 135.887666,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E7%80%A7%E7%A5%9E%E7%A4%BE"
+    },
+    {
+     "label": {
+      "ja": "バス停 那智の滝前",
+      "en": "Bus stop Nachi-no-Taki-mae"
+     },
+     "lat": 33.672511,
+     "lng": 135.889002,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E6%99%BA%E3%81%AE%E6%BB%9D%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "飛瀧神社と御瀧拝所舞台（熊野那智大社）",
+      "en": "Hiro Shrine and viewing stage (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
+      "en": "https://kumanonachitaisha.or.jp/pavilion/waterfall/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "お食事処かいはみ（那智勝浦観光機構）",
+      "en": "Kaihami (tourism organization, Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/restaurant/2951/",
+      "en": "https://nachikan.jp/restaurant/2951/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "那智黒亭みむろ（那智勝浦観光機構）",
+      "en": "Nachiguro-tei Mimuro (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/restaurant/5223/",
+      "en": "https://nachikan.jp/restaurant/5223/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "那智山線の時刻表（PDF、2026年4月1日改正）",
+      "en": "Nachisan Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://kumanogobobus.nankai-nanki.jp/cms/wp-kumanogobobus/wp-content/uploads/%E2%98%852026R8.4.1-%E9%82%A3%E6%99%BA%E5%B1%B1%E6%99%82%E5%88%BB%E8%A1%A8.pdf",
+      "en": "https://www2.tb-kumano.jp/en/transport/pdf/Nachi-Kii-Katsuura-bus.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "御瀧拝所舞台 8:00〜16:00",
+       "en": "Viewing stage 8:00–16:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "御瀧拝所舞台 大人500円（滝の前の鳥居までは無料）",
+       "en": "Viewing stage ¥500 (free as far as the torii)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金と歩く時間は熊野那智大社の公式サイト、お店は那智勝浦観光機構の案内で確かめました。",
+     "en": "Hours, fees and walking times from Kumano Nachi Taisha’s website; restaurants from the Nachikatsuura Tourism Organization."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "taki-1.jpg",
+    "taki-2.jpg",
+    "taki-3.jpg",
+    "taki-4.jpg",
+    "taki-5.jpg",
+    "taki-6.jpg",
+    "taki-7.jpg",
+    "taki-8.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "ichiba",
+   "name": {
+    "ja": "勝浦漁港とにぎわい市場（まぐろのお昼）",
+    "en": "Katsuura port and Nigiwai Market (tuna lunch)"
+   },
+   "kind": {
+    "ja": "市場・食堂",
+    "en": "Market and canteen"
+   },
+   "blurb": {
+    "ja": "一度も冷凍していない生のまぐろが水揚げされる港。市場の食堂で、まぐろの丼を。",
+    "en": "A port that lands fresh tuna that has never been frozen. Have a tuna bowl in the market canteen."
+   },
+   "caution": {
+    "ja": "火曜休み。食堂のラストオーダー15:30",
+    "en": "Closed Tuesdays. Canteen last order 15:30"
+   },
+   "lat": 33.62659,
+   "lng": 135.94394,
+   "text": {
+    "ja": "勝浦漁港とにぎわい市場（まぐろのお昼）\n\n駅から港へ歩いて5分。お昼はここで。食堂のラストオーダーは15:30。\n\n勝浦は、はえ縄漁でとった生まぐろの水揚げで知られる港です（那智勝浦観光機構）。港の「にぎわい市場」には、魚屋さんや食堂が並びます。\n\n・にぎわい市場は8:00〜16:00、火曜休み（和歌山県の広報誌「県民の友」2024年11月号）。中の食堂「市場ごはんしげ」は8:00〜16:00（ラストオーダー15:30）、火曜休み、英語メニューあり（那智勝浦観光機構）。\n・市場のとなりに、海を見ながら入れる無料の足湯「海乃湯」（6:00〜22:00、無休）。底にまぐろの絵が描いてあります。\n・火曜は駅の近くの店へ。まぐろ三昧那智（11:00〜20:00）、ほんまもんまぐろ丼の店 山賀（11:00〜19:00）、川柳（8:00〜16:00、英語メニューあり）。どれも不定休なので、念のため電話で（那智勝浦観光機構の案内）。\n・朝の生まぐろの競りは、那智勝浦観光機構のガイドツアーで、市場の2階から見学できます（イヤホンガイドつき、要予約）。ガイドだけのツアーは水・木・金曜で、前日の7:00までに予約。火曜と市場の休みの日はありません。料金と集合時間は予約ページで確かめて（要確認）。\n・写真は2024年9月と2025年7月。\n\nおすすめ訪問時間：13:05〜14:15",
+    "en": "Katsuura port and Nigiwai Market (tuna lunch)\n\nA 5-minute walk from the station to the harbour. Lunch here; the canteen’s last order is 15:30.\n\nKatsuura is known for landing fresh longline-caught tuna (Nachikatsuura Tourism Organization). Nigiwai Market on the harbour has fishmongers and canteens.\n\n• Nigiwai Market: 8:00–16:00, closed Tuesdays (Wakayama Prefecture’s newsletter, November 2024). Its canteen Ichiba Gohan Shige: 8:00–16:00 (last order 15:30), closed Tuesdays, English menu (Nachikatsuura Tourism Organization).\n• Right next to the market is Uminoyu, a free footbath facing the sea (6:00–22:00, every day), with a tuna painted on the bottom.\n• On Tuesdays, try places near the station: Maguro Zanmai Nachi (11:00–20:00), Yamaga (11:00–19:00), Senryu (8:00–16:00, English menu). All have irregular closing days, so call ahead if you can (per the tourism organization).\n• You can watch the early-morning fresh tuna auction from the market’s upper floor on a guided tour by the Nachikatsuura Tourism Organization (earphone guide, booking required). Guide-only tours run Wednesday to Friday; book by 7:00 the day before. No tours on Tuesdays or market holidays. Check the price and meeting time on the booking page.\n• Photos from September 2024 and July 2025.\n\nRecommended visit time: 13:05–14:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "勝浦漁港にぎわい市場",
+      "en": "Katsuura Nigiwai Market"
+     },
+     "lat": 33.62659,
+     "lng": 135.94394,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E6%B5%A6%E6%BC%81%E6%B8%AF%E3%81%AB%E3%81%8E%E3%82%8F%E3%81%84%E5%B8%82%E5%A0%B4"
+    },
+    {
+     "label": {
+      "ja": "足湯 海乃湯",
+      "en": "Uminoyu footbath"
+     },
+     "lat": 33.6264,
+     "lng": 135.9443,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E4%B9%83%E6%B9%AF%20%E8%B6%B3%E6%B9%AF%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "市場ごはんしげ（那智勝浦観光機構）",
+      "en": "Ichiba Gohan Shige (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/restaurant/2917/",
+      "en": "https://nachikan.jp/restaurant/2917/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "生まぐろ市場競りガイドツアー（予約）",
+      "en": "Tuna auction guided tour (booking, Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/activity/4482",
+      "en": "https://nachikan.jp/activity/4482"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "足湯 海乃湯",
+      "en": "Uminoyu footbath (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/spa/2084/",
+      "en": "https://nachikan.jp/spa/2084/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "市場 8:00〜16:00（食堂のラストオーダー15:30）",
+       "en": "Market 8:00–16:00 (canteen last order 15:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜",
+       "en": "Tuesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "市場の時間は和歌山県の広報誌（2024年11月号。市場の公式サイトは見つかりませんでした）、食堂・ほかの店・足湯・競りのツアーは那智勝浦観光機構の案内で確かめました。",
+     "en": "Market hours from Wakayama Prefecture’s newsletter (Nov 2024; no market website found); the canteen, other restaurants, footbath and auction tour from the Nachikatsuura Tourism Organization."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "ichiba-1.jpg",
+    "ichiba-2.jpg",
+    "ichiba-3.jpg",
+    "ichiba-4.jpg",
+    "ichiba-5.jpg",
+    "ichiba-6.jpg",
+    "ichiba-7.jpg"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "urashima",
+   "name": {
+    "ja": "ホテル浦島の「忘帰洞（ぼうきどう）」（日帰り入浴）",
+    "en": "Bokido cave bath at Hotel Urashima (day visit)"
+   },
+   "kind": {
+    "ja": "温泉（日帰り入浴 2,500円）",
+    "en": "Hot spring (day visit ¥2,500)"
+   },
+   "blurb": {
+    "ja": "太平洋に口を開けた天然の洞窟の中の温泉。勝浦の港から、ホテルの送迎船で渡ります。",
+    "en": "A hot spring inside a natural sea cave that opens onto the Pacific. You cross from Katsuura harbour on the hotel’s boat."
+   },
+   "caution": {
+    "ja": "忘帰洞は10:00〜13:00清掃。タトゥーの決まりは公式に記載なし（要確認）",
+    "en": "Bokido closed for cleaning 10:00–13:00. Tattoo rules not stated (please check)"
+   },
+   "lat": 33.625462,
+   "lng": 135.951059,
+   "text": {
+    "ja": "ホテル浦島の「忘帰洞（ぼうきどう）」（日帰り入浴）\n\n市場から観光桟橋はすぐ。14:50までは桟橋から送迎バス、15:10からは送迎船（15分ごと）。忘帰洞の清掃（10:00〜13:00）は終わっています。\n\n湯船につかったまま、洞窟の口の向こうに波が打ち寄せるのが見えます。港の向かいの半島がまるごとホテルで、日帰りでも入れます。\n\n・日帰り入浴は大人2,500円（3歳〜小学生1,250円）、タオル・バスタオル付き。受付9:00〜18:00、最終利用19:00。洞窟風呂の「忘帰洞」など4か所に入れます（ホテルの公式サイト）。\n・清掃中は入れません：忘帰洞10:00〜13:00、ハマユウの湯・滝の湯12:00〜15:00、玄武洞12:00〜16:00、磯の湯9:00〜12:00。\n・行き方：紀伊勝浦駅から歩いて6分ほどの観光桟橋から、ホテルの送迎船で。15:10からは15分ごと（桟橋発の最終18:40）。10:30〜14:50は、船の代わりに桟橋から送迎バス（20分ごと）。天気が悪いと船はバスに変わります。\n・タトゥーについては、公式サイトに記載が見つかりませんでした（要確認。代表電話0735-52-1011）。\n・年に何日か休館日があります（年間計画休館日・臨時休館）。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：14:40〜17:15",
+    "en": "Bokido cave bath at Hotel Urashima (day visit)\n\nThe pier is just by the market. Until 14:50 the shuttle bus runs from the pier; from 15:10 the boat (every 15 minutes). Bokido’s cleaning (10:00–13:00) is over by now.\n\nFrom the bath you watch the waves rolling in beyond the mouth of the cave. The whole peninsula across the harbour is the hotel, and day visitors can bathe.\n\n• Day visit ¥2,500 (age 3 to primary school ¥1,250), towels included. Reception 9:00–18:00, last use 19:00. Four baths, including the Bokido cave (hotel website).\n• Closed for cleaning: Bokido 10:00–13:00, Hamayu and Taki baths 12:00–15:00, Genbudo 12:00–16:00, Iso bath 9:00–12:00.\n• Getting there: the hotel’s boat leaves from the Kanko-sanbashi pier, about 6 minutes’ walk from Kii-Katsuura Station: every 15 minutes from 15:10 (last from the pier 18:40). From 10:30 to 14:50 a shuttle bus runs from the pier instead (every 20 minutes), and the bus also replaces the boat in bad weather.\n• We could not find tattoo rules on the hotel’s website (please check: 0735-52-1011).\n• The hotel has some planned closing days each year.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 14:40–17:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ホテル浦島",
+      "en": "Hotel Urashima"
+     },
+     "lat": 33.625462,
+     "lng": 135.951059,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E6%B5%A6%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "勝浦 観光桟橋（送迎船の乗り場）",
+      "en": "Kanko-sanbashi pier (hotel boat)"
+     },
+     "lat": 33.627,
+     "lng": 135.9433,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8B%9D%E6%B5%A6%20%E8%A6%B3%E5%85%89%E6%A1%9F%E6%A9%8B"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "日帰り温泉（ホテル浦島）",
+      "en": "Day bathing (Hotel Urashima, Japanese)"
+     },
+     "url": {
+      "ja": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/spa/day/",
+      "en": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/spa/day/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "アクセス・送迎船の時刻（ホテル浦島）",
+      "en": "Access and boat times (Japanese)"
+     },
+     "url": {
+      "ja": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/access/",
+      "en": "https://urashimaresortsandspa.jp/wakayama-hotelurashima/access/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "受付9:00〜18:00（最終利用19:00）。忘帰洞は10:00〜13:00清掃",
+       "en": "Reception 9:00–18:00 (last use 19:00); Bokido cleaning 10:00–13:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人2,500円（タオル付き）",
+       "en": "¥2,500 (towels included)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "料金・時間・清掃時間・送迎船はホテル浦島の公式サイトで確かめました。タトゥーの決まりは見つかりませんでした。",
+     "en": "Fees, hours, cleaning times and the boat from Hotel Urashima’s website. No tattoo policy found."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "urashima-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Bokido_of_Hotel_Urashima01o4592.jpg"
+     }
+    },
+    {
+     "file": "urashima-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Nachikatsuura-kinomatsushima26_1600.jpg"
+     }
+    },
+    {
+     "file": "urashima-w3.jpg",
+     "credit": {
+      "author": "玄史生",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hotel_Urashima_Bokido_Cave_Spring_Female_Exit.jpg"
+     }
+    },
+    {
+     "file": "urashima-w4.jpg",
+     "credit": {
+      "author": "玄史生",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tourist_Pier_of_Katsuura_Port.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "yoru",
+   "name": {
+    "ja": "勝浦の夜（まぐろの晩ごはんと湯）",
+    "en": "Evening in Katsuura (tuna dinner and a bath)"
+   },
+   "kind": {
+    "ja": "晩ごはん・公衆浴場・足湯",
+    "en": "Dinner, public bath and footbaths"
+   },
+   "blurb": {
+    "ja": "駅のまわりに、まぐろの店や居酒屋が集まっています。晩ごはんのあとは、地元の公衆浴場か駅前の足湯へ。",
+    "en": "Tuna restaurants and izakaya cluster around the station. After dinner, try the local public bath or the footbath by the station."
+   },
+   "lat": 33.6275,
+   "lng": 135.94358,
+   "text": {
+    "ja": "勝浦の夜（まぐろの晩ごはんと湯）\n\n送迎船で桟橋へ戻って、駅の近くで晩ごはん。\n\n夜の勝浦は静かな港町です。駅から歩ける範囲で、晩ごはんとお風呂がそろいます。\n\n・いちりん：駅の近くの、勝浦の生まぐろと季節の料理の店（1〜2枚目の写真）。営業時間と休みは要確認。\n・nicori：駅前の通りの、木の外観の店。窯で焼くピザや、地元の魚の料理（3〜6枚目）。夜18:00〜21:30、日曜と第3月曜休み（Retty の情報。要確認）。\n・那智勝浦観光機構の案内で時間を確かめられた店：ハーバー食堂 日の出丸（17:00〜21:30・ラストオーダー20:40、月曜休み、現金かPayPay）、まぐろ料理 ますだや（17:00〜21:00、火曜休み、カード可）、まぐろお食事 竹原（17:00〜21:00、不定休、カウンターだけ）。\n・天然温泉公衆浴場「はまゆ」：地元の人が通う昔ながらの共同浴場。15:00〜21:00（始まる時間が変わることあり）、日曜・火曜休み、大人490円。シャンプーなどは置いていません（番台で販売）。タトゥーの決まりは記載なし（要確認）。\n・足湯「滝乃湯」（駅前）と「海乃湯」（にぎわい市場のとなり）は6:00〜22:00、無料。\n・写真は2025年7月。\n\nおすすめ訪問時間：18:00〜21:00",
+    "en": "Evening in Katsuura (tuna dinner and a bath)\n\nTake the boat back to the pier and have dinner near the station.\n\nAt night Katsuura is a quiet harbour town, and dinner and a bath are all within walking distance of the station.\n\n• Ichirin: near the station, fresh Katsuura tuna and seasonal dishes (photos 1–2). Hours and closing days: please check.\n• nicori: on the street by the station, with a wooden front. Oven-baked pizza and local fish (photos 3–6). Evenings 18:00–21:30, closed Sundays and the third Monday (Retty; please check).\n• Places whose hours we could confirm with the Nachikatsuura Tourism Organization: Harbor Shokudo Hinodemaru (17:00–21:30, last order 20:40, closed Mondays, cash or PayPay), Masudaya (17:00–21:00, closed Tuesdays, cards OK), Takehara (17:00–21:00, irregular closing days, counter only).\n• Hamayu public bath: an old-style bath used by locals. 15:00–21:00 (opening time can change), closed Sundays and Tuesdays, ¥490. No shampoo provided (sold at the counter). Tattoo rules not stated (please check).\n• The footbaths Takinoyu (by the station) and Uminoyu (next to Nigiwai Market) are free, 6:00–22:00.\n• Photos from July 2025.\n\nRecommended visit time: 18:00–21:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "いちりん",
+      "en": "Ichirin"
+     },
+     "lat": 33.6275,
+     "lng": 135.94358,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%A1%E3%82%8A%E3%82%93%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6"
+    },
+    {
+     "label": {
+      "ja": "nicori",
+      "en": "nicori"
+     },
+     "lat": 33.62758,
+     "lng": 135.94295,
+     "url": "https://www.google.com/maps/search/?api=1&query=kitchen%20nicori%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6"
+    },
+    {
+     "label": {
+      "ja": "天然温泉公衆浴場はまゆ",
+      "en": "Hamayu public bath"
+     },
+     "lat": 33.630629,
+     "lng": 135.949112,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AC%E8%A1%86%E6%B5%B4%E5%A0%B4%E3%81%AF%E3%81%BE%E3%82%86%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "公衆浴場はまゆ（那智勝浦観光機構）",
+      "en": "Hamayu public bath (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/spa/2609/",
+      "en": "https://nachikan.jp/spa/2609/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "ハーバー食堂 日の出丸",
+      "en": "Harbor Shokudo Hinodemaru (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/restaurant/4380/",
+      "en": "https://nachikan.jp/restaurant/4380/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "まぐろ料理 ますだや",
+      "en": "Masudaya (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/restaurant/2725/",
+      "en": "https://nachikan.jp/restaurant/2725/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "足湯 滝乃湯（駅前）",
+      "en": "Takinoyu footbath (Japanese)"
+     },
+     "url": {
+      "ja": "https://nachikan.jp/spa/578/",
+      "en": "https://nachikan.jp/spa/578/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "はまゆ 15:00〜21:00（日・火曜休み）。足湯 6:00〜22:00",
+       "en": "Hamayu 15:00–21:00 (closed Sun, Tue); footbaths 6:00–22:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "はまゆ 大人490円。足湯は無料",
+       "en": "Hamayu ¥490; footbaths free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "はまゆ・足湯・日の出丸・ますだや・竹原は那智勝浦観光機構の案内、nicori は Retty の情報です。いちりんの時間は確かめられませんでした。",
+     "en": "Hamayu, the footbaths, Hinodemaru, Masudaya and Takehara from the Nachikatsuura Tourism Organization; nicori from Retty. We could not confirm Ichirin’s hours."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "yoru-1.jpg",
+    "yoru-2.jpg",
+    "yoru-3.jpg",
+    "yoru-4.jpg",
+    "yoru-5.jpg",
+    "yoru-6.jpg"
+   ]
+  }
+ ]
+}

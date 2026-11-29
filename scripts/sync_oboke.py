@@ -14,7 +14,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='oboke', i18n='OBOKE_I18N', count=11, data_v=1, bump=100,
+    id='oboke', i18n='OBOKE_I18N', count=11, data_v=1, bump=101,
     head='大歩危・小歩危と祖谷（高知・高松から日帰り）',
     title='大歩危・小歩危と祖谷｜高知・高松から日帰り かずら橋・遊覧船・ひの字渓谷 Oboke &amp; Iya MAP',
     desc='高知か高松から、車なしで日帰りする大歩危・小歩危と祖谷。特急南風・しまんとで大歩危へ、1日8本のバスの時刻に合わせて、ひの字渓谷、祖谷のかずら橋と琵琶の滝、祖谷そば、平家屋敷、大歩危峡の遊覧船、妖怪屋敷。祖谷温泉のケーブルカーと小便小僧も選べます。かずら橋の架け替えや冬の休みも。A car-free day trip from Kochi or Takamatsu to the Oboke and Koboke gorges and the Iya Valley, timed to the eight daily buses: Hinoji Gorge, the Kazurabashi vine bridge, Iya soba, the Heike house, the Oboke boat and the yokai museum, with the Iya Onsen cable car and the Peeing Boy as options.',

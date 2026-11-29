@@ -1,0 +1,809 @@
+{
+ "id": "shirahama",
+ "course": "early",
+ "_note": "白浜の1日（白浜温泉のホテルに泊まって回る。shirahama/ のページ専用。形は eizan-line.json と同じ）。「アドベンチャーワールドの日」。白良浜9:39→アドベンチャーワールド10:00〜16:10→臨海（円月島）16:36→夕日→御船足湯→白浜バスセンター17:24→古賀浦（長生の湯・めん吉）。写真はオーナーの写真（2024-09）と、京都大学白浜水族館・南方熊楠記念館・アドベンチャーワールド・崎の湯の1枚目は Wikimedia Commons（一覧は scripts/shirahama_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_shirahama_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "白良浜 → アドベンチャーワールド",
+    "en": "Shirarahama → Adventure World"
+   },
+   "title": {
+    "ja": "開園から閉園近くまで",
+    "en": "From opening to late afternoon"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "円月島 → 古賀浦",
+    "en": "Engetsu Island → Kogaura"
+   },
+   "title": {
+    "ja": "夕日を見て、温泉と晩ごはん",
+    "en": "Sunset, then a hot bath and dinner"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 4
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。白良浜（出発）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 4,
+    "rule": {
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "円月島に寄らない日は、アドベンチャーワールドから白浜駅行きのバス（13:20〜17:10におおむね30分ごと）で「とれとれ市場前」へ出て、海鮮寿司で早めの晩ごはんにするのも手です。",
+     "en": "Skipping Engetsu Island? Buses from the park towards Shirahama Station (roughly every 30 minutes, 13:20–17:10) stop at Toretore Market, good for an early seafood dinner."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/shirahama/",
+ "sources": [
+  {
+   "what": "明光バス 時刻表 白浜駅前→とれとれ市場→白浜バスセンター→三段壁（2026年4月1日改正、往復）",
+   "url": "https://meikobus.jp/common/pdf/scheduled/shirahama/timetable16.pdf",
+   "saw": "三段壁行き：白良浜9:52（30系統）・10:11（12系統）・10:37…、千畳口はその6分後、三段壁は7分後。三段壁発（白浜駅方面）：102系統（臨海経由）13:24・13:53・14:29・15:18・16:23・17:28、14:29発は湯崎14:33→白良浜14:36→白浜バスセンター14:38→臨海（円月島）14:42。11系統 三段壁9:15→白良浜9:22→白浜バスセンター9:24→白浜駅9:37。三段壁の最終は19:00発",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "明光バス 時刻表 白浜駅→アドベンチャーワールド→白浜空港→白浜温泉（2026年4月1日改正、往復）",
+   "url": "https://meikobus.jp/common/pdf/scheduled/shirahama/timetable15.pdf",
+   "saw": "101系統（赤字＝アドベンチャーワールド休園日は運休）：白浜桟橋9:25→白良浜→三段壁→空港→アドベンチャーワールド着9:59ごろ。102系統：アドベンチャーワールド16:10発→三段壁16:23→白良浜16:30→白浜バスセンター16:32→臨海（円月島）16:36、17:15発→三段壁17:28→白良浜17:35→臨海17:41→古賀浦→白浜駅17:57",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "明光バス 運賃表（令和3年4月8日改定）",
+   "url": "https://meikobus.jp/common/pdf/scheduled/shirahama/fares16.pdf",
+   "saw": "白浜駅→白良浜340円、白浜駅→三段壁480円、白良浜→三段壁240円、白良浜→千畳口210円、アドベンチャーワールド→白浜駅300円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "明光バス とくとくフリー乗車券",
+   "url": "https://meikobus.jp/scheduled/shirahama/free/",
+   "saw": "1日券1,100円・2日券1,600円（こども半額）。白浜駅前案内所（10:00〜17:00）、ローソン白浜町白浜店（白浜バスセンター前）などで販売。三段壁洞窟100円引き、京都大学白浜水族館50円引き",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "明光バス 路線バス乗り方案内",
+   "url": "https://meikobus.jp/scheduled/howto/",
+   "saw": "後払い。現金か交通系ICカード（ICOCA・PiTaPa・Suicaなど。高速バス・快速熊野古道号を除く）。両替は硬貨か千円札だけ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白良浜→三段壁 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E8%89%AF%E6%B5%9C%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&to=%E4%B8%89%E6%AE%B5%E5%A3%81%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&y=2026&m=12&d=03&hh=09&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "白良浜9:52→三段壁9:59、10:11→10:18、10:37→10:44（240円）。12/5（土）も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 千畳口→湯崎方面 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E7%95%B3%E5%8F%A3%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&to=%E6%B9%AF%E5%B4%8E%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&y=2026&m=12&d=03&hh=12&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "千畳口13:02（11系統）・13:25（102系統）・13:35（150円）。12/5も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白良浜→アドベンチャーワールド 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E8%89%AF%E6%B5%9C%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&to=%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89&y=2026&m=12&d=03&hh=09&m1=2&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "白良浜9:39（101白浜町内循環線※開園日）→アドベンチャーワールド、乗車22分、480円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白浜バスセンター→古賀浦 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E6%B5%9C%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&to=%E5%8F%A4%E8%B3%80%E6%B5%A6%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&y=2026&m=12&d=03&hh=17&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:24→17:29（150円）、17:37（臨海経由）→17:49、18:19→18:24。12/5も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 古賀浦→白浜バスセンター 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8F%A4%E8%B3%80%E6%B5%A6%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&to=%E7%99%BD%E8%89%AF%E6%B5%9C%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&y=2026&m=12&d=03&hh=19&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "古賀浦19:43→白浜バスセンター19:48、20:18→20:23、21:21→21:26（最終）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "崎の湯（白浜町、2026年7月16日更新）",
+   "url": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454046714439.html",
+   "saw": "10/1〜3/31 8:00〜17:00、4〜6月と9月 8:00〜18:00、7・8月 7:00〜19:00。入場は終わりの30分前まで。無休（メンテナンスなどの臨時休業あり）。3歳以上500円、タオル200円。「湯崎」バス停から歩いて約5分。入れ墨の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "崎の湯（南紀白浜観光協会、2024年12月20日更新）",
+   "url": "https://www.nankishirahama.jp/spot/546/",
+   "saw": "洗髪や体を洗うことはできない。タオル販売あり。入れ墨の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "7 tattoo-friendly onsen in Japan（日本政府観光局 JNTO、日付なし）",
+   "url": "https://www.japan.travel/en/au/story/7-tattoo-friendly-onsen-japan",
+   "saw": "Saki-no-Yu in Shirahama をタトゥーのある人も入れる温泉の1つとして紹介",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "白良湯（白浜町、2025年3月1日更新）",
+   "url": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454045443064.html",
+   "saw": "9:00〜11:00（最終入場10:30）と14:00〜21:30（最終入場21:00）はだれでも入れる（7:00〜9:00は町民のみ）。木曜休み。大人420円。「白良浜」バス停すぐ。入れ墨の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足湯のご案内（白浜町、2016年2月1日更新）",
+   "url": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454287587030.html",
+   "saw": "御船足湯：無料、8:00〜22:00（7・8月は7:00〜22:00）、無休。円月島を見ながら入れる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "三段壁洞窟 営業時間・料金",
+   "url": "https://sandanbeki.com/cave/",
+   "saw": "8:00〜17:00（最終入場16:50）、年中無休（12月中旬に点検で休館することあり）。大人（中学生以上）1,500円、小学生750円。エレベーターで地下36mの洞窟へ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "三段壁洞窟 休館日のお知らせ（2026年10月15日）",
+   "url": "https://sandanbeki.com/news/detail.php?id=92",
+   "saw": "2026年12月8日（火）〜11日（金）は館内総点検で休館。12日8時から営業",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "星降る洞窟ナイトウォーク2026",
+   "url": "https://sandanbeki.com/nightwalk/",
+   "saw": "12/26〜31、2027年1/1〜3・9・10、2/20・27。17:00〜19:00（最終入場18:50）、大人1,500円。帰りのバス（三段壁発）の最終は19:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "崖cafe",
+   "url": "https://sandanbeki.com/gake_cafe/",
+   "saw": "年中無休 9:00〜17:00（ラストオーダー16:50）。テイクアウトのカフェ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "海鮮家千畳（清新通産）",
+   "url": "https://www.senjou-mar.jp/",
+   "saw": "茜・千畳茶屋の2階。10:00〜17:00（L.O.16:30）、月曜休み",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "茜・千畳茶屋（南紀白浜観光協会）",
+   "url": "https://www.nankishirahama.jp/spot/623/",
+   "saw": "2階が海鮮家千畳（10:30〜16:30）。月曜休み（祝日なら翌日）。「千畳口」バス停から歩いて約5分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "アドベンチャーワールド 営業時間",
+   "url": "https://www.aws-s.com/guide/opening_hours/",
+   "saw": "2026年12月：10:00〜17:00。休園日は12/1・2・8・9・16。17日からは毎日営業",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "アドベンチャーワールド 料金",
+   "url": "https://www.aws-s.com/guide/charge/",
+   "saw": "1日入園券 大人（18歳以上）5,300円、シニア（65歳以上）4,800円、中人（12〜17歳）4,300円、小人（4〜11歳）3,300円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "アドベンチャーワールド よくある質問",
+   "url": "https://www.aws-s.com/guide/faq/",
+   "saw": "入園は営業終了の1時間前まで。当日に限り再入園できる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "アドベンチャーワールド アクセス",
+   "url": "https://www.aws-s.com/guide/access/",
+   "saw": "JR白浜駅から路線バスで約10分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ジャイアントパンダの返還（nippon.com、2025年4月24日）",
+   "url": "https://www.nippon.com/ja/japan-data/h02394/",
+   "saw": "アドベンチャーワールドは飼育しているジャイアントパンダ全4頭を6月末ごろに中国に返還すると発表",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京都大学白浜水族館 開館時間・入館料",
+   "url": "https://www.seto.kyoto-u.ac.jp/shirahama_aqua/%e6%96%bd%e8%a8%ad%e6%83%85%e5%a0%b1/%e9%96%8b%e9%a4%a8%e6%99%82%e9%96%93%e3%83%bb%e5%85%a5%e9%a4%a8%e6%96%99/",
+   "saw": "9:00〜17:00（入館16:30まで）、年中無休。大人（高校生以上）600円、小・中学生200円。現金のみ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "南方熊楠記念館 開館日・料金",
+   "url": "https://www.minakatakumagusu-kinenkan.jp/how_to_use/open",
+   "saw": "9:00〜17:00（入館16:30まで）、毎週木曜と12/31・1/1休み（春休み・夏休み・GWは無休）。大人（高校生以上）700円、小・中学生300円。駐車場から急な坂",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "長生の湯（公式）",
+   "url": "https://choseinoyu.info/",
+   "saw": "10:00〜22:00（最終受付）、水曜休み（祝日なら翌日）。大人900円、小人500円（2026年に改定）。内風呂・露天風呂・備長炭風呂、入口の左に無料の足湯。白浜駅から三段壁行きのバスで「古賀浦」下車、歩いて1分。入れ墨の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "長生の湯（南紀白浜観光協会、2026年8月14日更新）",
+   "url": "https://www.nankishirahama.jp/spot/552/",
+   "saw": "10時〜22時、水曜休み（祝日なら翌日）、大人900円、足湯は無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ラーメン めん吉（長生の湯の公式サイト）",
+   "url": "https://choseinoyu.info/ramen-menkichi/",
+   "saw": "昼11:30〜14:00（L.O.13:45）は土・日・月・火のみ。夜17:00〜21:00（L.O.20:45）、土日祝は23:00（L.O.22:45）まで。水曜（祝日なら翌日）と第2木曜休み。醤油ラーメン900円から",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "海鮮寿司とれとれ市場（南紀白浜観光協会、2026年8月5日更新）",
+   "url": "https://www.nankishirahama.jp/spot/637/",
+   "saw": "11時〜21時15分（L.O.）、最終入場21時、不定休。「とれとれ市場前」バス停すぐ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html",
+   "saw": "12/1 16:50、12/15 16:51、12/30 16:59",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3106.html",
+   "saw": "6/1 19:06、6/15 19:13、6/30 19:15",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "shirarahama",
+   "name": {
+    "ja": "白良浜（しららはま）と白浜温泉のホテル（出発）",
+    "en": "Shirarahama beach and the Shirahama Onsen hotels (start)"
+   },
+   "kind": {
+    "ja": "砂浜・バス停（白良浜・白浜バスセンター）",
+    "en": "Beach and bus stops (Shirarahama / Shirahama Bus Center)"
+   },
+   "blurb": {
+    "ja": "白浜温泉の真ん中にある、真っ白な砂浜。ホテルを出たら、まず朝の浜を歩きます。",
+    "en": "The white-sand beach at the heart of Shirahama Onsen. Start the day with a walk along it."
+   },
+   "lat": 33.68162,
+   "lng": 135.34469,
+   "text": {
+    "ja": "白良浜（しららはま）と白浜温泉のホテル（出発）\n\n朝の白良浜を少し歩いてから、「白良浜」バス停9:39発の101系統（アドベンチャーワールド行きの循環バス、休園日は運休）で約20分、480円。開園の10:00ごろに着きます。\n\n夏は海水浴でにぎわいますが、ほかの季節の朝は波の音が聞こえるくらい静かです。浜の北の端からは、白い砂の先に円月島（えんげつとう）の方向の海が見えます。\n\n・このマップは、白良浜と白浜バスセンターのまわりのホテルに泊まる前提です。白浜駅に着いた日は、駅前から明光（めいこう）バスで白良浜まで約15分、340円。\n・明光バスは後払いで、現金か交通系ICカード（ICOCA・Suicaなど）。1日乗り放題の「とくとくフリー乗車券」は1,100円で、バスセンター前のローソンや車内でも買えます（三段壁洞窟が100円引き、京都大学白浜水族館が50円引き）。このマップの1日なら、ふつうの運賃でも大きくは変わりません。\n・浜の前の町営の銭湯「白良湯（しららゆ）」は、9:00〜11:00と14:00〜21:30（最終入場21:00）、木曜休み、大人420円。2階の湯船から白良浜が見えます。\n\nおすすめ出発時間：白良浜9:39のバス",
+    "en": "Shirarahama beach and the Shirahama Onsen hotels (start)\n\nWalk the beach for a while, then take the 9:39 route 101 loop bus from the Shirarahama stop (does not run on the park’s closing days): about 20 minutes, ¥480, arriving around the 10:00 opening.\n\nIn summer it fills with swimmers, but on mornings in other seasons it is quiet enough to hear the waves. From the north end you look out past the white sand towards Engetsu Island.\n\n• This map assumes a hotel around Shirarahama and the Shirahama Bus Center. On the day you arrive, Meiko buses from Shirahama Station reach Shirarahama in about 15 minutes (¥340).\n• Meiko buses: pay when you get off, in cash or with an IC card (ICOCA, Suica and others). The 1-day pass is ¥1,100, sold at the Lawson opposite the bus center and on the bus (¥100 off Sandanbeki Cave, ¥50 off the Kyoto University aquarium). For this map’s day, ordinary fares come to about the same.\n• Shiraraya, the town bathhouse facing the beach, is open 9:00–11:00 and 14:00–21:30 (last entry 21:00), closed Thursdays, ¥420. The beach is visible from the upstairs bath.\n\nRecommended departure time: Bus from Shirarahama at 9:39"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "白良浜",
+      "en": "Shirarahama beach"
+     },
+     "lat": 33.68162,
+     "lng": 135.34469,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E8%89%AF%E6%B5%9C"
+    },
+    {
+     "label": {
+      "ja": "白浜バスセンター（バス停）",
+      "en": "Shirahama Bus Center (bus stop)"
+     },
+     "lat": 33.684647,
+     "lng": 135.344601,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E6%B5%9C%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+    },
+    {
+     "label": {
+      "ja": "白良湯",
+      "en": "Shiraraya bathhouse"
+     },
+     "lat": 33.683103,
+     "lng": 135.344501,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E8%89%AF%E6%B9%AF%20%E7%99%BD%E6%B5%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "明光バス 白浜の路線バス（時刻表・運賃表）",
+      "en": "Meiko Bus: Shirahama local buses (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://meikobus.jp/scheduled/shirahama/",
+      "en": "https://meikobus.jp/en/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "明光バス とくとくフリー乗車券",
+      "en": "Meiko Bus 1-day / 2-day pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://meikobus.jp/scheduled/shirahama/free/",
+      "en": "https://meikobus.jp/scheduled/shirahama/free/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "白良湯（白浜町）",
+      "en": "Shiraraya bathhouse (Shirahama town, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454045443064.html",
+      "en": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454045443064.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "白浜駅→白良浜 340円（ICカード可）",
+       "en": "Shirahama Station → Shirarahama ¥340 (IC cards OK)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "バス1日乗り放題 1,100円",
+       "en": "Bus 1-day pass ¥1,100"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "白良湯 9:00〜11:00・14:00〜21:30（木曜休み）",
+       "en": "Shiraraya bath 9:00–11:00 and 14:00–21:30 (closed Thu)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻・運賃は明光バスの公式の時刻表・運賃表と乗換案内（2026年12月3日・5日）、白良湯は白浜町の公式サイトで確かめました。",
+     "en": "Bus times and fares from Meiko Bus’s official timetables and a route planner (3 and 5 December 2026); Shiraraya from the Shirahama town website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "shirarahama-1.jpg",
+    "shirarahama-2.jpg",
+    "shirarahama-3.jpg",
+    "shirarahama-4.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "aw",
+   "name": {
+    "ja": "アドベンチャーワールド",
+    "en": "Adventure World"
+   },
+   "kind": {
+    "ja": "動物園・水族館・遊園地（1日いられる）",
+    "en": "Zoo, aquarium and amusement park (a full day)"
+   },
+   "blurb": {
+    "ja": "イルカとクジラのライブ、サファリを走る「ケニア号」、10種のペンギン。白浜でいちばん大きなテーマパークで、まる1日過ごせます。",
+    "en": "Dolphin and whale shows, the Kenya-go tram through the safari, and ten kinds of penguins. Shirahama’s biggest theme park fills a whole day."
+   },
+   "caution": {
+    "ja": "休園日は月によって違う。入園は閉園の1時間前まで",
+    "en": "Closing days vary by month. Last entry 1 hour before closing"
+   },
+   "lat": 33.667603,
+   "lng": 135.376778,
+   "text": {
+    "ja": "アドベンチャーワールド\n\n開園の10:00から。マリンライブの時間は公式サイトのスケジュールで確かめて、1日の予定を決めます。お昼は園内で。帰りは16:10発の102系統（園の外の道路のバス停ではなく、園内のバス乗り場から）で、三段壁・白良浜を通って臨海（円月島）16:36着。夏は17:15発（臨海17:41着）でもかまいません。\n\n動物園と水族館と遊園地がひとつになった施設です。入園料で、マリンライブ（イルカ・クジラ）や、草食動物と肉食動物のいるサファリをめぐる「ケニア号」に乗れます。ツアーの一部と遊園地は別料金です。\n\n・営業時間は日によって変わり、2026年12月は10:00〜17:00。入園は閉園の1時間前まで。当日なら再入園できます。\n・1日入園券 大人（18歳以上）5,300円、65歳以上4,800円、12〜17歳4,300円、4〜11歳3,300円。\n・ジャイアントパンダの4頭は、2025年4月に、6月末ごろ中国へ返還すると発表されました。いまはパンダを見る施設ではありません。\n・お昼は園内のレストランで。\n・白良浜から：101系統のバス（白良浜9:39発、休園日は運休）で約20分、480円。白浜駅からは約10分、300円。\n\nおすすめ訪問時間：10:00〜16:05",
+    "en": "Adventure World\n\nIn from the 10:00 opening. Check the Marine Live show times on the park website and plan around them. Lunch inside. Leave on the 16:10 route 102 bus from the park’s bus stop, via Sandanbeki and Shirarahama to Rinkai (Engetsu Island) at 16:36. In summer the 17:15 (Rinkai 17:41) is fine too.\n\nZoo, aquarium and amusement park in one. Admission covers the Marine Live show with dolphins and whales and the Kenya-go tram through the safari, with grazing animals and big cats. Some tours and the rides cost extra.\n\n• Hours vary by day; in December 2026, 10:00–17:00. Last entry 1 hour before closing; same-day re-entry allowed.\n• 1-day ticket: ¥5,300 (18 and over), ¥4,800 (65 and over), ¥4,300 (12–17), ¥3,300 (4–11).\n• In April 2025 the park announced that its four giant pandas would return to China around the end of June. It is no longer a place to see pandas.\n• Have lunch at one of the restaurants inside.\n• From Shirarahama: route 101 bus (9:39, not on closing days), about 20 minutes, ¥480. From Shirahama Station, about 10 minutes, ¥300.\n\nRecommended visit time: 10:00–16:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "アドベンチャーワールド",
+      "en": "Adventure World"
+     },
+     "lat": 33.667603,
+     "lng": 135.376778,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "アドベンチャーワールド 営業時間（カレンダー）",
+      "en": "Adventure World opening hours (calendar)"
+     },
+     "url": {
+      "ja": "https://www.aws-s.com/guide/opening_hours/",
+      "en": "https://www.aws-s.com/en/guide/opening_hours/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "料金",
+      "en": "Tickets (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.aws-s.com/guide/charge/",
+      "en": "https://www.aws-s.com/guide/charge/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "明光バス 白浜の路線バス（時刻表・運賃表）",
+      "en": "Meiko Bus: Shirahama local buses (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://meikobus.jp/scheduled/shirahama/",
+      "en": "https://meikobus.jp/en/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月の休園日",
+      "en": "Closing days in December"
+     },
+     "text": {
+      "ja": "公式サイトのカレンダーでは、2026年12月は1・2・8・9・16日が休園日です（17日からは毎日営業、10:00〜17:00）。休園日は白良浜からの直通のバス（101系統）も走りません。",
+      "en": "The official calendar shows the park closed on 1, 2, 8, 9 and 16 December 2026 (open every day from the 17th, 10:00–17:00). On closing days the direct bus from Shirarahama (route 101) does not run either."
+     },
+     "from": "2026-11-30",
+     "to": "2026-12-16",
+     "url": "https://www.aws-s.com/guide/opening_hours/"
+    },
+    {
+     "head": {
+      "ja": "休園日は月によって違います",
+      "en": "Closing days change by month"
+     },
+     "text": {
+      "ja": "行く日が決まったら、公式サイトの営業カレンダーを見てください。休園日は、白良浜からアドベンチャーワールドへ行く101系統のバスも運休します。",
+      "en": "Once you know your date, check the park’s opening calendar. On closing days, the route 101 bus from Shirarahama to the park does not run either."
+     },
+     "from": "2026-12-17",
+     "to": null,
+     "url": "https://www.aws-s.com/guide/opening_hours/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "2026年12月は10:00〜17:00（日によって変わる）",
+       "en": "December 2026: 10:00–17:00 (varies by day)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人5,300円、65歳以上4,800円、12〜17歳4,300円、4〜11歳3,300円",
+       "en": "¥5,300 adult, ¥4,800 65+, ¥4,300 age 12–17, ¥3,300 age 4–11"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "白良浜9:39→約20分、480円（休園日は運休）",
+       "en": "Shirarahama 9:39 → about 20 min, ¥480 (no service on closing days)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休園日・料金はアドベンチャーワールドの公式サイト（2026年11月30日）、バスは明光バスの時刻表と乗換案内で確かめました。",
+     "en": "Hours, closing days and prices from the Adventure World website (30 November 2026); buses from Meiko Bus timetables and a route planner."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "aw-w1.jpg",
+     "credit": {
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Adventure_World%2C_Shirahama%2C_Japan_%2839566290272%29.jpg"
+     }
+    },
+    {
+     "file": "aw-w2.jpg",
+     "credit": {
+      "author": "VIA MEDIA",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:NankiShirahamaAdventureWorld_penguin.JPG"
+     }
+    },
+    {
+     "file": "aw-w3.jpg",
+     "credit": {
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Adventure_World%2C_Shirahama%2C_Japan_%2824688784637%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "engetsu",
+   "name": {
+    "ja": "円月島（えんげつとう）の夕日と御船足湯",
+    "en": "Sunset at Engetsu Island, and the Mifune footbath"
+   },
+   "kind": {
+    "ja": "夕日の名所（海沿いの道から）・無料の足湯",
+    "en": "Sunset spot (from the coast road) and a free footbath"
+   },
+   "blurb": {
+    "ja": "真ん中に丸い穴があいた小さな島。日が沈むころ、島のシルエットと赤く染まる空が重なります。",
+    "en": "A small island with a round hole through the middle. As the sun goes down, its silhouette sits against a reddening sky."
+   },
+   "lat": 33.690059,
+   "lng": 135.336458,
+   "text": {
+    "ja": "円月島（えんげつとう）の夕日と御船足湯\n\n16:36に臨海（円月島）のバス停に着いたら、すぐ海沿いへ。12月は16時50分ごろ日が沈みます。そのあと海沿いを白浜バスセンターへ歩きます（15〜20分）。途中の御船足湯で足を温めるなら、バスは18:19発に。夏（6〜8月）は日の入りが19時すぎなので、先に長生の湯へ行き、夕日はそのあとに。\n\n正式な名前は高嶋（たかしま）で、穴の形から「円月島」と呼ばれています。島には渡れないので、臨海のバス停のまわりの海沿いの道から眺めます。\n\n・日の入りは、和歌山市で12月なら16時50分ごろ、6月なら19時10分ごろ（国立天文台）。日が沈む20〜30分前から空の色が変わり始めます。\n・日が沈んだら、海沿いを白浜バスセンターの方へ歩くと、途中に「御船足湯（みふねあしゆ）」があります。円月島を見ながら入れる無料の足湯で、8:00〜22:00（7・8月は7:00から）、無休。タトゥーがあっても気にせず入れます。タオルを1枚持っていくと便利です。\n・雲の多い日も、雲のすき間から光が差す景色になることがあります。\n\nおすすめ訪問時間：16:40〜17:05（12月）",
+    "en": "Sunset at Engetsu Island, and the Mifune footbath\n\nArriving at Rinkai (Engetsu Island) at 16:36, head straight for the shore: in December the sun sets around 16:50. Then walk along the shore to Shirahama Bus Center (15–20 minutes). If you stop at the Mifune footbath on the way, take the 18:19 bus instead. In summer (June–August) sunset is after 19:00, so go to Chosei-no-yu first and come back for the sunset.\n\nIts official name is Takashima; it is called Engetsu (“round moon”) for the hole. You can’t go onto the island, so watch from the coast road around the Rinkai bus stop.\n\n• Sunset in Wakayama is around 16:50 in December and around 19:10 in June (National Astronomical Observatory). The sky starts to change 20–30 minutes before.\n• After sunset, walk along the shore towards the bus center and you pass the Mifune footbath: free, with a view of Engetsu Island, 8:00–22:00 (from 7:00 in July and August), open every day. It is only a footbath, so tattoos are no issue. Bring a small towel.\n• Even on cloudy evenings, light sometimes breaks through around the island.\n\nRecommended visit time: 16:40–17:05 (December)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "円月島（臨海の海沿いの道から）",
+      "en": "Engetsu Island (from the coast road at Rinkai)"
+     },
+     "lat": 33.691,
+     "lng": 135.339,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%86%86%E6%9C%88%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "御船足湯",
+      "en": "Mifune footbath"
+     },
+     "lat": 33.686431,
+     "lng": 135.343716,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E8%88%B9%E8%B6%B3%E6%B9%AF%20%E7%99%BD%E6%B5%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "足湯のご案内（白浜町）",
+      "en": "Footbaths (Shirahama town, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454287587030.html",
+      "en": "https://www.town.shirahama.wakayama.jp/kanko/onsen/1454287587030.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "日の入りの時刻（国立天文台、和歌山）",
+      "en": "Sunset times (National Astronomical Observatory, Wakayama)"
+     },
+     "url": {
+      "ja": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html",
+      "en": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "円月島はいつでも。御船足湯 8:00〜22:00（無料）",
+       "en": "Engetsu Island: any time. Mifune footbath 8:00–22:00 (free)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "日の入りは国立天文台の暦（和歌山市）、足湯は白浜町の公式サイトで確かめました。写真は2024年9月の夕方です。",
+     "en": "Sunset times from the National Astronomical Observatory (Wakayama city); footbath details from the Shirahama town website. Photos from an evening in September 2024."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "engetsu-1.jpg",
+    "engetsu-2.jpg",
+    "engetsu-3.jpg",
+    "engetsu-4.jpg",
+    "engetsu-5.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "chosei",
+   "name": {
+    "ja": "長生の湯（ちょうせいのゆ）とラーメン めん吉",
+    "en": "Chosei-no-yu hot spring and Menkichi ramen"
+   },
+   "kind": {
+    "ja": "日帰り温泉・和歌山ラーメンの店",
+    "en": "Day-use hot spring and a Wakayama ramen shop"
+   },
+   "blurb": {
+    "ja": "昭和の木造倉庫の骨組みを使った、静かな日帰り温泉。同じ敷地のめん吉で和歌山ラーメンを食べて、バスでホテルへ帰ります。",
+    "en": "A quiet day-use hot spring built on the frame of an old Showa-era wooden storehouse. Have Wakayama ramen at Menkichi on the same grounds, then take the bus back to your hotel."
+   },
+   "caution": {
+    "ja": "どちらも水曜休み。めん吉は第2木曜も休み",
+    "en": "Both closed Wednesdays; Menkichi also on the 2nd Thursday"
+   },
+   "lat": 33.680075,
+   "lng": 135.357431,
+   "text": {
+    "ja": "長生の湯（ちょうせいのゆ）とラーメン めん吉\n\n白浜バスセンター17:24発のバスで古賀浦17:29着（150円。次は18:19発）。お風呂のあと、めん吉で晩ごはん。帰りは古賀浦19:43・20:18・21:21（最終）発で白浜バスセンターへ5分。\n\n内風呂、紅葉に囲まれた露天風呂、紀州の備長炭を敷いた湯船の3つ。源泉かけ流しで、体も洗えます。崎の湯で洗えなかった日の仕上げにちょうどいいお風呂です。\n\n・長生の湯：10:00〜22:00（最終受付）、水曜休み（祝日なら翌日）。大人900円、小人500円。入口の左に、だれでも無料で入れる足湯があります。\n・タトゥー：公式サイトと観光協会の案内には書かれていません（要確認）。入れなかったときは、入口の足湯へ。\n・ラーメン めん吉：夜は17:00〜21:00（ラストオーダー20:45）、土日祝は23:00（ラストオーダー22:45）まで。昼（11:30〜14:00）は土・日・月・火曜だけ。水曜（祝日なら翌日）と第2木曜が休み。醤油ラーメン900円から。\n・バス停「古賀浦（こがうら）」から歩いて1分。白浜バスセンターから5分、150円。帰りは古賀浦19:43・20:18・21:21発（最終）で白浜バスセンターまで5分。\n・水曜は、白良浜の前の白良湯（木曜休み）でお風呂、晩ごはんは白浜駅へ向かう途中の「とれとれ市場」の海鮮寿司（観光協会の案内で11:00〜21:15ラストオーダー、不定休）が手です。\n\nおすすめ訪問時間：17:30〜19:40",
+    "en": "Chosei-no-yu hot spring and Menkichi ramen\n\nFrom Shirahama Bus Center, the 17:24 bus reaches Kogaura at 17:29 (¥150; the next is 18:19). Bath first, then dinner at Menkichi. Buses back leave Kogaura at 19:43, 20:18 and 21:21 (last) for the bus center, 5 minutes away.\n\nThree baths: an indoor one, an open-air bath ringed by maples, and one lined with Kishu binchotan charcoal. The water flows straight from the source, and you can wash here: a good way to finish a day that began at Saki-no-yu.\n\n• Chosei-no-yu: 10:00–22:00 (last entry), closed Wednesdays (the next day if Wednesday is a holiday). ¥900 (adult), ¥500 (child). Left of the entrance is a free footbath anyone can use.\n• Tattoos: not mentioned on the official site or by the tourism association (please check). If you can’t go in, use the footbath at the entrance.\n• Menkichi ramen: evenings 17:00–21:00 (last order 20:45), to 23:00 at weekends and on holidays (last order 22:45). Lunch (11:30–14:00) only Saturday to Tuesday. Closed Wednesdays (the next day after a Wednesday holiday) and the 2nd Thursday. Soy-sauce ramen from ¥900.\n• One minute from the Kogaura bus stop: 5 minutes from Shirahama Bus Center (¥150). Buses back leave Kogaura at 19:43, 20:18 and 21:21 (last), reaching the bus center in 5 minutes.\n• On Wednesdays, bathe at Shiraraya by the beach (closed Thursdays) and eat at the seafood sushi restaurant in Toretore Market on the way to the station (11:00–21:15 last order, irregular closures, per the tourism association).\n\nRecommended visit time: 17:30–19:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "長生の湯（めん吉）",
+      "en": "Chosei-no-yu (Menkichi)"
+     },
+     "lat": 33.680075,
+     "lng": 135.357431,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E7%94%9F%E3%81%AE%E6%B9%AF%20%E7%99%BD%E6%B5%9C"
+    },
+    {
+     "label": {
+      "ja": "古賀浦（バス停）",
+      "en": "Kogaura bus stop"
+     },
+     "lat": 33.680302,
+     "lng": 135.358358,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E8%B3%80%E6%B5%A6%20%E3%83%90%E3%82%B9%E5%81%9C%20%E7%99%BD%E6%B5%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "長生の湯（公式）",
+      "en": "Chosei-no-yu (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://choseinoyu.info/",
+      "en": "https://choseinoyu.info/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ラーメン めん吉（営業時間）",
+      "en": "Menkichi ramen (hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://choseinoyu.info/ramen-menkichi/",
+      "en": "https://choseinoyu.info/ramen-menkichi/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "明光バス 白浜の路線バス（時刻表・運賃表）",
+      "en": "Meiko Bus: Shirahama local buses (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://meikobus.jp/scheduled/shirahama/",
+      "en": "https://meikobus.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "長生の湯 10:00〜22:00（最終受付）。めん吉 夜17:00〜21:00（土日祝23:00まで）",
+       "en": "Bath 10:00–22:00 (last entry). Menkichi 17:00–21:00 (to 23:00 Sat, Sun, holidays)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "入浴 大人900円。醤油ラーメン900円から",
+       "en": "Bath ¥900. Ramen from ¥900"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜（祝日なら翌日）。めん吉は第2木曜も",
+       "en": "Wednesdays (next day if a holiday); Menkichi also 2nd Thursday"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "tattoo",
+      "text": {
+       "ja": "公式に記載なし（要確認）。入口の足湯は無料でだれでも",
+       "en": "Not stated (please check). The footbath at the entrance is free for anyone"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "白浜バスセンター→古賀浦 5分、150円。帰りの最終 古賀浦21:21",
+       "en": "Bus center → Kogaura 5 min, ¥150. Last bus back 21:21"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は長生の湯の公式サイト（2026年の料金）と南紀白浜観光協会の案内、バスは乗換案内（2026年12月3日・5日）で確かめました。写真は2024年9月。",
+     "en": "Hours and prices from the Chosei-no-yu website (2026 prices) and the Shirahama Tourism Association; buses from a route planner (3 and 5 December 2026). Photos from September 2024."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "chosei-1.jpg",
+    "chosei-2.jpg",
+    "chosei-3.jpg",
+    "chosei-4.jpg",
+    "chosei-5.jpg",
+    "chosei-6.jpg",
+    "chosei-7.jpg"
+   ]
+  }
+ ]
+}

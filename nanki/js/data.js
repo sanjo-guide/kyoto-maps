@@ -3,29 +3,31 @@ window.GUIDE = {
  "intro": {
   "ja": [
    "白浜の夕方は、円月島（えんげつとう）へ。日が沈むころ、まん中に丸い穴のあいた島のシルエットと、赤く染まる空が重なります。",
-   "白浜は京都から約3時間15分（新大阪で特急くろしおに乗り換え）。白い砂浜の白良浜、夕日の円月島、千畳敷や三段壁の海の景色が、駅からバスで回れる範囲に集まっています。",
-   "さらに東へ進むと、熊野の山です。杉並木の中、苔むした大門坂の石段を上って熊野那智大社へ。となりの青岸渡寺では、朱色の三重塔の奥に那智の滝が落ちる、南紀でいちばん有名な眺めが見られます。夜は、まぐろの港町・勝浦で生まぐろを。熊野本宮大社、川のほとりの小屋で30分ずつ交代で入る世界遺産の温泉・湯の峰のつぼ湯、本州最南端の潮岬もあります。",
-   "お店は、私が実際に行ったところだけを載せています。崎の湯・アドベンチャーワールド・熊野本宮大社・大斎原は、私はまだ行っていませんが、南紀に来たら外せない場所なので、公式の情報をもとに紹介しています（写真はクレジットつき）。",
-   "電車もバスも本数が少ないので、帰りの時刻を先に決めてから回るのが安心です。泊まりがけで、ゆっくりどうぞ。"
+   "南紀は東西に長いので、泊まる町を2つに分けると回りやすくなります。白良浜・円月島・千畳敷・三段壁の海を見るなら、白浜に泊まって。白浜は京都から約3時間15分（新大阪で特急くろしおに乗り換え）で、見どころは駅からバスで回れる範囲に集まっています。",
+   "那智山と熊野本宮へは、紀伊勝浦に泊まって。杉並木の大門坂を上って熊野那智大社へ。となりの青岸渡寺では、朱色の三重塔の奥に那智の滝が落ちる、南紀でいちばん有名な眺めが見られます。熊野本宮大社と、川のほとりの小屋で30分ずつ交代で入る世界遺産の温泉・湯の峰のつぼ湯へは、新宮でバスに乗り換えて1時間半ほど。夜は、まぐろの港町・勝浦で生まぐろを。本州最南端の潮岬へも、勝浦からJRで行けます。",
+   "白浜から那智・熊野へは特急で片道1時間30分ほどかかるので、毎日通うより、白浜で1〜2泊、紀伊勝浦で1〜2泊と分けるのがおすすめです。熊野古道の中辺路を歩く人は、紀伊田辺からバスで山に入って本宮まで歩き、本宮からバスで新宮・那智へ抜けることが多いです。",
+   "紀伊勝浦に泊まって回る那智山と熊野本宮は、時間割つきの1日ルートのマップ「那智山と勝浦」「熊野本宮と湯の峰温泉」にもしてあります。",
+   "崎の湯・アドベンチャーワールド・熊野本宮大社・大斎原は、公式の情報をもとに紹介しています（クレジットのある写真は、ほかの方の写真です）。電車もバスも本数が少ないので、帰りの時刻を先に決めてから回るのが安心です。"
   ],
   "en": [
    "In Shirahama, spend the evening at Engetsu Island. As the sun goes down, the silhouette of the island, with a round hole through its middle, sits against a reddening sky.",
-   "Shirahama is about 3 h 15 min from Kyoto (changing to the Kuroshio limited express at Shin-Osaka). The white sand of Shirarahama beach, sunset at Engetsu Island, and the sea views at Senjojiki and Sandanbeki are all within a bus ride of the station.",
-   "Further east are the mountains of Kumano. Climb the mossy stone steps of Daimonzaka through the cedars to Kumano Nachi Taisha. At Seigantoji next door, the vermilion three-storey pagoda stands in front of Nachi Falls: the most famous view in Nanki. In the evening, eat fresh tuna in the port town of Katsuura. There is also Kumano Hongu Taisha; Tsuboyu at Yunomine, a World Heritage hot spring in a small hut by the river that you use in turns, 30 minutes at a time; and Shionomisaki, the southern tip of Honshu.",
-   "I only list restaurants I have actually been to myself. I haven’t yet been to Saki-no-yu, Adventure World, Kumano Hongu Taisha or Oyunohara, but they are places you shouldn’t miss in Nanki, so I’ve described them from official information (photos are credited).",
-   "Trains and buses are infrequent, so decide on your return time before you set out. Stay a night or two and take it slowly."
+   "Nanki stretches a long way east to west, so it is easier with two bases. For the sea at Shirarahama beach, Engetsu Island, Senjojiki and Sandanbeki, stay in Shirahama. It is about 3 h 15 min from Kyoto (changing to the Kuroshio limited express at Shin-Osaka), and the sights are all within a bus ride of the station.",
+   "For Mt. Nachi and Kumano Hongu, stay in Kii-Katsuura. Climb the mossy stone steps of Daimonzaka through the cedars to Kumano Nachi Taisha; at Seigantoji next door, the vermilion three-storey pagoda stands in front of Nachi Falls, the most famous view in Nanki. Kumano Hongu Taisha and Tsuboyu at Yunomine, a World Heritage hot spring in a small hut by the river that you use in turns, 30 minutes at a time, are about 1½ hours away, changing to the bus at Shingu. In the evening, eat fresh tuna in the port town of Katsuura. Shionomisaki, the southern tip of Honshu, is also a train ride from Katsuura.",
+   "Nachi and Kumano are about 1 h 30 min each way from Shirahama by limited express, so rather than going back and forth, spend a night or two in Shirahama and a night or two in Kii-Katsuura. People walking the Nakahechi route of the Kumano Kodo usually take the bus from Kii-Tanabe into the mountains, walk to Hongu, and then ride the bus from Hongu on to Shingu and Nachi.",
+   "Mt. Nachi and Kumano Hongu from a Kii-Katsuura base also have their own day-route maps with timetables: “Mt. Nachi & Katsuura” and “Kumano Hongu & Yunomine Onsen”.",
+   "Saki-no-yu, Adventure World, Kumano Hongu Taisha and Oyunohara are described from official information (photos with a credit are by other photographers). Trains and buses are infrequent, so decide on your return time before you set out."
   ]
  },
  "outro": {
   "ja": [
-   "以上が、私の南紀のおすすめです。",
-   "白浜の海と、那智・熊野の山。同じ南紀でも雰囲気がまったく違うので、時間があればぜひ両方を回ってみてください。",
-   "電車やバスの時間を先に確かめて、無理せず、自分らしい旅を楽しんでください。"
+   "以上が、南紀のおすすめです。",
+   "白浜の海と、那智・熊野の山。同じ南紀でも雰囲気がまったく違うので、泊まる町を分けて、両方を回るのがおすすめです。",
+   "電車やバスの時間を先に確かめて、無理のない日程で。"
   ],
   "en": [
-   "That’s my list of picks for Nanki.",
-   "The sea at Shirahama and the mountains of Nachi and Kumano feel completely different, so if you have time, see both.",
-   "Check train and bus times first, don’t push yourself too hard, and enjoy the trip your own way."
+   "Those are the picks for Nanki.",
+   "The sea at Shirahama and the mountains of Nachi and Kumano feel completely different, so split your stay between the two towns and see both.",
+   "Check train and bus times first and keep the plan relaxed."
   ]
  },
  "city": [
@@ -531,11 +533,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "白浜の玄関口の駅です。駅前から白良浜や千畳敷、三段壁へ行く明光バスが出ています。",
-     "私が乗った2024年9月は、パンダの顔の特急「パンダくろしお」でした。ホームや駅の中にもパンダの飾りがあって、着いたときから楽しくなります。"
+     "写真は2024年9月の、パンダの顔の特急「パンダくろしお」。ホームや駅の中にも、パンダの飾りがあります。"
     ],
     "en": [
      "The gateway station for Shirahama. Meiko Buses leave from the station for Shirarahama, Senjojiki and Sandanbeki.",
-     "When I rode in September 2024, it was the panda-faced “Panda Kuroshio” express. There were panda decorations on the platform and in the station too, which made arriving fun."
+     "The photos show the panda-faced “Panda Kuroshio” express in September 2024. There are panda decorations on the platform and in the station, too."
     ]
    },
    "no": 7,
@@ -596,8 +598,8 @@ window.GUIDE = {
    "ja": "那智山（なちさん）",
    "en": "Mt. Nachi",
    "time": {
-    "ja": "紀伊勝浦駅から熊野御坊南海バスで那智山まで約26分（630円）。白浜から紀伊勝浦までは特急くろしおで約1時間30分（3,250円）",
-    "en": "About 26 min by Kumano Gobo Nankai Bus from Kii-Katsuura Station to Nachisan (¥630). Shirahama to Kii-Katsuura is about 1 h 30 min on the Kuroshio express (¥3,250)"
+    "ja": "紀伊勝浦に泊まって。紀伊勝浦駅から熊野御坊南海バスで大門坂まで18分（480円）、那智山まで約26分（630円）。白浜からは、紀伊勝浦まで特急くろしおで約1時間30分（3,250円）",
+    "en": "Stay in Kii-Katsuura. From Kii-Katsuura Station, Kumano Gobo Nankai buses take 18 min to Daimonzaka (¥480) and about 26 min to Nachisan (¥630). From Shirahama, Kii-Katsuura is about 1 h 30 min by Kuroshio limited express (¥3,250)"
    },
    "body": {
     "ja": [
@@ -606,7 +608,7 @@ window.GUIDE = {
     ],
     "en": [
      "A World Heritage mountain with Kumano Nachi Taisha, one of the three grand shrines of Kumano, Seiganto-ji temple and Nachi Falls.",
-     "I recommend getting off the bus at “Daimonzaka” and climbing the stone steps. After the shrine and temple, walk to where the pagoda and the falls line up, then down to Hiro Shrine at the foot of the falls."
+     "It is worth getting off the bus at “Daimonzaka” and climbing the stone steps. After the shrine and temple, walk to where the pagoda and the falls line up, then down to Hiro Shrine at the foot of the falls."
     ]
    }
   },
@@ -708,6 +710,13 @@ window.GUIDE = {
      },
      "w": 1280,
      "h": 848
+    }
+   ],
+   "links": [
+    {
+     "ja": "1日ルートのマップ「那智山と勝浦」",
+     "en": "Day-route map: Mt. Nachi & Katsuura",
+     "url": "../nachi/"
     }
    ]
   },
@@ -837,8 +846,8 @@ window.GUIDE = {
     ]
    },
    "note": {
-    "ja": "本堂は拝観無料。三重塔は大人500円・小中学生300円、9:00〜15:40（天候で変わることがあります）。2026年11月20日に公式サイトで確認。私が行った2024年9月は工事中で、写真は2025年7月のものです。",
-    "en": "The main hall is free. The pagoda is ¥500 (adults), ¥300 (elementary and junior high), 9:00–15:40 (may change with the weather). Checked on the official website on 20 Nov 2026. It was under repair when I went in September 2024; these photos are from July 2025."
+    "ja": "本堂は拝観無料。三重塔は大人500円・小中学生300円、9:00〜15:40（天候で変わることがあります）。2026年11月20日に公式サイトで確認。写真は2025年7月（2024年9月は三重塔が工事の覆いの中でした）。",
+    "en": "The main hall is free. The pagoda is ¥500 (adults), ¥300 (elementary and junior high), 9:00–15:40 (may change with the weather). Checked on the official website on 20 Nov 2026. Photos from July 2025 (in September 2024 the pagoda was under scaffolding)."
    },
    "no": 3,
    "photos": [
@@ -999,17 +1008,17 @@ window.GUIDE = {
    "ja": "那智勝浦（なちかつうら）",
    "en": "Nachikatsuura",
    "time": {
-    "ja": "白浜から特急くろしおで紀伊勝浦まで約1時間30分（3,250円）",
-    "en": "About 1 h 30 min from Shirahama to Kii-Katsuura on the Kuroshio express (¥3,250)"
+    "ja": "那智山と熊野本宮へ行くなら、ここに泊まるのが便利です。白浜からは特急くろしおで約1時間30分（3,250円）",
+    "en": "The handiest base for Mt. Nachi and Kumano Hongu. From Shirahama, about 1 h 30 min by Kuroshio limited express (¥3,250)"
    },
    "body": {
     "ja": [
      "生まぐろの水揚げで知られる港町です。那智山へ行くバスも、紀伊勝浦駅から出ています。",
-     "駅のまわりには、まぐろ料理のお店や居酒屋が集まっています。那智山や串本へ行くときの拠点にも便利な町です。"
+     "駅のまわりには、まぐろ料理のお店や居酒屋が集まっています。那智山・熊野本宮・串本へ行くときの拠点に便利な町です。"
     ],
     "en": [
      "A port town known for its catch of fresh tuna. Buses to Mt. Nachi leave from Kii-Katsuura Station.",
-     "Around the station are plenty of tuna restaurants and izakaya. It’s a handy base for Mt. Nachi and Kushimoto too."
+     "Tuna restaurants and izakaya cluster around the station. It makes a convenient base for Mt. Nachi, Kumano Hongu and Kushimoto."
     ]
    }
   },
@@ -1133,6 +1142,13 @@ window.GUIDE = {
      "w": 1280,
      "h": 848
     }
+   ],
+   "links": [
+    {
+     "ja": "1日ルートのマップ「那智山と勝浦」",
+     "en": "Day-route map: Mt. Nachi & Katsuura",
+     "url": "../nachi/"
+    }
    ]
   },
   {
@@ -1152,15 +1168,15 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%A1%E3%82%8A%E3%82%93%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6",
    "body": {
     "ja": [
-     "紀伊勝浦駅の近く、勝浦の生まぐろと季節の料理のお店です。2025年7月の夜に行きました。"
+     "紀伊勝浦駅の近く、勝浦の生まぐろと季節の料理のお店です。"
     ],
     "en": [
-     "A restaurant near Kii-Katsuura Station serving Katsuura’s fresh tuna and seasonal dishes. I went one evening in July 2025."
+     "A restaurant near Kii-Katsuura Station serving Katsuura’s fresh tuna and seasonal dishes."
     ]
    },
    "note": {
-    "ja": "私が実際に行ったお店です。営業時間と休みの日は、Googleマップなどで確認してください。",
-    "en": "A place I’ve actually been to. Check opening hours and closing days on Google Maps."
+    "ja": "営業時間と休みの日は、Googleマップなどで確認してください（写真は2025年7月）。",
+    "en": "Check opening hours and closing days on Google Maps (photos from July 2025)."
    },
    "no": 6,
    "photos": [
@@ -1201,15 +1217,15 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=nicori%20%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6",
    "body": {
     "ja": [
-     "駅前の通りにある、木の外観がかわいいお店です。ピザや、地元の魚を使った料理が食べられます。2025年7月の夜に行きました。"
+     "駅前の通りにある、木の外観がかわいいお店です。ピザや、地元の魚を使った料理が食べられます。"
     ],
     "en": [
-     "A shop with a wooden front on the street by the station, serving pizza and dishes made with local fish. I went one evening in July 2025."
+     "A shop with a wooden front on the street by the station, serving pizza and dishes made with local fish."
     ]
    },
    "note": {
-    "ja": "私が実際に行ったお店です。営業時間と休みの日は、Googleマップなどで確認してください。",
-    "en": "A place I’ve actually been to. Check opening hours and closing days on Google Maps."
+    "ja": "営業時間と休みの日は、Googleマップなどで確認してください（写真は2025年7月）。",
+    "en": "Check opening hours and closing days on Google Maps (photos from July 2025)."
    },
    "no": 7,
    "photos": [
@@ -1257,8 +1273,8 @@ window.GUIDE = {
    "ja": "熊野本宮（ほんぐう）・湯の峰温泉",
    "en": "Kumano Hongu and Yunomine Onsen",
    "time": {
-    "ja": "新宮駅から熊野御坊南海バスで約1時間10分（1,570円）、紀伊田辺駅から龍神バスで約1時間50分（1,980円）。バスは1日に数本なので、乗る便を先に決めてください",
-    "en": "About 1 h 10 min by Kumano Gobo Nankai Bus from Shingu Station (¥1,570), or about 1 h 50 min by Ryujin Bus from Kii-Tanabe Station (¥1,980). There are only a few buses a day, so pick yours before you go"
+    "ja": "紀伊勝浦に泊まって、新宮でバスに乗り換え（紀伊勝浦→新宮はJRで約20分）。新宮駅から湯の峰温泉までバスで約1時間10分（1,570円）、本宮大社前まで約1時間（1,560円）。熊野古道を歩く人は、紀伊田辺駅から龍神バスで約1時間50分（1,980円）",
+    "en": "From a base in Kii-Katsuura, change to the bus at Shingu (Kii-Katsuura to Shingu is about 20 min by JR). Shingu Station to Yunomine Onsen is about 1 h 10 min by bus (¥1,570), to Hongu Taisha-mae about 1 hour (¥1,560). Kumano Kodo walkers coming from Kii-Tanabe: about 1 h 50 min by Ryujin Bus (¥1,980)"
    },
    "body": {
     "ja": [
@@ -1345,7 +1361,14 @@ window.GUIDE = {
      }
     }
    ],
-   "no": 8
+   "no": 8,
+   "links": [
+    {
+     "ja": "1日ルートのマップ「熊野本宮と湯の峰温泉」",
+     "en": "Day-route map: Kumano Hongu & Yunomine Onsen",
+     "url": "../hongu/"
+    }
+   ]
   },
   {
    "id": "oyunohara",
@@ -1533,6 +1556,13 @@ window.GUIDE = {
      "w": 1280,
      "h": 720
     }
+   ],
+   "links": [
+    {
+     "ja": "1日ルートのマップ「熊野本宮と湯の峰温泉」",
+     "en": "Day-route map: Kumano Hongu & Yunomine Onsen",
+     "url": "../hongu/"
+    }
    ]
   },
   {
@@ -1569,12 +1599,10 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E6%BD%AE%E5%B2%AC",
    "body": {
     "ja": [
-     "本州のいちばん南の岬です。海から昇る朝日が見られる場所で、私は2023年の元日に初日の出を見に行きました。",
-     "まだ暗いうちから多くの人が集まり、水平線から太陽が顔を出した瞬間は、本当にきれいでした。"
+     "本州のいちばん南の岬です。海から昇る朝日が見られる場所で、元日には初日の出を見に、まだ暗いうちから多くの人が集まります（写真は2023年元日）。"
     ],
     "en": [
-     "The southernmost cape on Honshu, where the sun rises out of the sea. I went to see the first sunrise of 2023 here on New Year’s Day.",
-     "Lots of people gathered while it was still dark, and the moment the sun appeared over the horizon was truly beautiful."
+     "The southernmost cape on Honshu, where the sun rises out of the sea. On New Year’s Day people gather here before dawn to see the first sunrise of the year (photos from 1 January 2023)."
     ]
    },
    "no": 11,

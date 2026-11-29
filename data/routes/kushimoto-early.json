@@ -1,0 +1,1078 @@
+{
+ "id": "kushimoto",
+ "course": "early",
+ "_note": "串本・潮岬の1日（白浜か紀伊勝浦に泊まって。kushimoto/ のページ専用。形は eizan-line.json と同じ）。「紀伊勝浦から」。紀伊勝浦8:49 くろしお16号→串本9:22→歩いて橋杭岩→10:24のバス→串本駅10:51→潮岬11:10〜12:17→串本駅12:38、萬口でお昼→13:44のバス→紀伊大島14:28〜16:56→串本駅17:40→18:17 普通→紀伊勝浦18:57。写真はオーナーの写真（潮岬・串本駅 2023-01-01、紀伊勝浦駅 2024-09・2025-07、白浜駅 2024-09）と、橋杭岩・紀伊大島・潮岬の昼の写真は Wikimedia Commons（一覧は scripts/kushimoto_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kushimoto_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "紀伊勝浦 → 串本",
+    "en": "Kii-Katsuura → Kushimoto"
+   },
+   "title": {
+    "ja": "朝の特急で串本へ",
+    "en": "A morning express to Kushimoto"
+   }
+  },
+  {
+   "first": 2,
+   "last": 3,
+   "area": {
+    "ja": "橋杭岩・潮岬",
+    "en": "Hashikui-iwa and Shionomisaki"
+   },
+   "title": {
+    "ja": "朝の岩の列と、本州最南端の岬",
+    "en": "The rocks in morning light, and Honshu’s southern tip"
+   }
+  },
+  {
+   "first": 4,
+   "last": 5,
+   "area": {
+    "ja": "串本・紀伊大島",
+    "en": "Kushimoto and Kii-Oshima"
+   },
+   "title": {
+    "ja": "かつお茶漬けを食べて、島の東の端へ",
+    "en": "Katsuo-chazuke, then out to the island’s eastern tip"
+   }
+  },
+  {
+   "first": 6,
+   "last": 6,
+   "area": {
+    "ja": "串本 → 紀伊勝浦",
+    "en": "Kushimoto → Kii-Katsuura"
+   },
+   "title": {
+    "ja": "夕方の電車で勝浦へ",
+    "en": "An evening train back to Katsuura"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 6
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。出発の駅、串本駅、帰りの電車は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   5
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   5
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "4": {
+    "always": true
+   },
+   "6": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 4,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "大島に行かない日は、お昼のあと串本海中公園へ（串本駅から無料の送迎シャトルバス。時刻は公式サイトで）。",
+     "en": "Not going to the island? After lunch, try Kushimoto Marine Park (free shuttle bus from the station; times on its website)."
+    }
+   },
+   {
+    "spot": 3,
+    "rule": {
+     "none": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "橋杭岩に寄らない日は、10:05の普通（串本10:43着）でも10:51のバスに間に合います。",
+     "en": "Skipping Hashikui-iwa? The 10:05 local (Kushimoto 10:43) still makes the 10:51 bus."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/kushimoto/",
+ "sources": [
+  {
+   "what": "乗換案内 白浜→串本 平日（朝）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E6%B5%9C&to=%E4%B8%B2%E6%9C%AC&y=2026&m=12&d=03&hh=06&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 白浜6:41→7:52、8:05→9:14（990円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白浜→串本 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E6%B5%9C&to=%E4%B8%B2%E6%9C%AC&y=2026&m=12&d=03&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急くろしお1号 白浜10:12→串本11:06（乗車券990円＋特別料金：平日1,530円、12/5（土）は1,730円）。普通10:59→12:09（990円）。くろしお5号12:01→12:55",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 串本→白浜 平日・土曜（夕方）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%B8%B2%E6%9C%AC&to=%E7%99%BD%E6%B5%9C&y=2026&m=12&d=03&hh=15&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "くろしお30号15:57→16:50、普通16:55→18:02（土曜18:01）、普通18:16→19:44、くろしお36号18:38→19:30、普通20:13→21:24（これが最後）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 紀伊勝浦→串本 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&to=%E4%B8%B2%E6%9C%AC&y=2026&m=12&d=03&hh=07&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通7:09→7:47、特急くろしお16号8:49→9:22（510円＋特別料金：平日1,090円、土曜1,290円）、普通10:05→10:43、くろしお22号11:49→12:22、普通12:09→12:47",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 串本→紀伊勝浦 平日・土曜（夕方）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%B8%B2%E6%9C%AC&to=%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6&y=2026&m=12&d=03&hh=17&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通18:17→18:57、くろしお17号18:38→19:10、くろしお21号20:50→21:23、普通20:59→21:38、普通21:57→22:36（これが最後）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白良浜→白浜駅",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E8%89%AF%E6%B5%9C%28%E6%98%8E%E5%85%89%E3%83%90%E3%82%B9%29&to=%E7%99%BD%E6%B5%9C%E9%A7%85&y=2026&m=12&d=03&hh=09&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "白浜バスセンター9:24（白良浜9:22）→白浜駅9:37（340円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "乗換案内 白浜駅→白浜バスセンター（夜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%99%BD%E6%B5%9C%E9%A7%85&to=%E7%99%BD%E6%B5%9C%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&y=2026&m=12&d=03&hh=19&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "白浜駅19:35→19:48、20:10→20:23、21:13→21:26（340円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紀勢本線活性化促進協議会の案内（和歌山県のサイト、2025年）",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/020500/index_d/fil/kuroshiozobin.pdf",
+   "saw": "白浜・周参見・串本・古座・太地・紀伊勝浦・新宮はICOCAの使える駅（自動改札機でICOCAで入場・出場）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本町コミュニティバス（町の公式）",
+   "url": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+   "saw": "毎日運行（土日祝・年末年始も）。1乗車200円（串本駅〜串本町役場は100円）。回数券は車内でも買える。2026年6月27日に運行再開のお知らせ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本町コミュニティバス 潮岬・出雲線（令和6年4月1日一部変更）",
+   "url": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/files/zikokuhyo_sionomisaki-izumo_202404.pdf",
+   "saw": "潮岬まわり：串本駅7:25・9:40・12:02・14:26・17:11→潮岬灯台前（15分後）→潮岬観光タワー（17分後）→串本駅8:01・10:16・12:38・15:02・17:47。出雲まわり：串本駅8:29・10:51・13:15・16:00・18:57→潮岬観光タワー8:48・11:10・13:34・16:19・19:16→潮岬灯台前（2分後）→串本駅9:05・11:27・13:51・16:36・19:33",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本町コミュニティバス 大島線（令和6年4月1日一部変更）",
+   "url": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/files/zikokuhyo_oshima_202404.pdf",
+   "saw": "串本駅6:44・8:57・11:26・13:44・16:02・18:10→樫野灯台口7:28・9:41・12:10・14:28・16:46・18:54。樫野灯台口7:33・10:01・12:25・14:43・16:56・19:04→串本駅8:17・10:45・13:09・15:27・17:40・19:48",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本町コミュニティバス 佐部・上田原線（令和4年9月1日一部変更）",
+   "url": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/files/zikokuhyo_sabe-kamihtahara_202404.pdf",
+   "saw": "串本駅8:40・10:18・12:08・13:55・15:55・17:10→橋杭岩（3分後）。橋杭岩8:02・10:24・11:57・13:57・15:34・17:39・18:49→串本駅（3分後）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本街中チョイのりサイクリング（南紀串本観光協会）",
+   "url": "https://kankou-kushimoto.jp/access/cycle/",
+   "saw": "3時間まで1,500円、1日2,000円。串本駅（観光協会、8:30〜17:00、貸出は終了の1時間前まで）で借りて、潮岬観光タワー・串本海中公園などで返せる。中学生以上、身分証明書が必要",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "潮岬観光タワー（熊野観光開発）",
+   "url": "https://kumanokanko.nankai-nanki.jp/shionomisaki/",
+   "saw": "9:00〜17:00、年中無休。レストラン11:00〜15:30（15:00 LO）。近大マグロ丼1,900円、紀州梅まだい丼1,300円、しらす丼1,300円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "潮岬灯台（国土交通省 インフラツーリズム）",
+   "url": "https://www.mlit.go.jp/sogoseisaku/region/infratourism/infralist/wakayama/index02.html",
+   "saw": "参観 9:00〜16:30（5〜9月）、9:00〜16:00（10〜4月）。燈光会潮岬支所。参観の料金の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "道の駅 くしもと橋杭岩（熊野観光開発）",
+   "url": "https://kumanokanko.nankai-nanki.jp/kushimoto/",
+   "saw": "9:00〜18:00（4〜9月）、9:00〜17:00（10〜3月）、年中無休。2階に橋杭岩を見渡す展望スペース",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紀州漁飯 空海（南紀串本観光協会）",
+   "url": "https://kankou-kushimoto.jp/eat/%e7%b4%80%e5%b7%9e%e6%bc%81%e9%a3%af%e3%80%80%e7%a9%ba%e6%b5%b7/",
+   "saw": "橋杭岩の目の前。月・火・日 11:00〜17:00（L.O.16:30）、金・土 11:00〜15:00（L.O.14:30）と18:00〜20:30（L.O.20:00）。水・木曜休み。かつお茶漬け",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "橋杭観光センター（南紀串本観光協会）",
+   "url": "https://kankou-kushimoto.jp/eat/%e6%a9%8b%e6%9d%ad%e8%a6%b3%e5%85%89%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc/",
+   "saw": "9:00〜15:00、水曜休み。橋杭岩を見ながら食事ができる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "料理 萬口（南紀串本観光協会）",
+   "url": "https://kankou-kushimoto.jp/eat/%e6%96%99%e7%90%86-%e8%90%ac%e5%8f%a3/",
+   "saw": "11:30〜21:30、水曜休み（祝日なら翌日）。ケンケン漁のかつおの「かつお茶漬け」",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "トルコ記念館（和歌山県の広報誌「和」vol.58）",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w58/23_t/index.html",
+   "saw": "9:00〜17:00、大人500円・小中高生250円。休館日は「年中無休」と「木曜日（夏休み期間は無休）」の両方の記載",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "串本海中公園 営業案内・アクセス",
+   "url": "https://www.kushimoto.co.jp/guide_access.php",
+   "saw": "水族館・海中展望塔 9:00〜16:30（最終入館は30分前）、年中無休。JR串本駅から無料の送迎シャトルバス。支払いは現金のみ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3112.html",
+   "saw": "12/1 16:50、12/15 16:51、12/30 16:59",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（和歌山市）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3106.html",
+   "saw": "6/1 19:06、6/15 19:13、6/30 19:15",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "katsuura",
+   "name": {
+    "ja": "紀伊勝浦駅（出発）",
+    "en": "Kii-Katsuura Station (start)"
+   },
+   "kind": {
+    "ja": "駅（JRきのくに線）",
+    "en": "Station (JR Kinokuni Line)"
+   },
+   "blurb": {
+    "ja": "まぐろの港町・勝浦から、特急で串本まで約30分。朝のうちに串本へ入ります。",
+    "en": "From the tuna port of Katsuura, the express reaches Kushimoto in about 30 minutes. Get there in the morning."
+   },
+   "lat": 33.628108,
+   "lng": 135.941826,
+   "text": {
+    "ja": "紀伊勝浦駅（出発）\n\n8:49の特急くろしお16号で串本9:22着。普通列車なら7:09発（7:47着）。10:05発の普通（10:43着）にするなら、橋杭岩は外して、10:51のバスで潮岬へ。\n\n・紀伊勝浦→串本は、特急くろしおで約35分（運賃510円＋特急料金。乗換案内では平日1,090円、土曜1,290円）、普通列車なら約40分（510円）。\n・紀伊勝浦・串本はICOCAなど交通系ICカードで乗り降りできる駅です（特急券は別）。\n・串本へ向かうときは、進行方向の左側が海側です。\n\nおすすめ出発時間：紀伊勝浦8:49 くろしお16号（串本9:22）",
+    "en": "Kii-Katsuura Station (start)\n\nTake the 8:49 Kuroshio 16 express to Kushimoto (9:22), or the 7:09 local (7:47). If you take the 10:05 local (10:43), skip Hashikui-iwa and catch the 10:51 bus to the cape.\n\n• Kii-Katsuura → Kushimoto: about 35 minutes on the Kuroshio express (¥510 fare plus the express charge, which a route planner shows as ¥1,090 on weekdays and ¥1,290 on Saturdays), or about 40 minutes by local train (¥510).\n• Kii-Katsuura and Kushimoto accept ICOCA and other IC cards (express ticket extra).\n• Heading to Kushimoto, the sea is on the left.\n\nRecommended departure time: Kii-Katsuura 8:49, Kuroshio 16 (Kushimoto 9:22)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR紀伊勝浦駅",
+      "en": "JR Kii-Katsuura Station"
+     },
+     "lat": 33.628108,
+     "lng": 135.941826,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E7%B4%80%E4%BC%8A%E5%8B%9D%E6%B5%A6%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR西日本 列車運行情報",
+      "en": "JR West train service status"
+     },
+     "url": {
+      "ja": "https://trafficinfo.westjr.co.jp/kinki.html",
+      "en": "https://trafficinfo.westjr.co.jp/en/kinki.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "南紀のページ（那智・勝浦）",
+      "en": "Nanki page (Nachi and Katsuura)"
+     },
+     "url": {
+      "ja": "../nanki/",
+      "en": "../nanki/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "紀伊勝浦8:49 くろしお16号→串本9:22。普通 7:09→7:47、10:05→10:43",
+       "en": "Kii-Katsuura 8:49 Kuroshio 16 → Kushimoto 9:22. Local 7:09 → 7:47, 10:05 → 10:43"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "510円（特急は＋特急料金）。ICOCA可",
+       "en": "¥510 (plus express charge on the Kuroshio). ICOCA OK"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（同じ時刻）。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (the same)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "katsuura-1.jpg",
+    "katsuura-2.jpg",
+    "katsuura-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "hashikui",
+   "name": {
+    "ja": "橋杭岩（はしくいいわ）",
+    "en": "Hashikui-iwa rocks"
+   },
+   "kind": {
+    "ja": "海に並ぶ岩の列（無料）・道の駅",
+    "en": "A line of rock pillars in the sea (free) and a roadside station"
+   },
+   "blurb": {
+    "ja": "大きな岩の柱が、串本から紀伊大島へ向かって一列に並んでいます。朝日が岩の間から昇る景色で知られています。",
+    "en": "Tall rock pillars stand in a line from Kushimoto out towards Kii-Oshima island, famous for the sunrise between them."
+   },
+   "lat": 33.489249,
+   "lng": 135.795192,
+   "text": {
+    "ja": "橋杭岩（はしくいいわ）\n\n串本駅から国道42号を東へ歩いて25分ほど。朝の光の中の岩の列を見て、道の駅の2階の展望スペースへ（9:00から）。10:24のバスで串本駅10:27着。\n\n岩は海の東側に向かって並んでいるので、朝の光の中で見るのがいちばんきれいです。浜から岩の近くまで歩けますが、満ち潮のときや波の高い日は近づかないでください。\n\n・道の駅 くしもと橋杭岩（9:00〜17:00、4〜9月は18:00まで、年中無休）の2階に、岩の列を見渡す展望スペースがあります。\n・お昼：目の前の「紀州漁飯 空海（くうかい）」は、かつお茶漬けの店（月・火・日11:00〜17:00、金・土11:00〜15:00と18:00〜20:30、水・木休み）。「橋杭観光センター」（9:00〜15:00、水曜休み）でも、岩を見ながら食事ができます（どちらも南紀串本観光協会の案内）。\n・串本駅から国道42号を東へ歩いて25分ほど（約2km）。バスなら佐部・上田原線で3分、200円。橋杭岩から串本駅へは10:24・11:57・13:57・15:34・17:39発。\n\nおすすめ訪問時間：9:50〜10:24",
+    "en": "Hashikui-iwa rocks\n\nAbout 25 minutes’ walk east along Route 42 from the station. See the rocks in the morning light and go up to the roadside station’s viewing area (from 9:00). The 10:24 bus gets you back to the station at 10:27.\n\nThe rocks run out to the east, so they look best in morning light. You can walk from the beach towards them, but stay back at high tide and when the waves are up.\n\n• The roadside station Michi-no-Eki Kushimoto Hashikui-iwa (9:00–17:00, to 18:00 Apr–Sep, open every day) has a viewing area upstairs overlooking the rocks.\n• Lunch: right in front, Kishu Ryomeshi Kukai serves katsuo-chazuke (Mon, Tue, Sun 11:00–17:00; Fri, Sat 11:00–15:00 and 18:00–20:30; closed Wed and Thu). The Hashikui-iwa visitor centre (9:00–15:00, closed Wed) also has a restaurant facing the rocks (both per the tourism association).\n• About 25 minutes’ walk east along Route 42 from Kushimoto Station (about 2 km), or 3 minutes on the Sabe–Kamitahara community bus (¥200). Buses back to the station leave at 10:24, 11:57, 13:57, 15:34 and 17:39.\n\nRecommended visit time: 9:50–10:24"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "橋杭岩",
+      "en": "Hashikui-iwa"
+     },
+     "lat": 33.489249,
+     "lng": 135.795192,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A9%8B%E6%9D%AD%E5%B2%A9"
+    },
+    {
+     "label": {
+      "ja": "道の駅 くしもと橋杭岩",
+      "en": "Michi-no-Eki Kushimoto Hashikui-iwa"
+     },
+     "lat": 33.488171,
+     "lng": 135.794394,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E3%81%8F%E3%81%97%E3%82%82%E3%81%A8%E6%A9%8B%E6%9D%AD%E5%B2%A9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "道の駅 くしもと橋杭岩",
+      "en": "Michi-no-Eki Kushimoto Hashikui-iwa (Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanokanko.nankai-nanki.jp/kushimoto/",
+      "en": "https://kumanokanko.nankai-nanki.jp/kushimoto/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "紀州漁飯 空海（南紀串本観光協会）",
+      "en": "Kishu Ryomeshi Kukai (tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou-kushimoto.jp/eat/%e7%b4%80%e5%b7%9e%e6%bc%81%e9%a3%af%e3%80%80%e7%a9%ba%e6%b5%b7/",
+      "en": "https://kankou-kushimoto.jp/eat/%e7%b4%80%e5%b7%9e%e6%bc%81%e9%a3%af%e3%80%80%e7%a9%ba%e6%b5%b7/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "串本町コミュニティバス（時刻表）",
+      "en": "Kushimoto community bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+      "en": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "岩はいつでも。道の駅 9:00〜17:00（4〜9月は18:00まで）",
+       "en": "Rocks: any time. Roadside station 9:00–17:00 (to 18:00 Apr–Sep)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "food",
+      "text": {
+       "ja": "空海（水・木休み）、橋杭観光センター（水曜休み）",
+       "en": "Kukai (closed Wed, Thu); visitor centre (closed Wed)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "串本駅⇔橋杭岩 3分、200円",
+       "en": "Kushimoto Station ⇔ Hashikui-iwa 3 min, ¥200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "道の駅の時間は運営会社の公式サイト、店は南紀串本観光協会の案内、バスは串本町の時刻表で確かめました。",
+     "en": "Roadside-station hours from the operator’s website, restaurants from the tourism association, buses from the town timetable."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hashikui-w1.jpg",
+     "credit": {
+      "author": "photonakazy",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wakayama-A_morning_glow_of_hashigui-iwa-xl.jpg"
+     }
+    },
+    {
+     "file": "hashikui-w2.jpg",
+     "credit": {
+      "author": "Yudai_photography",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wakayama-Sun_rise_at_Hashiguiiwa-xl.jpg"
+     }
+    },
+    {
+     "file": "hashikui-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan02bs.jpg"
+     }
+    },
+    {
+     "file": "hashikui-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan07bs.jpg"
+     }
+    },
+    {
+     "file": "hashikui-w5.jpg",
+     "credit": {
+      "author": "Raita Futo",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hashiguiiwa_Rocks_-_Nov_23%2C_2020.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "misaki",
+   "name": {
+    "ja": "潮岬（しおのみさき）：灯台・望楼の芝・潮岬観光タワー",
+    "en": "Shionomisaki: the lighthouse, Boro-no-Shiba lawn and the tower"
+   },
+   "kind": {
+    "ja": "本州最南端の岬",
+    "en": "The southernmost cape on Honshu"
+   },
+   "blurb": {
+    "ja": "太平洋に突き出た本州のいちばん南の岬。白い灯台、海を見下ろす広い芝生、タワーの展望台から、弧を描く水平線が見えます。",
+    "en": "Honshu’s southernmost cape, jutting into the Pacific: a white lighthouse, a wide lawn above the sea, and a tower from which the horizon curves."
+   },
+   "caution": {
+    "ja": "灯台の参観は16:00まで（5〜9月は16:30）",
+    "en": "Lighthouse visits until 16:00 (16:30 May–Sep)"
+   },
+   "lat": 33.437799,
+   "lng": 135.76147,
+   "text": {
+    "ja": "潮岬（しおのみさき）：灯台・望楼の芝・潮岬観光タワー\n\n串本駅10:51発の出雲まわりのバスで潮岬観光タワー11:10着。タワーから望楼の芝を西へ歩いて灯台へ（10分ほど）。灯台前12:17発の潮岬まわりのバスで串本駅12:38着。水曜は串本の店が休みなので、タワーのレストラン（11:00から）でお昼を先に。\n\n岬の上は「望楼の芝（ぼうろうのしば）」という広い芝生。海に向かって歩くと、本州最南端の碑があります。西の端に白い潮岬灯台、東に潮岬観光タワー。この間は歩いて10分ほどです。\n\n・潮岬灯台：中に入って上まで登れる灯台です。参観は9:00〜16:00（5〜9月は16:30まで）。参観の料金は国の案内に書かれていないので、現地で確かめてください（要確認）。\n・潮岬観光タワー：9:00〜17:00、年中無休。展望台の料金は公式サイトに書かれていません（要確認）。海を見下ろすレストラン（11:00〜15:30、ラストオーダー15:00）では、近大マグロ丼1,900円、しらす丼1,300円など。\n・日の入りは和歌山市で12月なら16時50分ごろ（国立天文台）。冬は岬から海に沈む夕日を見て、タワー17:28発のバスで戻れます。\n・バス：串本駅から潮岬・出雲線で約15〜20分、200円。行き先は「潮岬まわり」と「出雲まわり」があり、どちらも岬を通って串本駅へ戻る輪の路線です。乗る前に、降りるバス停（潮岬灯台前・潮岬観光タワー）を運転手さんに確かめると安心です。\n・朝日の写真は1月1日（初日の出）のものです。\n\nおすすめ訪問時間：11:10〜12:17",
+    "en": "Shionomisaki: the lighthouse, Boro-no-Shiba lawn and the tower\n\nThe 10:51 “Izumo-mawari” bus reaches Shionomisaki Tower at 11:10. Walk west across the lawn to the lighthouse (about 10 minutes). The 12:17 “Shionomisaki-mawari” bus from Todai-mae gets you to the station at 12:38. On Wednesdays, when Kushimoto’s restaurants close, eat at the tower restaurant first (from 11:00).\n\nThe clifftop is a broad lawn called Boro-no-Shiba; walk towards the sea and you reach the monument marking Honshu’s southern tip. The white Shionomisaki lighthouse is at the west end, the tower to the east, about 10 minutes’ walk apart.\n\n• Shionomisaki lighthouse: you can climb to the top. Visits 9:00–16:00 (to 16:30 May–Sep). The government page gives no fee, so check on site (please check).\n• Shionomisaki Tower: 9:00–17:00, open every day. The observation deck fee is not on the website (please check). Its sea-view restaurant (11:00–15:30, last order 15:00) serves Kindai farmed-tuna bowls (¥1,900), whitebait bowls (¥1,300) and more.\n• Sunset in Wakayama is around 16:50 in December (National Astronomical Observatory). In winter you can watch the sun go down into the sea and still catch the 17:28 bus from the tower.\n• Bus: the Shionomisaki–Izumo line from Kushimoto Station, about 15–20 minutes, ¥200. Buses run either way round a loop (“Shionomisaki-mawari” and “Izumo-mawari”), both passing the cape and returning to the station. Tell the driver your stop (Shionomisaki Todai-mae or Shionomisaki Kanko Tower) if unsure.\n• The sunrise photos were taken on 1 January.\n\nRecommended visit time: 11:10–12:17"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "潮岬観光タワー（バス停）",
+      "en": "Shionomisaki Tower (bus stop)"
+     },
+     "lat": 33.437799,
+     "lng": 135.76147,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%BD%AE%E5%B2%AC%E8%A6%B3%E5%85%89%E3%82%BF%E3%83%AF%E3%83%BC"
+    },
+    {
+     "label": {
+      "ja": "望楼の芝",
+      "en": "Boro-no-Shiba lawn"
+     },
+     "lat": 33.437381,
+     "lng": 135.762813,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%9B%E6%A5%BC%E3%81%AE%E8%8A%9D"
+    },
+    {
+     "label": {
+      "ja": "潮岬灯台",
+      "en": "Shionomisaki lighthouse"
+     },
+     "lat": 33.437574,
+     "lng": 135.75437,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%BD%AE%E5%B2%AC%E7%81%AF%E5%8F%B0"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "潮岬観光タワー（営業時間・レストラン）",
+      "en": "Shionomisaki Tower (hours and restaurant, Japanese)"
+     },
+     "url": {
+      "ja": "https://kumanokanko.nankai-nanki.jp/shionomisaki/",
+      "en": "https://kumanokanko.nankai-nanki.jp/shionomisaki/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "潮岬灯台（国土交通省）",
+      "en": "Shionomisaki lighthouse (MLIT, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mlit.go.jp/sogoseisaku/region/infratourism/infralist/wakayama/index02.html",
+      "en": "https://www.mlit.go.jp/sogoseisaku/region/infratourism/infralist/wakayama/index02.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "串本町コミュニティバス（時刻表）",
+      "en": "Kushimoto community bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+      "en": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "灯台 9:00〜16:00（5〜9月16:30）。タワー 9:00〜17:00",
+       "en": "Lighthouse 9:00–16:00 (16:30 May–Sep). Tower 9:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "food",
+      "text": {
+       "ja": "タワーのレストラン 11:00〜15:30（L.O.15:00）、年中無休",
+       "en": "Tower restaurant 11:00–15:30 (last order 15:00), open every day"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "灯台・タワーの展望台の料金は要確認",
+       "en": "Lighthouse and tower fees: please check"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "串本駅⇔潮岬 約15〜20分、200円",
+       "en": "Kushimoto Station ⇔ cape about 15–20 min, ¥200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "灯台の参観時間は国土交通省のインフラツーリズムのページ、タワーは運営会社の公式サイト、バスは串本町の時刻表、日の入りは国立天文台の暦（和歌山市）で確かめました。",
+     "en": "Lighthouse hours from the MLIT infrastructure-tourism page, the tower from its operator’s website, buses from the town timetable, sunset from the National Astronomical Observatory (Wakayama city)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "misaki-1.jpg",
+    {
+     "file": "misaki-w1.jpg",
+     "credit": {
+      "author": "4510waza",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shiono_Misaki_lighthouse_20090523_-_Flickr.jpg"
+     }
+    },
+    "misaki-2.jpg",
+    "misaki-3.jpg",
+    "misaki-4.jpg",
+    {
+     "file": "misaki-w2.jpg",
+     "credit": {
+      "author": "BUNBUN",
+      "license": "CC BY-SA 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Shionomisaki-lighthouse_Jul2006.jpg"
+     }
+    },
+    {
+     "file": "misaki-w3.jpg",
+     "credit": {
+      "author": "玄史生",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shiono_Misaki_and_Shiono_Misaki_Lighthouse_20100214.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "eki",
+   "name": {
+    "ja": "串本駅でお昼（萬口のかつお茶漬け）",
+    "en": "Lunch by Kushimoto Station (katsuo-chazuke at Manko)"
+   },
+   "kind": {
+    "ja": "駅・コミュニティバス・レンタサイクル",
+    "en": "Station, community buses, bike hire"
+   },
+   "blurb": {
+    "ja": "本州最南端の町の駅。潮岬・紀伊大島・橋杭岩へのバスは、ここから出ます。駅のすぐ前の萬口（まんこう）では、名物のかつお茶漬けを。",
+    "en": "The station of Honshu’s southernmost town. Buses to Shionomisaki, Kii-Oshima island and Hashikui-iwa all leave from here. Right in front, Manko serves the local katsuo-chazuke."
+   },
+   "lat": 33.475435,
+   "lng": 135.7819,
+   "text": {
+    "ja": "串本駅でお昼（萬口のかつお茶漬け）\n\n潮岬から12:38に戻ったら、駅のすぐ前の萬口でお昼（水曜休み）。13:44の大島行きのバスに乗ります。\n\n・駅の中に南紀串本観光協会（8:30〜17:30）。レンタサイクル（3時間まで1,500円、1日2,000円、中学生以上・身分証明書が必要）があり、潮岬観光タワーや串本海中公園で返せます。潮岬へは上り坂が続くので、電動アシストかどうかを借りるときに確かめてください。\n・町のコミュニティバスは毎日同じ時刻で、1回200円。交通系ICカードが使えるかは町の案内に書かれていないので、小銭を用意してください。潮岬・紀伊大島へは1〜2時間に1本なので、帰りのバスの時刻を先に決めてから乗ります。\n・料理 萬口：11:30〜21:30、水曜休み（祝日なら翌日）。ケンケン漁で釣ったかつおをたれに漬けてごはんにのせ、お茶をかけて食べる「かつお茶漬け」が人気です（南紀串本観光協会の案内）。\n・串本海中公園（海中展望塔と水族館、9:00〜16:30、年中無休、現金のみ）へは、駅前から無料の送迎シャトルバスがあります。時刻は公式サイトで。\n\nおすすめ訪問時間：12:40〜13:40",
+    "en": "Lunch by Kushimoto Station (katsuo-chazuke at Manko)\n\nBack from the cape at 12:38, have lunch at Manko right by the station (closed Wednesdays), then catch the 13:44 bus to the island.\n\n• The Nanki-Kushimoto Tourism Association is inside the station (8:30–17:30). It rents bicycles (¥1,500 up to 3 hours, ¥2,000 for the day; 13 and over, photo ID needed), which you can return at the Shionomisaki tower or Kushimoto Marine Park. The road to the cape climbs steadily, so ask whether the bike is electric-assisted.\n• The town’s community buses run the same times every day: ¥200 a ride. The town doesn’t say whether IC cards work, so carry coins. Buses to Shionomisaki and Kii-Oshima run only every 1–2 hours: decide on your bus back before you go.\n• Manko restaurant: 11:30–21:30, closed Wednesdays (the next day if Wednesday is a holiday). Known for katsuo-chazuke: bonito caught by trolling, marinated, laid on rice and finished with tea (per the tourism association).\n• For Kushimoto Marine Park (underwater observatory and aquarium, 9:00–16:30, open every day, cash only) there is a free shuttle bus from the station; times on its website.\n\nRecommended visit time: 12:40–13:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR串本駅",
+      "en": "JR Kushimoto Station"
+     },
+     "lat": 33.475435,
+     "lng": 135.7819,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E4%B8%B2%E6%9C%AC%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "料理 萬口",
+      "en": "Manko restaurant"
+     },
+     "lat": 33.474623,
+     "lng": 135.781708,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%96%99%E7%90%86%20%E8%90%AC%E5%8F%A3%20%E4%B8%B2%E6%9C%AC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "串本町コミュニティバス（時刻表）",
+      "en": "Kushimoto community bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+      "en": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "レンタサイクル（南紀串本観光協会）",
+      "en": "Bike hire (Nanki-Kushimoto Tourism Association, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou-kushimoto.jp/access/cycle/",
+      "en": "https://kankou-kushimoto.jp/access/cycle/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "料理 萬口（南紀串本観光協会）",
+      "en": "Manko (tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou-kushimoto.jp/eat/%e6%96%99%e7%90%86-%e8%90%ac%e5%8f%a3/",
+      "en": "https://kankou-kushimoto.jp/eat/%e6%96%99%e7%90%86-%e8%90%ac%e5%8f%a3/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "串本海中公園（アクセス・送迎バス）",
+      "en": "Kushimoto Marine Park (access and shuttle, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kushimoto.co.jp/guide_access.php",
+      "en": "https://www.kushimoto.co.jp/guide_access.php"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "水曜は串本の店の多くが休み",
+      "en": "Many Kushimoto restaurants close on Wednesdays"
+     },
+     "text": {
+      "ja": "萬口・紀州漁飯 空海・橋杭観光センターは水曜休み（空海は木曜も）。水曜は潮岬観光タワーのレストラン（11:00〜15:30、年中無休）でお昼にするのが確実です。",
+      "en": "Manko, Kishu Ryomeshi Kukai and the Hashikui-iwa visitor centre all close on Wednesdays (Kukai on Thursdays too). On a Wednesday, the restaurant in the Shionomisaki tower (11:00–15:30, open every day) is the safe choice for lunch."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://kankou-kushimoto.jp/eating"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "コミュニティバス 1回200円（毎日同じ時刻）",
+       "en": "Community bus ¥200 a ride (same times every day)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "萬口 11:30〜21:30（水曜休み）",
+       "en": "Manko 11:30–21:30 (closed Wed)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "レンタサイクル 3時間1,500円、1日2,000円",
+       "en": "Bike hire ¥1,500 (3 hrs), ¥2,000 (day)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは串本町の公式の時刻表、自転車と萬口は南紀串本観光協会の案内（萬口の店の公式サイトはありません）で確かめました。",
+     "en": "Buses from Kushimoto town’s official timetables; bikes and Manko from the Nanki-Kushimoto Tourism Association (Manko has no website)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "oshima",
+   "name": {
+    "ja": "紀伊大島：トルコ記念館・樫野埼灯台・海金剛",
+    "en": "Kii-Oshima: the Turkish Memorial, Kashinozaki lighthouse and Kaikongo cliffs"
+   },
+   "kind": {
+    "ja": "島の東の端（橋でつながる島）",
+    "en": "The eastern tip of an island linked by bridge"
+   },
+   "blurb": {
+    "ja": "1890年にトルコの軍艦エルトゥールル号が沈み、島の人たちが乗組員を助けた場所。白い石造りの灯台の先に、太平洋が広がります。",
+    "en": "Where the Ottoman frigate Ertuğrul sank in 1890 and the islanders rescued its crew. Beyond a white stone lighthouse, the Pacific opens out."
+   },
+   "caution": {
+    "ja": "帰りの最終バスは樫野灯台口16:56（その次は19:04）",
+    "en": "Last useful bus back: Kashino Todai-guchi 16:56 (next 19:04)"
+   },
+   "lat": 33.46921,
+   "lng": 135.85845,
+   "text": {
+    "ja": "紀伊大島：トルコ記念館・樫野埼灯台・海金剛\n\n串本駅13:44発の大島線で樫野灯台口14:28着。トルコ記念館（17:00まで）、慰霊碑、樫野埼灯台、海金剛へ。帰りは樫野灯台口16:56発で串本駅17:40着。\n\n串本の町から、くしもと大橋を渡ってバスで約45分。バス停「樫野灯台口」で降りると、トルコ記念館、エルトゥールル号の慰霊碑、樫野埼灯台が歩いて数分の範囲にあります。\n\n・トルコ記念館：遭難と救助のできごとを、写真や船の模型で伝える記念館。9:00〜17:00、大人500円、小中高生250円（和歌山県の広報誌の案内）。休館日は資料によって「年中無休」と「木曜（夏休みは無休）」の両方の記載があるので要確認。\n・樫野埼灯台：白い石造りの灯台。灯台の先は、波の打ち寄せる岬です。\n・海金剛（うみこんごう）：とがった岩が海から突き出す断崖。樫野灯台口から南へ歩いて15分ほど。\n・バス（大島線、200円）：串本駅8:57・11:26・13:44・16:02発→樫野灯台口9:41・12:10・14:28・16:46着。帰りは樫野灯台口10:01・12:25・14:43・16:56・19:04発（串本駅まで44分）。冬は16:56のバスのころには暗くなり始めるので、海金剛から早めに戻ります。\n・まわりに食事のできる店はありますが、営業時間を公式で確かめられなかったので、お昼は串本で済ませてから行くのが安心です。\n\nおすすめ訪問時間：14:28〜16:56",
+    "en": "Kii-Oshima: the Turkish Memorial, Kashinozaki lighthouse and Kaikongo cliffs\n\nThe 13:44 Oshima line bus reaches Kashino Todai-guchi at 14:28. Visit the Turkish Memorial (until 17:00), the memorial stone, Kashinozaki lighthouse and Kaikongo. Back on the 16:56 bus (station 17:40).\n\nFrom Kushimoto town, cross the Kushimoto Ohashi bridge: about 45 minutes by bus. From the Kashino Todai-guchi stop, the Turkish Memorial and Museum, the Ertuğrul memorial and Kashinozaki lighthouse are all within a few minutes’ walk.\n\n• Turkish Memorial and Museum: tells the story of the wreck and the rescue with photos and a model of the ship. 9:00–17:00, ¥500 (adult), ¥250 (school age), per a Wakayama prefecture publication. Sources disagree on closing days (“open every day” vs “Thursdays, except in summer holidays”), so please check.\n• Kashinozaki lighthouse: a white stone lighthouse, with the wave-beaten cape beyond.\n• Kaikongo: jagged rocks rising from the sea below the cliffs, about 15 minutes’ walk south of the bus stop.\n• Bus (Oshima line, ¥200): Kushimoto Station 8:57, 11:26, 13:44, 16:02 → Kashino Todai-guchi 9:41, 12:10, 14:28, 16:46. Back: 10:01, 12:25, 14:43, 16:56, 19:04 (44 minutes to the station). In winter it starts to get dark around the 16:56 bus, so leave Kaikongo early.\n• There are places to eat nearby, but their hours couldn’t be confirmed from official sources: have lunch in Kushimoto before you go.\n\nRecommended visit time: 14:28–16:56"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "トルコ記念館",
+      "en": "Turkish Memorial and Museum"
+     },
+     "lat": 33.46921,
+     "lng": 135.85845,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AB%E3%82%B3%E8%A8%98%E5%BF%B5%E9%A4%A8%20%E4%B8%B2%E6%9C%AC"
+    },
+    {
+     "label": {
+      "ja": "樫野埼灯台",
+      "en": "Kashinozaki lighthouse"
+     },
+     "lat": 33.471603,
+     "lng": 135.861936,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%AB%E9%87%8E%E5%9F%BC%E7%81%AF%E5%8F%B0"
+    },
+    {
+     "label": {
+      "ja": "海金剛",
+      "en": "Kaikongo cliffs"
+     },
+     "lat": 33.461868,
+     "lng": 135.85373,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%87%91%E5%89%9B%20%E4%B8%B2%E6%9C%AC"
+    },
+    {
+     "label": {
+      "ja": "樫野灯台口（バス停）",
+      "en": "Kashino Todai-guchi bus stop"
+     },
+     "lat": 33.469037,
+     "lng": 135.857014,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%AB%E9%87%8E%E7%81%AF%E5%8F%B0%E5%8F%A3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "串本町コミュニティバス（時刻表）",
+      "en": "Kushimoto community bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+      "en": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "トルコ記念館（和歌山県の広報誌「和」）",
+      "en": "Turkish Memorial (Wakayama prefecture magazine, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w58/23_t/index.html",
+      "en": "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w58/23_t/index.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "「海難1890」と串本（串本町）",
+      "en": "Kushimoto and the 1890 shipwreck (Kushimoto town, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.kushimoto.wakayama.jp/kanko/kainan1890/index.html",
+      "en": "https://www.town.kushimoto.wakayama.jp/kanko/kainan1890/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "トルコ記念館 9:00〜17:00（休館日は要確認）",
+       "en": "Turkish Memorial 9:00–17:00 (closing days: please check)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "トルコ記念館 大人500円",
+       "en": "Turkish Memorial ¥500 (adult)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "串本駅⇔樫野灯台口 44分、200円",
+       "en": "Kushimoto Station ⇔ Kashino Todai-guchi 44 min, ¥200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは串本町の時刻表で確かめました。トルコ記念館の時間・料金は和歌山県の広報誌「和」vol.58（2025年ごろ）の案内で、記念館の公式サイトは見つかりませんでした。",
+     "en": "Buses from the town timetable. Turkish Memorial hours and fee from the Wakayama prefecture magazine “Nagomi” vol.58 (around 2025); no official website was found."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "oshima-w1.jpg",
+     "credit": {
+      "author": "ほっきー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%A8%AB%E9%87%8E%E5%B4%8E%E7%81%AF%E5%8F%B0%282021%29.jpg"
+     }
+    },
+    {
+     "file": "oshima-w2.jpg",
+     "credit": {
+      "author": "ほっきー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%82%A8%E3%83%AB%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB%E3%83%AB%E5%8F%B7%E6%AE%89%E9%9B%A3%E5%B0%86%E5%A3%AB%E6%85%B0%E9%9C%8A%E7%A2%91_%282022.1.2%29.jpg"
+     }
+    },
+    {
+     "file": "oshima-w3.jpg",
+     "credit": {
+      "author": "Opqr",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kii_oshima_turkey_ship_crash001.JPG"
+     }
+    },
+    {
+     "file": "oshima-w4.jpg",
+     "credit": {
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Turkish_Memorial_and_Museum.jpg"
+     }
+    },
+    {
+     "file": "oshima-w5.jpg",
+     "credit": {
+      "author": "玄史生",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kasinosaki-Lighthouse_Feb2010.jpg"
+     }
+    },
+    {
+     "file": "oshima-w6.jpg",
+     "credit": {
+      "author": "田附宏秀",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%B2%E6%9C%AC%E3%83%BB%E6%A8%AB%E9%87%8E%E5%9F%BC%E7%81%AF%E5%8F%B0%E3%81%8B%E3%82%89_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "kaeri",
+   "name": {
+    "ja": "串本駅から紀伊勝浦へ",
+    "en": "Back from Kushimoto to Kii-Katsuura"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "夕方の串本駅から、特急か普通列車で宿へ戻ります。",
+    "en": "From Kushimoto Station in the evening, take the express or a local train back to your hotel."
+   },
+   "lat": 33.475435,
+   "lng": 135.7819,
+   "text": {
+    "ja": "串本駅から紀伊勝浦へ\n\n17:40に串本駅に着いたら、18:17の普通（紀伊勝浦18:57着、510円）か、18:38の特急くろしお17号（19:10着）で勝浦へ。晩ごはんは勝浦の港町で。\n\n・串本→白浜：くろしお30号15:57→16:50、普通16:55→18:02、普通18:16→19:44、くろしお36号18:38→19:30、普通20:13→21:24（これが最後）。\n・白浜駅から白浜温泉へのバス：19:35・20:10・21:13発（白浜バスセンターまで13分、340円）。21:13が最後なので、20:13の普通に乗るとタクシーになります。\n・串本→紀伊勝浦：普通18:17→18:57、くろしお17号18:38→19:10、くろしお21号20:50→21:23、普通20:59→21:38、普通21:57→22:36（これが最後）。\n・水曜は萬口が休み。白浜に戻る人は、白浜駅からのバスで途中の「とれとれ市場前」で降りて、市場の海鮮寿司（観光協会の案内で21:15ラストオーダー、不定休）で晩ごはんにする手もあります。\n\nおすすめ出発時間：串本18:17 普通（紀伊勝浦18:57）",
+    "en": "Back from Kushimoto to Kii-Katsuura\n\nBack at the station at 17:40, take the 18:17 local (Kii-Katsuura 18:57, ¥510) or the 18:38 Kuroshio 17 (19:10). Have dinner in the port town of Katsuura.\n\n• Kushimoto → Shirahama: Kuroshio 30 15:57 → 16:50; local 16:55 → 18:02; local 18:16 → 19:44; Kuroshio 36 18:38 → 19:30; local 20:13 → 21:24 (the last).\n• Buses from Shirahama Station to the onsen town: 19:35, 20:10 and 21:13 (13 minutes to Shirahama Bus Center, ¥340). The 21:13 is the last, so if you take the 20:13 local you will need a taxi.\n• Kushimoto → Kii-Katsuura: local 18:17 → 18:57; Kuroshio 17 18:38 → 19:10; Kuroshio 21 20:50 → 21:23; local 20:59 → 21:38; local 21:57 → 22:36 (the last).\n• Manko is closed on Wednesdays. Heading back to Shirahama, you can get off the bus from Shirahama Station at Toretore Market and eat seafood sushi there (last order 21:15, irregular closures, per the tourism association).\n\nRecommended departure time: Kushimoto 18:17 local (Kii-Katsuura 18:57)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR串本駅",
+      "en": "JR Kushimoto Station"
+     },
+     "lat": 33.475435,
+     "lng": 135.7819,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E4%B8%B2%E6%9C%AC%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR西日本 列車運行情報",
+      "en": "JR West train service status"
+     },
+     "url": {
+      "ja": "https://trafficinfo.westjr.co.jp/kinki.html",
+      "en": "https://trafficinfo.westjr.co.jp/en/kinki.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "白浜へ 18:38 くろしお36号（19:30着）。最後は20:13の普通",
+       "en": "To Shirahama: Kuroshio 36 at 18:38 (19:30). Last: 20:13 local"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "紀伊勝浦へ 18:17 普通（18:57着）。最後は21:57の普通",
+       "en": "To Kii-Katsuura: 18:17 local (18:57). Last: 21:57 local"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（同じ時刻）。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (the same)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg"
+   ]
+  }
+ ]
+}

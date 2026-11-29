@@ -14,7 +14,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='karatsu', i18n='KARATSU_I18N', count=14, data_v=4, bump=101,
+    id='karatsu', i18n='KARATSU_I18N', count=14, data_v=4, bump=102,
     head='唐津と呼子（福岡から日帰り）',
     title='唐津と呼子｜福岡から日帰り 呼子の朝市・いかの活き造り・唐津城 Karatsu & Yobuko MAP',
     desc='福岡から日帰りの唐津と呼子。地下鉄からそのまま筑肥線で唐津へ、バスで呼子の朝市といかの活き造り、午後は旧唐津銀行・唐津神社・唐津城、夕方は竹屋のうなぎ。朝市に合わせる早めのコースと9時ごろ出発のコース、電車とバスの時刻つき。A day trip from Fukuoka to Karatsu and Yobuko: the seaside train, Yobuko’s morning market and live squid, the old bank, shrine and castle of Karatsu and an eel dinner, with an early course for the market and train and bus times.',
