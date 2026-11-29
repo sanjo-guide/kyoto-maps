@@ -1,30 +1,30 @@
 {
  "id": "takamatsu",
  "course": "late",
- "_note": "高松の1日（高松駅のまわりのホテルから。takamatsu/ のページ専用。形は eizan-line.json と同じ）。「9時ごろに出発」（どの曜日でも）。めりけんや8:45→玉藻公園→ことでん10:15→栗林公園→JR12:48→屋島→わら家・四国村→バス15:15→山上→16:54の最終→ことでん17:09→瓦町（一鶴）→シンボルタワー→赤灯台20:30ごろ。写真はオーナーの写真（栗林公園・シンボルタワー・めりけんや・高松駅・アーケード）と、玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons（一覧は scripts/takamatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_takamatsu_data.py で作る（直接直さない）。",
+ "_note": "高松の1日（高松駅のまわりのホテルから。takamatsu/ のページ専用。形は eizan-line.json と同じ）。「9時ごろに出発」（どの曜日でも）。玉藻公園8:50→ことでん9:43→花園9:52（うどんバカ一代）→花園10:39→栗林公園10:52→JR12:48→屋島→四国村（わら家）→バス15:15→山上→16:54の最終→ことでん17:09→瓦町（一鶴）→シンボルタワー→赤灯台20:30ごろ。写真はオーナーの写真（栗林公園・シンボルタワー・うどんバカ一代・高松駅・アーケード）と、玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons（一覧は scripts/takamatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_takamatsu_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
-   "last": 3,
+   "last": 2,
    "area": {
     "ja": "高松駅のまわり",
     "en": "Around Takamatsu Station"
    },
    "title": {
-    "ja": "朝うどんと、海の水のお堀",
-    "en": "Udon breakfast and the seawater moats"
+    "ja": "海の水のお堀の城跡",
+    "en": "The castle with seawater moats"
    }
   },
   {
-   "first": 4,
+   "first": 3,
    "last": 4,
    "area": {
-    "ja": "栗林公園",
-    "en": "Ritsurin Garden"
+    "ja": "ことでんで南へ",
+    "en": "South by Kotoden"
    },
    "title": {
-    "ja": "大名庭園を歩く",
-    "en": "A walk through the lord’s garden"
+    "ja": "釜バターうどんと大名庭園",
+    "en": "Kama-butter udon and the lord’s garden"
    }
   },
   {
@@ -93,8 +93,8 @@
      ]
     },
     "text": {
-     "ja": "四国村に行かない日（火曜など）は、栗林公園の吹上亭でお昼まで済ませて、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発のバスで山上へ（15:23着）。",
-     "en": "Skipping Shikoku-mura (e.g. on a Tuesday)? Have lunch at Fukiage-tei in the garden, take JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 bus from JR Yashima Station (summit 15:23)."
+     "ja": "四国村に行かない日（火曜など）は、栗林公園をゆっくり回って、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発のバスで山上へ（15:23着）。",
+     "en": "Skipping Shikoku-mura (e.g. on a Tuesday)? Take your time in the garden, then JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 bus from JR Yashima Station (summit 15:23)."
     }
    },
    {
@@ -113,6 +113,42 @@
  },
  "photoBase": "../images/takamatsu/",
  "sources": [
+  {
+   "what": "ことでん 高松築港→花園（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E6%9D%BE%E7%AF%89%E6%B8%AF&to=%E8%8A%B1%E5%9C%92%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&y=2026&m=12&d=03&hh=09&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "長尾線 9:43→9:52、10:08→10:16、10:32→10:40、IC 250円。12/5（土）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ことでん 花園→栗林公園（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%8A%B1%E5%9C%92%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&to=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92&y=2026&m=12&d=03&hh=10&m1=2&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "瓦町で琴平線に乗り換え 10:39→10:52、11:03→11:22、11:27→11:37、IC 250円。12/5（土）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "手打十段 うどんバカ一代（公式・店舗紹介）",
+   "url": "http://www.udonbakaichidai.co.jp/company.html",
+   "saw": "高松市多賀町1-6-7、087-862-4705。6時〜18時、年中無休（元旦だけ休み）、12月31日6時〜16時・1月2日10時〜16時。人気1位は釜バターうどん。セルフ。お品書き（令和8年7月18日更新）釜バターうどん 小590円・中730円・大890円、かけうどん小380円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "うどんバカ一代 バカイチルール（公式）",
+   "url": "http://www.udonbakaichidai.co.jp/original3.html",
+   "saw": "並ぶ→トレーを取って注文→水→うどんを受け取る→トッピング→会計→席。お昼の時間帯は混雑",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "手打十段 うどんバカ一代（香川県観光協会）",
+   "url": "https://www.my-kagawa.jp/udon/570",
+   "saw": "6:00〜18:00、無休（元旦だけ休み）、42席、駐車場45台。元祖釜バターうどん。茹でてから10分以上経ったうどんは出さない。支払い方法の記載なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "めりけんや 店舗一覧（公式）",
+   "url": "https://merikenya.com/index.php/merikenyashop",
+   "saw": "香川県のほか、大阪府（吹田市）・東京都（豊島区・台東区）・神奈川県（川崎市）にも店舗",
+   "checked": "2026-11-29"
+  },
   {
    "what": "ことでん 高松築港→栗林公園（木曜・土曜）",
    "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E6%9D%BE%E7%AF%89%E6%B8%AF&to=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92&y=2026&m=12&d=03&hh=09&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
@@ -295,8 +331,8 @@
    "lat": 34.3505,
    "lng": 134.0466,
    "text": {
-    "ja": "高松駅（出発）\n\nどの曜日でも回れる1日です（火曜は四国村が休み）。朝は駅前で朝うどん、海水のお堀の玉藻公園、ことでんで栗林公園。昼から屋島へ渡って、茅葺きの家でうどん、四国村、山上の展望台。夜は瓦町で骨付鳥、29階の夜景、赤く光る灯台。\n\n・このマップは、高松駅のまわりのホテルに泊まって、9時ごろに出る1日です。駅前から高松港（直島などへの船）までは歩いて5分。直島の1日は別のマップにあります。\n・JR（高松〜栗林公園北口〜屋島）、ことでんの電車とバスは、交通系ICカード（ICOCA・Suica など）で乗れます。屋島山上へのシャトルバスもことでんバスです。\n・ことでん（高松琴平電気鉄道）の高松築港駅は、玉藻公園のお堀のすぐ横。栗林公園へも、屋島のふもとへも、瓦町（夜の繁華街）へも、ことでんが便利です。\n・火曜は四国村・やしまーる・一鶴が休みになりやすいので、行く日を選べるなら火曜以外に。\n・写真は2025年9月と2026年9月。\n\nおすすめ出発時間：8:45",
-    "en": "Takamatsu Station (start)\n\nA day that works on any day of the week (Shikoku-mura is closed on Tuesdays). Morning: udon by the station, the seawater moats of Tamamo Park and Kotoden to Ritsurin Garden. Afternoon: over to Yashima for udon in a thatched farmhouse, Shikoku-mura and the summit viewpoints. Evening: chicken in Kawaramachi, the night view from the 29th floor and the glowing red lighthouse.\n\n• This map is a day from a hotel near Takamatsu Station, leaving around 9. Takamatsu Port, with ferries to Naoshima and other islands, is five minutes’ walk away; Naoshima has its own map.\n• JR (Takamatsu – Ritsurin-koen Kitaguchi – Yashima) and Kotoden trains and buses all take IC cards such as ICOCA and Suica. The shuttle bus up Yashima is a Kotoden bus too.\n• Kotoden’s Takamatsu-Chikko Station is right beside the moat of Tamamo Park. Kotoden is the easy way to Ritsurin Garden, to the foot of Yashima and to Kawaramachi, the evening district.\n• Shikoku-mura, Yashimaru and Ikkaku tend to close on Tuesdays, so pick another day if you can.\n• Photos from September 2025 and September 2026.\n\nRecommended departure time: 8:45"
+    "ja": "高松駅（出発）\n\nどの曜日でも回れる1日です（火曜は四国村が休み）。朝は海水のお堀の玉藻公園、ことでんで2駅先のうどんバカ一代で釜バターうどん、それから栗林公園。昼から屋島へ渡って、四国村と山上の展望台。夜は瓦町で骨付鳥、29階の夜景、赤く光る灯台。ホテルの朝ごはんは軽めに。\n\n・このマップは、高松駅のまわりのホテルに泊まって、9時ごろに出る1日です。駅前から高松港（直島などへの船）までは歩いて5分。直島の1日は別のマップにあります。\n・JR（高松〜栗林公園北口〜屋島）、ことでんの電車とバスは、交通系ICカード（ICOCA・Suica など）で乗れます。屋島山上へのシャトルバスもことでんバスです。\n・ことでん（高松琴平電気鉄道）の高松築港駅は、玉藻公園のお堀のすぐ横。栗林公園へも、屋島のふもとへも、瓦町（夜の繁華街）へも、ことでんが便利です。\n・火曜は四国村・やしまーる・一鶴が休みになりやすいので、行く日を選べるなら火曜以外に。\n・高松駅で乗り換えまで時間がないときは、駅のすぐ東の「めりけんや 高松駅前店」（毎日7:00〜20:00、セルフ）が便利です。大阪・東京・神奈川にも店があるので、時間のある日は、このマップのうどんバカ一代へ。\n・写真は2025年9月と2026年9月。\n\nおすすめ出発時間：8:45",
+    "en": "Takamatsu Station (start)\n\nA day that works on any day of the week (Shikoku-mura is closed on Tuesdays). Morning: the seawater moats of Tamamo Park, then Kotoden a few stops to Udon Baka Ichidai for kama-butter udon, then Ritsurin Garden. Afternoon: over to Yashima for Shikoku-mura and the summit viewpoints. Evening: chicken in Kawaramachi, the night view from the 29th floor and the glowing red lighthouse. Keep breakfast at the hotel light.\n\n• This map is a day from a hotel near Takamatsu Station, leaving around 9. Takamatsu Port, with ferries to Naoshima and other islands, is five minutes’ walk away; Naoshima has its own map.\n• JR (Takamatsu – Ritsurin-koen Kitaguchi – Yashima) and Kotoden trains and buses all take IC cards such as ICOCA and Suica. The shuttle bus up Yashima is a Kotoden bus too.\n• Kotoden’s Takamatsu-Chikko Station is right beside the moat of Tamamo Park. Kotoden is the easy way to Ritsurin Garden, to the foot of Yashima and to Kawaramachi, the evening district.\n• Shikoku-mura, Yashimaru and Ikkaku tend to close on Tuesdays, so pick another day if you can.\n• Short on time while changing trains at Takamatsu Station? Merikenya Takamatsu Ekimae, just east of the station (daily 7:00–20:00, self-service), is handy. It also has branches in Osaka, Tokyo and Kanagawa, so on a day with time, go to Udon Baka Ichidai on this map instead.\n• Photos from September 2025 and September 2026.\n\nRecommended departure time: 8:45"
    },
    "gmaps": [
     {
@@ -328,6 +364,17 @@
      "url": {
       "ja": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html",
       "en": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "めりけんや（店舗一覧）",
+      "en": "Merikenya shops (Japanese)"
+     },
+     "url": {
+      "ja": "https://merikenya.com/index.php/merikenyashop",
+      "en": "https://merikenya.com/index.php/merikenyashop"
      }
     },
     {
@@ -385,79 +432,6 @@
   },
   {
    "no": 2,
-   "id": "merikenya",
-   "name": {
-    "ja": "めりけんや 高松駅前店（朝うどん）",
-    "en": "Merikenya Takamatsu Ekimae (udon breakfast)"
-   },
-   "kind": {
-    "ja": "さぬきうどん（セルフ）",
-    "en": "Sanuki udon (self-service)"
-   },
-   "blurb": {
-    "ja": "駅の東、黄色い壁に筆文字の「さぬきうどん」。朝7時から開いているので、出かける前の朝ごはんに。",
-    "en": "East of the station, the yellow wall with “Sanuki udon” in brush letters. Open from 7 am, so it makes a good breakfast before you set out."
-   },
-   "lat": 34.34985,
-   "lng": 134.04755,
-   "text": {
-    "ja": "めりけんや 高松駅前店（朝うどん）\n\nホテルを出たら、まず朝うどん。朝7時から開いています。ホテルで朝ごはんを食べる人は外してください。\n\n高松に着いてすぐ、または帰りの電車の前に、私が寄るお店です。\n\n・セルフのお店です。①お盆を取る ②うどんの種類と、小・大・特大、温かい・冷たいを伝える ③お皿を取って、好きな天ぷらをのせる ④レジで払う、の順番。店内に英語・中国語・韓国語の注文の説明があります。釜あげ・釜玉などは、ゆでるのに少し時間がかかります。\n・初めてなら、冷たい「ぶっかけ」か「かけ」の小に、天ぷらを1つ。小でもしっかり1玉あります。夏は、すだちをのせた冷たいうどんがおすすめです。\n・毎日7:00〜20:00。住所は高松市西の丸町6-20。値段は変わるので店頭のメニューで確かめてください（2026年9月は、かけうどんの小が300円台でした）。\n・写真は2023年8月、2025年9月、2026年9月。\n\nおすすめ訪問時間：8:45〜9:15",
-    "en": "Merikenya Takamatsu Ekimae (udon breakfast)\n\nStart with udon for breakfast; it opens at 7. Skip it if you’re eating at your hotel.\n\nI stop here as soon as I arrive in Takamatsu, or before the train home.\n\n• It’s self-service: (1) take a tray, (2) order your udon type, size (small, large, extra large) and hot or cold, (3) take a plate and pick tempura, (4) pay at the till. There are ordering instructions in English, Chinese and Korean. Kamaage and kamatama take a little longer to cook.\n• First time? A small cold bukkake or kake with one piece of tempura. A small is a full portion of noodles. In summer, try the cold udon with sudachi citrus.\n• Open daily 7:00–20:00, at 6-20 Nishinomaru-cho. Prices change, so check the menu at the counter (a small kake was in the ¥300s in September 2026).\n• Photos from August 2023, September 2025 and September 2026.\n\nRecommended visit time: 8:45–9:15"
-   },
-   "gmaps": [
-    {
-     "label": {
-      "ja": "めりけんや 高松駅前店",
-      "en": "Merikenya Takamatsu Ekimae"
-     },
-     "lat": 34.34985,
-     "lng": 134.04755,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%82%8A%E3%81%91%E3%82%93%E3%82%84%20%E9%AB%98%E6%9D%BE%E9%A7%85%E5%89%8D%E5%BA%97"
-    }
-   ],
-   "links": [
-    {
-     "kind": "official",
-     "label": {
-      "ja": "めりけんや 高松駅前店（店舗案内）",
-      "en": "Merikenya Takamatsu Ekimae (Japanese)"
-     },
-     "url": {
-      "ja": "https://merikenya.com/index.php/merikenyashop",
-      "en": "https://merikenya.com/index.php/merikenyashop"
-     }
-    }
-   ],
-   "notices": [],
-   "info": {
-    "rows": [
-     {
-      "kind": "hours",
-      "text": {
-       "ja": "毎日7:00〜20:00",
-       "en": "Daily 7:00–20:00"
-      },
-      "until": null,
-      "from": null
-     }
-    ],
-    "cash": false,
-    "tip": {
-     "ja": "時間はめりけんやの公式サイトで確かめました（2026年11月29日）。",
-     "en": "Hours from Merikenya’s website (checked 29 November 2026)."
-    },
-    "checked": "2026-11-29"
-   },
-   "photos": [
-    "merikenya-1.jpg",
-    "merikenya-2.jpg",
-    "merikenya-3.jpg",
-    "merikenya-4.jpg",
-    "merikenya-5.jpg"
-   ]
-  },
-  {
-   "no": 3,
    "id": "tamamo",
    "name": {
     "ja": "玉藻公園（たまもこうえん）・高松城跡",
@@ -474,8 +448,8 @@
    "lat": 34.3505,
    "lng": 134.0513,
    "text": {
-    "ja": "玉藻公園（たまもこうえん）・高松城跡\n\nめりけんやから西門まで歩いて3分。12・1月も7:00から開いています。帰りはことでん高松築港駅がお堀のすぐ横です。\n\n・天守は残っていませんが、江戸時代の月見櫓（つきみやぐら）と艮櫓（うしとらやぐら）、石垣、お堀が残っています。松の庭に囲まれた大正時代の御殿、披雲閣（ひうんかく）も見どころです。\n・お堀の鯛にエサをやれます（100円、くじ付き）。お堀の横を、ことでんの電車が走っていきます。\n・西門の開門は季節で変わり、12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。東門は10〜3月が8:30〜17:00、4〜9月が7:00〜18:00。休みは12月29〜31日。入園料300円。\n・JR高松駅から歩いて3分（西門）、ことでん高松築港駅のすぐ横。ひと回りして45分〜1時間。写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：9:20〜10:10",
-    "en": "Tamamo Park (Takamatsu Castle ruins)\n\nThree minutes’ walk to the west gate, which opens at 7:00 even in winter. Kotoden Takamatsu-Chikko Station is right by the moat for the next leg.\n\n• The keep is gone, but the Edo-period Tsukimi and Ushitora turrets, stone walls and moats survive, along with Hiunkaku, a Taisho-era residence set in a pine garden.\n• You can feed the sea bream in the moat (¥100, with a lucky-draw slip). Kotoden trains run right alongside the moat.\n• The west gate’s hours change with the season: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. The east gate opens 8:30–17:00 (Oct–Mar) and 7:00–18:00 (Apr–Sep). Closed 29–31 December. Admission ¥300.\n• Three minutes’ walk from JR Takamatsu Station (west gate), right beside Kotoden Takamatsu-Chikko. Allow 45 minutes to an hour. Photos by other photographers (credited on each photo).\n\nRecommended visit time: 9:20–10:10"
+    "ja": "玉藻公園（たまもこうえん）・高松城跡\n\n駅から西門まで歩いて3分。12・1月も7:00から開いています。次のことでん高松築港駅は、お堀のすぐ横です。\n\n・天守は残っていませんが、江戸時代の月見櫓（つきみやぐら）と艮櫓（うしとらやぐら）、石垣、お堀が残っています。松の庭に囲まれた大正時代の御殿、披雲閣（ひうんかく）も見どころです。\n・お堀の鯛にエサをやれます（100円、くじ付き）。お堀の横を、ことでんの電車が走っていきます。\n・西門の開門は季節で変わり、12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。東門は10〜3月が8:30〜17:00、4〜9月が7:00〜18:00。休みは12月29〜31日。入園料300円。\n・JR高松駅から歩いて3分（西門）、ことでん高松築港駅のすぐ横。ひと回りして45分〜1時間。写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：8:50〜9:35",
+    "en": "Tamamo Park (Takamatsu Castle ruins)\n\nThree minutes’ walk from the station to the west gate, which opens at 7:00 even in winter. Kotoden Takamatsu-Chikko Station, for the next leg, is right by the moat.\n\n• The keep is gone, but the Edo-period Tsukimi and Ushitora turrets, stone walls and moats survive, along with Hiunkaku, a Taisho-era residence set in a pine garden.\n• You can feed the sea bream in the moat (¥100, with a lucky-draw slip). Kotoden trains run right alongside the moat.\n• The west gate’s hours change with the season: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. The east gate opens 8:30–17:00 (Oct–Mar) and 7:00–18:00 (Apr–Sep). Closed 29–31 December. Admission ¥300.\n• Three minutes’ walk from JR Takamatsu Station (west gate), right beside Kotoden Takamatsu-Chikko. Allow 45 minutes to an hour. Photos by other photographers (credited on each photo).\n\nRecommended visit time: 8:50–9:35"
    },
    "gmaps": [
     {
@@ -589,6 +563,136 @@
    ]
   },
   {
+   "no": 3,
+   "id": "bakaichi",
+   "name": {
+    "ja": "手打十段 うどんバカ一代（うどんばかいちだい）",
+    "en": "Udon Baka Ichidai"
+   },
+   "kind": {
+    "ja": "さぬきうどん（セルフ）・朝6時から",
+    "en": "Sanuki udon (self-service), from 6 am"
+   },
+   "blurb": {
+    "ja": "ことでん花園駅から歩いて5分。いちばん人気は、ゆでたての麺にバターをのせた「釜バターうどん」。朝6時から開いています。",
+    "en": "Five minutes’ walk from Kotoden Hanazono Station. The favourite here is kama-butter udon: freshly boiled noodles topped with butter. Open from 6 am."
+   },
+   "lat": 34.33676,
+   "lng": 134.05861,
+   "text": {
+    "ja": "手打十段 うどんバカ一代（うどんばかいちだい）\n\nことでん長尾線、高松築港9:43発で花園9:52着（250円）、歩いて5分。お昼どきより空いている時間に、早めのお昼のつもりで。\n\n高松で朝に食べに行くうどん屋です。釜バターうどんは、ゆでたての熱い麺にバターと生卵、黒こしょう（写真の1枚目）。\n\n・6:00〜18:00、年中無休（元日だけ休み。12月31日は6:00〜16:00、1月2日は10:00〜16:00）。お昼どきは混むので、朝か午前中が楽です。\n・セルフのお店です。並んでトレーを取り、店の人に注文→水を入れる→うどんを受け取る→天ぷらなどを取る→会計→席へ、の順番。ゆでてから10分以上たったうどんは出さないそうです（香川県観光協会）。\n・お品書き（2026年7月18日更新）では、釜バターうどん 小590円・中730円・大890円、かけうどん小380円。支払い方法は公式に書かれていません（要確認。現金を持っていくと安心です）。\n・ことでん長尾線の花園駅から歩いて5分、瓦町駅から12分ほど。高松築港駅から花園駅までは8〜9分（250円）。\n・写真は2025年4月と2026年9月、どちらも朝。\n\nおすすめ訪問時間：9:57〜10:30",
+    "en": "Udon Baka Ichidai\n\nKotoden Nagao Line from Takamatsu-Chikko at 9:43 to Hanazono (9:52, ¥250), then 5 minutes on foot. It’s quieter than at lunchtime, so treat it as an early lunch.\n\nThis is where I go for udon in the morning in Takamatsu. Kama-butter udon is hot, freshly boiled noodles with butter, a raw egg and black pepper (first photo).\n\n• 6:00–18:00, open every day except New Year’s Day (31 Dec 6:00–16:00, 2 Jan 10:00–16:00). It gets busy at lunchtime, so morning is easier.\n• It’s self-service: queue and take a tray, order from the staff, get water, collect your udon, add tempura or toppings, pay, then sit down. According to the Kagawa Tourism Association they never serve noodles more than 10 minutes after boiling.\n• On the menu (updated 18 July 2026): kama-butter udon ¥590 small, ¥730 medium, ¥890 large; kake udon ¥380 small. Payment methods aren’t listed officially (please check; bring cash to be safe).\n• Five minutes’ walk from Hanazono Station on the Kotoden Nagao Line, about 12 from Kawaramachi. Takamatsu-Chikko to Hanazono takes 8–9 minutes (¥250).\n• Photos from April 2025 and September 2026, both in the morning.\n\nRecommended visit time: 9:57–10:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "手打十段 うどんバカ一代",
+      "en": "Udon Baka Ichidai"
+     },
+     "lat": 34.33676,
+     "lng": 134.05861,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E6%89%93%E5%8D%81%E6%AE%B5%20%E3%81%86%E3%81%A9%E3%82%93%E3%83%90%E3%82%AB%E4%B8%80%E4%BB%A3"
+    },
+    {
+     "label": {
+      "ja": "ことでん 花園駅",
+      "en": "Kotoden Hanazono Station"
+     },
+     "lat": 34.33416,
+     "lng": 134.05943,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E5%9C%92%E9%A7%85%20%E9%AB%98%E6%9D%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "うどんバカ一代（店舗紹介・お品書き）",
+      "en": "Udon Baka Ichidai (shop and menu, Japanese)"
+     },
+     "url": {
+      "ja": "http://www.udonbakaichidai.co.jp/company.html",
+      "en": "http://www.udonbakaichidai.co.jp/company.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "うどんバカ一代（香川県観光協会）",
+      "en": "Udon Baka Ichidai (Kagawa tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/udon/570",
+      "en": "https://www.my-kagawa.jp/udon/570"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "ことでん 乗換検索",
+      "en": "Kotoden route search (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html",
+      "en": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "6:00〜18:00（12/31は16:00まで、1/2は10:00〜16:00）",
+       "en": "6:00–18:00 (31 Dec to 16:00; 2 Jan 10:00–16:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1日だけ",
+       "en": "1 January only"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "釜バターうどん 小590円",
+       "en": "Kama-butter udon ¥590 (small)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "公式に記載なし（要確認）",
+       "en": "Not listed officially (please check)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休み・値段は店の公式サイトと香川県観光協会の公式サイトで確かめました（2026年11月29日）。歩く時間は地図の距離からの目安です。",
+     "en": "Hours, closing days and prices from the shop’s website and the Kagawa Tourism Association (29 November 2026). Walking times are estimates from map distances."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "bakaichi-1.jpg",
+    "bakaichi-2.jpg",
+    "bakaichi-3.jpg",
+    "bakaichi-4.jpg"
+   ]
+  },
+  {
    "no": 4,
    "id": "ritsurin",
    "name": {
@@ -606,8 +710,8 @@
    "lat": 34.3295,
    "lng": 134.04393,
    "text": {
-    "ja": "栗林公園（りつりんこうえん）\n\nことでん高松築港10:15発で栗林公園駅10:22着（250円）、東門まで歩いて7分。園内を回って北門から出て、JR栗林公園北口12:48発に乗ります。\n\n朱色の偃月橋（えんげつきょう）と、池に面した茶室の掬月亭（きくげつてい）がとくにきれいです。写真は2025年4月1日、桜の季節です。\n\n・掬月亭のお茶席は9:00〜16:30（受付16:00まで）、抹茶とお菓子で大人800円。池を目の前に座れます。\n・南湖を和船でめぐる舟遊び（約30分、大人850円、定員6名）。当日券は8:30から乗船券売場で。前の月の1日から前日まで、電話かホームページで予約できます。\n・園内でお昼なら、偃月橋を渡ったところの吹上亭（ふきあげてい、8:30〜17:00）で讃岐うどん。商工奨励館のCafé de Ritsurin（10:00〜16:00、月曜休み）もあります。\n・開園は日の出から日没ごろまで。12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。年中無休。入園料は大人500円・小中学生170円。\n・毎月第1・第2日曜日（7・8月を除く）の10:30から、英語の定時ガイド（約60分）があります。\n・荷物は東門（30個）と北門（6個）のコインロッカーへ（200〜400円）。ことでん栗林公園駅から東門まで歩いて7分、北門からJR栗林公園北口駅まで3分。\n\nおすすめ訪問時間：10:30〜12:40",
-    "en": "Ritsurin Garden\n\nTake Kotoden from Takamatsu-Chikko at 10:15 to Ritsurin-koen (10:22, ¥250) and walk 7 minutes to the East Gate. Leave by the North Gate for the 12:48 JR train from Ritsurin-koen Kitaguchi.\n\nThe vermilion Engetsu Bridge and Kikugetsu-tei, the tea house on the pond, are especially beautiful. Photos from 1 April 2025, in cherry-blossom season.\n\n• Tea at Kikugetsu-tei 9:00–16:30 (last entry 16:00): matcha and a sweet for ¥800, sitting right over the pond.\n• A wooden boat takes you round the South Lake (about 30 min, ¥850, six people per boat). Same-day tickets from 8:30 at the boat ticket office; bookings by phone or online from the 1st of the previous month until the day before.\n• For lunch in the garden, Fukiage-tei across Engetsu Bridge (8:30–17:00) serves Sanuki udon. Café de Ritsurin in the Shoko Shoreikan (10:00–16:00, closed Mondays) is another option.\n• Open roughly sunrise to sunset: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. Open every day. ¥500 (school-age children ¥170).\n• Free English guided walks (about 60 min) leave at 10:30 on the first and second Sunday of each month (not July or August).\n• Coin lockers at the East Gate (30) and North Gate (6), ¥200–400. Seven minutes’ walk from Kotoden Ritsurin-koen Station to the East Gate; three minutes from the North Gate to JR Ritsurin-koen Kitaguchi.\n\nRecommended visit time: 10:30–12:40"
+    "ja": "栗林公園（りつりんこうえん）\n\n花園10:39発、瓦町で琴平線に乗り換えて栗林公園駅10:52着（250円）、東門まで歩いて7分。園内を回って北門から出て、JR栗林公園北口12:48発に乗ります。\n\n朱色の偃月橋（えんげつきょう）と、池に面した茶室の掬月亭（きくげつてい）がとくにきれいです。写真は2025年4月1日、桜の季節です。\n\n・掬月亭のお茶席は9:00〜16:30（受付16:00まで）、抹茶とお菓子で大人800円。池を目の前に座れます。\n・南湖を和船でめぐる舟遊び（約30分、大人850円、定員6名）。当日券は8:30から乗船券売場で。前の月の1日から前日まで、電話かホームページで予約できます。\n・園内でお昼なら、偃月橋を渡ったところの吹上亭（ふきあげてい、8:30〜17:00）で讃岐うどん。商工奨励館のCafé de Ritsurin（10:00〜16:00、月曜休み）もあります。\n・開園は日の出から日没ごろまで。12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。年中無休。入園料は大人500円・小中学生170円。\n・毎月第1・第2日曜日（7・8月を除く）の10:30から、英語の定時ガイド（約60分）があります。\n・荷物は東門（30個）と北門（6個）のコインロッカーへ（200〜400円）。ことでん栗林公園駅から東門まで歩いて7分、北門からJR栗林公園北口駅まで3分。\n\nおすすめ訪問時間：11:00〜12:40",
+    "en": "Ritsurin Garden\n\nFrom Hanazono at 10:39, change at Kawaramachi to the Kotohira Line for Ritsurin-koen (10:52, ¥250) and walk 7 minutes to the East Gate. Leave by the North Gate for the 12:48 JR train from Ritsurin-koen Kitaguchi.\n\nThe vermilion Engetsu Bridge and Kikugetsu-tei, the tea house on the pond, are especially beautiful. Photos from 1 April 2025, in cherry-blossom season.\n\n• Tea at Kikugetsu-tei 9:00–16:30 (last entry 16:00): matcha and a sweet for ¥800, sitting right over the pond.\n• A wooden boat takes you round the South Lake (about 30 min, ¥850, six people per boat). Same-day tickets from 8:30 at the boat ticket office; bookings by phone or online from the 1st of the previous month until the day before.\n• For lunch in the garden, Fukiage-tei across Engetsu Bridge (8:30–17:00) serves Sanuki udon. Café de Ritsurin in the Shoko Shoreikan (10:00–16:00, closed Mondays) is another option.\n• Open roughly sunrise to sunset: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. Open every day. ¥500 (school-age children ¥170).\n• Free English guided walks (about 60 min) leave at 10:30 on the first and second Sunday of each month (not July or August).\n• Coin lockers at the East Gate (30) and North Gate (6), ¥200–400. Seven minutes’ walk from Kotoden Ritsurin-koen Station to the East Gate; three minutes from the North Gate to JR Ritsurin-koen Kitaguchi.\n\nRecommended visit time: 11:00–12:40"
    },
    "gmaps": [
     {
@@ -742,8 +846,8 @@
    "lat": 34.34509,
    "lng": 134.1096,
    "text": {
-    "ja": "四国村ミウゼアムと、わら家のうどん\n\nJR栗林公園北口12:48発で屋島12:58着（280円）。歩いて10分で四国村の入口、まずわら家でお昼。四国村を回ったら、15:15のシャトルバスに「四國村」バス停から乗ります。\n\n・四国村ミウゼアムは、四国の4県から移築して復元した33棟の建物が、林の中の坂道に沿って並びます。石段と坂が多いので、歩きやすい靴で。ひと回り1時間〜1時間半。\n・9:30〜17:00（入村受付は16:30まで）、火曜休み（祝休日なら翌日）。大人2,200円、大学生1,000円、高校・中学生600円、小学生以下無料。現金のほか、クレジットカード・電子マネー・コード決済も使えます。\n・ざいごうどん 本家わら家は、江戸時代末期の茅葺きの農家を使ったうどん屋で、9:30〜17:30（ラストオーダー17:00）、年中無休。四国村と同じ駐車場のところにあります。\n・JR屋島駅から歩いて10分、ことでん琴電屋島駅から5分。山上へのシャトルバスは「四國村」バス停から乗れます（山上まで8分、200円）。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：13:10〜15:10（お昼を含む）",
-    "en": "Shikoku-mura Museum and Waraya udon\n\nJR from Ritsurin-koen Kitaguchi at 12:48 to Yashima (12:58, ¥280), then 10 minutes on foot to the museum entrance. Lunch at Waraya first, then the museum, and catch the 15:15 shuttle bus from the Shikoku-mura stop.\n\n• Shikoku-mura Museum has 33 buildings moved here from the four prefectures of Shikoku and rebuilt along woodland paths. There are lots of stone steps and slopes, so wear good shoes. Allow 1 to 1½ hours.\n• 9:30–17:00 (last entry 16:30), closed Tuesdays (the next day if Tuesday is a holiday). Adults ¥2,200, university students ¥1,000, high and junior high ¥600, younger children free. Cash, cards, e-money and QR payments are all accepted.\n• Zaigo Udon Honke Waraya is an udon restaurant in a thatched farmhouse from the late Edo period: 9:30–17:30 (last order 17:00), open every day. It shares its car park with the museum.\n• Ten minutes’ walk from JR Yashima Station, five from Kotoden-Yashima. The shuttle bus up the mountain stops at “Shikoku-mura” (8 minutes to the top, ¥200).\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 13:10–15:10 (including lunch)"
+    "ja": "四国村ミウゼアムと、わら家のうどん\n\nJR栗林公園北口12:48発で屋島12:58着（280円）、歩いて10分。おなかがすいていれば、わら家で軽く。四国村を回ったら、15:15のシャトルバスに「四國村」バス停から乗ります。\n\n・四国村ミウゼアムは、四国の4県から移築して復元した33棟の建物が、林の中の坂道に沿って並びます。石段と坂が多いので、歩きやすい靴で。ひと回り1時間〜1時間半。\n・9:30〜17:00（入村受付は16:30まで）、火曜休み（祝休日なら翌日）。大人2,200円、大学生1,000円、高校・中学生600円、小学生以下無料。現金のほか、クレジットカード・電子マネー・コード決済も使えます。\n・ざいごうどん 本家わら家は、江戸時代末期の茅葺きの農家を使ったうどん屋で、9:30〜17:30（ラストオーダー17:00）、年中無休。四国村と同じ駐車場のところにあります。\n・JR屋島駅から歩いて10分、ことでん琴電屋島駅から5分。山上へのシャトルバスは「四國村」バス停から乗れます（山上まで8分、200円）。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：13:10〜15:10",
+    "en": "Shikoku-mura Museum and Waraya udon\n\nJR from Ritsurin-koen Kitaguchi at 12:48 to Yashima (12:58, ¥280), then 10 minutes on foot. If you’re hungry again, have a light bowl at Waraya. After the museum, catch the 15:15 shuttle bus from the Shikoku-mura stop.\n\n• Shikoku-mura Museum has 33 buildings moved here from the four prefectures of Shikoku and rebuilt along woodland paths. There are lots of stone steps and slopes, so wear good shoes. Allow 1 to 1½ hours.\n• 9:30–17:00 (last entry 16:30), closed Tuesdays (the next day if Tuesday is a holiday). Adults ¥2,200, university students ¥1,000, high and junior high ¥600, younger children free. Cash, cards, e-money and QR payments are all accepted.\n• Zaigo Udon Honke Waraya is an udon restaurant in a thatched farmhouse from the late Edo period: 9:30–17:30 (last order 17:00), open every day. It shares its car park with the museum.\n• Ten minutes’ walk from JR Yashima Station, five from Kotoden-Yashima. The shuttle bus up the mountain stops at “Shikoku-mura” (8 minutes to the top, ¥200).\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 13:10–15:10"
    },
    "gmaps": [
     {

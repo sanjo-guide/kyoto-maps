@@ -2,20 +2,22 @@
 """高松の1日（高松駅のまわりのホテルから）のデータを書き出す。コースごとに1ファイル。
 
 使い方: python3 scripts/build_takamatsu_data.py   （そのあと python3 scripts/sync_takamatsu.py）
-- data/routes/takamatsu.json        … late ＝「9時ごろに出発」（どの曜日でも）。めりけんやで朝うどん→玉藻公園→ことでんで栗林公園→
-                                       JRで屋島→わら家でお昼→四国村→シャトルバスで屋島山上（16:54の最終で下りる）→瓦町で骨付鳥→
+- data/routes/takamatsu.json        … late ＝「9時ごろに出発」（どの曜日でも）。玉藻公園→ことでんで花園駅へ、うどんバカ一代で釜バターうどん→
+                                       ことでんで栗林公園→JRで屋島→四国村（わら家）→シャトルバスで屋島山上（16:54の最終で下りる）→瓦町で骨付鳥→
                                        夜のシンボルタワー29階→赤灯台（せとしるべ）
 - data/routes/takamatsu-early.json  … early＝「屋島で夕日と夜景」（金・土・祝前日だけ。屋島山上の夜のバスがこの日だけ走るため）。
-                                       朝は同じ。栗林公園でお昼→四国村→16:35に山上→夕日と夜景→18:30のバス→瓦町で晩ごはん
+                                       玉藻公園→シンボルタワー→うどんバカ一代→栗林公園→四国村→16:35に山上→夕日と夜景→18:30のバス→瓦町で晩ごはん
+- うどんは「うどんバカ一代」（香川にしかない店。オーナーの希望 2026-11-29）。めりけんや 高松駅前店は、高松駅で乗り換えの時間がない
+  ときの一言だけ（1番の高松駅の文章の中）。2026-11-29 に差し替えたので、スポットの番号が変わり、保存キーの末尾に -b を付けた（sync_takamatsu.py）
   （内部の名前は late／early。どちらも「選んで回る」で開き、最初は全部選ばれている）
 - 起点は高松駅のまわりのホテル。四国のマップの決まり（2026-11-29、オーナー：高松は松山からの日帰りではなく、それだけで拠点にする）
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
 - スポットの文章は「名前 → コースごとの時間割（pre）→ 共通の説明（body）→ おすすめの時間」の順に組み立てる
 - JR・ことでんの時刻は乗換案内の2026年12月3日（木）・5日（土）のダイヤ（どちらも同じ時刻だった）。
   屋島山上シャトルバスはことでんバスの時刻表（2026年7月18日改正）。JR四国のダイヤ改正（2027年3月ごろ）のあとは確かめ直す
-- 写真：オーナーの写真は images/takamatsu/<スポットのid>-<番号>.jpg。栗林公園（2025-04-01）・シンボルタワー（2023-08-06）・
-  めりけんや（2023-08・2025-09・2026-09）は四国のページ（shikoku/img、長辺1280px）から、高松駅（2025-09・2026-09）と
-  瓦町・丸亀町のアーケード（2025-09、Nikon）は写真アプリから。玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons
+- 写真：オーナーの写真は images/takamatsu/<スポットのid>-<番号>.jpg。栗林公園（2025-04-01）・シンボルタワー（2023-08-06）は
+  四国のページ（shikoku/img、長辺1280px）から、高松駅（2025-09・2026-09）、瓦町・丸亀町のアーケード（2025-09、Nikon）、
+  うどんバカ一代（2025-04-01・2026-09-14。釜バターうどんは縦の写真を4:3の横に切り抜き、天ぷらの棚は人の顔が入らないように左を切った）は写真アプリから。玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons
   （<スポットのid>-w<番号>.jpg。一覧は scripts/takamatsu_web_photos.json）
 - オーナーが行った場所（栗林公園・シンボルタワー・めりけんや）の文章は、四国のページ（shikoku/js/data.js）の一人称を生かしている（回数は書かない）
 """
@@ -72,7 +74,7 @@ W = lambda sid: [cc(x) for x in WEB.get(sid, [])]
 own = lambda sid, n: [f"{sid}-{i}.jpg" for i in range(1, n + 1)]
 PHOTOS = dict(
     eki=own("eki", 3),
-    merikenya=own("merikenya", 5),
+    bakaichi=own("bakaichi", 4),
     tamamo=W("tamamo"),
     symboltower=own("symboltower", 7),
     ritsurin=own("ritsurin", 10),
@@ -94,6 +96,8 @@ U = dict(
     skm="https://www.shikokumura.or.jp/information/", skm_access="https://www.shikokumura.or.jp/access/",
     waraya="https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/",
     tower="https://maripla.jp/space/", merikenya="https://merikenya.com/index.php/merikenyashop",
+    bakaichi="http://www.udonbakaichidai.co.jp/company.html", bakaichi_rule="http://www.udonbakaichidai.co.jp/original3.html",
+    bakaichi_mk="https://www.my-kagawa.jp/udon/570",
     ikkaku="https://www.ikkaku.co.jp/shop-area-takamatsu.html", ikkaku_cal="https://www.ikkaku.co.jp/timetable.pdf",
     busshozan="https://busshozan.com/",
     port="https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st2.html",
@@ -104,6 +108,12 @@ U = dict(
 
 # 出典。what＝何を確かめたか、saw＝そのページで見た内容、checked＝確かめた日
 SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
+    ("ことでん 高松築港→花園（木曜・土曜）", q("高松築港", "花園(香川県)", D1, "09:35"), "長尾線 9:43→9:52、10:08→10:16、10:32→10:40、IC 250円。12/5（土）も同じ"),
+    ("ことでん 花園→栗林公園（木曜・土曜）", q("花園(香川県)", "栗林公園", D1, "10:25"), "瓦町で琴平線に乗り換え 10:39→10:52、11:03→11:22、11:27→11:37、IC 250円。12/5（土）も同じ"),
+    ("手打十段 うどんバカ一代（公式・店舗紹介）", U["bakaichi"], "高松市多賀町1-6-7、087-862-4705。6時〜18時、年中無休（元旦だけ休み）、12月31日6時〜16時・1月2日10時〜16時。人気1位は釜バターうどん。セルフ。お品書き（令和8年7月18日更新）釜バターうどん 小590円・中730円・大890円、かけうどん小380円"),
+    ("うどんバカ一代 バカイチルール（公式）", U["bakaichi_rule"], "並ぶ→トレーを取って注文→水→うどんを受け取る→トッピング→会計→席。お昼の時間帯は混雑"),
+    ("手打十段 うどんバカ一代（香川県観光協会）", U["bakaichi_mk"], "6:00〜18:00、無休（元旦だけ休み）、42席、駐車場45台。元祖釜バターうどん。茹でてから10分以上経ったうどんは出さない。支払い方法の記載なし"),
+    ("めりけんや 店舗一覧（公式）", U["merikenya"], "香川県のほか、大阪府（吹田市）・東京都（豊島区・台東区）・神奈川県（川崎市）にも店舗"),
     ("ことでん 高松築港→栗林公園（木曜・土曜）", q("高松築港", "栗林公園", D1, "09:15"), "琴平線 毎時0・15・30・45分発、7分、IC 250円（10:15→10:22、10:45→10:52）。12/5（土）も同じ"),
     ("JR 栗林公園北口→屋島（木曜・土曜）", q("栗林公園北口", "屋島", D1, "12:40"), "高徳線 12:48→12:58、13:48→13:58、14:21→14:31、IC 280円。12/5（土）も同じ"),
     ("ことでん 琴電屋島→瓦町（木曜・土曜）", q("琴電屋島", "瓦町", D1, "17:03"), "志度線 17:09→17:25、17:33→17:49、18:45→19:01、19:09→19:25、16分、IC 320円。12/5（土）も同じ"),
@@ -177,38 +187,48 @@ S = dict(
                "・JR（高松〜栗林公園北口〜屋島）、ことでんの電車とバスは、交通系ICカード（ICOCA・Suica など）で乗れます。屋島山上へのシャトルバスもことでんバスです。\n"
                "・ことでん（高松琴平電気鉄道）の高松築港駅は、玉藻公園のお堀のすぐ横。栗林公園へも、屋島のふもとへも、瓦町（夜の繁華街）へも、ことでんが便利です。\n"
                "・火曜は四国村・やしまーる・一鶴が休みになりやすいので、行く日を選べるなら火曜以外に。\n"
+               "・高松駅で乗り換えまで時間がないときは、駅のすぐ東の「めりけんや 高松駅前店」（毎日7:00〜20:00、セルフ）が便利です。大阪・東京・神奈川にも店があるので、時間のある日は、このマップのうどんバカ一代へ。\n"
                "・写真は2025年9月と2026年9月。",
                "• This map is a day from a hotel near Takamatsu Station, leaving around 9. Takamatsu Port, with ferries to Naoshima and other islands, is five minutes’ walk away; Naoshima has its own map.\n"
                "• JR (Takamatsu – Ritsurin-koen Kitaguchi – Yashima) and Kotoden trains and buses all take IC cards such as ICOCA and Suica. The shuttle bus up Yashima is a Kotoden bus too.\n"
                "• Kotoden’s Takamatsu-Chikko Station is right beside the moat of Tamamo Park. Kotoden is the easy way to Ritsurin Garden, to the foot of Yashima and to Kawaramachi, the evening district.\n"
                "• Shikoku-mura, Yashimaru and Ikkaku tend to close on Tuesdays, so pick another day if you can.\n"
+               "• Short on time while changing trains at Takamatsu Station? Merikenya Takamatsu Ekimae, just east of the station (daily 7:00–20:00, self-service), is handy. It also has branches in Osaka, Tokyo and Kanagawa, so on a day with time, go to Udon Baka Ichidai on this map instead.\n"
                "• Photos from September 2025 and September 2026."),
         gmaps=[gm("JR高松駅", "JR Takamatsu Station", 34.35050, 134.04660, "JR高松駅"),
                gm("ことでん 高松築港駅", "Kotoden Takamatsu-Chikko Station", 34.35073, 134.04949, "高松築港駅")],
-        links=[KOTODEN, link("info", "JR四国 ICカードが使える駅", "JR Shikoku IC card stations (Japanese)", U["jrs_icoca"]), link("info", "ICOCAが使える会社の一覧（PDF）", "Where ICOCA works (PDF, Japanese)", U["icoca"])],
+        links=[KOTODEN, link("official", "めりけんや（店舗一覧）", "Merikenya shops (Japanese)", U["merikenya"]), link("info", "JR四国 ICカードが使える駅", "JR Shikoku IC card stations (Japanese)", U["jrs_icoca"]), link("info", "ICOCAが使える会社の一覧（PDF）", "Where ICOCA works (PDF, Japanese)", U["icoca"])],
         notices=[N_TUE],
         rows=[],
         tip=T("ICカードはJR四国のICOCAエリアのページ（高松〜屋島間は栗林公園北口・栗林・屋島だけ）と、JR西日本のICOCAの約款の「相互利用他社等一覧」（2026年3月14日時点）で確かめました。", "IC card coverage checked on JR Shikoku’s ICOCA area page (between Takamatsu and Yashima only Ritsurin-koen Kitaguchi, Ritsurin and Yashima) and JR West’s list of ICOCA partner operators (as of 14 March 2026).")),
 
-    merikenya=dict(
-        name=T("めりけんや 高松駅前店（朝うどん）", "Merikenya Takamatsu Ekimae (udon breakfast)"), kind=T("さぬきうどん（セルフ）", "Sanuki udon (self-service)"),
-        blurb=T("駅の東、黄色い壁に筆文字の「さぬきうどん」。朝7時から開いているので、出かける前の朝ごはんに。",
-                "East of the station, the yellow wall with “Sanuki udon” in brush letters. Open from 7 am, so it makes a good breakfast before you set out."),
-        lat=34.34985, lng=134.04755,
-        body=T("高松に着いてすぐ、または帰りの電車の前に、私が寄るお店です。\n\n"
-               "・セルフのお店です。①お盆を取る ②うどんの種類と、小・大・特大、温かい・冷たいを伝える ③お皿を取って、好きな天ぷらをのせる ④レジで払う、の順番。店内に英語・中国語・韓国語の注文の説明があります。釜あげ・釜玉などは、ゆでるのに少し時間がかかります。\n"
-               "・初めてなら、冷たい「ぶっかけ」か「かけ」の小に、天ぷらを1つ。小でもしっかり1玉あります。夏は、すだちをのせた冷たいうどんがおすすめです。\n"
-               "・毎日7:00〜20:00。住所は高松市西の丸町6-20。値段は変わるので店頭のメニューで確かめてください（2026年9月は、かけうどんの小が300円台でした）。\n"
-               "・写真は2023年8月、2025年9月、2026年9月。",
-               "I stop here as soon as I arrive in Takamatsu, or before the train home.\n\n"
-               "• It’s self-service: (1) take a tray, (2) order your udon type, size (small, large, extra large) and hot or cold, (3) take a plate and pick tempura, (4) pay at the till. There are ordering instructions in English, Chinese and Korean. Kamaage and kamatama take a little longer to cook.\n"
-               "• First time? A small cold bukkake or kake with one piece of tempura. A small is a full portion of noodles. In summer, try the cold udon with sudachi citrus.\n"
-               "• Open daily 7:00–20:00, at 6-20 Nishinomaru-cho. Prices change, so check the menu at the counter (a small kake was in the ¥300s in September 2026).\n"
-               "• Photos from August 2023, September 2025 and September 2026."),
-        gmaps=[gm("めりけんや 高松駅前店", "Merikenya Takamatsu Ekimae", 34.34985, 134.04755, "めりけんや 高松駅前店")],
-        links=[link("official", "めりけんや 高松駅前店（店舗案内）", "Merikenya Takamatsu Ekimae (Japanese)", U["merikenya"])],
-        rows=[row("hours", "毎日7:00〜20:00", "Daily 7:00–20:00")],
-        tip=T("時間はめりけんやの公式サイトで確かめました（2026年11月29日）。", "Hours from Merikenya’s website (checked 29 November 2026).")),
+    bakaichi=dict(
+        name=T("手打十段 うどんバカ一代（うどんばかいちだい）", "Udon Baka Ichidai"), kind=T("さぬきうどん（セルフ）・朝6時から", "Sanuki udon (self-service), from 6 am"),
+        blurb=T("ことでん花園駅から歩いて5分。いちばん人気は、ゆでたての麺にバターをのせた「釜バターうどん」。朝6時から開いています。",
+                "Five minutes’ walk from Kotoden Hanazono Station. The favourite here is kama-butter udon: freshly boiled noodles topped with butter. Open from 6 am."),
+        lat=34.33676, lng=134.05861,
+        body=T("高松で朝に食べに行くうどん屋です。釜バターうどんは、ゆでたての熱い麺にバターと生卵、黒こしょう（写真の1枚目）。\n\n"
+               "・6:00〜18:00、年中無休（元日だけ休み。12月31日は6:00〜16:00、1月2日は10:00〜16:00）。お昼どきは混むので、朝か午前中が楽です。\n"
+               "・セルフのお店です。並んでトレーを取り、店の人に注文→水を入れる→うどんを受け取る→天ぷらなどを取る→会計→席へ、の順番。ゆでてから10分以上たったうどんは出さないそうです（香川県観光協会）。\n"
+               "・お品書き（2026年7月18日更新）では、釜バターうどん 小590円・中730円・大890円、かけうどん小380円。支払い方法は公式に書かれていません（要確認。現金を持っていくと安心です）。\n"
+               "・ことでん長尾線の花園駅から歩いて5分、瓦町駅から12分ほど。高松築港駅から花園駅までは8〜9分（250円）。\n"
+               "・写真は2025年4月と2026年9月、どちらも朝。",
+               "This is where I go for udon in the morning in Takamatsu. Kama-butter udon is hot, freshly boiled noodles with butter, a raw egg and black pepper (first photo).\n\n"
+               "• 6:00–18:00, open every day except New Year’s Day (31 Dec 6:00–16:00, 2 Jan 10:00–16:00). It gets busy at lunchtime, so morning is easier.\n"
+               "• It’s self-service: queue and take a tray, order from the staff, get water, collect your udon, add tempura or toppings, pay, then sit down. According to the Kagawa Tourism Association they never serve noodles more than 10 minutes after boiling.\n"
+               "• On the menu (updated 18 July 2026): kama-butter udon ¥590 small, ¥730 medium, ¥890 large; kake udon ¥380 small. Payment methods aren’t listed officially (please check; bring cash to be safe).\n"
+               "• Five minutes’ walk from Hanazono Station on the Kotoden Nagao Line, about 12 from Kawaramachi. Takamatsu-Chikko to Hanazono takes 8–9 minutes (¥250).\n"
+               "• Photos from April 2025 and September 2026, both in the morning."),
+        gmaps=[gm("手打十段 うどんバカ一代", "Udon Baka Ichidai", 34.33676, 134.05861, "手打十段 うどんバカ一代"),
+               gm("ことでん 花園駅", "Kotoden Hanazono Station", 34.33416, 134.05943, "花園駅 高松")],
+        links=[link("official", "うどんバカ一代（店舗紹介・お品書き）", "Udon Baka Ichidai (shop and menu, Japanese)", U["bakaichi"]),
+               link("info", "うどんバカ一代（香川県観光協会）", "Udon Baka Ichidai (Kagawa tourism site, Japanese)", U["bakaichi_mk"]), KOTODEN],
+        rows=[row("hours", "6:00〜18:00（12/31は16:00まで、1/2は10:00〜16:00）", "6:00–18:00 (31 Dec to 16:00; 2 Jan 10:00–16:00)"),
+              row("closed", "1月1日だけ", "1 January only"),
+              row("fee", "釜バターうどん 小590円", "Kama-butter udon ¥590 (small)"),
+              row("pay", "公式に記載なし（要確認）", "Not listed officially (please check)")],
+        tip=T("時間・休み・値段は店の公式サイトと香川県観光協会の公式サイトで確かめました（2026年11月29日）。歩く時間は地図の距離からの目安です。",
+              "Hours, closing days and prices from the shop’s website and the Kagawa Tourism Association (29 November 2026). Walking times are estimates from map distances.")),
 
     tamamo=dict(
         name=T("玉藻公園（たまもこうえん）・高松城跡", "Tamamo Park (Takamatsu Castle ruins)"), kind=T("城跡・庭園", "Castle ruins and garden"),
@@ -381,32 +401,30 @@ S = dict(
 # ---------------------------------------------------------------------------
 # コース
 # ---------------------------------------------------------------------------
-MORNING = dict(
-    merikenya=dict(
-        pre=T("ホテルを出たら、まず朝うどん。朝7時から開いています。ホテルで朝ごはんを食べる人は外してください。", "Start with udon for breakfast; it opens at 7. Skip it if you’re eating at your hotel."),
-        time=(VIS, "8:45〜9:15", "8:45–9:15")),
-    tamamo=dict(
-        pre=T("めりけんやから西門まで歩いて3分。12・1月も7:00から開いています。帰りはことでん高松築港駅がお堀のすぐ横です。", "Three minutes’ walk to the west gate, which opens at 7:00 even in winter. Kotoden Takamatsu-Chikko Station is right by the moat for the next leg."),
-        time=(VIS, "9:20〜10:10", "9:20–10:10")),
-)
-
 LATE = dict(
     file="takamatsu.json", course="late",
-    order=["eki", "merikenya", "tamamo", "ritsurin", "shikokumura", "yashima", "machi", "symboltower", "setoshirube"],
+    order=["eki", "tamamo", "bakaichi", "ritsurin", "shikokumura", "yashima", "machi", "symboltower", "setoshirube"],
     spots=dict(
         eki=dict(
-            pre=T("どの曜日でも回れる1日です（火曜は四国村が休み）。朝は駅前で朝うどん、海水のお堀の玉藻公園、ことでんで栗林公園。昼から屋島へ渡って、茅葺きの家でうどん、四国村、山上の展望台。夜は瓦町で骨付鳥、29階の夜景、赤く光る灯台。",
-                  "A day that works on any day of the week (Shikoku-mura is closed on Tuesdays). Morning: udon by the station, the seawater moats of Tamamo Park and Kotoden to Ritsurin Garden. Afternoon: over to Yashima for udon in a thatched farmhouse, Shikoku-mura and the summit viewpoints. Evening: chicken in Kawaramachi, the night view from the 29th floor and the glowing red lighthouse."),
+            pre=T("どの曜日でも回れる1日です（火曜は四国村が休み）。朝は海水のお堀の玉藻公園、ことでんで2駅先のうどんバカ一代で釜バターうどん、それから栗林公園。昼から屋島へ渡って、四国村と山上の展望台。夜は瓦町で骨付鳥、29階の夜景、赤く光る灯台。ホテルの朝ごはんは軽めに。",
+                  "A day that works on any day of the week (Shikoku-mura is closed on Tuesdays). Morning: the seawater moats of Tamamo Park, then Kotoden a few stops to Udon Baka Ichidai for kama-butter udon, then Ritsurin Garden. Afternoon: over to Yashima for Shikoku-mura and the summit viewpoints. Evening: chicken in Kawaramachi, the night view from the 29th floor and the glowing red lighthouse. Keep breakfast at the hotel light."),
             time=(DEP, "8:45", "8:45")),
-        **MORNING,
+        tamamo=dict(
+            pre=T("駅から西門まで歩いて3分。12・1月も7:00から開いています。次のことでん高松築港駅は、お堀のすぐ横です。",
+                  "Three minutes’ walk from the station to the west gate, which opens at 7:00 even in winter. Kotoden Takamatsu-Chikko Station, for the next leg, is right by the moat."),
+            time=(VIS, "8:50〜9:35", "8:50–9:35")),
+        bakaichi=dict(
+            pre=T("ことでん長尾線、高松築港9:43発で花園9:52着（250円）、歩いて5分。お昼どきより空いている時間に、早めのお昼のつもりで。",
+                  "Kotoden Nagao Line from Takamatsu-Chikko at 9:43 to Hanazono (9:52, ¥250), then 5 minutes on foot. It’s quieter than at lunchtime, so treat it as an early lunch."),
+            time=(VIS, "9:57〜10:30", "9:57–10:30")),
         ritsurin=dict(
-            pre=T("ことでん高松築港10:15発で栗林公園駅10:22着（250円）、東門まで歩いて7分。園内を回って北門から出て、JR栗林公園北口12:48発に乗ります。",
-                  "Take Kotoden from Takamatsu-Chikko at 10:15 to Ritsurin-koen (10:22, ¥250) and walk 7 minutes to the East Gate. Leave by the North Gate for the 12:48 JR train from Ritsurin-koen Kitaguchi."),
-            time=(VIS, "10:30〜12:40", "10:30–12:40")),
+            pre=T("花園10:39発、瓦町で琴平線に乗り換えて栗林公園駅10:52着（250円）、東門まで歩いて7分。園内を回って北門から出て、JR栗林公園北口12:48発に乗ります。",
+                  "From Hanazono at 10:39, change at Kawaramachi to the Kotohira Line for Ritsurin-koen (10:52, ¥250) and walk 7 minutes to the East Gate. Leave by the North Gate for the 12:48 JR train from Ritsurin-koen Kitaguchi."),
+            time=(VIS, "11:00〜12:40", "11:00–12:40")),
         shikokumura=dict(
-            pre=T("JR栗林公園北口12:48発で屋島12:58着（280円）。歩いて10分で四国村の入口、まずわら家でお昼。四国村を回ったら、15:15のシャトルバスに「四國村」バス停から乗ります。",
-                  "JR from Ritsurin-koen Kitaguchi at 12:48 to Yashima (12:58, ¥280), then 10 minutes on foot to the museum entrance. Lunch at Waraya first, then the museum, and catch the 15:15 shuttle bus from the Shikoku-mura stop."),
-            time=(VIS, "13:10〜15:10（お昼を含む）", "13:10–15:10 (including lunch)")),
+            pre=T("JR栗林公園北口12:48発で屋島12:58着（280円）、歩いて10分。おなかがすいていれば、わら家で軽く。四国村を回ったら、15:15のシャトルバスに「四國村」バス停から乗ります。",
+                  "JR from Ritsurin-koen Kitaguchi at 12:48 to Yashima (12:58, ¥280), then 10 minutes on foot. If you’re hungry again, have a light bowl at Waraya. After the museum, catch the 15:15 shuttle bus from the Shikoku-mura stop."),
+            time=(VIS, "13:10〜15:10", "13:10–15:10")),
         yashima=dict(
             pre=T("四國村15:15発のシャトルバスで山上15:23着。屋島寺、獅子の霊巌、やしまーるを回ります。12月の日の入りは16時50分台なので、最終バスの前に、傾いた日の差す海が見られます。16:54のバス（平日の最終）で琴電屋島17:02着。",
                   "The 15:15 shuttle from Shikoku-mura reaches the summit at 15:23. Visit Yashima-ji, Shishi-no-Reigan and Yashimaru. In December the sun sets just before 17:00, so you see the sea in low evening light before the bus. Take the 16:54 bus down (the last on weekdays) to Kotoden-Yashima (17:02)."),
@@ -428,26 +446,28 @@ LATE = dict(
 
 EARLY = dict(
     file="takamatsu-early.json", course="early",
-    order=["eki", "merikenya", "tamamo", "symboltower", "ritsurin", "shikokumura", "yashima", "machi", "setoshirube"],
+    order=["eki", "tamamo", "symboltower", "bakaichi", "ritsurin", "shikokumura", "yashima", "machi", "setoshirube"],
     spots=dict(
         eki=dict(
-            pre=T("金曜・土曜・祝日の前の日だけの1日です（屋島山上から夜にバスで下りられるのが、この日だけのため）。朝は駅のまわりを回って、昼は栗林公園。夕方、屋島の山上で瀬戸内海に沈む夕日を見て、街の夜景まで。下りたら瓦町で骨付鳥。",
-                  "A day for Fridays, Saturdays and the day before a holiday only (the only days buses come down from the Yashima summit after dark). Morning around the station, Ritsurin Garden at midday, then the sunset over the Inland Sea from the top of Yashima and the city lights after dark. Down the mountain, dinner in Kawaramachi."),
+            pre=T("金曜・土曜・祝日の前の日だけの1日です（屋島山上から夜にバスで下りられるのが、この日だけのため）。朝は駅のまわりを回って、ことでんでうどんバカ一代へ。昼は栗林公園。夕方、屋島の山上で瀬戸内海に沈む夕日を見て、街の夜景まで。下りたら瓦町で骨付鳥。",
+                  "A day for Fridays, Saturdays and the day before a holiday only (the only days buses come down from the Yashima summit after dark). Morning around the station and Kotoden to Udon Baka Ichidai, Ritsurin Garden at midday, then the sunset over the Inland Sea from the top of Yashima and the city lights after dark. Down the mountain, dinner in Kawaramachi."),
             notices=[N_NIGHT],
             time=(DEP, "9:00", "9:00")),
-        merikenya=dict(
-            pre=T("ゆっくり出る日。まず朝うどん（7時から開いています）。", "A slower start: udon for breakfast first (open from 7)."),
-            time=(VIS, "9:00〜9:25", "9:00–9:25")),
         tamamo=dict(
-            pre=T("めりけんやから西門まで歩いて3分。お堀の鯛にエサをやって、披雲閣の庭へ。", "Three minutes’ walk to the west gate. Feed the sea bream, then wander through the Hiunkaku garden."),
-            time=(VIS, "9:30〜10:05", "9:30–10:05")),
+            pre=T("駅から西門まで歩いて3分。お堀の鯛にエサをやって、披雲閣の庭へ。", "Three minutes’ walk from the station to the west gate. Feed the sea bream, then wander through the Hiunkaku garden."),
+            time=(VIS, "9:05〜9:55", "9:05–9:55")),
         symboltower=dict(
-            pre=T("10:00に開きます。玉藻公園から歩いて5分。夕方に屋島から見る景色を、先にこちら側から。", "Opens at 10:00, five minutes from Tamamo Park. See the view from this side before you look back from Yashima this evening."),
-            time=(VIS, "10:10〜10:35", "10:10–10:35")),
+            pre=T("10:00に開きます。玉藻公園から歩いて5分。夕方に屋島から見る景色を、先にこちら側から。見たら、ことでん高松築港駅へ（歩いて5分）。",
+                  "Opens at 10:00, five minutes from Tamamo Park. See the view from this side before you look back from Yashima this evening, then walk 5 minutes to Kotoden Takamatsu-Chikko."),
+            time=(VIS, "10:00〜10:20", "10:00–10:20")),
+        bakaichi=dict(
+            pre=T("ことでん長尾線、高松築港10:32発で花園10:40着（250円）、歩いて5分。お昼のいちばん混む時間の前に。",
+                  "Kotoden Nagao Line from Takamatsu-Chikko at 10:32 to Hanazono (10:40, ¥250), then 5 minutes on foot, ahead of the lunchtime rush."),
+            time=(VIS, "10:45〜11:20", "10:45–11:20")),
         ritsurin=dict(
-            pre=T("ことでん高松築港10:45発で栗林公園駅10:52着（250円）、東門まで7分。お昼は園内の吹上亭でうどん。北門から出て、JR栗林公園北口13:48発に乗ります。",
-                  "Kotoden from Takamatsu-Chikko at 10:45 to Ritsurin-koen (10:52, ¥250), 7 minutes to the East Gate. Lunch on udon at Fukiage-tei inside the garden, then leave by the North Gate for the 13:48 JR train."),
-            time=(VIS, "11:00〜13:40（お昼を含む）", "11:00–13:40 (including lunch)")),
+            pre=T("花園11:27発、瓦町で琴平線に乗り換えて栗林公園駅11:37着（250円）、東門まで7分。ひと休みは園内の吹上亭（焼きだんご）か掬月亭のお茶で。北門から出て、JR栗林公園北口13:48発に乗ります。",
+                  "From Hanazono at 11:27, change at Kawaramachi for Ritsurin-koen (11:37, ¥250), 7 minutes to the East Gate. Rest at Fukiage-tei (grilled dango) or with tea at Kikugetsu-tei, then leave by the North Gate for the 13:48 JR train."),
+            time=(VIS, "11:45〜13:40", "11:45–13:40")),
         shikokumura=dict(
             pre=T("JR栗林公園北口13:48発で屋島13:58着（280円）、歩いて10分。四国村をゆっくり回って、わら家でひと休み。16:27のシャトルバスに「四國村」バス停から乗ります。",
                   "JR from Ritsurin-koen Kitaguchi at 13:48 to Yashima (13:58, ¥280), then 10 minutes on foot. Take your time in the museum, rest at Waraya, and catch the 16:27 shuttle from the Shikoku-mura stop."),
@@ -502,24 +522,24 @@ for C in (LATE, EARLY):
     auto = {str(N["eki"]): {"always": True}}
     if C is LATE:
         sections = [
-            {"first": 1, "last": N["tamamo"], "area": T("高松駅のまわり", "Around Takamatsu Station"), "title": T("朝うどんと、海の水のお堀", "Udon breakfast and the seawater moats")},
-            {"first": N["ritsurin"], "last": N["ritsurin"], "area": T("栗林公園", "Ritsurin Garden"), "title": T("大名庭園を歩く", "A walk through the lord’s garden")},
+            {"first": 1, "last": N["tamamo"], "area": T("高松駅のまわり", "Around Takamatsu Station"), "title": T("海の水のお堀の城跡", "The castle with seawater moats")},
+            {"first": N["bakaichi"], "last": N["ritsurin"], "area": T("ことでんで南へ", "South by Kotoden"), "title": T("釜バターうどんと大名庭園", "Kama-butter udon and the lord’s garden")},
             {"first": N["shikokumura"], "last": N["yashima"], "area": T("屋島", "Yashima"), "title": T("ふもとの古い村と、平らな山の上", "The old village below and the flat summit above")},
             {"first": N["machi"], "last": N["setoshirube"], "area": T("夜の高松", "Takamatsu at night"), "title": T("骨付鳥、29階の夜景、赤い灯台", "Roast chicken, the 29th-floor view and the red lighthouse")},
         ]
         hints = [
             h("yashima", {"none": ns("shikokumura")},
-              "四国村に行かない日（火曜など）は、栗林公園の吹上亭でお昼まで済ませて、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発のバスで山上へ（15:23着）。",
-              "Skipping Shikoku-mura (e.g. on a Tuesday)? Have lunch at Fukiage-tei in the garden, take JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 bus from JR Yashima Station (summit 15:23)."),
+              "四国村に行かない日（火曜など）は、栗林公園をゆっくり回って、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発のバスで山上へ（15:23着）。",
+              "Skipping Shikoku-mura (e.g. on a Tuesday)? Take your time in the garden, then JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 bus from JR Yashima Station (summit 15:23)."),
             h("machi", {"none": ns("yashima")},
               "屋島に行かない日は、四国村のあと琴電屋島駅からことでん志度線で瓦町へ（16分、320円）。",
               "Not going up Yashima? From Shikoku-mura walk to Kotoden-Yashima and ride the Shido Line to Kawaramachi (16 min, ¥320)."),
         ]
-        note = "「9時ごろに出発」（どの曜日でも）。めりけんや8:45→玉藻公園→ことでん10:15→栗林公園→JR12:48→屋島→わら家・四国村→バス15:15→山上→16:54の最終→ことでん17:09→瓦町（一鶴）→シンボルタワー→赤灯台20:30ごろ。"
+        note = "「9時ごろに出発」（どの曜日でも）。玉藻公園8:50→ことでん9:43→花園9:52（うどんバカ一代）→花園10:39→栗林公園10:52→JR12:48→屋島→四国村（わら家）→バス15:15→山上→16:54の最終→ことでん17:09→瓦町（一鶴）→シンボルタワー→赤灯台20:30ごろ。"
     else:
         sections = [
-            {"first": 1, "last": N["symboltower"], "area": T("高松駅のまわり", "Around Takamatsu Station"), "title": T("朝うどん、お堀、29階から海", "Udon, the moats and the sea from the 29th floor")},
-            {"first": N["ritsurin"], "last": N["ritsurin"], "area": T("栗林公園", "Ritsurin Garden"), "title": T("大名庭園でお昼まで", "The lord’s garden, with lunch")},
+            {"first": 1, "last": N["symboltower"], "area": T("高松駅のまわり", "Around Takamatsu Station"), "title": T("お堀の城跡と、29階から海", "The moats and the sea from the 29th floor")},
+            {"first": N["bakaichi"], "last": N["ritsurin"], "area": T("ことでんで南へ", "South by Kotoden"), "title": T("釜バターうどんと大名庭園", "Kama-butter udon and the lord’s garden")},
             {"first": N["shikokumura"], "last": N["yashima"], "area": T("屋島", "Yashima"), "title": T("古い村から、山上の夕日と夜景へ", "From the old village to sunset and city lights on the summit")},
             {"first": N["machi"], "last": N["setoshirube"], "area": T("夜の高松", "Takamatsu at night"), "title": T("骨付鳥と、赤い灯台", "Roast chicken and the red lighthouse")},
         ]
@@ -528,11 +548,11 @@ for C in (LATE, EARLY):
               "四国村に行かない日は、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発か16:17発のバスで山上へ（15:23・16:35着）。",
               "Skipping Shikoku-mura? Take JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 or 16:17 bus from JR Yashima Station (summit 15:23 or 16:35)."),
         ]
-        note = "「屋島で夕日と夜景」（金・土・祝前日）。めりけんや9:00→玉藻公園→シンボルタワー→ことでん10:45→栗林公園（吹上亭でお昼）→JR13:48→屋島→四国村→バス16:27→山上（夕日・夜景）→18:30のバス→ことでん18:45→瓦町19:01（一鶴）→赤灯台。"
+        note = "「屋島で夕日と夜景」（金・土・祝前日）。玉藻公園9:05→シンボルタワー→ことでん10:32→花園10:40（うどんバカ一代）→花園11:27→栗林公園11:37→JR13:48→屋島→四国村→バス16:27→山上（夕日・夜景）→18:30のバス→ことでん18:45→瓦町19:01（一鶴）→赤灯台。"
     data = {
         "id": "takamatsu", "course": C["course"],
         "_note": "高松の1日（高松駅のまわりのホテルから。takamatsu/ のページ専用。形は eizan-line.json と同じ）。" + note
-                 + "写真はオーナーの写真（栗林公園・シンボルタワー・めりけんや・高松駅・アーケード）と、玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons（一覧は scripts/takamatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
+                 + "写真はオーナーの写真（栗林公園・シンボルタワー・うどんバカ一代・高松駅・アーケード）と、玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons（一覧は scripts/takamatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
                  + "このファイルは scripts/build_takamatsu_data.py で作る（直接直さない）。",
         "sections": sections, "focus": {"first": 1, "last": N["machi"]},
         "plan": {"_note": "defaultPicks は時間割どおりの組み合わせ（全部）。高松駅は自動で入る。",

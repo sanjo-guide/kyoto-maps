@@ -1,5 +1,5 @@
 /* Page texts in Japanese and English.
-   Toshi 個人のマップ。高松の1日（高松駅のまわりのホテルから）。写真はオーナーの写真（栗林公園 2025-04・シンボルタワー 2023-08・めりけんや・高松駅・瓦町のアーケード）と、
+   Toshi 個人のマップ。高松の1日（高松駅のまわりのホテルから）。写真はオーナーの写真（栗林公園 2025-04・シンボルタワー 2023-08・うどんバカ一代 2025-04/2026-09・高松駅・瓦町のアーケード）と、
    玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons。
    コースは2つ（一覧の上のボタン）：late＝9時ごろに出発・どの曜日でも（data/routes/takamatsu.json）、early＝屋島で夕日と夜景・金・土・祝前日（takamatsu-early.json）。
    intro はどのコースにも共通の項目で、コースで変わる項目は introFor[コース] が app.js で上書きされる。写真は [スポットの id, 写真の番号]。
@@ -107,19 +107,31 @@ window.TAKAMATSU_I18N = {
         }
       ],
       "cta": "地図を見る",
-      "favName": "栗林公園の掬月亭",
-      "favText": "池に面した茶室で、抹茶とお菓子（800円）。写真は2025年4月1日。",
+      "favName": "うどんバカ一代の釜バターうどん",
+      "favText": "ゆでたての麺にバターと生卵。朝6時から開いています（写真は2025年4月）。",
       "favPhoto": [
-        "ritsurin",
-        3
+        "bakaichi",
+        0
       ],
       "dealsLead": "移動はどれも短い区間で、ことでん250〜320円、JR280円、屋島山上へのバス200円（どれも交通系ICカード可）。栗林公園500円、玉藻公園300円、四国村2,200円。シンボルタワーの展望スペースと赤灯台は無料です。",
       "deals": [
         {
-          "name": "ことでん 高松築港→栗林公園",
+          "name": "ことでん 高松築港→花園",
           "price": "250円",
-          "text": "7分。15分ごと。",
+          "text": "8〜9分。うどんバカ一代へ。",
           "url": "https://transit.yahoo.co.jp/"
+        },
+        {
+          "name": "ことでん 花園→栗林公園",
+          "price": "250円",
+          "text": "瓦町で乗り換え。",
+          "url": "https://transit.yahoo.co.jp/"
+        },
+        {
+          "name": "うどんバカ一代 釜バターうどん（小）",
+          "price": "590円",
+          "text": "6:00〜18:00、元日だけ休み。",
+          "url": "http://www.udonbakaichidai.co.jp/company.html"
         },
         {
           "name": "JR 栗林公園北口→屋島",
@@ -170,28 +182,18 @@ window.TAKAMATSU_I18N = {
       "late": {
         "kicker": "高松駅のまわりから（9時ごろに出発）",
         "h1": "海の水のお堀に鯛が泳ぐ城跡、松の大名庭園、平らな山の上から見る瀬戸内海。",
-        "lead": "高松駅のすぐ横の玉藻公園では、お堀に瀬戸内海の水が引かれ、鯛が泳いでいます。ことでんで栗林公園へ行き、池と松の間を歩いて、池に面した茶室で抹茶を。午後は屋島のふもとで、茅葺きの農家のうどん屋と、四国の古い民家が並ぶ四国村へ。バスで平らな山の上に上がれば、高松の街と島々が足もとに広がります。夜は瓦町で骨付鳥を食べて、29階の夜景と、赤く光るガラスの灯台へ。駅前のうどん屋は朝7時から開いています。",
+        "lead": "高松駅のすぐ横の玉藻公園では、お堀に瀬戸内海の水が引かれ、鯛が泳いでいます。ことでんで2駅先のうどんバカ一代で、ゆでたての麺にバターをのせた釜バターうどん。栗林公園では池と松の間を歩いて、池に面した茶室で抹茶を。午後は屋島のふもとで、四国の古い民家が並ぶ四国村へ。バスで平らな山の上に上がれば、高松の街と島々が足もとに広がります。夜は瓦町で骨付鳥を食べて、29階の夜景と、赤く光るガラスの灯台へ。",
         "who": [
           "火曜は四国村・やしまーる・一鶴が休みになりやすい",
           "屋島山上から下りるバスは、平日16:54が最終",
           "電車（JR・ことでん）も屋島のバスも、交通系ICカードで乗れます",
           "栗林公園の和船は前日までに予約できます（当日券は8:30から）",
-          "玉藻公園は12月29〜31日が休み",
+          "うどんバカ一代は6:00〜18:00、元日だけ休み（支払い方法は要確認）",
           "直島へ行く日は「直島の1日」のマップへ"
         ],
         "day": [
           {
-            "time": "8:45",
-            "area": "高松駅",
-            "title": "駅前で朝うどん",
-            "text": "めりけんやは朝7時から。セルフで天ぷらを1つ。",
-            "photo": [
-              "merikenya",
-              1
-            ]
-          },
-          {
-            "time": "9:20",
+            "time": "8:50",
             "area": "玉藻公園",
             "title": "海の水のお堀",
             "text": "鯛にエサをやって、披雲閣の庭へ。（写真：Reggaeman / CC BY-SA 3.0）",
@@ -201,10 +203,20 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "10:30",
+            "time": "9:57",
+            "area": "花園",
+            "title": "うどんバカ一代で釜バターうどん",
+            "text": "ことでん長尾線で花園駅へ。朝6時から開いています。",
+            "photo": [
+              "bakaichi",
+              0
+            ]
+          },
+          {
+            "time": "11:00",
             "area": "栗林公園",
             "title": "偃月橋と掬月亭",
-            "text": "ことでんで7分。茶室で抹茶を。",
+            "text": "瓦町で乗り換えて栗林公園駅へ。茶室で抹茶を。",
             "photo": [
               "ritsurin",
               0
@@ -213,7 +225,7 @@ window.TAKAMATSU_I18N = {
           {
             "time": "13:10",
             "area": "屋島のふもと",
-            "title": "茅葺きの家でうどん、四国村へ",
+            "title": "四国村の古い民家",
             "text": "四国の古い民家が林の中に並びます。（写真：Suikotei / CC BY-SA 4.0）",
             "photo": [
               "shikokumura",
@@ -266,7 +278,7 @@ window.TAKAMATSU_I18N = {
       "early": {
         "kicker": "金・土・祝前日（屋島で夕日と夜景）",
         "h1": "瀬戸内海に沈む夕日を、屋島の山の上から。暗くなったら、高松の街の明かり。",
-        "lead": "朝は駅のまわりで、うどんと海の水のお堀、29階から見る港と島々。昼は栗林公園を歩いて、園内の茶店でうどん。午後は屋島のふもとの四国村で古い民家をめぐり、夕方にバスで山の上へ。獅子の霊巌から、島々の向こうに日が沈むのを見て、暗くなったら街の明かり。金曜・土曜・祝日の前の日だけは、夜にバスで山を下りられます。下りたら、瓦町で骨付鳥。",
+        "lead": "朝は海の水のお堀と、29階から見る港と島々。ことでんでうどんバカ一代へ行って釜バターうどん、昼は栗林公園を歩きます。午後は屋島のふもとの四国村で古い民家をめぐり、夕方にバスで山の上へ。獅子の霊巌から、島々の向こうに日が沈むのを見て、暗くなったら街の明かり。金曜・土曜・祝日の前の日だけは、夜にバスで山を下りられます。下りたら、瓦町で骨付鳥。",
         "who": [
           "山上から夜に下りるバスは金・土・祝前日だけ（18:30・19:20・20:10・21:06）",
           "日の入りは12月16:50〜17:05ごろ、6月19:10〜19:20ごろ",
@@ -277,17 +289,7 @@ window.TAKAMATSU_I18N = {
         ],
         "day": [
           {
-            "time": "9:00",
-            "area": "高松駅",
-            "title": "朝うどん",
-            "text": "めりけんやは朝7時から。",
-            "photo": [
-              "merikenya",
-              0
-            ]
-          },
-          {
-            "time": "9:30",
+            "time": "9:05",
             "area": "玉藻公園",
             "title": "海の水のお堀",
             "text": "お堀の横をことでんが走ります。（写真：先従隗始 / CC0）",
@@ -297,7 +299,7 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "10:10",
+            "time": "10:00",
             "area": "高松駅",
             "title": "29階から港と島々",
             "text": "無料。10:00に開きます。",
@@ -307,10 +309,20 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "11:00",
+            "time": "10:45",
+            "area": "花園",
+            "title": "うどんバカ一代で釜バターうどん",
+            "text": "お昼の混む時間の前に。",
+            "photo": [
+              "bakaichi",
+              0
+            ]
+          },
+          {
+            "time": "11:45",
             "area": "栗林公園",
-            "title": "池と松の庭、お昼はうどん",
-            "text": "園内の吹上亭で。",
+            "title": "池と松の庭",
+            "text": "ひと休みは吹上亭の焼きだんごで。",
             "photo": [
               "ritsurin",
               2
@@ -465,19 +477,31 @@ window.TAKAMATSU_I18N = {
         }
       ],
       "cta": "Open the map",
-      "favName": "Kikugetsu-tei in Ritsurin Garden",
-      "favText": "Matcha and a sweet (¥800) in the tea house over the pond. Photo from 1 April 2025.",
+      "favName": "Kama-butter udon at Udon Baka Ichidai",
+      "favText": "Freshly boiled noodles with butter and a raw egg. Open from 6 am (photo from April 2025).",
       "favPhoto": [
-        "ritsurin",
-        3
+        "bakaichi",
+        0
       ],
       "dealsLead": "Every hop is short: Kotoden ¥250–320, JR ¥280, the Yashima bus ¥200 (IC cards work on all of them). Ritsurin Garden ¥500, Tamamo Park ¥300, Shikoku-mura ¥2,200. The Symbol Tower viewing floor and the lighthouse are free.",
       "deals": [
         {
-          "name": "Kotoden Takamatsu-Chikko → Ritsurin-koen",
+          "name": "Kotoden Takamatsu-Chikko → Hanazono",
           "price": "¥250",
-          "text": "7 min, every 15 min.",
+          "text": "8–9 min, for Udon Baka Ichidai.",
           "url": "https://transit.yahoo.co.jp/"
+        },
+        {
+          "name": "Kotoden Hanazono → Ritsurin-koen",
+          "price": "¥250",
+          "text": "Change at Kawaramachi.",
+          "url": "https://transit.yahoo.co.jp/"
+        },
+        {
+          "name": "Kama-butter udon (small), Udon Baka Ichidai",
+          "price": "¥590",
+          "text": "6:00–18:00, closed only 1 Jan.",
+          "url": "http://www.udonbakaichidai.co.jp/company.html"
         },
         {
           "name": "JR Ritsurin-koen Kitaguchi → Yashima",
@@ -528,28 +552,18 @@ window.TAKAMATSU_I18N = {
       "late": {
         "kicker": "From Takamatsu Station (leave around 9)",
         "h1": "Sea bream in a castle moat full of seawater, a lord’s garden of pines, and the Inland Sea from a flat-topped mountain.",
-        "lead": "At Tamamo Park, right next to Takamatsu Station, the castle moats are filled from the Inland Sea and sea bream swim in them. Take Kotoden to Ritsurin Garden, wander between the ponds and pines and have matcha in the tea house over the water. In the afternoon, at the foot of Yashima, eat udon in a thatched farmhouse and walk through Shikoku-mura’s old houses. A bus takes you up the flat mountain, with the city and the islands spread out below. In the evening: roast chicken in Kawaramachi, the night view from the 29th floor and a glass lighthouse glowing red. The udon shop by the station opens at 7.",
+        "lead": "At Tamamo Park, right next to Takamatsu Station, the castle moats are filled from the Inland Sea and sea bream swim in them. Two stops by Kotoden, Udon Baka Ichidai serves kama-butter udon, freshly boiled noodles topped with butter. In Ritsurin Garden, wander between the ponds and pines and have matcha in the tea house over the water. In the afternoon, at the foot of Yashima, walk through Shikoku-mura’s old houses. A bus takes you up the flat mountain, with the city and the islands spread out below. In the evening: roast chicken in Kawaramachi, the night view from the 29th floor and a glass lighthouse glowing red.",
         "who": [
           "Shikoku-mura, Yashimaru and Ikkaku tend to close on Tuesdays",
           "The last bus down from Yashima is 16:54 on weekdays",
           "IC cards work on JR, Kotoden and the Yashima bus",
           "Ritsurin’s boat ride can be booked up to the day before (same-day tickets from 8:30)",
-          "Tamamo Park closes 29–31 December",
+          "Udon Baka Ichidai: 6:00–18:00, closed only on 1 Jan (payment methods: please check)",
           "Going to Naoshima? Use the separate Naoshima map"
         ],
         "day": [
           {
-            "time": "8:45",
-            "area": "Takamatsu Stn",
-            "title": "Udon for breakfast",
-            "text": "Merikenya opens at 7. Self-service: add one tempura.",
-            "photo": [
-              "merikenya",
-              1
-            ]
-          },
-          {
-            "time": "9:20",
+            "time": "8:50",
             "area": "Tamamo Park",
             "title": "The seawater moats",
             "text": "Feed the sea bream, then the Hiunkaku garden. (Photo: Reggaeman / CC BY-SA 3.0)",
@@ -559,10 +573,20 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "10:30",
+            "time": "9:57",
+            "area": "Hanazono",
+            "title": "Kama-butter udon at Udon Baka Ichidai",
+            "text": "Kotoden Nagao Line to Hanazono. Open from 6 am.",
+            "photo": [
+              "bakaichi",
+              0
+            ]
+          },
+          {
+            "time": "11:00",
             "area": "Ritsurin Garden",
             "title": "Engetsu Bridge and the tea house",
-            "text": "Seven minutes by Kotoden. Matcha over the pond.",
+            "text": "Change at Kawaramachi for Ritsurin-koen. Matcha over the pond.",
             "photo": [
               "ritsurin",
               0
@@ -571,7 +595,7 @@ window.TAKAMATSU_I18N = {
           {
             "time": "13:10",
             "area": "Foot of Yashima",
-            "title": "Udon in a thatched house, then Shikoku-mura",
+            "title": "The old houses of Shikoku-mura",
             "text": "Old houses from all over Shikoku in the woods. (Photo: Suikotei / CC BY-SA 4.0)",
             "photo": [
               "shikokumura",
@@ -624,7 +648,7 @@ window.TAKAMATSU_I18N = {
       "early": {
         "kicker": "Fridays, Saturdays and days before holidays (sunset on Yashima)",
         "h1": "Watch the sun go down over the Inland Sea from the top of Yashima, then the lights of the city.",
-        "lead": "Morning around the station: udon, the seawater moats and the port and islands from the 29th floor. At midday, walk Ritsurin Garden and have udon at a tea house inside. In the afternoon, explore the old houses of Shikoku-mura at the foot of Yashima, then take the bus to the top. From Shishi-no-Reigan the sun sets behind the islands, and after dark the city lights come on. Only on Fridays, Saturdays and the day before a holiday can you ride a bus down at night. Back in town, roast chicken in Kawaramachi.",
+        "lead": "Morning: the seawater moats and the port and islands from the 29th floor, then Kotoden to Udon Baka Ichidai for kama-butter udon. At midday, walk Ritsurin Garden. In the afternoon, explore the old houses of Shikoku-mura at the foot of Yashima, then take the bus to the top. From Shishi-no-Reigan the sun sets behind the islands, and after dark the city lights come on. Only on Fridays, Saturdays and the day before a holiday can you ride a bus down at night. Back in town, roast chicken in Kawaramachi.",
         "who": [
           "Evening buses down run only Fri, Sat and before holidays (18:30, 19:20, 20:10, 21:06)",
           "Sunset is about 16:50–17:05 in December and 19:10–19:20 in June",
@@ -635,17 +659,7 @@ window.TAKAMATSU_I18N = {
         ],
         "day": [
           {
-            "time": "9:00",
-            "area": "Takamatsu Stn",
-            "title": "Udon for breakfast",
-            "text": "Merikenya opens at 7.",
-            "photo": [
-              "merikenya",
-              0
-            ]
-          },
-          {
-            "time": "9:30",
+            "time": "9:05",
             "area": "Tamamo Park",
             "title": "The seawater moats",
             "text": "Kotoden trains run along the moat. (Photo: 先従隗始 / CC0)",
@@ -655,7 +669,7 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "10:10",
+            "time": "10:00",
             "area": "Takamatsu Stn",
             "title": "The port and islands from the 29th floor",
             "text": "Free; opens at 10:00.",
@@ -665,10 +679,20 @@ window.TAKAMATSU_I18N = {
             ]
           },
           {
-            "time": "11:00",
+            "time": "10:45",
+            "area": "Hanazono",
+            "title": "Kama-butter udon at Udon Baka Ichidai",
+            "text": "Ahead of the lunchtime rush.",
+            "photo": [
+              "bakaichi",
+              0
+            ]
+          },
+          {
+            "time": "11:45",
             "area": "Ritsurin Garden",
-            "title": "Ponds, pines and udon for lunch",
-            "text": "At Fukiage-tei inside the garden.",
+            "title": "Ponds and pines",
+            "text": "Rest with grilled dango at Fukiage-tei.",
             "photo": [
               "ritsurin",
               2
