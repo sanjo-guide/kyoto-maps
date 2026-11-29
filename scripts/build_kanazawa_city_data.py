@@ -65,6 +65,14 @@ PHOTOS = dict(
     museum21=own("museum21", 7), suzuki=own("suzuki", 8), myoryuji=own("myoryuji", 8), nishi=own("nishi", 9),
     library=own("library", 9), syuraku=own("syuraku", 7), uogashi=own("uogashi", 9),
 )
+# 寺町寺院群（kanazawa-west だけ）：オーナーの写真（願念寺）と Wikimedia Commons（一覧は scripts/kanazawa_west_web_photos.json）
+_WP = f"{R}/scripts/kanazawa_west_web_photos.json"
+_WEB = json.load(open(_WP, encoding="utf-8")) if os.path.exists(_WP) else {}
+_TW = [{"file": x["file"], "credit": {"author": x["author"], "license": x["license"],
+        "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(x["title"].replace(" ", "_"))}}
+       for x in _WEB.get("teramachi", [])]
+# 並び：W坂・松月寺・寺の通り（長久寺）［Commons］→ 願念寺［オーナー］→ 願念寺の裏の路地［Commons］
+PHOTOS["teramachi"] = (_TW[:3] + own("teramachi", 2) + _TW[3:]) if len(_TW) == 4 else own("teramachi", 2)
 
 D1, D2, D3 = "2026-12-03", "2026-12-05", "2026-12-06"     # 乗換案内で確かめた日：木曜・土曜・日曜
 SN = "https://shiro-niwa.pref.ishikawa.lg.jp"
@@ -93,6 +101,10 @@ U = dict(
     touch=f"{HT}/touch/", lightup=f"{HT}/tourism-bus/lightup/", daiya=f"{HT}/news/news-13884/", guide=f"{HT}/route-bus/guide/",
     nao_dec="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s1812.html", nao_jun="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s1806.html",
     kanazawa="../kanazawa/", kaga="../kaga-onsen/",
+    shizune="https://kanazawa-kankoukyoukai.or.jp/course/temples/shizune/index.html", temples="https://kanazawa-kankoukyoukai.or.jp/course/temples/",
+    sz_shogetsu="https://www.kanazawa-kankoukyoukai.or.jp/feature/temples/shizune/pc/detail.php?sz_no=61",
+    sz_gannen="https://www.kanazawa-kankoukyoukai.or.jp/feature/temples/shizune/pc/detail.php?sz_no=7",
+    vk_teramachi=f"{VK}10182.html", vk_wzaka=f"{VK}52354.html",
 )
 
 # 出典。what＝何を確かめたか、saw＝そのページで見た内容、checked＝確かめた日
@@ -139,6 +151,11 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("金沢駅→中央卸売市場", q("金沢", "金沢市中央卸売市場", D1, "17:20"), "西口から歩いて20分。または西口6番 17:31→西念西（3分、250円）から歩いて5分"),
     ("日の出・日の入り（金沢）12月", U["nao_dec"], "12/1 日の出6:46・日の入り16:38"),
     ("日の出・日の入り（金沢）6月", U["nao_jun"], "6/1 日の出4:37・日の入り19:06"),
+    ("金沢三寺院群めぐりコース（金沢市公式観光サイト 金沢旅物語）", U["temples"], "寺町寺院群は三寺院群で最大、約70の寺社。妙立寺、国指定天然記念物の大桜の松月寺、六斗の広見、室生犀星ゆかりの雨宝院。毎週土曜の夕方に梵鐘、「残したい日本の音風景100選」"),
+    ("松月寺（金沢旅物語）", U["sz_shogetsu"], "大桜（御殿桜）。三代利常から拝領と伝わる。周囲約6m・高さ14m、国の天然記念物。境内・建物内は無料"),
+    ("願念寺（金沢旅物語）", U["sz_gannen"], "門前に芭蕉の「塚もうごけ我が泣く声は秋の風」の句碑。弟子・小杉一笑の死を知って詠んだ句。境内のみ（無料）、日により拝観不可"),
+    ("Teramachi Temple Area（VISIT KANAZAWA）", U["vk_teramachi"], "約70の寺。大きな寺は大通り沿い、裏通りに小さな寺"),
+    ("Ishikiri Slope / “W” Slope（VISIT KANAZAWA）", U["vk_wzaka"], "W字形の階段状の坂。室生犀星が好んだ散歩道。坂の上に石工の町があったので石伐坂"),
 ]]
 
 BUS_LINK = link("timetable", "城下まち金沢周遊バス（時刻・運賃）", "Kanazawa Loop Bus (times and fares)", U["loop"])
@@ -185,11 +202,11 @@ S = dict(
         body=T("・観光のバスは東口（鼓門の側）から出ます。城下まち金沢周遊バスは東口7番のりば。右回りは8:30〜18:00に15分ごと、左回りは8:38〜17:58に20分ごと。1回220円（北陸鉄道）。\n"
                "・払い方に注意：Suica・ICOCAなどの交通系ICカードが使えるのは周遊バスとライトアップバスだけ。ふつうの路線バスは現金か、クレジットカードのタッチ決済です（北陸鉄道）。\n"
                "・金沢市内1日フリー乗車券（800円）は周遊バスと中心部の路線バスに乗り放題。バスの中では売っていないので、東口の北鉄グループ案内所（7:00〜19:00）などで先に買います。\n"
-               "・写真は2024年9月の昼と、2025年11月の夜（ライトアップの色は日によって変わります）。",
+               "・写真は鼓門の昼と夜（ライトアップの色は日によって変わります）。",
                "• Sightseeing buses leave from the East Exit (the Tsuzumi-mon side). The Kanazawa Loop Bus uses stop 7: the right loop every 15 minutes from 8:30 to 18:00, the left loop every 20 minutes from 8:38 to 17:58. ¥220 a ride (Hokutetsu).\n"
                "• Payment: Suica, ICOCA and other transport IC cards work only on the Loop Bus and the Light-up Bus. Ordinary route buses take cash or a contactless credit card (Hokutetsu).\n"
                "• The Kanazawa one-day bus pass (¥800) covers the Loop Bus and route buses in the centre. It is not sold on board: buy it first, e.g. at the Hokutetsu desk at the East Exit (7:00–19:00).\n"
-               "• Photos from September 2024 (day) and November 2025 (night; the lighting colour changes)."),
+               "• Photos: the gate by day and by night (the lighting colour changes)."),
         gmaps=[gm("鼓門（金沢駅東口）", "Tsuzumi-mon (East Exit)", 36.57779, 136.6491, "鼓門 金沢駅")],
         links=[BUS_LINK, link("info", "金沢市内1日フリー乗車券", "Kanazawa one-day bus pass (Japanese)", U["oneday"]),
                link("info", "交通系ICカードが使えるバス", "Buses that take IC cards (Japanese)", U["ic"])],
@@ -201,16 +218,14 @@ S = dict(
         blurb=T("金沢の台所。細い通路に魚、カニ、野菜の店と、海鮮丼の食堂が並びます。",
                 "Kanazawa’s kitchen: narrow lanes of fish, crab and vegetable stalls, and small restaurants serving seafood bowls."),
         lat=36.57187, lng=136.65578,
-        body=T("金沢といえば海鮮。それをいちばんわかりやすく楽しめるのがここだと思います。特に朝がおすすめです。京都の錦市場と比べると、全体的に値段が少し手頃に感じます。\n\n"
+        body=T("金沢といえば海鮮。それをいちばんわかりやすく楽しめるのがここです。特に朝がおすすめ。京都の錦市場と比べると、全体的に値段が少し手頃です。\n\n"
                "・店はだいたい9:00〜16:00（店ごとに違う）。年末年始は休み（VISIT KANAZAWA）。\n"
                "・朝早くから開いている店：能加万菜 と成屋（7:00〜15:00、年中無休）、いきいき亭（7:00〜15:00、火曜休み）、PETRA BAKE&COFFEE（8:00〜16:00、無休）。どれも近江町市場の公式サイトの店舗情報です。\n"
-               "・金沢駅から歩いて15分、バスなら「武蔵ヶ辻・近江町市場」で降りてすぐ。\n"
-               "・写真は2024年12月〜2026年3月。",
-               "When people think of Kanazawa, they often think of seafood, and this is probably the most straightforward place to enjoy it. I especially recommend going in the morning. Compared with Nishiki Market in Kyoto, I think the prices here feel a bit more reasonable overall.\n\n"
+               "・金沢駅から歩いて15分、バスなら「武蔵ヶ辻・近江町市場」で降りてすぐ。",
+               "When people think of Kanazawa, they think of seafood, and this is the most straightforward place to enjoy it, especially in the morning. Prices are a little more reasonable overall than at Nishiki Market in Kyoto.\n\n"
                "• Stalls are open roughly 9:00–16:00 (each sets its own hours); closed over New Year (VISIT KANAZAWA).\n"
                "• Open early: Noka Banzai Tonariya (7:00–15:00, open every day), Ikiiki-tei (7:00–15:00, closed Tuesdays) and PETRA BAKE&COFFEE (8:00–16:00, no closing day), per the market’s official shop pages.\n"
-               "• 15 minutes’ walk from Kanazawa Station, or get off the bus at Musashigatsuji / Omicho Market.\n"
-               "• Photos from December 2024 to March 2026."),
+               "• 15 minutes’ walk from Kanazawa Station, or get off the bus at Musashigatsuji / Omicho Market."),
         gmaps=[gm("近江町市場", "Omicho Market", 36.57187, 136.65578, "近江町市場 金沢")],
         links=[link("official", "近江町市場（店の一覧と時間）", "Omicho Market (shops and hours, Japanese)", U["omicho"]),
                link("info", "近江町市場（VISIT KANAZAWA）", "Omicho Market (VISIT KANAZAWA)", U["vk_omicho"])],
@@ -226,12 +241,10 @@ S = dict(
         lat=36.57228, lng=136.66374,
         body=T("ひがし茶屋街より小さく、より静かでこぢんまりとした雰囲気です。川沿いの景色が美しく、細い路地はまるで迷路のようで、ぶらぶら歩くだけで楽しいです。ひがし茶屋街のすぐ近くなのに人がずっと少なく、落ち着いた空気をゆっくり味わえます。\n\n"
                "・自由に歩けます（無料）。茶屋は今も営業しているので、店の前で騒がないように。\n"
-               "・中の橋を渡ると、ひがし茶屋街まで歩いて5分ほど。\n"
-               "・写真は2024年9月〜2026年6月（夜の写真は紅葉のころ）。",
+               "・中の橋を渡ると、ひがし茶屋街まで歩いて5分ほど。",
                "This area is smaller than Higashi Chaya District and has a quieter, more intimate feel. The riverside scenery is beautiful, and the narrow side streets feel almost like a maze, which makes it fun just to wander around. Even though it’s very close to Higashi Chaya District, it feels much less crowded.\n\n"
                "• Free to walk around. The teahouses still operate, so keep your voice down outside them.\n"
-               "• Cross the Naka-no-hashi bridge and Higashi Chaya is about 5 minutes away.\n"
-               "• Photos from September 2024 to June 2026 (the night shots are from the autumn-leaf season)."),
+               "• Cross the Naka-no-hashi bridge and Higashi Chaya is about 5 minutes away."),
         gmaps=[gm("主計町茶屋街", "Kazuemachi Chaya District", 36.57228, 136.66374, "主計町茶屋街")],
         links=[link("info", "主計町茶屋街（VISIT KANAZAWA）", "Kazuemachi (VISIT KANAZAWA)", U["vk_kazue"])],
         rows=[row("fee", "無料（自由に歩ける）", "Free to walk around")],
@@ -243,16 +256,14 @@ S = dict(
         blurb=T("格子の茶屋が続く石畳の通り。江戸時代のお茶屋「志摩」の中を見て、茶室で抹茶を。",
                 "A stone-paved street of latticed teahouses. Step inside the Edo-period teahouse Shima and have matcha in its tea room."),
         lat=36.57247, lng=136.66716,
-        body=T("定番ですが、やっぱり行く価値があります。金沢らしい茶屋街の景色を、いちばん気軽に味わえる場所だと思います。メインの通りはもちろん素敵ですが、そのすぐ裏の細い路地も大好きです。ぐっと静かで、とても趣があります。\n\n"
+        body=T("定番ですが、やっぱり行く価値があります。金沢らしい茶屋街の景色を、いちばん気軽に味わえる場所です。メインの通りはもちろん素敵ですが、そのすぐ裏の細い路地もおすすめ。ぐっと静かで、とても趣があります。\n\n"
                "志摩は、実際にお茶屋の建物の中に入って、静かで洗練された空気を感じられます。特におすすめなのが併設の茶室。手頃な値段で抹茶と和菓子がいただけて、雰囲気も最高です。\n\n"
                "・志摩：一般600円。抹茶は生菓子付き1,000円・干菓子付き800円（入館料とは別）。9:30〜17:30（12〜2月は17:00まで）、無休。文化財を守るため、手荷物はロッカーへ。裸足では入れないので靴下を（公式サイト）。\n"
-               "・歩き疲れたら、路地裏の「茶房&BAR ゴーシュ」でひと休み。空いていることが多い店です（営業時間は公式に確かめられず要確認）。\n"
-               "・写真は2024年9月〜2026年3月。",
-               "It’s a classic choice, but it really is worth visiting. I think it’s the easiest place to experience the traditional teahouse-district scenery that Kanazawa is known for. The main street is lovely, but I also really like the narrow backstreets just behind it: much quieter, with a very charming atmosphere.\n\n"
-               "At Shima you can actually go inside a former teahouse and feel its quiet, refined atmosphere. What I especially recommend is the tea room: matcha and Japanese sweets at a reasonable price, in a wonderful setting.\n\n"
+               "・歩き疲れたら、路地裏の「茶房&BAR ゴーシュ」でひと休み。空いていることが多い店です（営業時間は公式に確かめられず要確認）。",
+               "It’s a classic choice, but it really is worth visiting. It’s the easiest place to experience the traditional teahouse-district scenery that Kanazawa is known for. The main street is lovely, and the narrow backstreets just behind it are recommended too: much quieter, with a very charming atmosphere.\n\n"
+               "At Shima you can actually go inside a former teahouse and feel its quiet, refined atmosphere. The tea room is especially recommended: matcha and Japanese sweets at a reasonable price, in a wonderful setting.\n\n"
                "• Shima: ¥600. Matcha with a fresh sweet ¥1,000, with a dry sweet ¥800 (on top of admission). 9:30–17:30 (17:00 Dec–Feb), open every day. Bags go in lockers to protect the building, and bare feet are not allowed, so wear socks (official site).\n"
-               "• Tired from walking? Sabo & Bar Gosh, tucked away on a backstreet, is often quiet (hours could not be confirmed officially).\n"
-               "• Photos from September 2024 to March 2026."),
+               "• Tired from walking? Sabo & Bar Gosh, tucked away on a backstreet, is often quiet (hours could not be confirmed officially)."),
         gmaps=[gm("志摩", "Shima teahouse", 36.57255, 136.66695, "志摩 ひがし茶屋街 金沢"),
                gm("茶房&BAR ゴーシュ", "Sabo & Bar Gosh", 36.57275, 136.66745, "茶房&BAR ゴーシュ 金沢 東山")],
         links=[link("official", "志摩（公式）", "Shima (official)", U["shima"], "http://www.ochaya-shima.com/english/index.html"),
@@ -270,11 +281,11 @@ S = dict(
         body=T("・開園：3月1日〜10月15日は7:00〜18:00、10月16日〜2月末は8:00〜17:00（入園は閉園の30分前まで）。年中無休。大人320円、6〜17歳100円。現金のほか、クレジットカードと電子マネーも使えます（石川県の公式サイト）。\n"
                "・早朝開園（無料）：有料の開園の前に、蓮池門口（れんちもんぐち）と随身坂口（ずいじんざかぐち）から入れます。11月〜2月末は6:00〜7:45（入園7:30まで）、10月16〜31日は5:00〜7:45、3月と9月1日〜10月15日は5:00〜6:45、4〜8月は4:00〜6:45（入園はどれも30分前まで）。有料の開園の15分前までに出ます。\n"
                "・雪吊り（ゆきづり）は冬の景色。桜や紅葉の時期などは夜のライトアップもあります（日程は公式のお知らせで）。\n"
-               "・写真は2025年11月の紅葉と、2026年3月の梅。",
+               "・写真は秋の紅葉と、春の梅。",
                "• Hours: 7:00–18:00 from 1 March to 15 October, 8:00–17:00 from 16 October to the end of February (last entry 30 minutes before closing). Open every day. ¥320, ages 6–17 ¥100. Cash, credit cards and e-money (Ishikawa Prefecture).\n"
                "• Free early-morning opening: before paid hours you can enter through the Renchimon and Zuijinzaka gates. November to February 6:00–7:45 (last entry 7:30); 16–31 October 5:00–7:45; March and 1 September–15 October 5:00–6:45; April–August 4:00–6:45 (last entry 30 minutes before the end). You must leave 15 minutes before paid hours begin.\n"
                "• Yukizuri ropes are the winter view. There are evening light-ups in the cherry-blossom and autumn-leaf seasons, among others (dates on the official site).\n"
-               "• Photos: autumn leaves in November 2025 and plum blossom in March 2026."),
+               "• Photos: autumn leaves and plum blossom."),
         gmaps=[gm("兼六園", "Kenrokuen Garden", 36.56243, 136.66235, "兼六園"),
                gm("兼六園 蓮池門口", "Kenrokuen Renchimon gate", 36.5636, 136.6630, "兼六園 蓮池門口")],
         links=[link("official", "兼六園 ご利用案内（石川県）", "Kenrokuen visitor info (Ishikawa Prefecture, Japanese)", U["kenroku"]),
@@ -291,13 +302,11 @@ S = dict(
         body=T("・公園は無料、年中無休。3月1日〜10月15日は7:00〜18:00、10月16日〜2月末は8:00〜17:00。早朝も開いていて、11月〜2月末は6:00から（石川県の公式サイト）。\n"
                "・菱櫓・五十間長屋・橋爪門続櫓の中は大人320円、9:00〜16:30（入館は16:00まで）。\n"
                "・西側の玉泉院丸庭園（ぎょくせんいんまるていえん）から鼠多門（ねずみたもん）を抜けると、尾山神社や長町へそのまま歩けます。\n"
-               "・夜：石垣と建物は毎日、日没から22:00までライトアップ。毎週土曜と桜の時期などは、公園が21:00まで開きます（無料）。\n"
-               "・写真は2025年11月と2026年3月。",
+               "・夜：石垣と建物は毎日、日没から22:00までライトアップ。毎週土曜と桜の時期などは、公園が21:00まで開きます（無料）。",
                "• The park is free and open every day: 7:00–18:00 from 1 March to 15 October, 8:00–17:00 from 16 October to the end of February. It also opens early, from 6:00 between November and February (Ishikawa Prefecture).\n"
                "• Inside the Hishi Yagura, Gojikken Nagaya and Hashizume-mon turret: ¥320, 9:00–16:30 (last entry 16:00).\n"
                "• From the Gyokusen-inmaru Garden on the west side, go out through the Nezumita-mon gate and you can walk straight on to Oyama Shrine or Nagamachi.\n"
-               "• At night the stone walls and buildings are lit every day from sunset to 22:00. On Saturdays and in seasons such as cherry blossom the park stays open until 21:00 (free).\n"
-               "• Photos from November 2025 and March 2026."),
+               "• At night the stone walls and buildings are lit every day from sunset to 22:00. On Saturdays and in seasons such as cherry blossom the park stays open until 21:00 (free)."),
         gmaps=[gm("石川門（兼六園側の入口）", "Ishikawa-mon gate (Kenrokuen side)", 36.56539, 136.66145, "石川門 金沢城"),
                gm("玉泉院丸庭園", "Gyokusen-inmaru Garden", 36.56531, 136.65733, "玉泉院丸庭園")],
         links=[link("official", "金沢城公園 開園時間（石川県）", "Kanazawa Castle Park hours (Ishikawa Prefecture, Japanese)", U["castle_open"]),
@@ -315,12 +324,10 @@ S = dict(
         lat=36.56597, lng=136.65548,
         body=T("・加賀藩の祖・前田利家（まえだとしいえ）をまつる神社。神門は明治の初めに建てられ、日没後から22:00まで明かりが入ります。年中無休（VISIT KANAZAWA）。\n"
                "・神門をくぐって奥へ行くと、池と石橋の神苑（しんえん）。静かでほっとする庭です。\n"
-               "・金沢城公園の鼠多門から歩いてすぐ。バスなら「南町・尾山神社」から3分。\n"
-               "・写真は2026年3月（梅は3月2日）。",
+               "・金沢城公園の鼠多門から歩いてすぐ。バスなら「南町・尾山神社」から3分。",
                "• The shrine of Maeda Toshiie, founder of the Kaga domain. The gate dates from the early Meiji era and is lit from sunset until 22:00. Open every day (VISIT KANAZAWA).\n"
                "• Go through the gate to the back for the shrine garden, a pond with stone bridges: quiet and calming.\n"
-               "• A short walk from the castle park’s Nezumita-mon gate, or 3 minutes from the Minamicho / Oyama Jinja bus stop.\n"
-               "• Photos from March 2026 (the plum blossom on 2 March)."),
+               "• A short walk from the castle park’s Nezumita-mon gate, or 3 minutes from the Minamicho / Oyama Jinja bus stop."),
         gmaps=[gm("尾山神社", "Oyama Shrine", 36.56597, 136.65548, "尾山神社")],
         links=[link("official", "尾山神社", "Oyama Shrine (official)", U["oyama"]),
                link("info", "尾山神社（VISIT KANAZAWA）", "Oyama Shrine (VISIT KANAZAWA)", U["vk_oyama"])],
@@ -335,13 +342,11 @@ S = dict(
         body=T("茶屋街とはまた違う、武家の町としての金沢を感じられるエリアです。通りは静かで品があり、いい意味で少し渋い雰囲気。歩くだけで気持ちがいいです。野村家は、中に入ると庭園も建物もとてもきれいに手入れされています。短い時間でも十分満足できます。\n\n"
                "・野村家：8:30〜17:30（10〜3月は16:30まで）、休み 12月26・27日と1月1・2日（VISIT KANAZAWA）。大人550円、2027年4月1日から750円（野村家の公式サイト）。\n"
                "・九谷焼窯元 鏑木商舗（かぶらきしょうほ）では、金沢の茶碗や器などの工芸品をゆっくり見られます。観光地価格のような高すぎる感じがなく、気軽に見て回れます（時間は公式に確かめられず要確認）。\n"
-               "・香林坊のバス停から歩いて5分。冬は土塀にこもがけ（わらの覆い）がされます。\n"
-               "・写真は2024年9月〜2026年6月。",
+               "・香林坊のバス停から歩いて5分。冬は土塀にこもがけ（わらの覆い）がされます。",
                "This area gives you a different side of Kanazawa from the teahouse districts: the samurai side. The streets are calm, elegant and a little austere in a very nice way, so it feels great just to walk around. Inside the Nomura house, both the garden and the building are beautifully maintained, and it’s satisfying even on a short visit.\n\n"
                "• Nomura house: 8:30–17:30 (16:30 from October to March); closed 26–27 December and 1–2 January (VISIT KANAZAWA). ¥550, ¥750 from 1 April 2027 (Nomura house website).\n"
                "• At the Kutani-ware kiln shop Kaburaki you can browse Kanazawa tea bowls and tableware; it doesn’t feel overpriced in a touristy way (hours could not be confirmed officially).\n"
-               "• 5 minutes’ walk from the Korinbo bus stop. In winter the earthen walls are covered with straw mats.\n"
-               "• Photos from September 2024 to June 2026."),
+               "• 5 minutes’ walk from the Korinbo bus stop. In winter the earthen walls are covered with straw mats."),
         gmaps=[gm("武家屋敷跡 野村家", "Nomura samurai house", 36.56365, 136.65015, "武家屋敷跡 野村家 金沢"),
                gm("九谷焼窯元 鏑木商舗", "Kaburaki (Kutani ware)", 36.56330, 136.65080, "九谷焼窯元 鏑木商舗 金沢")],
         links=[link("official", "武家屋敷跡 野村家", "Nomura samurai house (official)", U["nomura"]),
@@ -359,16 +364,14 @@ S = dict(
         blurb=T("丸いガラスの建物。ぐるっと歩くだけでも気持ちがいい美術館です。",
                 "A round glass building that is a pleasure to walk around, even before you look at the art."),
         lat=36.56084, lng=136.65821,
-        body=T("金沢の現代的な文化に触れるなら、ここがいちばんだと思います。建物そのものも楽しく、ぐるっと歩いてみるだけでも気持ちのいい場所です。「スイミング・プール」の中に入るのはとても特別な体験で、すごく人気があります。\n\n"
+        body=T("金沢の現代的な文化に触れるなら、ここがいちばんです。建物そのものも楽しく、ぐるっと歩いてみるだけでも気持ちのいい場所です。「スイミング・プール」の中に入るのはとても特別な体験で、すごく人気があります。\n\n"
                "・展覧会ゾーン 10:00〜18:00（金・土は20:00まで）、交流ゾーン（無料）9:00〜22:00。展覧会ゾーンは月曜休み（祝日なら直後の平日）。\n"
                "・「今日から明日へ 作品を継承すること」（2027年4月18日まで）一般1,200円。無料の展示もあります。\n"
-               "・プールの地下に入るには、展覧会のチケットに加えて、当日9:00からWEBか館内の発券機で時間の予約（順番待ち）が要ります。電話予約はなし。呼ばれたら20分以内に行き、地下は5分以内（公式サイト）。朝9時にスマホで予約してから回ると、待ち時間をほかの場所で使えます。\n"
-               "・写真は2025年3月ごろ（雪の写真は冬）。",
-               "I think this is the best place to experience Kanazawa’s contemporary cultural side. Even the building itself is enjoyable, and it’s a nice place to walk around. Going inside The Swimming Pool is a very special experience, and it’s extremely popular.\n\n"
+               "・プールの地下に入るには、展覧会のチケットに加えて、当日9:00からWEBか館内の発券機で時間の予約（順番待ち）が要ります。電話予約はなし。呼ばれたら20分以内に行き、地下は5分以内（公式サイト）。朝9時にスマホで予約してから回ると、待ち時間をほかの場所で使えます。",
+               "This is the best place to experience Kanazawa’s contemporary cultural side. Even the building itself is enjoyable, and it’s a nice place to walk around. Going inside The Swimming Pool is a very special experience, and it’s extremely popular.\n\n"
                "• Exhibition zone 10:00–18:00 (20:00 on Fridays and Saturdays); free community zone 9:00–22:00. Exhibitions are closed on Mondays (the next weekday if Monday is a holiday).\n"
                "• Current paid exhibition (until 18 April 2027): ¥1,200. Some exhibitions are free.\n"
-               "• To go under the Pool you need an exhibition ticket plus a timed slot booked from 9:00 on the day, online or at the machine in the museum. No phone bookings. Come within 20 minutes of being called; stay underground 5 minutes at most (official site). Book on your phone at 9:00 and spend the wait elsewhere.\n"
-               "• Photos from around March 2025 (the snowy ones in winter)."),
+               "• To go under the Pool you need an exhibition ticket plus a timed slot booked from 9:00 on the day, online or at the machine in the museum. No phone bookings. Come within 20 minutes of being called; stay underground 5 minutes at most (official site). Book on your phone at 9:00 and spend the wait elsewhere."),
         gmaps=[gm("金沢21世紀美術館", "21st Century Museum", 36.56084, 136.65821, "金沢21世紀美術館")],
         links=[link("official", "金沢21世紀美術館 来館について", "21st Century Museum visitor info (Japanese)", U["k21_info"], "https://www.kanazawa21.jp/en/"),
                link("official", "スイミング・プール地下部の予約", "Swimming Pool booking (Japanese)", U["k21_pool"])],
@@ -387,13 +390,11 @@ S = dict(
         body=T("とても静かで雰囲気のある場所で、建築が本当に美しいです。派手な観光地ではありませんが、静かに考えごとをしたいときには最高です。近くの緑の小径を散歩するのも気持ちがいいです。\n\n"
                "・9:30〜17:00（入館は16:30まで）、月曜休み（休日なら直後の平日）。年末年始は12月28日〜1月4日が休み。一般310円、高校生以下無料（公式サイト）。\n"
                "・展示室・学習空間・露地の庭は撮影できません。水鏡の庭のまわり（外部回廊）は大丈夫です。\n"
-               "・21世紀美術館から歩いて5分。周遊バスなら左回り「本多町」から4分。\n"
-               "・写真は2025年11月と2026年3月。",
+               "・21世紀美術館から歩いて5分。周遊バスなら左回り「本多町」から4分。",
                "This is a very calm and atmospheric place, and the architecture is really beautiful. It’s not a flashy sightseeing spot, but if you want somewhere quiet and reflective, it’s excellent. A walk along the nearby Green Path is also very pleasant.\n\n"
                "• 9:30–17:00 (last entry 16:30); closed Mondays (the next weekday if Monday is a holiday) and 28 December–4 January. ¥310, free for high-school age and under (official site).\n"
                "• No photos in the exhibition room, study space or tea garden; the corridor around the Water Mirror Garden is fine.\n"
-               "• 5 minutes’ walk from the 21st Century Museum, or 4 minutes from the Hondamachi stop on the left-loop bus.\n"
-               "• Photos from November 2025 and March 2026."),
+               "• 5 minutes’ walk from the 21st Century Museum, or 4 minutes from the Hondamachi stop on the left-loop bus."),
         gmaps=[gm("鈴木大拙館", "D.T. Suzuki Museum", 36.55772, 136.66137, "鈴木大拙館")],
         links=[link("official", "鈴木大拙館 交通案内・ご利用案内", "D.T. Suzuki Museum access and hours (Japanese)", U["daisetz"], "https://www.kanazawa-museum.jp/daisetz/english/index.html"),
                link("info", "鈴木大拙館（VISIT KANAZAWA）", "D.T. Suzuki Museum (VISIT KANAZAWA)", U["vk_suzuki"])],
@@ -414,14 +415,14 @@ S = dict(
                "・案内は日本語だけで、中での通訳もできません。撮影も不可。小学校に入る前の子どもは入れません（小学生は年齢のわかる証明書を）。\n"
                "・拝観料は2026年12月1日から大人1,300円・小学生1,000円。支払いは現金のみ。\n"
                "・休み：1月1・2日と法要の日（公式サイト）。バス停「広小路」から歩いて3分。\n"
-               "・写真は2026年3月（境内）。",
+               "・写真は境内（中は撮影できません）。",
                "This is a fun, experience-based temple visit. There are lots of clever architectural tricks and hidden features, but it doesn’t feel like an attraction built for show. It really lets you appreciate a historic building — a unique experience that feels very Kanazawa.\n\n"
                "• Tours inside need a phone booking (076-241-0888, 8:30–17:00, from the same date one month before). If you speak English you can book in English. Walk-ins only if there is space, and it is often full even on weekdays.\n"
                "• Tours run about 9:00–16:00, hourly or every 30 minutes depending on the day, and take about 40 minutes. Check in from 10 minutes before; if you are late, the booking is cancelled.\n"
                "• The tour is in Japanese only and interpreting inside is not allowed. No photos. Children below primary-school age cannot enter (bring ID showing a primary-school child’s age).\n"
                "• From 1 December 2026: adults ¥1,300, primary-school children ¥1,000. Cash only.\n"
                "• Closed 1–2 January and on memorial-service days (official site). 3 minutes from the Hirokoji bus stop.\n"
-               "• Photos from March 2026 (the grounds)."),
+               "• Photos: the grounds (no photos inside)."),
         gmaps=[gm("妙立寺（忍者寺）", "Myoryuji", 36.55538, 136.64903, "妙立寺 金沢")],
         links=[link("official", "妙立寺 予約方法", "Myoryuji booking (Japanese)", U["my_res"], U["my_en"]),
                link("official", "妙立寺 よくある質問", "Myoryuji FAQ (Japanese)", U["my_faq"]),
@@ -434,6 +435,31 @@ S = dict(
         tip=T("予約・時間・料金・決まりは妙立寺の公式サイト（予約方法・よくある質問・お知らせ）で確かめました。",
               "Booking, hours, fees and rules from the temple’s website (booking, FAQ and notices).")),
 
+    teramachi=dict(
+        name=T("寺町寺院群（てらまちじいんぐん）とW坂", "Teramachi temple district and the W slope"), kind=T("寺のまち（境内は無料）", "Temple district (grounds free)"),
+        blurb=T("犀川の南の高台に、約70の寺と神社が集まる寺のまち。W字に折れる坂を上って、寺の通りを妙立寺へ歩きます。",
+                "About 70 temples and shrines on the high ground south of the Sai River. Climb the zigzag W slope and walk the temple street to Myoryuji."),
+        lat=36.55360, lng=136.65180,
+        body=T("・金沢の三つの寺院群でいちばん大きく、約70の寺社が集まります。国の天然記念物の大桜がある松月寺、広場「六斗の広見（ろくとのひろみ）」、室生犀星ゆかりの雨宝院などがあり、毎週土曜の夕方に鳴る寺の鐘は「残したい日本の音風景100選」に選ばれています（金沢市の公式観光サイト）。\n"
+               "・W坂（石伐坂・いしきりざか）：W の字のように折れ曲がる階段状の坂。室生犀星が好んで歩いた道です（VISIT KANAZAWA）。\n"
+               "・松月寺（しょうげつじ）：三代藩主利常から拝領したと伝わる「大桜」は、周囲約6m・高さ14mの老木で国の天然記念物（金沢市の公式観光サイト）。\n"
+               "・願念寺（がんねんじ）：妙立寺のすぐとなり。門前に、芭蕉が弟子の小杉一笑の死を知って詠んだ「塚もうごけ我が泣く声は秋の風」の句碑があります（同）。\n"
+               "・境内は無料のところが多く、建物の中は予約や許可が要る寺がほとんどです（同）。静かに歩きます。\n"
+               "・写真は、W坂、松月寺、寺の通り（長久寺のあたり）、願念寺、願念寺の裏の路地。1〜3枚目と6枚目は Wikimedia Commons。",
+               "• The largest of Kanazawa’s three temple districts, with about 70 temples and shrines. Among them are Shogetsu-ji with its giant cherry tree, a natural monument; the Rokuto-no-hiromi square; and Uho-in, linked with the poet Muro Saisei. The temple bells rung on Saturday evenings are listed among Japan’s 100 soundscapes to preserve (Kanazawa city tourism site).\n"
+               "• The W slope (Ishikiri-zaka): a stepped slope that zigzags like the letter W, a favourite walk of Muro Saisei (VISIT KANAZAWA).\n"
+               "• Shogetsu-ji: its great cherry tree, said to be a gift from the third lord Toshitsune, is about 6 m round and 14 m tall, a national natural monument (Kanazawa city tourism site).\n"
+               "• Gannen-ji: right next to Myoryuji. By its gate stands a stone with Basho’s haiku mourning his pupil Kosugi Issho (same source).\n"
+               "• Most temple grounds are free; inside the buildings usually needs a booking or permission (same source). Walk quietly.\n"
+               "• Photos: the W slope, Shogetsu-ji, the temple street (around Chokyu-ji), Gannen-ji, and a lane behind Gannen-ji. Photos 1–3 and 6 are from Wikimedia Commons."),
+        gmaps=[gm("W坂（石伐坂）", "W slope (Ishikiri-zaka)", 36.55370, 136.65470, "W坂 金沢"),
+               gm("松月寺", "Shogetsu-ji", 36.55434, 136.65126, "松月寺 金沢 寺町"),
+               gm("願念寺", "Gannen-ji", 36.55550, 136.64865, "願念寺 金沢")],
+        links=[link("info", "寺町寺院群「静音の小径」（金沢市公式観光サイト）", "Teramachi temples (Kanazawa city tourism site, Japanese)", U["shizune"]),
+               link("info", "寺町寺院群（VISIT KANAZAWA）", "Teramachi Temple Area (VISIT KANAZAWA)", U["vk_teramachi"])],
+        rows=[row("fee", "境内は無料のところが多い", "Most grounds free")],
+        tip=T("寺のことは金沢市の公式観光サイト「金沢旅物語」とVISIT KANAZAWAで確かめました。", "Temple details from the Kanazawa city tourism site and VISIT KANAZAWA.")),
+
     nishi=dict(
         name=T("にし茶屋街と諸江屋 西茶屋菓寮", "Nishi Chaya District and Moroe-ya Karyo"), kind=T("茶屋街（小さい）", "Small teahouse district"),
         blurb=T("赤い格子の茶屋が並ぶ、短い一本の通り。ひがしより人がずっと少ない茶屋街です。",
@@ -442,13 +468,11 @@ S = dict(
         body=T("ひがし茶屋街と比べて人がずっと少なく、自分のペースで歩きやすいです。小さなエリアですが、カフェがいくつかあります。混雑が苦手な人には特におすすめです。\n\n"
                "落雁（らくがん）の老舗、諸江屋の西茶屋菓寮は、お店の奥に喫茶スペースがあり、落ち着いた空間で和菓子をいただけます。ひと休みにぴったりです（営業時間は公式に確かめられず要確認）。\n\n"
                "・自由に歩けます（無料）。妙立寺から歩いて5分。\n"
-               "・犀川（さいがわ）を渡れば片町・香林坊。夕方の犀川大橋からの川の景色もきれいです。\n"
-               "・写真は2025年6月〜2026年6月。",
-               "Compared with Higashi Chaya District, this area has far fewer people, so it’s much easier to walk around at your own pace. It’s small, but there are several cafés. If you don’t like crowds, I really recommend it.\n\n"
+               "・犀川（さいがわ）を渡れば片町・香林坊。夕方の犀川大橋からの川の景色もきれいです。",
+               "Compared with Higashi Chaya District, this area has far fewer people, so it’s much easier to walk around at your own pace. It’s small, but there are several cafés. It is especially recommended if you don’t like crowds.\n\n"
                "At Moroe-ya’s Nishi Chaya Karyo, the old rakugan-sweet maker, there’s a café space in the back where you can enjoy traditional sweets in a calm setting — a great place to stop and rest (hours could not be confirmed officially).\n\n"
                "• Free to walk around. 5 minutes’ walk from Myoryuji.\n"
-               "• Cross the Sai River and you are in Katamachi and Korinbo. The river view from Saigawa-ohashi bridge is lovely in the evening.\n"
-               "• Photos from June 2025 to June 2026."),
+               "• Cross the Sai River and you are in Katamachi and Korinbo. The river view from Saigawa-ohashi bridge is lovely in the evening."),
         gmaps=[gm("にし茶屋街", "Nishi Chaya District", 36.55674, 136.6473, "にし茶屋街 金沢"),
                gm("落雁 諸江屋 西茶屋菓寮", "Moroe-ya Nishi Chaya Karyo", 36.55690, 136.64760, "落雁諸江屋 西茶屋菓寮 味和以")],
         links=[link("info", "にし茶屋街（VISIT KANAZAWA）", "Nishi Chaya (VISIT KANAZAWA)", U["vk_nishi"])],
@@ -462,16 +486,14 @@ S = dict(
         blurb=T("円形の大きな閲覧室を、本棚がぐるりと囲む図書館。本を読まなくても、建物だけで来る価値があります。",
                 "A great round reading room ringed by bookshelves. Worth coming for the building alone, even if you don’t read."),
         lat=36.54869, lng=136.68037,
-        body=T("とにかくおしゃれで、正直、建物を見るだけでも行く価値があります。本をあまり読まない人でも楽しめると思います。雰囲気が本当に素敵で、個人的にも大好きな、強くおすすめしたい場所です。館内のカフェ HUM&Go は、コーヒーがおいしく、能登のミルクを使ったアイスもおすすめです。\n\n"
+        body=T("とにかくおしゃれで、建物を見るだけでも行く価値があります。本をあまり読まない人でも楽しめます。雰囲気が本当に素敵で、強くおすすめの場所です。館内のカフェ HUM&Go は、コーヒーがおいしく、能登のミルクを使ったアイスもおすすめです。\n\n"
                "・火〜金 9:00〜19:00、土日祝 9:00〜18:00。月曜休み（祝日なら翌平日）。HUM&Goも同じ時間です（公式サイト）。\n"
                "・2026年12月21日〜2027年1月25日は休館です。\n"
-               "・行き方：北鉄バス 錦町B線「石川県立図書館」行き。金沢駅東口6番から30分ほど、橋場町や兼六園下・金沢城からも乗れます（270円）。帰りの図書館発は、平日は18:42が最後です（乗換案内）。\n"
-               "・写真は2025年3月〜2026年6月。",
-               "This place is incredibly stylish, and honestly, the building alone is worth seeing. Even if you’re not a big reader, I think you’ll enjoy it. The atmosphere is wonderful; I personally like it a lot and highly recommend it. At HUM&Go, the café inside, the coffee is excellent, and I also recommend the ice cream made with Noto milk.\n\n"
+               "・行き方：北鉄バス 錦町B線「石川県立図書館」行き。金沢駅東口6番から30分ほど、橋場町や兼六園下・金沢城からも乗れます（270円）。帰りの図書館発は、平日は18:42が最後です（乗換案内）。",
+               "This place is incredibly stylish, and the building alone is worth seeing. Even if you’re not a big reader, you’ll enjoy it. The atmosphere is wonderful, and it is highly recommended. At HUM&Go, the café inside, the coffee is excellent, and the ice cream made with Noto milk is recommended too.\n\n"
                "• Tue–Fri 9:00–19:00, weekends and holidays 9:00–18:00; closed Mondays (the next weekday if Monday is a holiday). HUM&Go keeps the same hours (official site).\n"
                "• Closed from 21 December 2026 to 25 January 2027.\n"
-               "• Getting there: Hokutetsu bus (Nishikimachi B line) for Ishikawa Kenritsu Toshokan, about 30 minutes from stop 6 at Kanazawa Station East Exit; you can also board at Hashibacho or Kenrokuen-shita (¥270). On weekdays the last bus back from the library leaves at 18:42 (route planner).\n"
-               "• Photos from March 2025 to June 2026."),
+               "• Getting there: Hokutetsu bus (Nishikimachi B line) for Ishikawa Kenritsu Toshokan, about 30 minutes from stop 6 at Kanazawa Station East Exit; you can also board at Hashibacho or Kenrokuen-shita (¥270). On weekdays the last bus back from the library leaves at 18:42 (route planner)."),
         gmaps=[gm("石川県立図書館", "Ishikawa Prefectural Library", 36.54869, 136.68037, "石川県立図書館")],
         links=[link("official", "石川県立図書館", "Ishikawa Prefectural Library (Japanese)", U["library"]),
                link("info", "石川県立図書館（VISIT KANAZAWA）", "Ishikawa Prefectural Library (VISIT KANAZAWA)", U["vk_library"])],
@@ -491,15 +513,13 @@ S = dict(
                "注文は、自分で紙に手書きして渡すスタイルです。お店では基本的に日本語のみで、お支払いは現金のみなのでご注意ください。\n"
                "地元の人が知る名店で、金沢に来たからこそ味わえる、本当に素晴らしいお店です。\n\n"
                "・営業時間と定休日は、公式サイトなどで確かめられませんでした（要確認）。開いていなかったときは、バスで金沢駅に戻って魚がし食堂（Rinto店、21:00まで）へ。\n"
-               "・帰りは、近くの「石引町」などのバス停から金沢駅行きが夜も出ています（平日20:00・20:10発など、土曜20:00・20:31・20:40発。乗換案内）。\n"
-               "・写真は2026年6月。",
+               "・帰りは、近くの「石引町」などのバス停から金沢駅行きが夜も出ています（平日20:00・20:10発など、土曜20:00・20:31・20:40発。乗換案内）。",
                "This is a local favorite near the Ishikawa Prefectural Library, where people from the neighborhood gather.\n"
                "The fish is incredibly fresh and delicious, the prices are very reasonable, and the portions are generous. The value for money is outstanding!\n"
                "You order by writing it down by hand yourself. Please note that it's cash only, and the staff generally speak only Japanese.\n"
                "It's a place locals know and love, and a wonderful experience you can only have by coming to Kanazawa.\n\n"
                "• Opening hours and closing days could not be confirmed (please check). If it’s closed, take the bus back to Kanazawa Station for Uogashi Shokudo (Rinto branch, open until 21:00).\n"
-               "• Buses for Kanazawa Station run in the evening from nearby stops such as Ishibikimachi (e.g. weekdays 20:00 and 20:10; Saturdays 20:00, 20:31, 20:40; route planner).\n"
-               "• Photos from June 2026."),
+               "• Buses for Kanazawa Station run in the evening from nearby stops such as Ishibikimachi (e.g. weekdays 20:00 and 20:10; Saturdays 20:00, 20:31, 20:40; route planner)."),
         gmaps=[gm("酒楽", "Syuraku", 36.5529954, 136.6747412, "酒楽 金沢 石引")],
         links=[link("info", "Googleマップ（酒楽）", "Google Maps (Syuraku)", "https://maps.app.goo.gl/fqSemJz8bwnSRoT88")],
         rows=[row("hours", "要確認（公式の情報なし）", "Please check (no official information)")],
@@ -512,18 +532,18 @@ S = dict(
         blurb=T("手頃で量が多い海鮮丼と定食。金沢駅の中のRinto店と、少し離れた中央市場店があります。",
                 "Affordable, generous seafood bowls and set meals: one branch inside Kanazawa Station (Rinto) and one at the central market."),
         lat=36.57827, lng=136.64776,
-        body=T("金沢に来たら、海鮮はぜひ食べてほしいです。このお店は手頃で量が多く、満足度がとても高いです。金沢にいたら毎日でも通いたいくらい好きで、実際に同じ日のお昼と夜の両方に行ったこともあります。\n\n"
+        body=T("金沢に来たら、海鮮はぜひ。このお店は手頃で量が多く、満足度がとても高い、おすすめの店です。\n\n"
                "Rinto店（金沢駅）は、アクセスは抜群ですが、1時間ほど待つこともあります。日本の電話番号があれば、受付のときに「離れて待つ」を選ぶと、順番が近づいたら自動で電話がかかってきます。駅のカフェや本屋で待てるので便利です。\n\n"
-               "中央市場店は駅から少し離れていてバスに乗る必要がありますが、個人的にはこちらがさらにおすすめです。何度か行きましたが、待ったことは一度もありません。Rinto店より少し安く感じ、量も少し多めで、メニューも少し違います。\n\n"
+               "中央市場店は駅から少し離れていてバスに乗る必要がありますが、こちらもとてもおすすめです。Rinto店より待たずに入れることが多く、少し手頃で量も多め。メニューも少し違います。\n\n"
                "・Rinto店：平日 11:00〜15:00（ラストオーダー14:30）・16:30〜21:00（ラストオーダー20:30）、土日祝 10:45〜21:00（ラストオーダー20:30）。カード・PayPay可。\n"
                "・中央市場店：昼 平日11:00〜14:30・土日祝11:00〜15:00、夜17:00〜21:00（ラストオーダー20:30）。支払いは現金かPayPay。金沢駅西口から歩いて20分、または西口6番のバスで「西念西」まで3分（250円）、そこから歩いて5分。\n"
-               "・時間は運営する天とてんの公式サイトの店舗情報。写真は2024年9月〜2026年6月。",
-               "If you come to Kanazawa, seafood is definitely something you should try. This restaurant is affordable, the portions are generous, and the overall satisfaction level is really high. I like it so much that if I were in Kanazawa, I’d happily go every day. I’ve actually gone there for both lunch and dinner on the same day before.\n\n"
+               "・時間は運営する天とてんの公式サイトの店舗情報。",
+               "If you come to Kanazawa, seafood is a must. This restaurant is affordable, the portions are generous and it is highly recommended.\n\n"
                "The Rinto branch (Kanazawa Station) has unbeatable access, but the wait can sometimes be around an hour. If you have a Japanese phone number, when you get your queue ticket you can choose to wait away from the restaurant, and they’ll call you when your turn is close — so you can wait in a station café or bookstore.\n\n"
-               "The Central Wholesale Market branch is a little farther from the station and requires a bus, but personally I recommend it even more. I’ve been several times and never had to wait. It feels slightly cheaper than Rinto, the portions seem a little larger, and the menu is slightly different.\n\n"
+               "The Central Wholesale Market branch is a little farther from the station and needs a bus, but it is highly recommended too: you can usually walk straight in, it is a little cheaper, the portions are a little larger and the menu is slightly different.\n\n"
                "• Rinto: weekdays 11:00–15:00 (last order 14:30) and 16:30–21:00 (last order 20:30); weekends and holidays 10:45–21:00 (last order 20:30). Cards and PayPay.\n"
                "• Central Market: lunch 11:00–14:30 weekdays, 11:00–15:00 weekends and holidays; dinner 17:00–21:00 (last order 20:30). Cash or PayPay only. 20 minutes’ walk from the station’s West Exit, or 3 minutes by bus from West Exit stop 6 to Sainen-nishi (¥250) and 5 minutes on foot.\n"
-               "• Hours from the operator Tentoten’s official shop list. Photos from September 2024 to June 2026."),
+               "• Hours from the operator Tentoten’s official shop list."),
         gmaps=[gm("魚がし食堂 Rinto店（金沢駅）", "Uogashi Shokudo Rinto (Kanazawa Station)", 36.57827, 136.64776, "魚がし食堂 Rinto店 金沢"),
                gm("魚がし食堂 中央市場店", "Uogashi Shokudo Central Market", 36.58645, 136.63345, "魚がし食堂 中央市場店 金沢")],
         links=[link("official", "魚がし食堂（天とてん 店舗情報）", "Uogashi Shokudo (operator’s shop list, Japanese)", U["uogashi"]),
@@ -533,6 +553,7 @@ S = dict(
         tip=T("時間と支払い方法は、運営する天とてんの公式サイトと金沢百番街のページで確かめました。",
               "Hours and payment from the operator Tentoten’s website and the Kanazawa Hyakubangai page.")),
 )
+
 
 # ---------------------------------------------------------------------------
 # コース
@@ -613,10 +634,10 @@ EARLY = dict(
 # 西（長町と美術館）は別のマップ kanazawa-west（scripts/build_kanazawa_west_data.py がこの WEST を使って書き出す）
 WEST = dict(
     file="kanazawa-west.json", course="west",
-    order=["eki", "nagamachi", "museum21", "suzuki", "myoryuji", "nishi", "uogashi"],
+    order=["eki", "nagamachi", "museum21", "suzuki", "teramachi", "myoryuji", "nishi", "uogashi"],
     sections=[("eki", "nagamachi", T("金沢駅 → 長町", "Kanazawa Station → Nagamachi"), T("武家屋敷の路地", "The samurai lanes")),
               ("museum21", "suzuki", T("広坂・本多町", "Hirosaka and Hondamachi"), T("美術館と、水の庭の記念館", "The museum and the water-garden pavilion")),
-              ("myoryuji", "nishi", T("犀川の南", "South of the Sai River"), T("忍者寺とにし茶屋街", "The Ninja Temple and Nishi Chaya")),
+              ("teramachi", "nishi", T("犀川の南", "South of the Sai River"), T("寺町、忍者寺とにし茶屋街", "Teramachi, the Ninja Temple and Nishi Chaya")),
               ("uogashi", "uogashi", T("夜", "Evening"), T("晩ごはんは海鮮", "Seafood for dinner"))],
     spots=dict(
         eki=dict(pre=T("9時半ごろにホテルを出ます。金沢駅東口から「香林坊」まではバスで10分ほど、220円（周遊バス左回りや、多くの路線バスが通ります）。朝9:00になったら、21世紀美術館のプール地下の予約をスマホで。妙立寺は前もって電話で予約しておきます（15:00の回など）。",
@@ -628,12 +649,15 @@ WEST = dict(
         museum21=dict(pre=T("長町から香林坊を抜けて歩いて12分ほど。お昼は美術館のまわりの柿木畠（かきのきばたけ）の通りで。月曜は展覧会ゾーンが休み（建物の無料のところには入れます）。",
                             "About 12 minutes’ walk via Korinbo. Have lunch on the Kakinokibatake lanes around the museum. On Mondays the exhibitions are closed (the free areas of the building are open)."),
                       notices=[N_K21_NY, N_K21_LONG],
-                      time=(VIS, "11:15〜13:30", "11:15–13:30")),
+                      time=(VIS, "11:15〜13:20", "11:15–13:20")),
         suzuki=dict(pre=T("美術館から歩いて5分。緑の小径を抜けて行きます。月曜は休み。",
                           "5 minutes’ walk from the museum along the Green Path. Closed Mondays."),
-                    time=(VIS, "13:40〜14:30", "13:40–14:30")),
-        myoryuji=dict(pre=T("鈴木大拙館から本多町を下り、桜橋で犀川を渡って寺町へ。歩いて20分ほど。予約の10分前に受付に着くように。",
-                            "From the D.T. Suzuki Museum, walk down through Hondamachi, cross the Sai River at Sakura-bashi and go up into Teramachi: about 20 minutes. Arrive 10 minutes before your tour."),
+                    time=(VIS, "13:25〜14:05", "13:25–14:05")),
+        teramachi=dict(pre=T("鈴木大拙館から本多町を下り、桜橋で犀川を渡ります（10分ほど）。W坂を上ると寺町。寺の通りを松月寺の大桜の前まで歩き、願念寺の芭蕉の句碑を見て、となりの妙立寺へ。",
+                             "From the D.T. Suzuki Museum, walk down through Hondamachi and cross the Sai River at Sakura-bashi (about 10 minutes). Climb the W slope into Teramachi, walk the temple street past Shogetsu-ji’s great cherry tree, see Basho’s haiku stone at Gannen-ji, and you are next to Myoryuji."),
+                       time=(VIS, "14:20〜14:50", "14:20–14:50")),
+        myoryuji=dict(pre=T("願念寺のとなり。予約の10分前（15:00の回なら14:50）に受付に着くように。",
+                            "Next to Gannen-ji. Arrive 10 minutes before your tour (14:50 for the 15:00 tour)."),
                       notices=[N_MY_NY],
                       time=(VIS, "15:00〜15:45（予約の回）", "15:00–15:45 (booked tour)")),
         nishi=dict(pre=T("妙立寺から歩いて5分。諸江屋の奥の喫茶でひと休み。そのあと犀川大橋から夕暮れの川を見て、片町へ。",
@@ -681,7 +705,7 @@ S["eki"]["links"] = [BUS_LINK, link("info", "金沢市内1日フリー乗車券"
 NOTES = dict(
     east="「9時半に出発：ひがし茶屋街と兼六園」。金沢駅→近江町市場（早めのお昼）→主計町→ひがし茶屋街（志摩）→兼六園→金沢城公園→尾山神社→魚がし食堂 Rinto店。",
     early="「朝6時台に出発：早朝の兼六園から」。金沢駅6:38（土日祝6:48）→兼六園の早朝開園→金沢城公園→近江町市場で朝ごはん→主計町→ひがし茶屋街→（休む）→石川県立図書館→酒楽。",
-    west="1コース。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。",
+    west="1コース。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→寺町寺院群（W坂・松月寺・願念寺）→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。",
 )
 HEADS = {
     "kanazawa-city": "金沢 ひがし茶屋街と兼六園（金沢駅のまわりのホテルから。kanazawa-city/ のページ専用。形は eizan-line.json と同じ）。",
@@ -704,7 +728,9 @@ def build(mid, courses, script):
         data = {
             "id": mid, "course": C["course"],
             "_note": HEADS[mid] + NOTES[C["course"]]
-                     + "写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
+                     + ("写真はオーナーの写真（金沢のページの写真と写真アプリ）と、寺町寺院群の一部は Wikimedia Commons（一覧は scripts/kanazawa_west_web_photos.json）。" if mid == "kanazawa-west"
+                        else "写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。")
+                     + "info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
                      + f"このファイルは scripts/{script} で作る（直接直さない）。",
             "sections": sections,
             "photoBase": f"../images/{mid}/", "sources": SOURCES,

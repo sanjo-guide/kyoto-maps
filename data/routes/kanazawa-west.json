@@ -1,7 +1,7 @@
 {
  "id": "kanazawa-west",
  "course": "west",
- "_note": "金沢 長町と美術館（金沢駅のまわりのホテルから。kanazawa-west/ のページ専用。形は eizan-line.json と同じ）。1コース。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_west_data.py で作る（直接直さない）。",
+ "_note": "金沢 長町と美術館（金沢駅のまわりのホテルから。kanazawa-west/ のページ専用。形は eizan-line.json と同じ）。1コース。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→寺町寺院群（W坂・松月寺・願念寺）→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。写真はオーナーの写真（金沢のページの写真と写真アプリ）と、寺町寺院群の一部は Wikimedia Commons（一覧は scripts/kanazawa_west_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_west_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -29,19 +29,19 @@
   },
   {
    "first": 5,
-   "last": 6,
+   "last": 7,
    "area": {
     "ja": "犀川の南",
     "en": "South of the Sai River"
    },
    "title": {
-    "ja": "忍者寺とにし茶屋街",
-    "en": "The Ninja Temple and Nishi Chaya"
+    "ja": "寺町、忍者寺とにし茶屋街",
+    "en": "Teramachi, the Ninja Temple and Nishi Chaya"
    }
   },
   {
-   "first": 7,
-   "last": 7,
+   "first": 8,
+   "last": 8,
    "area": {
     "ja": "夜",
     "en": "Evening"
@@ -305,6 +305,36 @@
    "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s1806.html",
    "saw": "6/1 日の出4:37・日の入り19:06",
    "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢三寺院群めぐりコース（金沢市公式観光サイト 金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/course/temples/",
+   "saw": "寺町寺院群は三寺院群で最大、約70の寺社。妙立寺、国指定天然記念物の大桜の松月寺、六斗の広見、室生犀星ゆかりの雨宝院。毎週土曜の夕方に梵鐘、「残したい日本の音風景100選」",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "松月寺（金沢旅物語）",
+   "url": "https://www.kanazawa-kankoukyoukai.or.jp/feature/temples/shizune/pc/detail.php?sz_no=61",
+   "saw": "大桜（御殿桜）。三代利常から拝領と伝わる。周囲約6m・高さ14m、国の天然記念物。境内・建物内は無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "願念寺（金沢旅物語）",
+   "url": "https://www.kanazawa-kankoukyoukai.or.jp/feature/temples/shizune/pc/detail.php?sz_no=7",
+   "saw": "門前に芭蕉の「塚もうごけ我が泣く声は秋の風」の句碑。弟子・小杉一笑の死を知って詠んだ句。境内のみ（無料）、日により拝観不可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "Teramachi Temple Area（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10182.html",
+   "saw": "約70の寺。大きな寺は大通り沿い、裏通りに小さな寺",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "Ishikiri Slope / “W” Slope（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_52354.html",
+   "saw": "W字形の階段状の坂。室生犀星が好んだ散歩道。坂の上に石工の町があったので石伐坂",
+   "checked": "2026-11-29"
   }
  ],
  "spots": [
@@ -326,8 +356,8 @@
    "lat": 36.57779,
    "lng": 136.6491,
    "text": {
-    "ja": "金沢駅（鼓門）\n\n9時半ごろにホテルを出ます。金沢駅東口から「香林坊」まではバスで10分ほど、220円（周遊バス左回りや、多くの路線バスが通ります）。朝9:00になったら、21世紀美術館のプール地下の予約をスマホで。妙立寺は前もって電話で予約しておきます（15:00の回など）。\n\n・観光のバスは東口（鼓門の側）から出ます。城下まち金沢周遊バスは東口7番のりば。右回りは8:30〜18:00に15分ごと、左回りは8:38〜17:58に20分ごと。1回220円（北陸鉄道）。\n・払い方に注意：Suica・ICOCAなどの交通系ICカードが使えるのは周遊バスとライトアップバスだけ。ふつうの路線バスは現金か、クレジットカードのタッチ決済です（北陸鉄道）。\n・金沢市内1日フリー乗車券（800円）は周遊バスと中心部の路線バスに乗り放題。バスの中では売っていないので、東口の北鉄グループ案内所（7:00〜19:00）などで先に買います。\n・写真は2024年9月の昼と、2025年11月の夜（ライトアップの色は日によって変わります）。\n\nおすすめ出発時間：9:30ごろ",
-    "en": "Kanazawa Station (Tsuzumi-mon gate)\n\nLeave the hotel around 9:30. Korinbo is about 10 minutes by bus from the East Exit (¥220; the left-loop Loop Bus and many route buses go there). At 9:00, book the 21st Century Museum’s Pool on your phone. Book Myoryuji by phone in advance (e.g. the 15:00 tour).\n\n• Sightseeing buses leave from the East Exit (the Tsuzumi-mon side). The Kanazawa Loop Bus uses stop 7: the right loop every 15 minutes from 8:30 to 18:00, the left loop every 20 minutes from 8:38 to 17:58. ¥220 a ride (Hokutetsu).\n• Payment: Suica, ICOCA and other transport IC cards work only on the Loop Bus and the Light-up Bus. Ordinary route buses take cash or a contactless credit card (Hokutetsu).\n• The Kanazawa one-day bus pass (¥800) covers the Loop Bus and route buses in the centre. It is not sold on board: buy it first, e.g. at the Hokutetsu desk at the East Exit (7:00–19:00).\n• Photos from September 2024 (day) and November 2025 (night; the lighting colour changes).\n\nRecommended departure time: Around 9:30"
+    "ja": "金沢駅（鼓門）\n\n9時半ごろにホテルを出ます。金沢駅東口から「香林坊」まではバスで10分ほど、220円（周遊バス左回りや、多くの路線バスが通ります）。朝9:00になったら、21世紀美術館のプール地下の予約をスマホで。妙立寺は前もって電話で予約しておきます（15:00の回など）。\n\n・観光のバスは東口（鼓門の側）から出ます。城下まち金沢周遊バスは東口7番のりば。右回りは8:30〜18:00に15分ごと、左回りは8:38〜17:58に20分ごと。1回220円（北陸鉄道）。\n・払い方に注意：Suica・ICOCAなどの交通系ICカードが使えるのは周遊バスとライトアップバスだけ。ふつうの路線バスは現金か、クレジットカードのタッチ決済です（北陸鉄道）。\n・金沢市内1日フリー乗車券（800円）は周遊バスと中心部の路線バスに乗り放題。バスの中では売っていないので、東口の北鉄グループ案内所（7:00〜19:00）などで先に買います。\n・写真は鼓門の昼と夜（ライトアップの色は日によって変わります）。\n\nおすすめ出発時間：9:30ごろ",
+    "en": "Kanazawa Station (Tsuzumi-mon gate)\n\nLeave the hotel around 9:30. Korinbo is about 10 minutes by bus from the East Exit (¥220; the left-loop Loop Bus and many route buses go there). At 9:00, book the 21st Century Museum’s Pool on your phone. Book Myoryuji by phone in advance (e.g. the 15:00 tour).\n\n• Sightseeing buses leave from the East Exit (the Tsuzumi-mon side). The Kanazawa Loop Bus uses stop 7: the right loop every 15 minutes from 8:30 to 18:00, the left loop every 20 minutes from 8:38 to 17:58. ¥220 a ride (Hokutetsu).\n• Payment: Suica, ICOCA and other transport IC cards work only on the Loop Bus and the Light-up Bus. Ordinary route buses take cash or a contactless credit card (Hokutetsu).\n• The Kanazawa one-day bus pass (¥800) covers the Loop Bus and route buses in the centre. It is not sold on board: buy it first, e.g. at the Hokutetsu desk at the East Exit (7:00–19:00).\n• Photos: the gate by day and by night (the lighting colour changes).\n\nRecommended departure time: Around 9:30"
    },
    "gmaps": [
     {
@@ -442,8 +472,8 @@
    "lat": 36.5639,
    "lng": 136.65028,
    "text": {
-    "ja": "長町武家屋敷跡（ながまちぶけやしきあと）と野村家\n\n香林坊のバス停から歩いて5分。朝の長町は静かです。野村家は8:30から開いています。\n\n茶屋街とはまた違う、武家の町としての金沢を感じられるエリアです。通りは静かで品があり、いい意味で少し渋い雰囲気。歩くだけで気持ちがいいです。野村家は、中に入ると庭園も建物もとてもきれいに手入れされています。短い時間でも十分満足できます。\n\n・野村家：8:30〜17:30（10〜3月は16:30まで）、休み 12月26・27日と1月1・2日（VISIT KANAZAWA）。大人550円、2027年4月1日から750円（野村家の公式サイト）。\n・九谷焼窯元 鏑木商舗（かぶらきしょうほ）では、金沢の茶碗や器などの工芸品をゆっくり見られます。観光地価格のような高すぎる感じがなく、気軽に見て回れます（時間は公式に確かめられず要確認）。\n・香林坊のバス停から歩いて5分。冬は土塀にこもがけ（わらの覆い）がされます。\n・写真は2024年9月〜2026年6月。\n\nおすすめ訪問時間：9:50〜11:00",
-    "en": "Nagamachi samurai district and the Nomura house\n\n5 minutes’ walk from the Korinbo stop. Nagamachi is quiet in the morning; the Nomura house opens at 8:30.\n\nThis area gives you a different side of Kanazawa from the teahouse districts: the samurai side. The streets are calm, elegant and a little austere in a very nice way, so it feels great just to walk around. Inside the Nomura house, both the garden and the building are beautifully maintained, and it’s satisfying even on a short visit.\n\n• Nomura house: 8:30–17:30 (16:30 from October to March); closed 26–27 December and 1–2 January (VISIT KANAZAWA). ¥550, ¥750 from 1 April 2027 (Nomura house website).\n• At the Kutani-ware kiln shop Kaburaki you can browse Kanazawa tea bowls and tableware; it doesn’t feel overpriced in a touristy way (hours could not be confirmed officially).\n• 5 minutes’ walk from the Korinbo bus stop. In winter the earthen walls are covered with straw mats.\n• Photos from September 2024 to June 2026.\n\nRecommended visit time: 9:50–11:00"
+    "ja": "長町武家屋敷跡（ながまちぶけやしきあと）と野村家\n\n香林坊のバス停から歩いて5分。朝の長町は静かです。野村家は8:30から開いています。\n\n茶屋街とはまた違う、武家の町としての金沢を感じられるエリアです。通りは静かで品があり、いい意味で少し渋い雰囲気。歩くだけで気持ちがいいです。野村家は、中に入ると庭園も建物もとてもきれいに手入れされています。短い時間でも十分満足できます。\n\n・野村家：8:30〜17:30（10〜3月は16:30まで）、休み 12月26・27日と1月1・2日（VISIT KANAZAWA）。大人550円、2027年4月1日から750円（野村家の公式サイト）。\n・九谷焼窯元 鏑木商舗（かぶらきしょうほ）では、金沢の茶碗や器などの工芸品をゆっくり見られます。観光地価格のような高すぎる感じがなく、気軽に見て回れます（時間は公式に確かめられず要確認）。\n・香林坊のバス停から歩いて5分。冬は土塀にこもがけ（わらの覆い）がされます。\n\nおすすめ訪問時間：9:50〜11:00",
+    "en": "Nagamachi samurai district and the Nomura house\n\n5 minutes’ walk from the Korinbo stop. Nagamachi is quiet in the morning; the Nomura house opens at 8:30.\n\nThis area gives you a different side of Kanazawa from the teahouse districts: the samurai side. The streets are calm, elegant and a little austere in a very nice way, so it feels great just to walk around. Inside the Nomura house, both the garden and the building are beautifully maintained, and it’s satisfying even on a short visit.\n\n• Nomura house: 8:30–17:30 (16:30 from October to March); closed 26–27 December and 1–2 January (VISIT KANAZAWA). ¥550, ¥750 from 1 April 2027 (Nomura house website).\n• At the Kutani-ware kiln shop Kaburaki you can browse Kanazawa tea bowls and tableware; it doesn’t feel overpriced in a touristy way (hours could not be confirmed officially).\n• 5 minutes’ walk from the Korinbo bus stop. In winter the earthen walls are covered with straw mats.\n\nRecommended visit time: 9:50–11:00"
    },
    "gmaps": [
     {
@@ -570,8 +600,8 @@
    "lat": 36.56084,
    "lng": 136.65821,
    "text": {
-    "ja": "金沢21世紀美術館\n\n長町から香林坊を抜けて歩いて12分ほど。お昼は美術館のまわりの柿木畠（かきのきばたけ）の通りで。月曜は展覧会ゾーンが休み（建物の無料のところには入れます）。\n\n金沢の現代的な文化に触れるなら、ここがいちばんだと思います。建物そのものも楽しく、ぐるっと歩いてみるだけでも気持ちのいい場所です。「スイミング・プール」の中に入るのはとても特別な体験で、すごく人気があります。\n\n・展覧会ゾーン 10:00〜18:00（金・土は20:00まで）、交流ゾーン（無料）9:00〜22:00。展覧会ゾーンは月曜休み（祝日なら直後の平日）。\n・「今日から明日へ 作品を継承すること」（2027年4月18日まで）一般1,200円。無料の展示もあります。\n・プールの地下に入るには、展覧会のチケットに加えて、当日9:00からWEBか館内の発券機で時間の予約（順番待ち）が要ります。電話予約はなし。呼ばれたら20分以内に行き、地下は5分以内（公式サイト）。朝9時にスマホで予約してから回ると、待ち時間をほかの場所で使えます。\n・写真は2025年3月ごろ（雪の写真は冬）。\n\nおすすめ訪問時間：11:15〜13:30",
-    "en": "21st Century Museum of Contemporary Art\n\nAbout 12 minutes’ walk via Korinbo. Have lunch on the Kakinokibatake lanes around the museum. On Mondays the exhibitions are closed (the free areas of the building are open).\n\nI think this is the best place to experience Kanazawa’s contemporary cultural side. Even the building itself is enjoyable, and it’s a nice place to walk around. Going inside The Swimming Pool is a very special experience, and it’s extremely popular.\n\n• Exhibition zone 10:00–18:00 (20:00 on Fridays and Saturdays); free community zone 9:00–22:00. Exhibitions are closed on Mondays (the next weekday if Monday is a holiday).\n• Current paid exhibition (until 18 April 2027): ¥1,200. Some exhibitions are free.\n• To go under the Pool you need an exhibition ticket plus a timed slot booked from 9:00 on the day, online or at the machine in the museum. No phone bookings. Come within 20 minutes of being called; stay underground 5 minutes at most (official site). Book on your phone at 9:00 and spend the wait elsewhere.\n• Photos from around March 2025 (the snowy ones in winter).\n\nRecommended visit time: 11:15–13:30"
+    "ja": "金沢21世紀美術館\n\n長町から香林坊を抜けて歩いて12分ほど。お昼は美術館のまわりの柿木畠（かきのきばたけ）の通りで。月曜は展覧会ゾーンが休み（建物の無料のところには入れます）。\n\n金沢の現代的な文化に触れるなら、ここがいちばんです。建物そのものも楽しく、ぐるっと歩いてみるだけでも気持ちのいい場所です。「スイミング・プール」の中に入るのはとても特別な体験で、すごく人気があります。\n\n・展覧会ゾーン 10:00〜18:00（金・土は20:00まで）、交流ゾーン（無料）9:00〜22:00。展覧会ゾーンは月曜休み（祝日なら直後の平日）。\n・「今日から明日へ 作品を継承すること」（2027年4月18日まで）一般1,200円。無料の展示もあります。\n・プールの地下に入るには、展覧会のチケットに加えて、当日9:00からWEBか館内の発券機で時間の予約（順番待ち）が要ります。電話予約はなし。呼ばれたら20分以内に行き、地下は5分以内（公式サイト）。朝9時にスマホで予約してから回ると、待ち時間をほかの場所で使えます。\n\nおすすめ訪問時間：11:15〜13:20",
+    "en": "21st Century Museum of Contemporary Art\n\nAbout 12 minutes’ walk via Korinbo. Have lunch on the Kakinokibatake lanes around the museum. On Mondays the exhibitions are closed (the free areas of the building are open).\n\nThis is the best place to experience Kanazawa’s contemporary cultural side. Even the building itself is enjoyable, and it’s a nice place to walk around. Going inside The Swimming Pool is a very special experience, and it’s extremely popular.\n\n• Exhibition zone 10:00–18:00 (20:00 on Fridays and Saturdays); free community zone 9:00–22:00. Exhibitions are closed on Mondays (the next weekday if Monday is a holiday).\n• Current paid exhibition (until 18 April 2027): ¥1,200. Some exhibitions are free.\n• To go under the Pool you need an exhibition ticket plus a timed slot booked from 9:00 on the day, online or at the machine in the museum. No phone bookings. Come within 20 minutes of being called; stay underground 5 minutes at most (official site). Book on your phone at 9:00 and spend the wait elsewhere.\n\nRecommended visit time: 11:15–13:20"
    },
    "gmaps": [
     {
@@ -705,8 +735,8 @@
    "lat": 36.55772,
    "lng": 136.66137,
    "text": {
-    "ja": "鈴木大拙館（すずきだいせつかん）と緑の小径\n\n美術館から歩いて5分。緑の小径を抜けて行きます。月曜は休み。\n\nとても静かで雰囲気のある場所で、建築が本当に美しいです。派手な観光地ではありませんが、静かに考えごとをしたいときには最高です。近くの緑の小径を散歩するのも気持ちがいいです。\n\n・9:30〜17:00（入館は16:30まで）、月曜休み（休日なら直後の平日）。年末年始は12月28日〜1月4日が休み。一般310円、高校生以下無料（公式サイト）。\n・展示室・学習空間・露地の庭は撮影できません。水鏡の庭のまわり（外部回廊）は大丈夫です。\n・21世紀美術館から歩いて5分。周遊バスなら左回り「本多町」から4分。\n・写真は2025年11月と2026年3月。\n\nおすすめ訪問時間：13:40〜14:30",
-    "en": "D.T. Suzuki Museum and the Green Path\n\n5 minutes’ walk from the museum along the Green Path. Closed Mondays.\n\nThis is a very calm and atmospheric place, and the architecture is really beautiful. It’s not a flashy sightseeing spot, but if you want somewhere quiet and reflective, it’s excellent. A walk along the nearby Green Path is also very pleasant.\n\n• 9:30–17:00 (last entry 16:30); closed Mondays (the next weekday if Monday is a holiday) and 28 December–4 January. ¥310, free for high-school age and under (official site).\n• No photos in the exhibition room, study space or tea garden; the corridor around the Water Mirror Garden is fine.\n• 5 minutes’ walk from the 21st Century Museum, or 4 minutes from the Hondamachi stop on the left-loop bus.\n• Photos from November 2025 and March 2026.\n\nRecommended visit time: 13:40–14:30"
+    "ja": "鈴木大拙館（すずきだいせつかん）と緑の小径\n\n美術館から歩いて5分。緑の小径を抜けて行きます。月曜は休み。\n\nとても静かで雰囲気のある場所で、建築が本当に美しいです。派手な観光地ではありませんが、静かに考えごとをしたいときには最高です。近くの緑の小径を散歩するのも気持ちがいいです。\n\n・9:30〜17:00（入館は16:30まで）、月曜休み（休日なら直後の平日）。年末年始は12月28日〜1月4日が休み。一般310円、高校生以下無料（公式サイト）。\n・展示室・学習空間・露地の庭は撮影できません。水鏡の庭のまわり（外部回廊）は大丈夫です。\n・21世紀美術館から歩いて5分。周遊バスなら左回り「本多町」から4分。\n\nおすすめ訪問時間：13:25〜14:05",
+    "en": "D.T. Suzuki Museum and the Green Path\n\n5 minutes’ walk from the museum along the Green Path. Closed Mondays.\n\nThis is a very calm and atmospheric place, and the architecture is really beautiful. It’s not a flashy sightseeing spot, but if you want somewhere quiet and reflective, it’s excellent. A walk along the nearby Green Path is also very pleasant.\n\n• 9:30–17:00 (last entry 16:30); closed Mondays (the next weekday if Monday is a holiday) and 28 December–4 January. ¥310, free for high-school age and under (official site).\n• No photos in the exhibition room, study space or tea garden; the corridor around the Water Mirror Garden is fine.\n• 5 minutes’ walk from the 21st Century Museum, or 4 minutes from the Hondamachi stop on the left-loop bus.\n\nRecommended visit time: 13:25–14:05"
    },
    "gmaps": [
     {
@@ -794,6 +824,137 @@
   },
   {
    "no": 5,
+   "id": "teramachi",
+   "name": {
+    "ja": "寺町寺院群（てらまちじいんぐん）とW坂",
+    "en": "Teramachi temple district and the W slope"
+   },
+   "kind": {
+    "ja": "寺のまち（境内は無料）",
+    "en": "Temple district (grounds free)"
+   },
+   "blurb": {
+    "ja": "犀川の南の高台に、約70の寺と神社が集まる寺のまち。W字に折れる坂を上って、寺の通りを妙立寺へ歩きます。",
+    "en": "About 70 temples and shrines on the high ground south of the Sai River. Climb the zigzag W slope and walk the temple street to Myoryuji."
+   },
+   "lat": 36.5536,
+   "lng": 136.6518,
+   "text": {
+    "ja": "寺町寺院群（てらまちじいんぐん）とW坂\n\n鈴木大拙館から本多町を下り、桜橋で犀川を渡ります（10分ほど）。W坂を上ると寺町。寺の通りを松月寺の大桜の前まで歩き、願念寺の芭蕉の句碑を見て、となりの妙立寺へ。\n\n・金沢の三つの寺院群でいちばん大きく、約70の寺社が集まります。国の天然記念物の大桜がある松月寺、広場「六斗の広見（ろくとのひろみ）」、室生犀星ゆかりの雨宝院などがあり、毎週土曜の夕方に鳴る寺の鐘は「残したい日本の音風景100選」に選ばれています（金沢市の公式観光サイト）。\n・W坂（石伐坂・いしきりざか）：W の字のように折れ曲がる階段状の坂。室生犀星が好んで歩いた道です（VISIT KANAZAWA）。\n・松月寺（しょうげつじ）：三代藩主利常から拝領したと伝わる「大桜」は、周囲約6m・高さ14mの老木で国の天然記念物（金沢市の公式観光サイト）。\n・願念寺（がんねんじ）：妙立寺のすぐとなり。門前に、芭蕉が弟子の小杉一笑の死を知って詠んだ「塚もうごけ我が泣く声は秋の風」の句碑があります（同）。\n・境内は無料のところが多く、建物の中は予約や許可が要る寺がほとんどです（同）。静かに歩きます。\n・写真は、W坂、松月寺、寺の通り（長久寺のあたり）、願念寺、願念寺の裏の路地。1〜3枚目と6枚目は Wikimedia Commons。\n\nおすすめ訪問時間：14:20〜14:50",
+    "en": "Teramachi temple district and the W slope\n\nFrom the D.T. Suzuki Museum, walk down through Hondamachi and cross the Sai River at Sakura-bashi (about 10 minutes). Climb the W slope into Teramachi, walk the temple street past Shogetsu-ji’s great cherry tree, see Basho’s haiku stone at Gannen-ji, and you are next to Myoryuji.\n\n• The largest of Kanazawa’s three temple districts, with about 70 temples and shrines. Among them are Shogetsu-ji with its giant cherry tree, a natural monument; the Rokuto-no-hiromi square; and Uho-in, linked with the poet Muro Saisei. The temple bells rung on Saturday evenings are listed among Japan’s 100 soundscapes to preserve (Kanazawa city tourism site).\n• The W slope (Ishikiri-zaka): a stepped slope that zigzags like the letter W, a favourite walk of Muro Saisei (VISIT KANAZAWA).\n• Shogetsu-ji: its great cherry tree, said to be a gift from the third lord Toshitsune, is about 6 m round and 14 m tall, a national natural monument (Kanazawa city tourism site).\n• Gannen-ji: right next to Myoryuji. By its gate stands a stone with Basho’s haiku mourning his pupil Kosugi Issho (same source).\n• Most temple grounds are free; inside the buildings usually needs a booking or permission (same source). Walk quietly.\n• Photos: the W slope, Shogetsu-ji, the temple street (around Chokyu-ji), Gannen-ji, and a lane behind Gannen-ji. Photos 1–3 and 6 are from Wikimedia Commons.\n\nRecommended visit time: 14:20–14:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "W坂（石伐坂）",
+      "en": "W slope (Ishikiri-zaka)"
+     },
+     "lat": 36.5537,
+     "lng": 136.6547,
+     "url": "https://www.google.com/maps/search/?api=1&query=W%E5%9D%82%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "松月寺",
+      "en": "Shogetsu-ji"
+     },
+     "lat": 36.55434,
+     "lng": 136.65126,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%9C%88%E5%AF%BA%20%E9%87%91%E6%B2%A2%20%E5%AF%BA%E7%94%BA"
+    },
+    {
+     "label": {
+      "ja": "願念寺",
+      "en": "Gannen-ji"
+     },
+     "lat": 36.5555,
+     "lng": 136.64865,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%A1%98%E5%BF%B5%E5%AF%BA%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "寺町寺院群「静音の小径」（金沢市公式観光サイト）",
+      "en": "Teramachi temples (Kanazawa city tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://kanazawa-kankoukyoukai.or.jp/course/temples/shizune/index.html",
+      "en": "https://kanazawa-kankoukyoukai.or.jp/course/temples/shizune/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "寺町寺院群（VISIT KANAZAWA）",
+      "en": "Teramachi Temple Area (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_10182.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_10182.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料のところが多い",
+       "en": "Most grounds free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "寺のことは金沢市の公式観光サイト「金沢旅物語」とVISIT KANAZAWAで確かめました。",
+     "en": "Temple details from the Kanazawa city tourism site and VISIT KANAZAWA."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "teramachi-w1.jpg",
+     "credit": {
+      "author": "Saigawasakurabashi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:W-zaka02.jpg"
+     }
+    },
+    {
+     "file": "teramachi-w2.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Teramachijiingun004.jpg"
+     }
+    },
+    {
+     "file": "teramachi-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Teramachijiingun008.jpg"
+     }
+    },
+    "teramachi-1.jpg",
+    "teramachi-2.jpg",
+    {
+     "file": "teramachi-w4.jpg",
+     "credit": {
+      "author": "Kyoww",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanazawa_Teramachidai_20160618.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
    "id": "myoryuji",
    "name": {
     "ja": "妙立寺（みょうりゅうじ・忍者寺）",
@@ -814,8 +975,8 @@
    "lat": 36.55538,
    "lng": 136.64903,
    "text": {
-    "ja": "妙立寺（みょうりゅうじ・忍者寺）\n\n鈴木大拙館から本多町を下り、桜橋で犀川を渡って寺町へ。歩いて20分ほど。予約の10分前に受付に着くように。\n\n体験型で楽しめるお寺です。建物にはたくさんの巧妙な仕掛けや隠しからくりがありますが、見せるために作られた観光施設という感じはしません。歴史ある建物のおもしろさを実感できる、金沢らしいユニークな体験です。\n\n・中の拝観は電話予約（076-241-0888、受付8:30〜17:00、1か月前の同日から）。英語が話せれば英語で予約できます。当日も空きがあれば入れますが、平日でもいっぱいのことが多いそうです。\n・案内は9:00〜16:00ごろ、日によって1時間ごとか30分ごと。約40分。予約の10分前から受付、時間を過ぎると取り消し。\n・案内は日本語だけで、中での通訳もできません。撮影も不可。小学校に入る前の子どもは入れません（小学生は年齢のわかる証明書を）。\n・拝観料は2026年12月1日から大人1,300円・小学生1,000円。支払いは現金のみ。\n・休み：1月1・2日と法要の日（公式サイト）。バス停「広小路」から歩いて3分。\n・写真は2026年3月（境内）。\n\nおすすめ訪問時間：15:00〜15:45（予約の回）",
-    "en": "Myoryuji (the Ninja Temple)\n\nFrom the D.T. Suzuki Museum, walk down through Hondamachi, cross the Sai River at Sakura-bashi and go up into Teramachi: about 20 minutes. Arrive 10 minutes before your tour.\n\nThis is a fun, experience-based temple visit. There are lots of clever architectural tricks and hidden features, but it doesn’t feel like an attraction built for show. It really lets you appreciate a historic building — a unique experience that feels very Kanazawa.\n\n• Tours inside need a phone booking (076-241-0888, 8:30–17:00, from the same date one month before). If you speak English you can book in English. Walk-ins only if there is space, and it is often full even on weekdays.\n• Tours run about 9:00–16:00, hourly or every 30 minutes depending on the day, and take about 40 minutes. Check in from 10 minutes before; if you are late, the booking is cancelled.\n• The tour is in Japanese only and interpreting inside is not allowed. No photos. Children below primary-school age cannot enter (bring ID showing a primary-school child’s age).\n• From 1 December 2026: adults ¥1,300, primary-school children ¥1,000. Cash only.\n• Closed 1–2 January and on memorial-service days (official site). 3 minutes from the Hirokoji bus stop.\n• Photos from March 2026 (the grounds).\n\nRecommended visit time: 15:00–15:45 (booked tour)"
+    "ja": "妙立寺（みょうりゅうじ・忍者寺）\n\n願念寺のとなり。予約の10分前（15:00の回なら14:50）に受付に着くように。\n\n体験型で楽しめるお寺です。建物にはたくさんの巧妙な仕掛けや隠しからくりがありますが、見せるために作られた観光施設という感じはしません。歴史ある建物のおもしろさを実感できる、金沢らしいユニークな体験です。\n\n・中の拝観は電話予約（076-241-0888、受付8:30〜17:00、1か月前の同日から）。英語が話せれば英語で予約できます。当日も空きがあれば入れますが、平日でもいっぱいのことが多いそうです。\n・案内は9:00〜16:00ごろ、日によって1時間ごとか30分ごと。約40分。予約の10分前から受付、時間を過ぎると取り消し。\n・案内は日本語だけで、中での通訳もできません。撮影も不可。小学校に入る前の子どもは入れません（小学生は年齢のわかる証明書を）。\n・拝観料は2026年12月1日から大人1,300円・小学生1,000円。支払いは現金のみ。\n・休み：1月1・2日と法要の日（公式サイト）。バス停「広小路」から歩いて3分。\n・写真は境内（中は撮影できません）。\n\nおすすめ訪問時間：15:00〜15:45（予約の回）",
+    "en": "Myoryuji (the Ninja Temple)\n\nNext to Gannen-ji. Arrive 10 minutes before your tour (14:50 for the 15:00 tour).\n\nThis is a fun, experience-based temple visit. There are lots of clever architectural tricks and hidden features, but it doesn’t feel like an attraction built for show. It really lets you appreciate a historic building — a unique experience that feels very Kanazawa.\n\n• Tours inside need a phone booking (076-241-0888, 8:30–17:00, from the same date one month before). If you speak English you can book in English. Walk-ins only if there is space, and it is often full even on weekdays.\n• Tours run about 9:00–16:00, hourly or every 30 minutes depending on the day, and take about 40 minutes. Check in from 10 minutes before; if you are late, the booking is cancelled.\n• The tour is in Japanese only and interpreting inside is not allowed. No photos. Children below primary-school age cannot enter (bring ID showing a primary-school child’s age).\n• From 1 December 2026: adults ¥1,300, primary-school children ¥1,000. Cash only.\n• Closed 1–2 January and on memorial-service days (official site). 3 minutes from the Hirokoji bus stop.\n• Photos: the grounds (no photos inside).\n\nRecommended visit time: 15:00–15:45 (booked tour)"
    },
    "gmaps": [
     {
@@ -936,7 +1097,7 @@
    ]
   },
   {
-   "no": 6,
+   "no": 7,
    "id": "nishi",
    "name": {
     "ja": "にし茶屋街と諸江屋 西茶屋菓寮",
@@ -953,8 +1114,8 @@
    "lat": 36.55674,
    "lng": 136.6473,
    "text": {
-    "ja": "にし茶屋街と諸江屋 西茶屋菓寮\n\n妙立寺から歩いて5分。諸江屋の奥の喫茶でひと休み。そのあと犀川大橋から夕暮れの川を見て、片町へ。\n\nひがし茶屋街と比べて人がずっと少なく、自分のペースで歩きやすいです。小さなエリアですが、カフェがいくつかあります。混雑が苦手な人には特におすすめです。\n\n落雁（らくがん）の老舗、諸江屋の西茶屋菓寮は、お店の奥に喫茶スペースがあり、落ち着いた空間で和菓子をいただけます。ひと休みにぴったりです（営業時間は公式に確かめられず要確認）。\n\n・自由に歩けます（無料）。妙立寺から歩いて5分。\n・犀川（さいがわ）を渡れば片町・香林坊。夕方の犀川大橋からの川の景色もきれいです。\n・写真は2025年6月〜2026年6月。\n\nおすすめ訪問時間：15:50〜16:40",
-    "en": "Nishi Chaya District and Moroe-ya Karyo\n\n5 minutes’ walk from Myoryuji. Rest at the café in the back of Moroe-ya, then watch the river at dusk from Saigawa-ohashi bridge and cross into Katamachi.\n\nCompared with Higashi Chaya District, this area has far fewer people, so it’s much easier to walk around at your own pace. It’s small, but there are several cafés. If you don’t like crowds, I really recommend it.\n\nAt Moroe-ya’s Nishi Chaya Karyo, the old rakugan-sweet maker, there’s a café space in the back where you can enjoy traditional sweets in a calm setting — a great place to stop and rest (hours could not be confirmed officially).\n\n• Free to walk around. 5 minutes’ walk from Myoryuji.\n• Cross the Sai River and you are in Katamachi and Korinbo. The river view from Saigawa-ohashi bridge is lovely in the evening.\n• Photos from June 2025 to June 2026.\n\nRecommended visit time: 15:50–16:40"
+    "ja": "にし茶屋街と諸江屋 西茶屋菓寮\n\n妙立寺から歩いて5分。諸江屋の奥の喫茶でひと休み。そのあと犀川大橋から夕暮れの川を見て、片町へ。\n\nひがし茶屋街と比べて人がずっと少なく、自分のペースで歩きやすいです。小さなエリアですが、カフェがいくつかあります。混雑が苦手な人には特におすすめです。\n\n落雁（らくがん）の老舗、諸江屋の西茶屋菓寮は、お店の奥に喫茶スペースがあり、落ち着いた空間で和菓子をいただけます。ひと休みにぴったりです（営業時間は公式に確かめられず要確認）。\n\n・自由に歩けます（無料）。妙立寺から歩いて5分。\n・犀川（さいがわ）を渡れば片町・香林坊。夕方の犀川大橋からの川の景色もきれいです。\n\nおすすめ訪問時間：15:50〜16:40",
+    "en": "Nishi Chaya District and Moroe-ya Karyo\n\n5 minutes’ walk from Myoryuji. Rest at the café in the back of Moroe-ya, then watch the river at dusk from Saigawa-ohashi bridge and cross into Katamachi.\n\nCompared with Higashi Chaya District, this area has far fewer people, so it’s much easier to walk around at your own pace. It’s small, but there are several cafés. It is especially recommended if you don’t like crowds.\n\nAt Moroe-ya’s Nishi Chaya Karyo, the old rakugan-sweet maker, there’s a café space in the back where you can enjoy traditional sweets in a calm setting — a great place to stop and rest (hours could not be confirmed officially).\n\n• Free to walk around. 5 minutes’ walk from Myoryuji.\n• Cross the Sai River and you are in Katamachi and Korinbo. The river view from Saigawa-ohashi bridge is lovely in the evening.\n\nRecommended visit time: 15:50–16:40"
    },
    "gmaps": [
     {
@@ -1022,7 +1183,7 @@
    ]
   },
   {
-   "no": 7,
+   "no": 8,
    "id": "uogashi",
    "name": {
     "ja": "魚がし食堂（うおがししょくどう）",
@@ -1039,8 +1200,8 @@
    "lat": 36.58645,
    "lng": 136.63345,
    "text": {
-    "ja": "魚がし食堂（うおがししょくどう）\n\n中央市場店へは、広小路や片町から金沢駅まで戻り（バス15分ほど、220円）、西口から歩いて20分か、西口6番のバスで西念西まで3分。夜は17:00から。駅で済ませるならRinto店（21:00まで）。\n\n金沢に来たら、海鮮はぜひ食べてほしいです。このお店は手頃で量が多く、満足度がとても高いです。金沢にいたら毎日でも通いたいくらい好きで、実際に同じ日のお昼と夜の両方に行ったこともあります。\n\nRinto店（金沢駅）は、アクセスは抜群ですが、1時間ほど待つこともあります。日本の電話番号があれば、受付のときに「離れて待つ」を選ぶと、順番が近づいたら自動で電話がかかってきます。駅のカフェや本屋で待てるので便利です。\n\n中央市場店は駅から少し離れていてバスに乗る必要がありますが、個人的にはこちらがさらにおすすめです。何度か行きましたが、待ったことは一度もありません。Rinto店より少し安く感じ、量も少し多めで、メニューも少し違います。\n\n・Rinto店：平日 11:00〜15:00（ラストオーダー14:30）・16:30〜21:00（ラストオーダー20:30）、土日祝 10:45〜21:00（ラストオーダー20:30）。カード・PayPay可。\n・中央市場店：昼 平日11:00〜14:30・土日祝11:00〜15:00、夜17:00〜21:00（ラストオーダー20:30）。支払いは現金かPayPay。金沢駅西口から歩いて20分、または西口6番のバスで「西念西」まで3分（250円）、そこから歩いて5分。\n・時間は運営する天とてんの公式サイトの店舗情報。写真は2024年9月〜2026年6月。\n\nおすすめ訪問時間：17:30〜",
-    "en": "Uogashi Shokudo\n\nFor the Central Market branch, go back to Kanazawa Station by bus from Hirokoji or Katamachi (about 15 minutes, ¥220), then walk 20 minutes from the West Exit or take the bus from West Exit stop 6 to Sainen-nishi (3 minutes). Dinner from 17:00. Or eat at the station’s Rinto branch (until 21:00).\n\nIf you come to Kanazawa, seafood is definitely something you should try. This restaurant is affordable, the portions are generous, and the overall satisfaction level is really high. I like it so much that if I were in Kanazawa, I’d happily go every day. I’ve actually gone there for both lunch and dinner on the same day before.\n\nThe Rinto branch (Kanazawa Station) has unbeatable access, but the wait can sometimes be around an hour. If you have a Japanese phone number, when you get your queue ticket you can choose to wait away from the restaurant, and they’ll call you when your turn is close — so you can wait in a station café or bookstore.\n\nThe Central Wholesale Market branch is a little farther from the station and requires a bus, but personally I recommend it even more. I’ve been several times and never had to wait. It feels slightly cheaper than Rinto, the portions seem a little larger, and the menu is slightly different.\n\n• Rinto: weekdays 11:00–15:00 (last order 14:30) and 16:30–21:00 (last order 20:30); weekends and holidays 10:45–21:00 (last order 20:30). Cards and PayPay.\n• Central Market: lunch 11:00–14:30 weekdays, 11:00–15:00 weekends and holidays; dinner 17:00–21:00 (last order 20:30). Cash or PayPay only. 20 minutes’ walk from the station’s West Exit, or 3 minutes by bus from West Exit stop 6 to Sainen-nishi (¥250) and 5 minutes on foot.\n• Hours from the operator Tentoten’s official shop list. Photos from September 2024 to June 2026.\n\nRecommended visit time: From 17:30"
+    "ja": "魚がし食堂（うおがししょくどう）\n\n中央市場店へは、広小路や片町から金沢駅まで戻り（バス15分ほど、220円）、西口から歩いて20分か、西口6番のバスで西念西まで3分。夜は17:00から。駅で済ませるならRinto店（21:00まで）。\n\n金沢に来たら、海鮮はぜひ。このお店は手頃で量が多く、満足度がとても高い、おすすめの店です。\n\nRinto店（金沢駅）は、アクセスは抜群ですが、1時間ほど待つこともあります。日本の電話番号があれば、受付のときに「離れて待つ」を選ぶと、順番が近づいたら自動で電話がかかってきます。駅のカフェや本屋で待てるので便利です。\n\n中央市場店は駅から少し離れていてバスに乗る必要がありますが、こちらもとてもおすすめです。Rinto店より待たずに入れることが多く、少し手頃で量も多め。メニューも少し違います。\n\n・Rinto店：平日 11:00〜15:00（ラストオーダー14:30）・16:30〜21:00（ラストオーダー20:30）、土日祝 10:45〜21:00（ラストオーダー20:30）。カード・PayPay可。\n・中央市場店：昼 平日11:00〜14:30・土日祝11:00〜15:00、夜17:00〜21:00（ラストオーダー20:30）。支払いは現金かPayPay。金沢駅西口から歩いて20分、または西口6番のバスで「西念西」まで3分（250円）、そこから歩いて5分。\n・時間は運営する天とてんの公式サイトの店舗情報。\n\nおすすめ訪問時間：17:30〜",
+    "en": "Uogashi Shokudo\n\nFor the Central Market branch, go back to Kanazawa Station by bus from Hirokoji or Katamachi (about 15 minutes, ¥220), then walk 20 minutes from the West Exit or take the bus from West Exit stop 6 to Sainen-nishi (3 minutes). Dinner from 17:00. Or eat at the station’s Rinto branch (until 21:00).\n\nIf you come to Kanazawa, seafood is a must. This restaurant is affordable, the portions are generous and it is highly recommended.\n\nThe Rinto branch (Kanazawa Station) has unbeatable access, but the wait can sometimes be around an hour. If you have a Japanese phone number, when you get your queue ticket you can choose to wait away from the restaurant, and they’ll call you when your turn is close — so you can wait in a station café or bookstore.\n\nThe Central Wholesale Market branch is a little farther from the station and needs a bus, but it is highly recommended too: you can usually walk straight in, it is a little cheaper, the portions are a little larger and the menu is slightly different.\n\n• Rinto: weekdays 11:00–15:00 (last order 14:30) and 16:30–21:00 (last order 20:30); weekends and holidays 10:45–21:00 (last order 20:30). Cards and PayPay.\n• Central Market: lunch 11:00–14:30 weekdays, 11:00–15:00 weekends and holidays; dinner 17:00–21:00 (last order 20:30). Cash or PayPay only. 20 minutes’ walk from the station’s West Exit, or 3 minutes by bus from West Exit stop 6 to Sainen-nishi (¥250) and 5 minutes on foot.\n• Hours from the operator Tentoten’s official shop list.\n\nRecommended visit time: From 17:30"
    },
    "gmaps": [
     {

@@ -1,4 +1,4 @@
-/* 金沢 長町と美術館（金沢駅から。長町・21世紀美術館・鈴木大拙館・妙立寺・にし茶屋街） — map, list, spot detail, intro and language switch.
+/* 金沢 長町と美術館（金沢駅から。長町・21世紀美術館・鈴木大拙館・寺町寺院群・妙立寺・にし茶屋街） — map, list, spot detail, intro and language switch.
    Data: ../data/routes/kanazawa-west.json（コースは1つ。写真は ../images/kanazawa-west/）. Texts: js/i18n.js
    eizan-line/js/app.js の複製。違いは scripts/sync_higashiyama.py と scripts/sync_kanazawa_west.py の説明を参照
    （テンプレートを更新したら python3 scripts/sync_kanazawa_west.py で写し直す） */
@@ -879,7 +879,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=1')
+  fetch('../data/routes/' + course.file + '?v=2')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

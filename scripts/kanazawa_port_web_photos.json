@@ -1,0 +1,78 @@
+{
+ "ono": [
+  {
+   "file": "ono-w1.jpg",
+   "author": "NevinThompson",
+   "license": "CC BY-SA 4.0",
+   "title": "Wooden storehouse doors in Ono, Kanazawa's soy-sauce brewing district, August 2024.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "ono-w2.jpg",
+   "author": "NevinThompson",
+   "license": "CC BY-SA 4.0",
+   "title": "Soy sauce jars beside an old wooden wall, Ono, Kanazawa, August 2024.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "ono-w3.jpg",
+   "author": "NevinThompson",
+   "license": "CC BY-SA 4.0",
+   "title": "Soy sauce brewery shop with a wooden barrel lid sign, Ono, Kanazawa, August 2024.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "karakuri": [
+  {
+   "file": "karakuri-w1.jpg",
+   "author": "Opqr",
+   "license": "CC BY-SA 4.0",
+   "title": "Ono karakuri museum.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "minato": [
+  {
+   "file": "minato-w1.jpg",
+   "author": "金沢市",
+   "license": "CC BY 2.1 jp",
+   "title": "金沢港２.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "minato-w2.jpg",
+   "author": "金沢市",
+   "license": "CC BY 2.1 jp",
+   "title": "金沢港５.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "minato-w3.jpg",
+   "author": "金沢市",
+   "license": "CC BY 2.1 jp",
+   "title": "金沢港３.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  }
+ ]
+}

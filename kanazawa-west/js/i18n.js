@@ -1,5 +1,5 @@
 /* Page texts in Japanese and English.
-   Toshi 個人のマップ。金沢 長町と美術館（金沢駅のまわりのホテルから）。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。
+   Toshi 個人のマップ。金沢 長町と美術館（金沢駅のまわりのホテルから）。写真はオーナーの写真（金沢のページの写真と写真アプリ）。寺町寺院群の一部は Wikimedia Commons（2026-11-30 に寺町を足した）。
    コースは1つ（data/routes/kanazawa-west.json）。2026-11-29 に kanazawa-city の3つ目のコースを別のマップに分けたもの。写真は [スポットの id, 写真の番号]。
    時刻・料金は2026年11月29日に確認（出典は data/routes/kanazawa-west.json の sources）。
    「使い方」の2つ目の文は金沢のページのオーナーの文（予定を詰め込みすぎないこと）。直すときはこのファイルを直接直してよい */
@@ -71,12 +71,12 @@ window.KANAZAWA_WEST_I18N = {
     "titleMain": "金沢 長町と美術館",
     "titleSub": "Kanazawa: Nagamachi & museums",
     "listNote": "番号は回る順番です。点線は順番を示す線で、実際の道ではありません。近いところは歩くのがいちばん楽しいです。",
-    "credit": "写真・文章：Toshi<br>地図：OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
+    "credit": "写真・文章：Toshi（寺町寺院群の写真の一部は Wikimedia Commons より。撮影者とライセンスを各写真に表示しています）<br>地図：OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "checked": "{d}に公式サイトやVISIT KANAZAWA、乗換案内で確認しました。変わることがあるので、行く前に公式サイトも見てください。",
     "intro": {
       "kicker": "金沢駅から（9時半ごろに出発）",
       "h1": "土塀の路地、ガラスの美術館、水の上に浮かぶような白い館。",
-      "lead": "長町の武家屋敷の路地を歩き、野村家の庭を縁側から。21世紀美術館では丸いガラスの建物をぐるりと歩き、緑の小径を抜けて鈴木大拙館で静かな水の庭を眺めます。犀川を渡ったら、仕掛けだらけの妙立寺（忍者寺）と、人の少ないにし茶屋街。夜は魚がし食堂の中央市場店へ。ひがし茶屋街や兼六園は、別のマップ「金沢 ひがし茶屋街と兼六園」にあります。",
+      "lead": "長町の武家屋敷の路地を歩き、野村家の庭を縁側から。21世紀美術館では丸いガラスの建物をぐるりと歩き、緑の小径を抜けて鈴木大拙館で静かな水の庭を眺めます。犀川を渡ったら、W坂を上って約70の寺が集まる寺町へ。仕掛けだらけの妙立寺（忍者寺）と、人の少ないにし茶屋街。夜は魚がし食堂の中央市場店へ。ひがし茶屋街や兼六園は、別のマップ「金沢 ひがし茶屋街と兼六園」にあります。",
       "favLabel": "いちばんのおすすめ",
       "favName": "鈴木大拙館の水鏡の庭",
       "favText": "座って、ただ水を眺める場所。",
@@ -127,12 +127,22 @@ window.KANAZAWA_WEST_I18N = {
           ]
         },
         {
-          "time": "13:40",
+          "time": "13:25",
           "area": "鈴木大拙館",
           "title": "水鏡の庭",
           "text": "緑の小径を抜けて。",
           "photo": [
             "suzuki",
+            0
+          ]
+        },
+        {
+          "time": "14:20",
+          "area": "寺町",
+          "title": "W坂と寺の通り",
+          "text": "松月寺の大桜、願念寺の芭蕉の句碑。（写真：Saigawasakurabashi / CC BY-SA 3.0）",
+          "photo": [
+            "teramachi",
             0
           ]
         },
@@ -169,7 +179,7 @@ window.KANAZAWA_WEST_I18N = {
       ],
       "dealsHead": "バス・入場料",
       "dealsMore": "公式サイトで見る",
-      "dealsLead": "バスは中心部なら1回220円。長町・にし茶屋街は無料で歩けます。入るところは野村家550円、21世紀美術館1,200円、鈴木大拙館310円、妙立寺1,300円。",
+      "dealsLead": "バスは中心部なら1回220円。長町・寺町・にし茶屋街は無料で歩けます。入るところは野村家550円、21世紀美術館1,200円、鈴木大拙館310円、妙立寺1,300円。",
       "deals": [
         {
           "name": "北鉄バス 金沢駅→香林坊",
@@ -223,7 +233,7 @@ window.KANAZAWA_WEST_I18N = {
         }
       ],
       "cta": "地図を見る",
-      "footer1": "Toshiが作った、オリジナルマップです。写真はすべて自分で撮ったものです。"
+      "footer1": "Toshiが作った、オリジナルマップです（寺町寺院群の写真の一部は Wikimedia Commons）。"
     }
   },
   "en": {
@@ -293,12 +303,12 @@ window.KANAZAWA_WEST_I18N = {
     "titleMain": "Kanazawa: Nagamachi & museums",
     "titleSub": "金沢 長町と美術館",
     "listNote": "Numbers show the order. The dotted line shows the order, not the actual path. Short hops are best on foot.",
-    "credit": "Photos &amp; text: Toshi<br>Map: OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
+    "credit": "Photos &amp; text: Toshi (some Teramachi photos are from Wikimedia Commons; the author and license are shown on each photo)<br>Map: OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "checked": "Checked on official websites, VISIT KANAZAWA and a route planner on {d}. Details can change, so please check before you go.",
     "intro": {
       "kicker": "From Kanazawa Station (leave around 9:30)",
       "h1": "Earthen-walled lanes, a round glass museum, a white pavilion that seems to float.",
-      "lead": "Walk the samurai lanes of Nagamachi and look at the Nomura family’s garden from the veranda. At the 21st Century Museum, circle the round glass building; then follow the Green Path to the D.T. Suzuki Museum and its still water garden. Across the Sai River: Myoryuji, the temple full of tricks known as the Ninja Temple, and the quiet Nishi Chaya district. Dinner at Uogashi Shokudo’s Central Market branch. Higashi Chaya and Kenrokuen are on a separate map: Kanazawa: teahouses & Kenrokuen.",
+      "lead": "Walk the samurai lanes of Nagamachi and look at the Nomura family’s garden from the veranda. At the 21st Century Museum, circle the round glass building; then follow the Green Path to the D.T. Suzuki Museum and its still water garden. Across the Sai River, climb the W slope into Teramachi, a district of about 70 temples, for Myoryuji, the temple full of tricks known as the Ninja Temple, and the quiet Nishi Chaya district. Dinner at Uogashi Shokudo’s Central Market branch. Higashi Chaya and Kenrokuen are on a separate map: Kanazawa: teahouses & Kenrokuen.",
       "favLabel": "Don’t miss",
       "favName": "The Water Mirror Garden",
       "favText": "D.T. Suzuki Museum: a place to sit and simply look at the water.",
@@ -349,12 +359,22 @@ window.KANAZAWA_WEST_I18N = {
           ]
         },
         {
-          "time": "13:40",
+          "time": "13:25",
           "area": "D.T. Suzuki Museum",
           "title": "The Water Mirror Garden",
           "text": "Along the Green Path.",
           "photo": [
             "suzuki",
+            0
+          ]
+        },
+        {
+          "time": "14:20",
+          "area": "Teramachi",
+          "title": "The W slope and the temple street",
+          "text": "Shogetsu-ji’s great cherry tree, Basho’s haiku stone. (Photo: Saigawasakurabashi / CC BY-SA 3.0)",
+          "photo": [
+            "teramachi",
             0
           ]
         },
@@ -391,7 +411,7 @@ window.KANAZAWA_WEST_I18N = {
       ],
       "dealsHead": "Buses and admission",
       "dealsMore": "See official site",
-      "dealsLead": "Buses in the centre are ¥220 a ride. Nagamachi and Nishi Chaya are free to walk. Admission: Nomura house ¥550, 21st Century Museum ¥1,200, D.T. Suzuki Museum ¥310, Myoryuji ¥1,300.",
+      "dealsLead": "Buses in the centre are ¥220 a ride. Nagamachi, Teramachi and Nishi Chaya are free to walk. Admission: Nomura house ¥550, 21st Century Museum ¥1,200, D.T. Suzuki Museum ¥310, Myoryuji ¥1,300.",
       "deals": [
         {
           "name": "Hokutetsu bus, station → Korinbo",
@@ -445,7 +465,7 @@ window.KANAZAWA_WEST_I18N = {
         }
       ],
       "cta": "Open the map",
-      "footer1": "An original map made by Toshi, with his own photos."
+      "footer1": "An original map made by Toshi (some Teramachi photos are from Wikimedia Commons)."
     }
   }
 };

@@ -20,7 +20,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='kanazawa-city', i18n='KANAZAWA_CITY_I18N', count=8, data_v=2, bump=102,
+    id='kanazawa-city', i18n='KANAZAWA_CITY_I18N', count=8, data_v=3, bump=103,
     head='金沢 ひがし茶屋街と兼六園（金沢駅から。9時半に出発／早朝の兼六園から）',
     title='金沢 ひがし茶屋街と兼六園｜近江町市場・主計町・金沢城・尾山神社 Kanazawa Higashi &amp; Kenrokuen MAP',
     desc='金沢駅のまわりのホテルから回る、金沢の東側の1日。近江町市場で早めのお昼、主計町とひがし茶屋街、兼六園と金沢城、夕暮れの尾山神社、晩ごはんは魚がし食堂。無料の早朝開園に合わせて朝6時台に出るコースも。バスの払い方、休みつき。A day on the east side of Kanazawa from a hotel near the station: Omicho Market, Kazuemachi and Higashi Chaya, Kenrokuen and the castle, Oyama Shrine at dusk and a seafood dinner, plus a dawn course for the garden’s free early opening.',

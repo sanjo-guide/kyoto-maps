@@ -1,0 +1,1020 @@
+{
+ "id": "kanazawa-museums",
+ "course": "late",
+ "_note": "金沢 本多の森と美術館（雨の日にも）（金沢駅のまわりのホテルから。kanazawa-museums/ のページ専用。形は eizan-line.json と同じ）。1コース。写真はオーナーの写真と Wikimedia Commons（一覧は scripts/kanazawa_museums_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_museums_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "金沢駅 → 広坂",
+    "en": "Kanazawa Station → Hirosaka"
+   },
+   "title": {
+    "ja": "バスで20分",
+    "en": "20 minutes by bus"
+   }
+  },
+  {
+   "first": 2,
+   "last": 7,
+   "area": {
+    "ja": "本多の森",
+    "en": "Honda-no-mori"
+   },
+   "title": {
+    "ja": "森の中の美術館と博物館",
+    "en": "Museums in the woods"
+   }
+  },
+  {
+   "first": 8,
+   "last": 8,
+   "area": {
+    "ja": "小立野",
+    "en": "Kodatsuno"
+   },
+   "title": {
+    "ja": "雨の日の午後は図書館で",
+    "en": "A rainy afternoon at the library"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 8
+ },
+ "photoBase": "../images/kanazawa-museums/",
+ "sources": [
+  {
+   "what": "金沢駅→広坂・21世紀美術館",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%87%91%E6%B2%A2&to=%E5%BA%83%E5%9D%82%E3%83%BB21%E4%B8%96%E7%B4%80%E7%BE%8E%E8%A1%93%E9%A4%A8%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&y=2026&m=12&d=03&hh=09&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:20ごろの便で9:39着、220円（本数が多い）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "城下まち金沢周遊バス（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/",
+   "saw": "右回り 金沢駅東口7番 15分ごと、広坂・21世紀美術館まで21分、220円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "国立工芸館（公式）",
+   "url": "https://www.momat.go.jp/craft-museum",
+   "saw": "9:30〜17:30（入館17:00まで）。休館日 月曜（祝休日は開館し翌平日休館）、展示替期間、年末年始。デザイン・クロニクル展 2026/10/9〜2027/1/11、次は「金継ぎ」展 2027/2/26〜6/6",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "国立工芸館 観覧料（公式）",
+   "url": "https://www.momat.go.jp/craft-museum/tickets",
+   "saw": "デザイン・クロニクル展 一般1,200円。文化の日（11/3）は無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "国立工芸館（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+   "saw": "工芸の国立美術館。明治の旧陸軍の建物2棟を復元。2020年に東京から移転",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "石川県立美術館 開館時間・休館日・観覧料（公式）",
+   "url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+   "saw": "9:30〜18:00（展示室への入室17:30まで）。会期中無休、展示替え期間と年末年始は展示室閉室：2026/12/8〜12/11、12/29〜2027/1/3、1/25〜2/10、3/25〜3/29。コレクション展 一般370円、毎月第1月曜は無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "石川県立美術館 カフェ（公式）",
+   "url": "https://www.ishibi.pref.ishikawa.jp/guide/cafe/",
+   "saw": "ル ミュゼ ドゥ アッシュ KANAZAWA 10:00〜18:00（17:00 L.O.）。カフェだけなら観覧料不要",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "石川県立歴史博物館 開館時間・料金（公式）",
+   "url": "https://ishikawa-rekihaku.jp/info/index.html",
+   "saw": "9:00〜17:00（入館16:30まで）。休館：令和8年度は11/9・10、12/28〜1/3、3/23・24など。一般300円、高校生以下無料。展示室の撮影は原則禁止",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "旧金沢陸軍兵器庫（観光庁 多言語解説文）",
+   "url": "https://www.mlit.go.jp/tagengo-db/R4-00057.html",
+   "saw": "石川県立歴史博物館の赤レンガの建物は旧陸軍の兵器庫（1909・1913・1914年）、国の重要文化財",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "成巽閣（公式）",
+   "url": "http://www.seisonkaku.com/",
+   "saw": "9:00〜17:00（入館16:30まで）、水曜休み（祝日なら翌日）、12/29〜1/2休み。企画展700円、特別展1,000円。特別展「侯爵前田家展」2026/10/1〜12/14",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "成巽閣（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10160.html",
+   "saw": "1863年、前田家13代が母のために兼六園の中に建てた。2027年2月4日から一般700円→1,000円に改定。出羽町のバス停から2分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "石川県立図書館（公式）",
+   "url": "https://www.library.pref.ishikawa.lg.jp/",
+   "saw": "火〜金9:00〜19:00、土日祝9:00〜18:00、月曜休み。2026/12/21〜2027/1/25 休館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "出羽町→石川県立図書館 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%87%BA%E7%BE%BD%E7%94%BA%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E7%9C%8C%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&y=2026&m=12&d=03&hh=15&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:26→15:43、16:52→17:12、17:12→17:32、250円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "出羽町→石川県立図書館 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%87%BA%E7%BE%BD%E7%94%BA%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E7%9C%8C%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&y=2026&m=12&d=05&hh=15&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:18→15:32、15:53→16:07、16:08→16:22、250円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "石川県立図書館→金沢駅 夕方 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%9C%8C%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=17&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:45→18:25、18:42→19:20（このあとはなし）",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "kanazawa",
+   "name": {
+    "ja": "金沢駅（出発）",
+    "en": "Kanazawa Station (start)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus terminal"
+   },
+   "blurb": {
+    "ja": "東口からバスで20分ほど。美術館が集まる兼六園の南の「本多の森」へ。",
+    "en": "About 20 minutes by bus from the East Exit to the Honda-no-mori museum quarter south of Kenrokuen."
+   },
+   "lat": 36.57779,
+   "lng": 136.6491,
+   "text": {
+    "ja": "金沢駅（出発）\n\n9時半ごろにホテルを出て、バスで「広坂・21世紀美術館」へ（20分ほど）。\n\n・東口7番のりばの周遊バス右回り（15分ごと）か、路線バスで「広坂・21世紀美術館」へ。20分ほど、220円。\n・Suicaなどが使えるのは周遊バスだけ。路線バスは現金かクレジットカードのタッチ決済（北陸鉄道）。\n・休みに注意：月曜は国立工芸館と県立図書館、水曜は成巽閣が休み。火・木・金・土・日が回りやすい日です。\n\nおすすめ出発時間：9:30ごろ",
+    "en": "Kanazawa Station (start)\n\nLeave around 9:30 and take a bus to Hirosaka / 21st Century Museum (about 20 minutes).\n\n• Take the right-loop Loop Bus from East Exit stop 7 (every 15 minutes) or a route bus to Hirosaka / 21st Century Museum: about 20 minutes, ¥220.\n• Suica works only on the Loop Bus; route buses take cash or a contactless credit card (Hokutetsu).\n• Closing days: the National Crafts Museum and the library close on Mondays, Seisonkaku on Wednesdays. Tuesday, Thursday, Friday and weekends work best.\n\nRecommended departure time: Around 9:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢駅 東口バスターミナル",
+      "en": "Kanazawa Station East Exit bus terminal"
+     },
+     "lat": 36.57779,
+     "lng": 136.6491,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85%E6%9D%B1%E5%8F%A3%20%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "城下まち金沢周遊バス",
+      "en": "Kanazawa Loop Bus"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/",
+      "en": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "北鉄バスのタッチ決済",
+      "en": "Contactless payment on Hokutetsu buses"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/touch/",
+      "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢 ひがし茶屋街と兼六園のマップ",
+      "en": "Kanazawa: teahouses & Kenrokuen map"
+     },
+     "url": {
+      "ja": "../kanazawa-city/",
+      "en": "../kanazawa-city/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢 長町と美術館のマップ",
+      "en": "Kanazawa: Nagamachi & museums map"
+     },
+     "url": {
+      "ja": "../kanazawa-west/",
+      "en": "../kanazawa-west/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "金沢駅→広坂・21世紀美術館 220円",
+       "en": "Station → Hirosaka ¥220"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは乗換案内（2026年12月3日）と北陸鉄道の公式サイトで確かめました。",
+     "en": "Buses from a route planner (3 Dec 2026) and Hokutetsu."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kanazawa-1.jpg",
+    "kanazawa-2.jpg",
+    "kanazawa-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "ishiura",
+   "name": {
+    "ja": "石浦神社（いしうらじんじゃ）",
+    "en": "Ishiura Shrine"
+   },
+   "kind": {
+    "ja": "神社（無料）",
+    "en": "Shrine (free)"
+   },
+   "blurb": {
+    "ja": "21世紀美術館のとなり。朱色の鳥居が、坂の上へと続いています。",
+    "en": "Right next to the 21st Century Museum: rows of vermilion torii climb the slope."
+   },
+   "lat": 36.5613,
+   "lng": 136.6598,
+   "text": {
+    "ja": "石浦神社（いしうらじんじゃ）\n\nバス停から歩いてすぐ。\n\n・朱塗りの門と社殿、その横から朱色の鳥居が坂の上へ続きます。\n・バス停「広坂・21世紀美術館」から歩いてすぐ。鳥居の坂を上ると、本多の森の美術館の方へ抜けられます。\n\nおすすめ訪問時間：9:55〜10:10",
+    "en": "Ishiura Shrine\n\nJust by the bus stop.\n\n• A vermilion gate and hall, with a row of red torii climbing the slope beside them.\n• A short walk from the Hirosaka / 21st Century Museum bus stop. At the top of the torii path you come out towards the museums of Honda-no-mori.\n\nRecommended visit time: 9:55–10:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "石浦神社",
+      "en": "Ishiura Shrine"
+     },
+     "lat": 36.5613,
+     "lng": 136.6598,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E6%B5%A6%E7%A5%9E%E7%A4%BE%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "北鉄バスのタッチ決済",
+      "en": "Contactless payment on Hokutetsu buses"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/touch/",
+      "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は自由に参拝できます",
+       "en": "Free to visit"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "場所と道順は地図とオーナーの写真の位置で確かめました。",
+     "en": "Location from the map."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "ishiura-1.jpg",
+    "ishiura-2.jpg",
+    "ishiura-3.jpg",
+    "ishiura-4.jpg",
+    "ishiura-5.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "honda",
+   "name": {
+    "ja": "本多の森の散歩道（緑の小径）",
+    "en": "Honda-no-mori woodland paths (Green Path)"
+   },
+   "kind": {
+    "ja": "森の散歩道（無料）",
+    "en": "Woodland walk (free)"
+   },
+   "blurb": {
+    "ja": "美術館のあいだを抜ける森の小道。芝生の広場、竹林、冬は雪吊り。",
+    "en": "Woodland paths between the museums: a lawn, bamboo, and snow ropes on the trees in winter."
+   },
+   "lat": 36.5583,
+   "lng": 136.661,
+   "text": {
+    "ja": "本多の森の散歩道（緑の小径）\n\n鳥居の坂から鈴木大拙館の横を抜けて、本多の森の芝生へ。雨なら短くして先へ。\n\n近くの緑の小径を散歩するのも気持ちがいいです。\n\n・鈴木大拙館の横から本多の森公園の芝生の広場へ、森の中の小道が続きます（無料）。美術館の合間に、雨が上がったら歩くのにちょうどいい道です。\n・鈴木大拙館（9:30〜17:00、月曜休み、310円）は道の途中。中は「金沢 長町と美術館」のマップで紹介しています。\n\nおすすめ訪問時間：10:10〜10:30",
+    "en": "Honda-no-mori woodland paths (Green Path)\n\nFrom the torii slope past the D.T. Suzuki Museum to the lawn of Honda-no-mori; keep it short if it’s raining.\n\nA walk along the nearby Green Path is also very pleasant.\n\n• Paths run through the woods from beside the D.T. Suzuki Museum to the lawn of Honda-no-mori Park (free). Good for a stroll between museums when the rain stops.\n• The D.T. Suzuki Museum (9:30–17:00, closed Mondays, ¥310) is on the way; it’s covered in the Kanazawa: Nagamachi & museums map.\n\nRecommended visit time: 10:10–10:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "本多の森公園",
+      "en": "Honda-no-mori Park"
+     },
+     "lat": 36.5583,
+     "lng": 136.661,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E5%A4%9A%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "鈴木大拙館",
+      "en": "D.T. Suzuki Museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/daisetz/access.html",
+      "en": "https://www.kanazawa-museum.jp/daisetz/access.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "鈴木大拙館の時間は鈴木大拙館の公式サイトで確かめました。",
+     "en": "D.T. Suzuki Museum hours from its website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "honda-1.jpg",
+    "honda-2.jpg",
+    "honda-3.jpg",
+    "honda-4.jpg",
+    "honda-5.jpg",
+    "honda-6.jpg",
+    "honda-7.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "kogeikan",
+   "name": {
+    "ja": "国立工芸館（こくりつこうげいかん）",
+    "en": "National Crafts Museum"
+   },
+   "kind": {
+    "ja": "工芸の美術館",
+    "en": "Crafts museum"
+   },
+   "blurb": {
+    "ja": "明治の陸軍の建物2棟を、外観そのままに復元した工芸の国立美術館。",
+    "en": "Japan’s national crafts museum, in two Meiji-era army buildings restored to their original looks."
+   },
+   "caution": {
+    "ja": "月曜休み（祝日なら翌平日）",
+    "en": "Closed Mondays (next weekday if a holiday)"
+   },
+   "lat": 36.55907,
+   "lng": 136.66181,
+   "text": {
+    "ja": "国立工芸館（こくりつこうげいかん）\n\n森の道を上がってすぐ。開館は9:30。\n\n・9:30〜17:30（入館は17:00まで）。月曜休み（祝休日は開いて翌平日休み）、展示替えの期間と年末年始も休み（公式サイト）。\n・「デザイン・クロニクル展」は2027年1月11日まで、一般1,200円。次は「金継ぎ」展（2027年2月26日〜6月6日）。\n・工芸を専門にした国立の美術館で、2020年に東京から金沢へ移りました（VISIT KANAZAWA）。\n\nおすすめ訪問時間：10:35〜11:45",
+    "en": "National Crafts Museum\n\nJust up the woodland path; opens at 9:30.\n\n• 9:30–17:30 (last entry 17:00). Closed Mondays (open on holidays, closed the next weekday), between exhibitions and over New Year (official site).\n• Current exhibition until 11 January 2027: ¥1,200. Next: Kintsugi (26 Feb–6 Jun 2027).\n• Japan’s national museum dedicated to crafts, moved from Tokyo to Kanazawa in 2020 (VISIT KANAZAWA).\n\nRecommended visit time: 10:35–11:45"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "国立工芸館",
+      "en": "National Crafts Museum"
+     },
+     "lat": 36.55907,
+     "lng": 136.66181,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "国立工芸館",
+      "en": "National Crafts Museum (official)"
+     },
+     "url": {
+      "ja": "https://www.momat.go.jp/craft-museum",
+      "en": "https://www.momat.go.jp/craft-museum"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "国立工芸館（VISIT KANAZAWA）",
+      "en": "National Crafts Museum (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_50488.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "1月12日〜2月25日は展覧会のない期間",
+      "en": "No exhibition 12 Jan–25 Feb"
+     },
+     "text": {
+      "ja": "国立工芸館の展覧会は、今の「デザイン・クロニクル展」が2027年1月11日まで、次の「金継ぎ」展が2月26日から（公式サイト）。その間に開いているかは公式サイトで確かめてください。",
+      "en": "The National Crafts Museum’s current exhibition runs until 11 January 2027 and the next (Kintsugi) opens on 26 February (official site). Check the website for anything in between."
+     },
+     "from": "2026-12-20",
+     "to": "2027-02-25",
+     "url": "https://www.momat.go.jp/craft-museum"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:30（入館17:00まで）",
+       "en": "9:30–17:30 (last entry 17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "デザイン・クロニクル展 一般1,200円",
+       "en": "Current exhibition ¥1,200"
+      },
+      "until": "2027-01-11",
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜、展示替えの期間、年末年始",
+       "en": "Mondays; between exhibitions; New Year"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休み・料金・展覧会の日程は国立工芸館の公式サイトで確かめました。",
+     "en": "Hours, closures, fees and exhibition dates from the museum’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kogeikan-1.jpg",
+    "kogeikan-2.jpg",
+    "kogeikan-3.jpg",
+    "kogeikan-4.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "bijutsukan",
+   "name": {
+    "ja": "石川県立美術館とカフェ",
+    "en": "Ishikawa Prefectural Museum of Art and café"
+   },
+   "kind": {
+    "ja": "美術館（コレクション展370円）",
+    "en": "Art museum (collection ¥370)"
+   },
+   "blurb": {
+    "ja": "石川の美術と工芸を集めた県の美術館。館内のカフェは、石川出身のパティシエ辻口博啓さんのプロデュースです。",
+    "en": "The prefecture’s museum of art and crafts. The café inside is produced by Ishikawa-born pastry chef Tsujiguchi Hironobu."
+   },
+   "lat": 36.56015,
+   "lng": 136.66109,
+   "text": {
+    "ja": "石川県立美術館とカフェ\n\n工芸館のとなり。お昼は美術館のカフェで甘いものを、または広坂の通りで。\n\n・9:30〜18:00（展示室への入室は17:30まで）。会期中は無休、展示替えと年末年始は展示室が閉まります。コレクション展は一般370円、毎月第1月曜は無料（公式サイト）。\n・カフェ「ル ミュゼ ドゥ アッシュ KANAZAWA」は10:00〜18:00（ラストオーダー17:00）。カフェだけなら観覧料はいりません。\n・1・3枚目の写真は Wikimedia Commons。\n\nおすすめ訪問時間：11:50〜13:20",
+    "en": "Ishikawa Prefectural Museum of Art and café\n\nNext door. Have something sweet in the café for lunch, or eat on the Hirosaka streets.\n\n• 9:30–18:00 (galleries until 17:30). Open daily during exhibitions; galleries close for changeovers and New Year. Collection exhibition ¥370; free on the first Monday of each month (official site).\n• The café, Le Musée de H KANAZAWA, is open 10:00–18:00 (last order 17:00); no museum ticket needed for the café.\n• Photos 1 and 3 are from Wikimedia Commons.\n\nRecommended visit time: 11:50–13:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "石川県立美術館",
+      "en": "Ishikawa Prefectural Museum of Art"
+     },
+     "lat": 36.56015,
+     "lng": 136.66109,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "石川県立美術館 開館時間・休館日・観覧料",
+      "en": "Museum of Art hours and fees (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+      "en": "https://www.ishibi.pref.ishikawa.jp/guide/hours/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "カフェ（石川県立美術館）",
+      "en": "Café (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.ishibi.pref.ishikawa.jp/guide/cafe/",
+      "en": "https://www.ishibi.pref.ishikawa.jp/guide/cafe/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "美術館の展示室が閉まる日",
+      "en": "Days the art museum’s galleries close"
+     },
+     "text": {
+      "ja": "展示替えと年末年始で、2026年12月8〜11日、12月29日〜1月3日、2027年1月25日〜2月10日、3月25〜29日は展示室が閉まります（公式サイト）。カフェは開いていることがあります。",
+      "en": "The galleries close for changeovers and New Year on 8–11 Dec 2026, 29 Dec–3 Jan, 25 Jan–10 Feb and 25–29 Mar 2027 (official site). The café may still be open."
+     },
+     "from": "2026-11-29",
+     "to": "2027-03-29",
+     "url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜18:00（入室17:30まで）。カフェ10:00〜18:00",
+       "en": "9:30–18:00 (galleries until 17:30). Café 10:00–18:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "コレクション展 一般370円",
+       "en": "Collection exhibition ¥370"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・閉室の日・カフェは石川県立美術館の公式サイトで確かめました。",
+     "en": "Hours, fees, closures and café from the museum’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "bijutsukan-w1.jpg",
+     "credit": {
+      "author": "ほぶ",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Prefectural_Museum_of_Art.JPG"
+     }
+    },
+    "bijutsukan-1.jpg",
+    {
+     "file": "bijutsukan-w2.jpg",
+     "credit": {
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Ishikawa_Prefectural_Museum_of_Art.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "rekihaku",
+   "name": {
+    "ja": "石川県立歴史博物館（赤レンガミュージアム）",
+    "en": "Ishikawa Prefectural Museum of History (red-brick buildings)"
+   },
+   "kind": {
+    "ja": "博物館（300円）",
+    "en": "Museum (¥300)"
+   },
+   "blurb": {
+    "ja": "明治の終わりから大正に建てられた陸軍の兵器庫、赤レンガの3棟。国の重要文化財です。",
+    "en": "Three red-brick army arsenal buildings from 1909–1914, now a National Important Cultural Property."
+   },
+   "lat": 36.55866,
+   "lng": 136.66275,
+   "text": {
+    "ja": "石川県立歴史博物館（赤レンガミュージアム）\n\n美術館から歩いて3分ほど。\n\n・赤レンガの建物は旧金沢陸軍兵器庫（1909・1913・1914年）で、国の重要文化財（観光庁の多言語解説文）。\n・9:00〜17:00（入館は16:30まで）。一般300円、高校生以下無料。休館は年末年始（2026年12月28日〜1月3日）と展示替えの日（公式サイト）。展示室の撮影は原則できません。\n・1・2・4枚目の写真は Wikimedia Commons。\n\nおすすめ訪問時間：13:25〜14:30",
+    "en": "Ishikawa Prefectural Museum of History (red-brick buildings)\n\nAbout 3 minutes’ walk from the art museum.\n\n• The red-brick buildings were the army’s Kanazawa arsenal (1909, 1913, 1914) and are a National Important Cultural Property (Japan Tourism Agency multilingual text).\n• 9:00–17:00 (last entry 16:30). ¥300, free for high-school age and under. Closed over New Year (28 Dec 2026–3 Jan) and on changeover days (official site). Photography in the galleries is generally not allowed.\n• Photos 1, 2 and 4 are from Wikimedia Commons.\n\nRecommended visit time: 13:25–14:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "石川県立歴史博物館",
+      "en": "Ishikawa Prefectural Museum of History"
+     },
+     "lat": 36.55866,
+     "lng": 136.66275,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "石川県立歴史博物館 開館時間・料金",
+      "en": "Museum of History hours and fees (Japanese)"
+     },
+     "url": {
+      "ja": "https://ishikawa-rekihaku.jp/info/index.html",
+      "en": "https://ishikawa-rekihaku.jp/info/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "旧金沢陸軍兵器庫（観光庁）",
+      "en": "Former army arsenal (Japan Tourism Agency)"
+     },
+     "url": {
+      "ja": "https://www.mlit.go.jp/tagengo-db/R4-00057.html",
+      "en": "https://www.mlit.go.jp/tagengo-db/en/R4-00057,html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（入館16:30まで）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般300円、高校生以下無料",
+       "en": "¥300; free for high-school age and under"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "2026年12月28日〜2027年1月3日、展示替えの日",
+       "en": "28 Dec 2026–3 Jan 2027; changeover days"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休館は石川県立歴史博物館の公式サイト、建物の説明は観光庁の多言語解説文で確かめました。",
+     "en": "Hours, fees and closures from the museum’s website; the buildings’ history from the Japan Tourism Agency text."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "rekihaku-w1.jpg",
+     "credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Prefectural_Museum_of_History_-_Kanazawa%2C_Japan_-_DSC09991.jpg"
+     }
+    },
+    {
+     "file": "rekihaku-w2.jpg",
+     "credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Prefectural_Museum_of_History_-_Kanazawa%2C_Japan_-_DSC09998.jpg"
+     }
+    },
+    "rekihaku-1.jpg",
+    {
+     "file": "rekihaku-w3.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A820221105-IMG_5187.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "seisonkaku",
+   "name": {
+    "ja": "成巽閣（せいそんかく）",
+    "en": "Seisonkaku"
+   },
+   "kind": {
+    "ja": "大名の奥方の御殿（700円〜）",
+    "en": "Daimyo family villa (from ¥700)"
+   },
+   "blurb": {
+    "ja": "加賀藩の13代藩主が、母のために建てた御殿。鮮やかな青い天井の部屋も見られます。",
+    "en": "A villa built in 1863 by the 13th Maeda lord for his mother, including a room with a vivid blue ceiling."
+   },
+   "caution": {
+    "ja": "水曜休み（祝日なら翌日）",
+    "en": "Closed Wednesdays (next day if a holiday)"
+   },
+   "lat": 36.56105,
+   "lng": 136.66318,
+   "text": {
+    "ja": "成巽閣（せいそんかく）\n\n歴史博物館から歩いて5分ほど。水曜は休み。\n\n・1863年、前田家13代が母のために兼六園の中に建てた御殿（VISIT KANAZAWA）。\n・9:00〜17:00（入館は16:30まで）。水曜休み（祝日なら翌日）、12月29日〜1月2日休み。企画展700円、特別展1,000円。特別展「侯爵前田家展」は2026年12月14日まで（公式サイト）。2027年2月4日から一般1,000円に改定（VISIT KANAZAWA）。\n・歴史博物館から歩いて5分ほど。兼六園の随身坂口のすぐ横です。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：14:35〜15:15",
+    "en": "Seisonkaku\n\nAbout 5 minutes’ walk. Closed Wednesdays.\n\n• Built in 1863 within Kenrokuen by the 13th Maeda lord for his mother (VISIT KANAZAWA).\n• 9:00–17:00 (last entry 16:30). Closed Wednesdays (next day if a holiday) and 29 Dec–2 Jan. ¥700 for regular exhibitions, ¥1,000 for special ones; the current special exhibition runs until 14 December 2026 (official site). From 4 February 2027 the adult fee becomes ¥1,000 (VISIT KANAZAWA).\n• About 5 minutes’ walk from the history museum, right beside Kenrokuen’s Zuijinzaka gate.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 14:35–15:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "成巽閣",
+      "en": "Seisonkaku"
+     },
+     "lat": 36.56105,
+     "lng": 136.66318,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%88%90%E5%B7%BD%E9%96%A3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "成巽閣",
+      "en": "Seisonkaku (official)"
+     },
+     "url": {
+      "ja": "http://www.seisonkaku.com/",
+      "en": "http://www.seisonkaku.com/en/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "成巽閣（VISIT KANAZAWA）",
+      "en": "Seisonkaku (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_10160.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_10160.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（入館16:30まで）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "企画展700円、特別展1,000円",
+       "en": "¥700 (¥1,000 for special exhibitions)"
+      },
+      "until": "2027-02-03",
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般1,000円",
+       "en": "¥1,000"
+      },
+      "until": null,
+      "from": "2027-02-04"
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜（祝日なら翌日）、12月29日〜1月2日",
+       "en": "Wednesdays (next day if a holiday); 29 Dec–2 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休み・料金は成巽閣の公式サイト、改定はVISIT KANAZAWAで確かめました。",
+     "en": "Hours, closing days and fees from Seisonkaku’s website; the fee change from VISIT KANAZAWA."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "seisonkaku-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Seisonkaku_in_Kenroku_Garden.JPG"
+     }
+    },
+    {
+     "file": "seisonkaku-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Seisonkaku_Kanazawa_Ishikawa_pref_Japan10s3.jpg"
+     }
+    },
+    {
+     "file": "seisonkaku-w3.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aquamarine_room%2C_Seisonkaku_Villa_%282440218680%29.jpg"
+     }
+    },
+    {
+     "file": "seisonkaku-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Seisonkaku_Kanazawa_Ishikawa_pref_Japan05n.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "library",
+   "name": {
+    "ja": "石川県立図書館とカフェ HUM&Go",
+    "en": "Ishikawa Prefectural Library and HUM&Go café"
+   },
+   "kind": {
+    "ja": "図書館（無料）とカフェ",
+    "en": "Library (free) and café"
+   },
+   "blurb": {
+    "ja": "円形の大きな閲覧室を、本棚がぐるりと囲む図書館。雨の日の午後を過ごすのにいちばんの場所です。",
+    "en": "A great round reading room ringed by bookshelves — the best place to spend a rainy afternoon."
+   },
+   "caution": {
+    "ja": "月曜休み。2026年12月21日〜2027年1月25日は休館",
+    "en": "Closed Mondays, and 21 Dec 2026–25 Jan 2027"
+   },
+   "lat": 36.54869,
+   "lng": 136.68037,
+   "text": {
+    "ja": "石川県立図書館とカフェ HUM&Go\n\n出羽町から平日15:26（土曜15:18）のバスで図書館へ。閉館まで、円形の閲覧室とカフェで。\n\nとにかくおしゃれで、建物を見るだけでも行く価値があります。本をあまり読まない人でも楽しめます。雰囲気が本当に素敵で、強くおすすめの場所です。館内のカフェ HUM&Go は、コーヒーがおいしく、能登のミルクを使ったアイスもおすすめです。\n\n・火〜金 9:00〜19:00、土日祝 9:00〜18:00。月曜休み（祝日なら翌平日）。2026年12月21日〜2027年1月25日は休館（公式サイト）。\n・成巽閣の近くの「出羽町」から北鉄バス 錦町B線「石川県立図書館」行きで15〜20分、250円（平日15:26・16:52、土曜15:18・15:53など）。\n・帰りの図書館発は、平日は18:42が最後です（乗換案内）。晩ごはんは、近くの酒楽（「金沢 ひがし茶屋街と兼六園」のマップの早朝のコースで紹介）か、金沢駅の魚がし食堂へ。\n\nおすすめ訪問時間：15:45〜18:00",
+    "en": "Ishikawa Prefectural Library and HUM&Go café\n\nTake the 15:26 bus from Dewamachi (15:18 on Saturdays) to the library and stay until closing in the round reading room and café.\n\nThis place is incredibly stylish, and the building alone is worth seeing. Even if you’re not a big reader, you’ll enjoy it. The atmosphere is wonderful, and it is highly recommended. At HUM&Go, the café inside, the coffee is excellent, and the ice cream made with Noto milk is recommended too.\n\n• Tue–Fri 9:00–19:00, weekends and holidays 9:00–18:00; closed Mondays (next weekday if a holiday). Closed 21 Dec 2026–25 Jan 2027 (official site).\n• From the Dewamachi stop near Seisonkaku, take the Hokutetsu Nishikimachi B bus for Ishikawa Kenritsu Toshokan: 15–20 minutes, ¥250 (weekdays 15:26, 16:52; Saturdays 15:18, 15:53 and others).\n• On weekdays the last bus back from the library leaves at 18:42 (route planner). For dinner, try Syuraku nearby (in the dawn course of the Kanazawa: teahouses & Kenrokuen map) or Uogashi Shokudo at the station.\n\nRecommended visit time: 15:45–18:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "石川県立図書館",
+      "en": "Ishikawa Prefectural Library"
+     },
+     "lat": 36.54869,
+     "lng": 136.68037,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "石川県立図書館",
+      "en": "Ishikawa Prefectural Library (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.library.pref.ishikawa.lg.jp/",
+      "en": "https://www.library.pref.ishikawa.lg.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢 ひがし茶屋街と兼六園のマップ（酒楽）",
+      "en": "Kanazawa: teahouses & Kenrokuen map (Syuraku)"
+     },
+     "url": {
+      "ja": "../kanazawa-city/?course=early",
+      "en": "../kanazawa-city/?course=early"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "図書館は2026年12月21日〜2027年1月25日 休館",
+      "en": "Library closed 21 Dec 2026–25 Jan 2027"
+     },
+     "text": {
+      "ja": "この期間は、成巽閣のあとは兼六園（随身坂口がすぐそば）を歩くか、金沢駅へ戻ります。",
+      "en": "During this period, walk Kenrokuen after Seisonkaku (the Zuijinzaka gate is right there) or head back to the station."
+     },
+     "from": "2026-11-29",
+     "to": "2027-01-25",
+     "url": "https://www.library.pref.ishikawa.lg.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "火〜金 9:00〜19:00、土日祝 9:00〜18:00",
+       "en": "Tue–Fri 9:00–19:00; weekends/holidays 9:00–18:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら翌平日）",
+       "en": "Mondays (next weekday if a holiday)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "出羽町→石川県立図書館 250円",
+       "en": "Dewamachi → library ¥250"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休館は石川県立図書館の公式サイト、バスは乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Hours and closures from the library’s website; buses from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "library-1.jpg",
+    "library-2.jpg",
+    "library-3.jpg",
+    "library-4.jpg",
+    "library-5.jpg",
+    "library-6.jpg",
+    "library-7.jpg",
+    "library-8.jpg",
+    "library-9.jpg"
+   ]
+  }
+ ]
+}

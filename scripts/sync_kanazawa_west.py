@@ -15,10 +15,10 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='kanazawa-west', i18n='KANAZAWA_WEST_I18N', count=7, data_v=1, bump=101,
-    head='金沢 長町と美術館（金沢駅から。長町・21世紀美術館・鈴木大拙館・妙立寺・にし茶屋街）',
+    id='kanazawa-west', i18n='KANAZAWA_WEST_I18N', count=8, data_v=2, bump=102,
+    head='金沢 長町と美術館（金沢駅から。長町・21世紀美術館・鈴木大拙館・寺町寺院群・妙立寺・にし茶屋街）',
     title='金沢 長町と美術館｜長町武家屋敷・21世紀美術館・鈴木大拙館・忍者寺・にし茶屋街 Kanazawa Nagamachi &amp; Museums MAP',
-    desc='金沢駅のまわりのホテルから回る、金沢の西側の1日。長町の武家屋敷の路地と野村家の庭、21世紀美術館、鈴木大拙館の水鏡の庭、犀川を渡って忍者寺（妙立寺）とにし茶屋街、晩ごはんは魚がし食堂の中央市場店。予約・払い方・休みつき。A day on the west side of Kanazawa from a hotel near the station: the Nagamachi samurai lanes and the Nomura garden, the 21st Century Museum, the D.T. Suzuki Museum, the Ninja Temple and Nishi Chaya, and a seafood dinner at the central market.',
+    desc='金沢駅のまわりのホテルから回る、金沢の西側の1日。長町の武家屋敷の路地と野村家の庭、21世紀美術館、鈴木大拙館の水鏡の庭、犀川を渡ってW坂から寺町寺院群、忍者寺（妙立寺）とにし茶屋街、晩ごはんは魚がし食堂の中央市場店。予約・払い方・休みつき。A day on the west side of Kanazawa from a hotel near the station: the Nagamachi samurai lanes and the Nomura garden, the 21st Century Museum, the D.T. Suzuki Museum, the Ninja Temple and Nishi Chaya, and a seafood dinner at the central market.',
     main='金沢 長町と美術館', alt='Kanazawa: Nagamachi &amp; museums', sub='金沢 Kanazawa MAP')
 runpy.run_path(os.path.join(R, 'scripts', 'sync_higashiyama.py'), init_globals={'CFG': CFG})
 

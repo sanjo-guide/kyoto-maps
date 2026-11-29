@@ -1,0 +1,1211 @@
+{
+ "id": "kanazawa-utatsuyama",
+ "course": "late",
+ "_note": "金沢 卯辰山と東山の寺院群（金沢駅のまわりのホテルから。kanazawa-utatsuyama/ のページ専用。形は eizan-line.json と同じ）。1コース。写真はオーナーの写真（金沢駅・近江町市場・主計町・魚がし食堂）と Wikimedia Commons（一覧は scripts/kanazawa_utatsuyama_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_utatsuyama_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "金沢駅 → 近江町市場",
+    "en": "Kanazawa Station → Omicho"
+   },
+   "title": {
+    "ja": "市場で朝ごはん",
+    "en": "Breakfast at the market"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "尾張町",
+    "en": "Owaricho"
+   },
+   "title": {
+    "ja": "蓄音器と鏡花の町",
+    "en": "Gramophones and Izumi Kyoka"
+   }
+  },
+  {
+   "first": 5,
+   "last": 7,
+   "area": {
+    "ja": "卯辰山",
+    "en": "Mt. Utatsu"
+   },
+   "title": {
+    "ja": "寺の路地を上って、山の上へ",
+    "en": "Up the temple lanes to the hilltop"
+   }
+  },
+  {
+   "first": 8,
+   "last": 9,
+   "area": {
+    "ja": "夕暮れから",
+    "en": "Dusk and dinner"
+   },
+   "title": {
+    "ja": "浅野川の夕暮れ、晩ごはんは海鮮",
+    "en": "Dusk by the river, then seafood"
+   }
+  }
+ ],
+ "focus": {
+  "first": 3,
+  "last": 8
+ },
+ "photoBase": "../images/kanazawa-utatsuyama/",
+ "sources": [
+  {
+   "what": "金沢蓄音器館（公式トップ）",
+   "url": "https://www.kanazawa-museum.jp/chikuonki/",
+   "saw": "蓄音器聴き比べ 毎日3回（11時・14時・16時）、約10台、約30分。自動再演ピアノ 毎週日曜 10:30・13:30・15:30。聴き比べの解説はUDトークで多言語（2026年8月から）。休館 火曜（休日なら直後の平日）、年末年始12/29〜1/3。10:00〜17:30（入館17:00まで）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "金沢蓄音器館 ご利用案内（公式）",
+   "url": "https://www.kanazawa-museum.jp/chikuonki/riyou/index.html",
+   "saw": "一般310円、65歳以上210円、高校生以下無料。展示替えなどで休館することがある。バス「尾張町」「橋場町」から歩いて3分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "泉鏡花記念館 利用案内（公式）",
+   "url": "https://www.kanazawa-museum.jp/kyoka/usage/index.html",
+   "saw": "9:30〜17:00（入館16:30まで）、火曜休み（休日なら直後の平日）、12/29〜1/3、展示替期間。一般310円。共通観覧券 1日券520円。鏡花の生家跡に建つ、木造二階建と土蔵三棟を改修した建物。浅野川・主計町茶屋街・ひがし茶屋街と隣接",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "泉鏡花記念館（公式トップ）",
+   "url": "https://www.kanazawa-museum.jp/kyoka/index2.html",
+   "saw": "企画展「兎絵―泉名月コレクションⅠ―」前期 2026/11/14〜2027/1/4、後期 2027/1/6〜2/21。2026/12/29〜2027/1/3 年末年始休館",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "徳田秋聲記念館 アクセス（公式）",
+   "url": "https://www.kanazawa-museum.jp/shusei/access/index.html",
+   "saw": "9:30〜17:00（受付16:30まで）、火曜定休（休日なら直後の平日）、12/29〜1/3、展示替え期間。一般310円。梅ノ橋のたもと。外観・内観の撮影と画像の借用は申請が必要",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "卯辰山山麓寺院群「心の道」（金沢市公式観光サイト 金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/course/temples/kokoro/index.html",
+   "saw": "約50の寺社。城の鬼門（北東）。1599年 宇多須神社。坂道・長い階段・迷路のような小路。芭蕉の句碑など",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "宇多須神社（金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=6",
+   "saw": "初代利家の没後、卯辰八幡宮を建てて利家をまつり藩社とした。境内奥に「利常公酒湯の井戸」。境内は無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "寿経寺（金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=3",
+   "saw": "安政5年（1858）、米価の高騰に苦しんだ人々が卯辰山から藩主に訴え、7人が亡くなった。その供養の「七稲地蔵尊」。境内は無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "観音院（金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=4",
+   "saw": "本尊は十一面観音。元和2年（1616）、三代利常の夫人（徳川秀忠の娘）の願いで造営。明治まで庶民の神事能。境内は無料（建物内は住職在宅時のみ）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "宝泉寺（金沢旅物語）",
+   "url": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=7",
+   "saw": "本尊の摩利支天は初代利家の守本尊。二代利長の命で、金沢城の鬼門に当たる向山の中腹に建立。ドナルド・キーン氏も当寺からの落陽の光景を絶賛。境内は無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Utatsuyama Temple Area（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10021.html",
+   "saw": "50以上の寺社。ひがし茶屋街からすぐ。最短コース2.6km・約90分で12の寺社。中を見られる寺社もある",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Utasu jinja Shrine（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10018.html",
+   "saw": "境内は無料。橋場町のバス停から歩いて8分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Utatsuyama Park（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_50020.html",
+   "saw": "山全体が公園。山頂（141m）の望湖台から、晴れた日は河北潟・日本海・市の中心部。夜景もおすすめ。中腹の花菖蒲園は6月中旬〜7月中旬に花菖蒲とあじさい",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "橋場町→金沢駅 平日・土曜の夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%A9%8B%E5%A0%B4%E7%94%BA%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:08〜17:12に3本（周遊バス左回り・11錦町B線・12湯涌線）、金沢駅まで18〜25分、220円。土曜は17:00・17:08・17:11など",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（金沢）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s1812.html",
+   "saw": "12/1 16:38",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "近江町市場（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+   "saw": "9:00〜16:00（店ごとに違う）、年末年始休み。武蔵ヶ辻・近江町市場のバス停から1分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 能加万菜 と成屋",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop74002/",
+   "saw": "7:00〜15:00（Last call 14:30）、年中無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 PETRA BAKE&COFFEE",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop75801/",
+   "saw": "8:00〜16:00、無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 いきいき亭",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop70401/",
+   "saw": "7:00〜15:00、火曜休み（月曜が祝日なら水曜）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "魚がし食堂（運営の天とてんの店舗情報）",
+   "url": "http://tentoten.co.jp/home.html",
+   "saw": "Rinto店 平日11:00〜15:00（LO14:30）・16:30〜21:00（LO20:30）、土日祝10:45〜21:00（LO20:30）、各種カード・PayPay。中央市場店 昼 平日11:00〜14:30（LO14:00）・土日祝11:00〜15:00（LO14:30）、夜17:00〜21:00（LO20:30）、現金・PayPay、西念4-14-8",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "城下まち金沢周遊バス（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/",
+   "saw": "2026/4/1改正。右回り 金沢駅東口7番 8:30〜18:00 15分ごと（武蔵ヶ辻+5分、橋場町+12分、兼六園下+18分、広坂+21分、香林坊+24分、南町・尾山神社+26分）。左回り 8:38〜17:58 20分ごと（香林坊+10分、広小路+15分、本多町+19分、広坂+23分、兼六園下+27分）。1乗車220円、1日フリー乗車券800円（車内では売っていない）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "全国共通交通系ICカード（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/tourism-bus/kyotsu/",
+   "saw": "Suicaなど全国共通交通系ICカードが使えるのは城下まち金沢周遊バスと金沢ライトアップバス（路線バス型の車両のときは使えない）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "タッチ決済（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/touch/",
+   "saw": "路線バス（金沢地区、小松・加賀地区）・周遊バスなどでクレジットカード等のタッチ決済が使える",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "金沢駅（鼓門）",
+    "en": "Kanazawa Station (Tsuzumi-mon gate)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus terminal"
+   },
+   "blurb": {
+    "ja": "能楽の鼓（つづみ）をかたどった木の門と、ガラスのもてなしドーム。夜はライトアップされます。",
+    "en": "A wooden gate shaped like the drums of Noh theatre, under a glass dome. Lit up at night."
+   },
+   "lat": 36.57779,
+   "lng": 136.6491,
+   "text": {
+    "ja": "金沢駅（鼓門）\n\n9時半ごろにホテルを出ます。近江町市場までは歩いて15分。バスなら東口7番のりばの周遊バス右回りで「武蔵ヶ辻・近江町市場」まで、220円。火曜は蓄音器館と泉鏡花記念館が休みなので、ほかの日に。\n\n・観光のバスは東口（鼓門の側）から出ます。城下まち金沢周遊バスは東口7番のりば。右回りは8:30〜18:00に15分ごと、左回りは8:38〜17:58に20分ごと。1回220円（北陸鉄道）。\n・払い方に注意：Suica・ICOCAなどの交通系ICカードが使えるのは周遊バスとライトアップバスだけ。ふつうの路線バスは現金か、クレジットカードのタッチ決済です（北陸鉄道）。\n・金沢市内1日フリー乗車券（800円）は周遊バスと中心部の路線バスに乗り放題。バスの中では売っていないので、東口の北鉄グループ案内所（7:00〜19:00）などで先に買います。\n・写真は鼓門の昼と夜（ライトアップの色は日によって変わります）。\n\nおすすめ出発時間：9:30ごろ",
+    "en": "Kanazawa Station (Tsuzumi-mon gate)\n\nLeave the hotel around 9:30. Omicho Market is 15 minutes’ walk, or take the right-loop Loop Bus from East Exit stop 7 to Musashigatsuji / Omicho Market (¥220). The phonograph and Izumi Kyoka museums close on Tuesdays, so pick another day.\n\n• Sightseeing buses leave from the East Exit (the Tsuzumi-mon side). The Kanazawa Loop Bus uses stop 7: the right loop every 15 minutes from 8:30 to 18:00, the left loop every 20 minutes from 8:38 to 17:58. ¥220 a ride (Hokutetsu).\n• Payment: Suica, ICOCA and other transport IC cards work only on the Loop Bus and the Light-up Bus. Ordinary route buses take cash or a contactless credit card (Hokutetsu).\n• The Kanazawa one-day bus pass (¥800) covers the Loop Bus and route buses in the centre. It is not sold on board: buy it first, e.g. at the Hokutetsu desk at the East Exit (7:00–19:00).\n• Photos: the gate by day and by night (the lighting colour changes).\n\nRecommended departure time: Around 9:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "鼓門（金沢駅東口）",
+      "en": "Tsuzumi-mon (East Exit)"
+     },
+     "lat": 36.57779,
+     "lng": 136.6491,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%BC%93%E9%96%80%20%E9%87%91%E6%B2%A2%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "城下まち金沢周遊バス（時刻・運賃）",
+      "en": "Kanazawa Loop Bus (times and fares)"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/",
+      "en": "https://www.hokutetsu.co.jp/tourism-bus/castle-town/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢市内1日フリー乗車券",
+      "en": "Kanazawa one-day bus pass (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/ticket/kanazawa-oneday/",
+      "en": "https://www.hokutetsu.co.jp/ticket/kanazawa-oneday/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "交通系ICカードが使えるバス",
+      "en": "Buses that take IC cards (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/tourism-bus/kyotsu/",
+      "en": "https://www.hokutetsu.co.jp/tourism-bus/kyotsu/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "北鉄バスのタッチ決済",
+      "en": "Contactless card payment on Hokutetsu buses"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/touch/",
+      "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "周遊バス 1回220円。1日フリー乗車券800円",
+       "en": "Loop Bus ¥220 a ride; one-day pass ¥800"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻・運賃・払い方は北陸鉄道の公式サイトで確かめました。",
+     "en": "Bus times, fares and payment from Hokutetsu’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg",
+    "eki-3.jpg",
+    "eki-4.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "omicho",
+   "name": {
+    "ja": "近江町市場（おうみちょういちば）",
+    "en": "Omicho Market"
+   },
+   "kind": {
+    "ja": "市場（9時ごろから）",
+    "en": "Market (from about 9:00)"
+   },
+   "blurb": {
+    "ja": "金沢の台所。細い通路に魚、カニ、野菜の店と、海鮮丼の食堂が並びます。",
+    "en": "Kanazawa’s kitchen: narrow lanes of fish, crab and vegetable stalls, and small restaurants serving seafood bowls."
+   },
+   "lat": 36.57187,
+   "lng": 136.65578,
+   "text": {
+    "ja": "近江町市場（おうみちょういちば）\n\n市場をひと回りして、10時ごろ早めの朝ごはん（ブランチ）に海鮮丼を。午後は山を歩くので、しっかり食べておきます。\n\n金沢といえば海鮮。それをいちばんわかりやすく楽しめるのがここです。特に朝がおすすめ。京都の錦市場と比べると、全体的に値段が少し手頃です。\n\n・店はだいたい9:00〜16:00（店ごとに違う）。年末年始は休み（VISIT KANAZAWA）。\n・朝早くから開いている店：能加万菜 と成屋（7:00〜15:00、年中無休）、いきいき亭（7:00〜15:00、火曜休み）、PETRA BAKE&COFFEE（8:00〜16:00、無休）。どれも近江町市場の公式サイトの店舗情報です。\n・金沢駅から歩いて15分、バスなら「武蔵ヶ辻・近江町市場」で降りてすぐ。\n\nおすすめ訪問時間：9:45〜10:40",
+    "en": "Omicho Market\n\nWalk the market and have an early seafood-bowl brunch around 10:00: the afternoon involves a walk up the hill.\n\nWhen people think of Kanazawa, they think of seafood, and this is the most straightforward place to enjoy it, especially in the morning. Prices are a little more reasonable overall than at Nishiki Market in Kyoto.\n\n• Stalls are open roughly 9:00–16:00 (each sets its own hours); closed over New Year (VISIT KANAZAWA).\n• Open early: Noka Banzai Tonariya (7:00–15:00, open every day), Ikiiki-tei (7:00–15:00, closed Tuesdays) and PETRA BAKE&COFFEE (8:00–16:00, no closing day), per the market’s official shop pages.\n• 15 minutes’ walk from Kanazawa Station, or get off the bus at Musashigatsuji / Omicho Market.\n\nRecommended visit time: 9:45–10:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "近江町市場",
+      "en": "Omicho Market"
+     },
+     "lat": 36.57187,
+     "lng": 136.65578,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "近江町市場（店の一覧と時間）",
+      "en": "Omicho Market (shops and hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://ohmicho-ichiba.com/",
+      "en": "https://ohmicho-ichiba.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "近江町市場（VISIT KANAZAWA）",
+      "en": "Omicho Market (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_10030.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "だいたい9:00〜16:00（店ごとに違う）",
+       "en": "About 9:00–16:00 (varies by shop)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "年末年始",
+       "en": "New Year holidays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "市場の時間はVISIT KANAZAWA、朝の店の時間は近江町市場の公式サイトの店舗情報で確かめました。",
+     "en": "Market hours from VISIT KANAZAWA; early-opening shops from the market’s official shop pages."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "omicho-1.jpg",
+    "omicho-2.jpg",
+    "omicho-3.jpg",
+    "omicho-4.jpg",
+    "omicho-5.jpg",
+    "omicho-6.jpg",
+    "omicho-7.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "chikuonki",
+   "name": {
+    "ja": "金沢蓄音器館（かなざわちくおんきかん）",
+    "en": "Kanazawa Phonograph Museum"
+   },
+   "kind": {
+    "ja": "蓄音器の記念館（310円）",
+    "en": "Phonograph museum (¥310)"
+   },
+   "blurb": {
+    "ja": "明治・大正・昭和の蓄音器が並ぶ記念館。1日3回、実際にレコードをかけて音を聴き比べます。",
+    "en": "A museum of old gramophones. Three times a day, the staff play records on them so you can hear the difference."
+   },
+   "caution": {
+    "ja": "火曜休み（祝日なら次の平日）。聴き比べは11時・14時・16時",
+    "en": "Closed Tuesdays (next weekday if a holiday). Listening sessions at 11:00, 14:00 and 16:00"
+   },
+   "lat": 36.57127,
+   "lng": 136.6627,
+   "text": {
+    "ja": "金沢蓄音器館（かなざわちくおんきかん）\n\n市場から尾張町の通りを東へ歩いて10分ほど。11:00の「聴き比べ」に合わせて入ります。\n\n・「蓄音器聴き比べ」は毎日11時・14時・16時の3回。約10台の蓄音器の音色を実際に聴けます（約30分）。日曜は自動再演ピアノの演奏も（10:30・13:30・15:30）（公式サイト）。\n・聴き比べの解説は、自分のスマートフォンで多言語の自動翻訳を見られます（UDトーク、アプリのダウンロード不要。公式サイト）。\n・10:00〜17:30（入館は17:00まで）。火曜休み（祝日なら次の平日）、12月29日〜1月3日休み。展示替えで休むこともあります。一般310円、65歳以上210円、高校生以下無料（公式サイト）。\n・泉鏡花記念館・徳田秋聲記念館にも入るなら、金沢市の文化施設の共通観覧券「1DAYパスポート」（520円）がお得です（泉鏡花記念館の公式サイト）。\n・近江町市場から歩いて10分ほど。バスなら「尾張町」か「橋場町」から3分。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：10:50〜11:40",
+    "en": "Kanazawa Phonograph Museum\n\nAbout 10 minutes’ walk east along Owaricho. Go in for the 11:00 listening session.\n\n• The listening session runs three times a day, at 11:00, 14:00 and 16:00: you hear about ten gramophones played in turn (about 30 minutes). On Sundays a player piano also performs (10:30, 13:30, 15:30) (official site).\n• The commentary can be followed as automatic translation on your own phone (UD Talk, no app to download; official site).\n• 10:00–17:30 (last entry 17:00). Closed Tuesdays (the next weekday if a holiday) and 29 Dec–3 Jan, and sometimes for exhibition changes. Adults ¥310, 65 and over ¥210, high-school age and under free (official site).\n• If you also visit the Izumi Kyoka and Tokuda Shusei museums, Kanazawa’s shared “1DAY Passport” (¥520) saves money (Izumi Kyoka museum website).\n• About 10 minutes’ walk from Omicho Market, or 3 minutes from the Owaricho or Hashibacho bus stops.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 10:50–11:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢蓄音器館",
+      "en": "Kanazawa Phonograph Museum"
+     },
+     "lat": 36.57127,
+     "lng": 136.6627,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E8%93%84%E9%9F%B3%E5%99%A8%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "金沢蓄音器館",
+      "en": "Kanazawa Phonograph Museum (official)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/chikuonki/",
+      "en": "https://www.kanazawa-museum.jp/chikuonki/english/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢蓄音器館（ご利用案内）",
+      "en": "Hours and fees (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/chikuonki/riyou/index.html",
+      "en": "https://www.kanazawa-museum.jp/chikuonki/riyou/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜17:30（入館17:00まで）。聴き比べ 11:00・14:00・16:00",
+       "en": "10:00–17:30 (last entry 17:00). Listening sessions 11:00, 14:00, 16:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般310円、65歳以上210円、高校生以下無料",
+       "en": "Adults ¥310; 65+ ¥210; high-school age and under free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝日なら次の平日）、12月29日〜1月3日",
+       "en": "Tuesdays (next weekday if a holiday); 29 Dec–3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・聴き比べの時刻は金沢蓄音器館の公式サイトで確かめました。",
+     "en": "Hours, fees and session times from the museum’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "chikuonki-w1.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanazawa_Phonograph_Museum_02.jpg"
+     }
+    },
+    {
+     "file": "chikuonki-w2.jpg",
+     "credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC00834.jpg"
+     }
+    },
+    {
+     "file": "chikuonki-w3.jpg",
+     "credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC00886.jpg"
+     }
+    },
+    {
+     "file": "chikuonki-w4.jpg",
+     "credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC00888.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "kyoka",
+   "name": {
+    "ja": "泉鏡花記念館（いずみきょうかきねんかん）",
+    "en": "Izumi Kyoka Memorial Museum"
+   },
+   "kind": {
+    "ja": "文学館（310円）",
+    "en": "Literary museum (¥310)"
+   },
+   "blurb": {
+    "ja": "金沢生まれの作家・泉鏡花の生家の跡に建つ記念館。古い家と土蔵を直した建物です。",
+    "en": "The memorial museum of the Kanazawa-born writer Izumi Kyoka, on the site of his birthplace, in an old house and storehouses."
+   },
+   "caution": {
+    "ja": "火曜休み（祝日なら次の平日）。入館16:30まで",
+    "en": "Closed Tuesdays (next weekday if a holiday). Last entry 16:30"
+   },
+   "lat": 36.57144,
+   "lng": 136.66313,
+   "text": {
+    "ja": "泉鏡花記念館（いずみきょうかきねんかん）\n\n蓄音器館のすぐとなり。\n\n・明治・大正・昭和にかけて、浪漫と幻想の小説や戯曲を書いた泉鏡花の記念館。『高野聖』『婦系図』『天守物語』などで知られます。鏡花が幼いころを過ごした生家の跡に、木造二階建てと3つの土蔵を直して建てられました（公式サイト）。\n・企画展「兎絵（うさぎえ）―泉名月コレクションⅠ―」は前期が2027年1月4日まで、後期が1月6日〜2月21日（公式サイト）。\n・9:30〜17:00（入館は16:30まで）。火曜休み（祝日なら次の平日）、12月29日〜1月3日と展示替えの期間は休み。一般310円、65歳以上210円、高校生以下無料（公式サイト）。\n・蓄音器館のすぐとなり。浅野川と主計町茶屋街もすぐそばです（公式サイト）。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：11:45〜12:25",
+    "en": "Izumi Kyoka Memorial Museum\n\nRight next door.\n\n• The museum of Izumi Kyoka, who wrote romantic, fantastical novels and plays from the Meiji to the early Showa era, among them “The Holy Man of Mount Koya” and “The Castle Tower”. It stands on the site of the house where he grew up, in a restored two-storey wooden house and three storehouses (official site).\n• Current exhibition: rabbit pictures from the Izumi Natsuki collection, first part until 4 January 2027, second part 6 January–21 February (official site).\n• 9:30–17:00 (last entry 16:30). Closed Tuesdays (the next weekday if a holiday), 29 Dec–3 Jan and during exhibition changes. Adults ¥310, 65 and over ¥210, high-school age and under free (official site).\n• Right next to the phonograph museum, close to the Asano River and the Kazuemachi teahouse district (official site).\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 11:45–12:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "泉鏡花記念館",
+      "en": "Izumi Kyoka Memorial Museum"
+     },
+     "lat": 36.57144,
+     "lng": 136.66313,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B3%89%E9%8F%A1%E8%8A%B1%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "泉鏡花記念館（利用案内）",
+      "en": "Izumi Kyoka Memorial Museum (official)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/kyoka/usage/index.html",
+      "en": "https://www.kanazawa-museum.jp/kyoka/english/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "泉鏡花記念館（公式トップ・企画展）",
+      "en": "Current exhibition (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/kyoka/index2.html",
+      "en": "https://www.kanazawa-museum.jp/kyoka/index2.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始（12月29日〜1月3日）",
+      "en": "New Year (29 Dec–3 Jan)"
+     },
+     "text": {
+      "ja": "蓄音器館・泉鏡花記念館・徳田秋聲記念館は12月29日〜1月3日が休みです（公式サイト）。",
+      "en": "The phonograph, Izumi Kyoka and Tokuda Shusei museums close from 29 December to 3 January (official sites)."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:00（入館16:30まで）",
+       "en": "9:30–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般310円、65歳以上210円、高校生以下無料",
+       "en": "Adults ¥310; 65+ ¥210; high-school age and under free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝日なら次の平日）、12月29日〜1月3日、展示替えの期間",
+       "en": "Tuesdays (next weekday if a holiday); 29 Dec–3 Jan; exhibition changes"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・企画展は泉鏡花記念館の公式サイトで確かめました。",
+     "en": "Hours, fees and the exhibition from the museum’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kyoka-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izumi_Kyoka_Kinenkan_Museum02n3999.jpg"
+     }
+    },
+    {
+     "file": "kyoka-w2.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E9%8F%A1%E8%8A%B1%E8%A8%98%E5%BF%B5%E9%A4%A8002.jpg"
+     }
+    },
+    {
+     "file": "kyoka-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E9%8F%A1%E8%8A%B1%E8%A8%98%E5%BF%B5%E9%A4%A8004.jpg"
+     }
+    },
+    {
+     "file": "kyoka-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izumi_Kyoka_Kinenkan_Museum03n3750.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "jiin",
+   "name": {
+    "ja": "卯辰山山麓寺院群（うたつやまさんろくじいんぐん）",
+    "en": "Utatsuyama temple district"
+   },
+   "kind": {
+    "ja": "寺と神社の町（境内は無料）",
+    "en": "Temple district (grounds free)"
+   },
+   "blurb": {
+    "ja": "ひがし茶屋街のすぐ裏、卯辰山のふもとに約50の寺と神社。坂と石段と細い路地が迷路のように続きます。",
+    "en": "Right behind Higashi Chaya, about 50 temples and shrines at the foot of Mt. Utatsu, linked by slopes, stone steps and maze-like lanes."
+   },
+   "lat": 36.57182,
+   "lng": 136.66837,
+   "text": {
+    "ja": "卯辰山山麓寺院群（うたつやまさんろくじいんぐん）\n\n暗がり坂を下りて主計町を抜け、中の橋か梅ノ橋で浅野川を渡ります。ひがし茶屋街の北の宇多須神社まで歩いて10分ほど。そこから寺の路地を、寿経寺、観音院へ。\n\n・加賀藩が、金沢城の鬼門（北東）にあたるこの山すそに寺社を集めたといわれる寺のまち。坂道や長い階段、迷路のような小路が続き、芭蕉の句碑など、金沢ゆかりの人の碑も多くあります（金沢市の公式観光サイト）。いちばん短いコースでも約2.6km・90分ほどで12の寺社を回れます（VISIT KANAZAWA）。\n・宇多須神社（うたすじんじゃ）：前田利家の没後、利家をまつった藩の神社。境内の奥に「利常公酒湯（ささゆ）の井戸」があります。\n・寿経寺（じゅきょうじ）：安政5年（1858年）、米の値上がりに苦しんだ人々が卯辰山から藩主に訴え、7人が命を落としました。その供養に、稲穂を抱いた「七稲地蔵」が建てられています。\n・観音院（かんのんいん）：本尊は十一面観音。明治のころまで、町の人が楽しむ神事能（しんじのう）が行われていた寺です。\n・どこも境内は無料で入れます。建物の中は住職がいるときだけのところが多いです（金沢市の公式観光サイト）。お参りの人のじゃまにならないように、静かに歩きます。\n・浅野川の梅ノ橋のたもとには、徳田秋聲記念館（9:30〜17:00、火曜休み、310円。公式サイト）もあります。\n・写真は Wikimedia Commons（宇多須神社、寿経寺の七稲地蔵のお堂と本堂、寺の間の路地、真成寺の石段）。\n\nおすすめ訪問時間：12:40〜13:50",
+    "en": "Utatsuyama temple district\n\nGo down the Kuragari-zaka steps through Kazuemachi and cross the Asano River by the Naka-no-hashi or Ume-no-hashi bridge. Utasu Shrine, just north of Higashi Chaya, is about 10 minutes away. Then follow the temple lanes to Jukyo-ji and Kannon-in.\n\n• The Kaga domain is said to have gathered temples and shrines on this hillside, which lies in the unlucky north-east direction from the castle. Slopes, long stone stairways and maze-like lanes wind between them, with many memorial stones, including one with a haiku by Basho (Kanazawa city tourism site). Even the shortest course covers 12 temples and shrines in about 2.6 km and 90 minutes (VISIT KANAZAWA).\n• Utasu Shrine: built after Maeda Toshiie’s death to enshrine him as the domain’s shrine. At the back is the Sasayu well of Lord Toshitsune.\n• Jukyo-ji: in 1858, people suffering from soaring rice prices appealed to the lord from Mt. Utatsu, and seven of them died. The Jizo statues holding ears of rice were set up in their memory.\n• Kannon-in: the main image is an eleven-headed Kannon. Until the Meiji era, Noh performed as a Shinto rite here was a popular entertainment for townspeople.\n• All the grounds are free to enter; the buildings often only when the priest is in (Kanazawa city tourism site). Walk quietly, out of respect for worshippers.\n• By the Ume-no-hashi bridge over the Asano River is also the Tokuda Shusei Memorial Museum (9:30–17:00, closed Tuesdays, ¥310; official site).\n• Photos from Wikimedia Commons (Utasu Shrine, Jukyo-ji’s Jizo hall and main hall, a lane between temples, the steps of Shinjo-ji).\n\nRecommended visit time: 12:40–13:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宇多須神社",
+      "en": "Utasu Shrine"
+     },
+     "lat": 36.57305,
+     "lng": 136.66814,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E5%A4%9A%E9%A0%88%E7%A5%9E%E7%A4%BE%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "寿経寺",
+      "en": "Jukyo-ji"
+     },
+     "lat": 36.57182,
+     "lng": 136.66837,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E7%B5%8C%E5%AF%BA%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "観音院",
+      "en": "Kannon-in"
+     },
+     "lat": 36.57109,
+     "lng": 136.6695,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%A6%B3%E9%9F%B3%E9%99%A2%20%E9%87%91%E6%B2%A2%20%E6%9D%B1%E5%B1%B1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "卯辰山山麓寺院群「心の道」（金沢市公式観光サイト）",
+      "en": "Utatsuyama temples (Kanazawa city tourism site)"
+     },
+     "url": {
+      "ja": "https://kanazawa-kankoukyoukai.or.jp/course/temples/kokoro/index.html",
+      "en": "https://kanazawa-kankoukyoukai.or.jp/course/temples/kokoro/index_en.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "卯辰山麓の寺院群（VISIT KANAZAWA）",
+      "en": "Utatsuyama Temple Area (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_10021.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_10021.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料",
+       "en": "Grounds free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "寺社のことは金沢市の公式観光サイト「金沢旅物語」とVISIT KANAZAWAで確かめました。",
+     "en": "Temple details from the Kanazawa city tourism site and VISIT KANAZAWA."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "jiin-w1.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Utatsuyamasanrokujiingun002.jpg"
+     }
+    },
+    {
+     "file": "jiin-w2.jpg",
+     "credit": {
+      "author": "運動会プロテインパワー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jukyo-ji_%28Kanazawa%29%2C_Jizo.jpg"
+     }
+    },
+    {
+     "file": "jiin-w3.jpg",
+     "credit": {
+      "author": "運動会プロテインパワー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Jukyo-ji_%28Kanazawa%29%2C_Main_Hall.jpg"
+     }
+    },
+    {
+     "file": "jiin-w4.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Utatsuyamasanrokujiingun013.jpg"
+     }
+    },
+    {
+     "file": "jiin-w5.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Utatsuyamasanrokujiingun008.jpg"
+     }
+    },
+    {
+     "file": "jiin-w6.jpg",
+     "credit": {
+      "author": "Isoyan",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanazawa-shi_Utatsu-sanroku%2C_Ishikawa%2C_temple_district.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "hosenji",
+   "name": {
+    "ja": "宝泉寺（ほうせんじ）",
+    "en": "Hosen-ji"
+   },
+   "kind": {
+    "ja": "寺（境内は無料）",
+    "en": "Temple (grounds free)"
+   },
+   "blurb": {
+    "ja": "卯辰山の中腹の寺。浅野川とひがし茶屋街の屋根を見下ろします。",
+    "en": "A temple halfway up Mt. Utatsu, looking down over the Asano River and the roofs of Higashi Chaya."
+   },
+   "caution": {
+    "ja": "夕方に境内に入れる時間は要確認",
+    "en": "Evening access to the grounds: check first"
+   },
+   "lat": 36.57184,
+   "lng": 136.66943,
+   "text": {
+    "ja": "宝泉寺（ほうせんじ）\n\n観音院から坂を上って5〜10分。ここからの町の眺めを見てから、卯辰山へ上ります。\n\n・本尊の摩利支天（まりしてん）は前田利家の守り本尊。二代利長の命で、金沢城の鬼門にあたる山の中腹に建てられました。日本文学研究家のドナルド・キーンさんも、この寺からの夕日の景色をほめたたえたといいます（金沢市の公式観光サイト）。\n・境内は無料。建物の中はお参りの人だけです（同）。夕方に境内へ入れる時間は公式に書かれていないので、要確認です。\n・観音院から坂を上って5〜10分。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：13:55〜14:15",
+    "en": "Hosen-ji\n\n5–10 minutes uphill from Kannon-in. Take in the view over the town, then climb on up Mt. Utatsu.\n\n• The main image, Marishiten, was Maeda Toshiie’s guardian deity. The temple was built on the hillside in the castle’s unlucky north-east direction, on the order of the second lord, Toshinaga. The scholar of Japanese literature Donald Keene is said to have praised the sunset view from here (Kanazawa city tourism site).\n• The grounds are free; the buildings are for worshippers only (same source). Evening opening hours for the grounds are not stated officially: check first.\n• 5–10 minutes uphill from Kannon-in.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 13:55–14:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宝泉寺（金沢 子来町）",
+      "en": "Hosen-ji (Kanazawa)"
+     },
+     "lat": 36.57184,
+     "lng": 136.66943,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9D%E6%B3%89%E5%AF%BA%20%E9%87%91%E6%B2%A2%20%E5%AD%90%E6%9D%A5%E7%94%BA"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "宝泉寺（金沢市公式観光サイト）",
+      "en": "Hosen-ji (Kanazawa city tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=7",
+      "en": "https://kanazawa-kankoukyoukai.or.jp/feature/temples/kokoro/pc/detail.php?ko=7"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "境内は無料",
+       "en": "Grounds free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "お寺のことは金沢市の公式観光サイト「金沢旅物語」で確かめました。",
+     "en": "From the Kanazawa city tourism site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hosenji-w1.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:Utatsuyamasanrokujiingun001.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "utatsuyama",
+   "name": {
+    "ja": "卯辰山（うたつやま）公園と望湖台",
+    "en": "Utatsuyama Park and the Bokodai lookout"
+   },
+   "kind": {
+    "ja": "山の公園（無料）",
+    "en": "Hilltop park (free)"
+   },
+   "blurb": {
+    "ja": "山全体が公園。山頂の望湖台からは、晴れた日に金沢の町と河北潟、日本海まで見えます。",
+    "en": "The whole hill is a park. On a clear day the Bokodai lookout at the top shows the city, the Kahoku lagoon and the Sea of Japan."
+   },
+   "caution": {
+    "ja": "上り下りは歩き。暗くなる前に下ります",
+    "en": "Walk up and down; come down before dark"
+   },
+   "lat": 36.57109,
+   "lng": 136.6781,
+   "text": {
+    "ja": "卯辰山（うたつやま）公園と望湖台\n\n宝泉寺から花菖蒲園のあたりを通って、山頂の望湖台へ（上り20〜25分）。景色を見たら、日が傾く前に、ひがし茶屋街のほうへ下ります（20〜25分）。\n\n・浅野川の北東の山で、山全体が公園。山頂（141m）の望湖台からは、晴れた日に河北潟と日本海、金沢の中心部を見渡せます。中腹の花菖蒲園は、6月中旬〜7月中旬に花菖蒲とあじさい（VISIT KANAZAWA）。\n・宝泉寺から望湖台までは上り坂を1kmあまり、歩いて20〜25分。帰りは望湖台からひがし茶屋街まで下り1.5kmほど、20〜25分です。\n・冬は日の入りが16時40分ごろ（金沢、12月）。山の道は暗くなるので、明るいうちに下ります。雪の日は足元に気をつけて。\n・無料。写真は Wikimedia Commons（望湖台と公園からの眺め、花菖蒲園）。\n\nおすすめ訪問時間：14:40〜15:20",
+    "en": "Utatsuyama Park and the Bokodai lookout\n\nFrom Hosen-ji, past the iris garden, up to the Bokodai lookout at the top (20–25 minutes uphill). After the view, head down towards Higashi Chaya before the light goes (20–25 minutes).\n\n• A hill north-east of the Asano River, all of it parkland. From the Bokodai lookout at the top (141 m) you can see the Kahoku lagoon, the Sea of Japan and central Kanazawa on a clear day. The iris garden halfway up has irises and hydrangeas from mid-June to mid-July (VISIT KANAZAWA).\n• From Hosen-ji to Bokodai is a little over 1 km uphill, 20–25 minutes on foot. Coming down from Bokodai to Higashi Chaya is about 1.5 km, 20–25 minutes.\n• Sunset is around 16:40 in December (Kanazawa). The hill paths get dark, so come down while it is light. Mind your footing on snowy days.\n• Free. Photos from Wikimedia Commons (views from Bokodai and the park, the iris garden).\n\nRecommended visit time: 14:40–15:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "卯辰山 望湖台",
+      "en": "Utatsuyama Bokodai lookout"
+     },
+     "lat": 36.57109,
+     "lng": 136.6781,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%AF%E8%BE%B0%E5%B1%B1%20%E6%9C%9B%E6%B9%96%E5%8F%B0"
+    },
+    {
+     "label": {
+      "ja": "卯辰山 花菖蒲園",
+      "en": "Utatsuyama iris garden"
+     },
+     "lat": 36.57029,
+     "lng": 136.6726,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%AF%E8%BE%B0%E5%B1%B1%20%E8%8A%B1%E8%8F%96%E8%92%B2%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "卯辰山公園（VISIT KANAZAWA）",
+      "en": "Utatsuyama Park (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_50020.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_50020.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "公園のことはVISIT KANAZAWA、日の入りは国立天文台で確かめました。歩く距離は地図の道のりからの目安です。",
+     "en": "Park details from VISIT KANAZAWA; sunset from the National Astronomical Observatory. Walking distances are estimates from the map."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "utatsuyama-w1.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%92.jpg"
+     }
+    },
+    {
+     "file": "utatsuyama-w2.jpg",
+     "credit": {
+      "author": "Z3144228",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanazawa_view_from_Utatsuyama_Park.jpg"
+     }
+    },
+    {
+     "file": "utatsuyama-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%91.jpg"
+     }
+    },
+    {
+     "file": "utatsuyama-w4.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%95.jpg"
+     }
+    },
+    {
+     "file": "utatsuyama-w5.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hanashobu-en_garden%2C_on_Utatsuyama_%282440234970%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "kazue",
+   "name": {
+    "ja": "主計町茶屋街（かずえまちちゃやがい）",
+    "en": "Kazuemachi Chaya District"
+   },
+   "kind": {
+    "ja": "茶屋街（川沿い）",
+    "en": "Teahouse district by the river"
+   },
+   "blurb": {
+    "ja": "浅野川沿いに茶屋の格子が並ぶ、小さな茶屋街。夕方、明かりが川に映るころがきれいです。",
+    "en": "A small teahouse district along the Asano River. Loveliest at dusk, when the lights reflect on the water."
+   },
+   "lat": 36.57228,
+   "lng": 136.66374,
+   "text": {
+    "ja": "主計町茶屋街（かずえまちちゃやがい）\n\n山を下りたら、ひがし茶屋街でお茶をしてひと休み（志摩の茶室などは「金沢 ひがし茶屋街と兼六園」のマップで紹介）。日の入りのころ（12月は16時40分ごろ）に浅野川を渡って主計町へ。川に明かりが映ります。\n\nひがし茶屋街より小さく、より静かでこぢんまりとした雰囲気です。川沿いの景色が美しく、細い路地はまるで迷路のようで、ぶらぶら歩くだけで楽しいです。ひがし茶屋街のすぐ近くなのに人がずっと少なく、落ち着いた空気をゆっくり味わえます。\n\n・自由に歩けます（無料）。茶屋は今も営業しているので、店の前で騒がないように。\n・中の橋を渡ると、ひがし茶屋街まで歩いて5分ほど。\n\nおすすめ訪問時間：15:45〜16:50",
+    "en": "Kazuemachi Chaya District\n\nBack down, rest over tea in Higashi Chaya (the Shima tea room and others are in the Kanazawa: teahouses & Kenrokuen map). Around sunset (about 16:40 in December) cross the Asano River to Kazuemachi as the lights come on along the water.\n\nThis area is smaller than Higashi Chaya District and has a quieter, more intimate feel. The riverside scenery is beautiful, and the narrow side streets feel almost like a maze, which makes it fun just to wander around. Even though it’s very close to Higashi Chaya District, it feels much less crowded.\n\n• Free to walk around. The teahouses still operate, so keep your voice down outside them.\n• Cross the Naka-no-hashi bridge and Higashi Chaya is about 5 minutes away.\n\nRecommended visit time: 15:45–16:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "主計町茶屋街",
+      "en": "Kazuemachi Chaya District"
+     },
+     "lat": 36.57228,
+     "lng": 136.66374,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%BB%E8%A8%88%E7%94%BA%E8%8C%B6%E5%B1%8B%E8%A1%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "主計町茶屋街（VISIT KANAZAWA）",
+      "en": "Kazuemachi (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_52358.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_52358.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料（自由に歩ける）",
+       "en": "Free to walk around"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "場所と行き方はVISIT KANAZAWAで確かめました。",
+     "en": "Location and access from VISIT KANAZAWA."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "kazue-1.jpg",
+    "kazue-2.jpg",
+    "kazue-3.jpg",
+    "kazue-4.jpg",
+    "kazue-5.jpg",
+    "kazue-6.jpg",
+    "kazue-7.jpg",
+    "kazue-8.jpg",
+    "kazue-9.jpg",
+    "kazue-10.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "uogashi",
+   "name": {
+    "ja": "魚がし食堂（うおがししょくどう）",
+    "en": "Uogashi Shokudo"
+   },
+   "kind": {
+    "ja": "海鮮の食堂",
+    "en": "Seafood restaurant"
+   },
+   "blurb": {
+    "ja": "手頃で量が多い海鮮丼と定食。金沢駅の中のRinto店と、少し離れた中央市場店があります。",
+    "en": "Affordable, generous seafood bowls and set meals: one branch inside Kanazawa Station (Rinto) and one at the central market."
+   },
+   "lat": 36.57827,
+   "lng": 136.64776,
+   "text": {
+    "ja": "魚がし食堂（うおがししょくどう）\n\n「橋場町」のバス停から金沢駅まで20分ほど、220円（17時ごろは周遊バスや路線バスが数分おきに出ています。乗換案内）。駅の中のRinto店は平日16:30から夜の営業。\n\n金沢に来たら、海鮮はぜひ。このお店は手頃で量が多く、満足度がとても高い、おすすめの店です。\n\nRinto店（金沢駅）は、アクセスは抜群ですが、1時間ほど待つこともあります。日本の電話番号があれば、受付のときに「離れて待つ」を選ぶと、順番が近づいたら自動で電話がかかってきます。駅のカフェや本屋で待てるので便利です。\n\n中央市場店は駅から少し離れていてバスに乗る必要がありますが、こちらもとてもおすすめです。Rinto店より待たずに入れることが多く、少し手頃で量も多め。メニューも少し違います。\n\n・Rinto店：平日 11:00〜15:00（ラストオーダー14:30）・16:30〜21:00（ラストオーダー20:30）、土日祝 10:45〜21:00（ラストオーダー20:30）。カード・PayPay可。\n・中央市場店：昼 平日11:00〜14:30・土日祝11:00〜15:00、夜17:00〜21:00（ラストオーダー20:30）。支払いは現金かPayPay。金沢駅西口から歩いて20分、または西口6番のバスで「西念西」まで3分（250円）、そこから歩いて5分。\n・時間は運営する天とてんの公式サイトの店舗情報。\n\nおすすめ訪問時間：17:15〜",
+    "en": "Uogashi Shokudo\n\nFrom the Hashibacho stop to Kanazawa Station is about 20 minutes by bus, ¥220 (around 17:00 the Loop Bus and route buses leave every few minutes; route planner). The Rinto branch in the station opens for dinner at 16:30 on weekdays.\n\nIf you come to Kanazawa, seafood is a must. This restaurant is affordable, the portions are generous and it is highly recommended.\n\nThe Rinto branch (Kanazawa Station) has unbeatable access, but the wait can sometimes be around an hour. If you have a Japanese phone number, when you get your queue ticket you can choose to wait away from the restaurant, and they’ll call you when your turn is close — so you can wait in a station café or bookstore.\n\nThe Central Wholesale Market branch is a little farther from the station and needs a bus, but it is highly recommended too: you can usually walk straight in, it is a little cheaper, the portions are a little larger and the menu is slightly different.\n\n• Rinto: weekdays 11:00–15:00 (last order 14:30) and 16:30–21:00 (last order 20:30); weekends and holidays 10:45–21:00 (last order 20:30). Cards and PayPay.\n• Central Market: lunch 11:00–14:30 weekdays, 11:00–15:00 weekends and holidays; dinner 17:00–21:00 (last order 20:30). Cash or PayPay only. 20 minutes’ walk from the station’s West Exit, or 3 minutes by bus from West Exit stop 6 to Sainen-nishi (¥250) and 5 minutes on foot.\n• Hours from the operator Tentoten’s official shop list.\n\nRecommended visit time: From 17:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "魚がし食堂 Rinto店（金沢駅）",
+      "en": "Uogashi Shokudo Rinto (Kanazawa Station)"
+     },
+     "lat": 36.57827,
+     "lng": 136.64776,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20Rinto%E5%BA%97%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "魚がし食堂 中央市場店",
+      "en": "Uogashi Shokudo Central Market"
+     },
+     "lat": 36.58645,
+     "lng": 136.63345,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4%E5%BA%97%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "魚がし食堂（天とてん 店舗情報）",
+      "en": "Uogashi Shokudo (operator’s shop list, Japanese)"
+     },
+     "url": {
+      "ja": "http://tentoten.co.jp/home.html",
+      "en": "http://tentoten.co.jp/home.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢百番街 魚がし食堂",
+      "en": "Kanazawa Hyakubangai: Uogashi Shokudo (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.100bangai.co.jp/shop/detail.php?id=416",
+      "en": "https://www.100bangai.co.jp/shop/detail.php?id=416"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "Rinto店 平日11:00〜15:00・16:30〜21:00、土日祝10:45〜21:00",
+       "en": "Rinto: weekdays 11:00–15:00 and 16:30–21:00; weekends/holidays 10:45–21:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "中央市場店 昼11:00〜（平日14:30・土日祝15:00まで）、夜17:00〜21:00",
+       "en": "Central Market: lunch from 11:00 (to 14:30 weekdays, 15:00 weekends), dinner 17:00–21:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と支払い方法は、運営する天とてんの公式サイトと金沢百番街のページで確かめました。",
+     "en": "Hours and payment from the operator Tentoten’s website and the Kanazawa Hyakubangai page."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "uogashi-1.jpg",
+    "uogashi-2.jpg",
+    "uogashi-3.jpg",
+    "uogashi-4.jpg",
+    "uogashi-5.jpg",
+    "uogashi-6.jpg",
+    "uogashi-7.jpg",
+    "uogashi-8.jpg",
+    "uogashi-9.jpg"
+   ]
+  }
+ ]
+}

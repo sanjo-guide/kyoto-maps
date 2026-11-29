@@ -1,0 +1,1141 @@
+{
+ "id": "kanazawa-yuwaku",
+ "course": "late",
+ "_note": "湯涌温泉（金沢駅のまわりのホテルから。kanazawa-yuwaku/ のページ専用。形は eizan-line.json と同じ）。1コース（平日と土日祝の時刻を両方書いてある）。写真は Wikimedia Commons（一覧は scripts/kanazawa_yuwaku_web_photos.json）と、金沢駅・近江町市場・魚がし食堂はオーナーの写真。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_yuwaku_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "金沢駅 → 近江町市場",
+    "en": "Kanazawa Station → Omicho"
+   },
+   "title": {
+    "ja": "市場で朝ごはん、湯涌行きのバスへ",
+    "en": "Breakfast at the market, then the bus to Yuwaku"
+   }
+  },
+  {
+   "first": 3,
+   "last": 7,
+   "area": {
+    "ja": "湯涌温泉",
+    "en": "Yuwaku Onsen"
+   },
+   "title": {
+    "ja": "江戸村・夢二館・玉泉湖、白鷺の湯",
+    "en": "Edo houses, Yumeji, the pond and the bathhouse"
+   }
+  },
+  {
+   "first": 8,
+   "last": 8,
+   "area": {
+    "ja": "金沢駅に戻って",
+    "en": "Back at Kanazawa Station"
+   },
+   "title": {
+    "ja": "海鮮の晩ごはん",
+    "en": "A seafood dinner"
+   }
+  }
+ ],
+ "focus": {
+  "first": 3,
+  "last": 7
+ },
+ "photoBase": "../images/kanazawa-yuwaku/",
+ "sources": [
+  {
+   "what": "武蔵ヶ辻・近江町市場→湯涌温泉 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%AD%A6%E8%94%B5%E3%82%B1%E8%BE%BB%E3%83%BB%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&y=2026&m=12&d=03&hh=11&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "11:33（3番のりば、北鉄バス 12湯涌線 湯涌温泉行）→12:20、630円。金沢駅東口6番は11:28発",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "武蔵ヶ辻・近江町市場→湯涌温泉 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%AD%A6%E8%94%B5%E3%82%B1%E8%BE%BB%E3%83%BB%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&y=2026&m=12&d=05&hh=10&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "10:33→11:15、次は12:33→13:20、630円。金沢駅東口6番は10:28発",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉→金沢駅 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:30→13:29、15:57→16:59、19:45→20:51（このほかはなし）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉→金沢駅 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%2F%E5%8C%97%E9%99%B8%E9%89%84%E9%81%93%E3%83%90%E3%82%B9&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=05&hh=11&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "11:30→12:29、13:30→14:29、15:30→16:30、16:47→17:42、18:14→19:13",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉観光協会 アクセス",
+   "url": "https://www.yuwaku.gr.jp/access/",
+   "saw": "金沢駅東口6番乗り場から北陸鉄道バス、片道630円（今後、価格変更の可能性あり）。時刻表は令和8年3月15日現在",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉観光協会 ゆわくの湯",
+   "url": "https://www.yuwaku.gr.jp/spa/",
+   "saw": "総湯 白鷺の湯 7:00〜22:00、毎月第3木曜休み（臨時休業はお知らせ欄）、大人（中学生以上）490円・中人（小学生）130円。白鷺の足湯 9:00〜21:00、第3木曜休み。養老2年（718年）白鷺の伝説、加賀藩の藩主も常用、竹久夢二と彦乃。泉質 ナトリウム-塩化物・硫酸塩泉。薬師寺の境内に夢二の歌碑。タトゥー・タオルの記載なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉観光協会 ゆわくの名所",
+   "url": "https://www.yuwaku.gr.jp/spot/",
+   "saw": "金沢湯涌江戸村：加賀藩を中心とした民家を移築、2010年9月に8棟で開設、2013年9月に紙漉き農家。金沢湯涌夢二館：2000年4月開館、夢二は湯涌を「心の故郷」と記した",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉観光協会 お知らせ（2026-11-04）",
+   "url": "https://yuwaku.gr.jp/information/14225/",
+   "saw": "白鷺の湯 臨時休業 2026年11月17〜19日（メンテナンス）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢湯涌江戸村 ご利用案内（公式）",
+   "url": "https://www.kanazawa-museum.jp/edomura/guide/index.html",
+   "saw": "9:00〜17:30（入園17:00まで）、毎週火曜休み（火曜が休日なら翌平日）、12/29〜1/3休み。一般310円、65歳以上210円、高校生以下無料。1DAYパスポートなど共通観覧券あり。写真等の掲載・三脚の使用は事前許可が必要",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢湯涌江戸村（公式トップ）",
+   "url": "https://www.kanazawa-museum.jp/edomura/",
+   "saw": "江戸時代に建てられた本物の住宅を移築。いずれの住宅も中に入って見学・撮影できる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢湯涌夢二館 ご利用案内（公式）",
+   "url": "https://www.kanazawa-museum.jp/yumeji/guide/index.html",
+   "saw": "9:00〜17:30（入館17:00まで）、毎週火曜休み（休日なら直後の平日）、12/29〜1/3休み。一般・大学生310円、65歳以上210円、高校生以下無料。特別展は料金が異なる場合あり。共通観覧券 1DAYパスポート520円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "湯涌温泉（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/accommodations/detail_10255.html",
+   "saw": "金沢の奥座敷。総湯 白鷺の湯。玉泉湖は周囲500mの人造湖で遊歩道あり、湖畔の氷室小屋に毎年1月に雪を詰め、6月30日に氷室開き。アニメ『花咲くいろは』の舞台のモデル",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "全国共通交通系ICカード（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/tourism-bus/kyotsu/",
+   "saw": "Suicaなどが使えるのは城下まち金沢周遊バスと金沢ライトアップバスだけ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "タッチ決済（北陸鉄道）",
+   "url": "https://www.hokutetsu.co.jp/touch/",
+   "saw": "路線バス（金沢地区）でクレジットカード等のタッチ決済が使える",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場（VISIT KANAZAWA）",
+   "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+   "saw": "9:00〜16:00（店ごとに違う）、年末年始休み。武蔵ヶ辻・近江町市場のバス停から1分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 能加万菜 と成屋",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop74002/",
+   "saw": "7:00〜15:00（Last call 14:30）、年中無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 PETRA BAKE&COFFEE",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop75801/",
+   "saw": "8:00〜16:00、無休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "近江町市場 いきいき亭",
+   "url": "https://ohmicho-ichiba.com/gourmet/shop70401/",
+   "saw": "7:00〜15:00、火曜休み（月曜が祝日なら水曜）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "魚がし食堂（運営の天とてんの店舗情報）",
+   "url": "http://tentoten.co.jp/home.html",
+   "saw": "Rinto店 平日11:00〜15:00（LO14:30）・16:30〜21:00（LO20:30）、土日祝10:45〜21:00（LO20:30）、各種カード・PayPay。中央市場店 昼 平日11:00〜14:30（LO14:00）・土日祝11:00〜15:00（LO14:30）、夜17:00〜21:00（LO20:30）、現金・PayPay、西念4-14-8",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "kanazawa",
+   "name": {
+    "ja": "金沢駅（出発）",
+    "en": "Kanazawa Station (start)"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus stop"
+   },
+   "blurb": {
+    "ja": "湯涌温泉へのバスは1日に数本。朝は近江町市場で食べてから、市場の前のバス停で乗ります。",
+    "en": "Only a few buses a day go to Yuwaku Onsen. Eat at Omicho Market first, then board at the stop outside the market."
+   },
+   "lat": 36.57779,
+   "lng": 136.6491,
+   "text": {
+    "ja": "金沢駅（出発）\n\n平日は9:45ごろ、土日祝は9:00ごろにホテルを出ます。近江町市場までは歩いて15分。\n\n・湯涌温泉へは北鉄バス 12湯涌線（終点「湯涌温泉」まで、金沢駅から50分ほど、630円）。金沢駅の乗り場は東口6番。このマップでは、途中の「武蔵ヶ辻・近江町市場」3番のりばから乗ります（湯涌温泉観光協会・乗換案内）。\n・本数が少ないので、行きと帰りの時刻を先に確かめてください。このマップの時刻は乗換案内の2026年12月3日（木）と5日（土）のダイヤです。\n・払い方：現金か、クレジットカードのタッチ決済（北鉄のICaも可）。Suicaなどの交通系ICカードは、ふつうの路線バスでは使えません（北陸鉄道）。\n・火曜は江戸村と夢二館が休み（祝日なら次の平日）、毎月第3木曜は白鷺の湯が休みです。\n・写真は東口の鼓門。\n\nおすすめ出発時間：平日9:45ごろ・土日祝9:00ごろ",
+    "en": "Kanazawa Station (start)\n\nLeave the hotel around 9:45 on weekdays, 9:00 at weekends. Omicho Market is 15 minutes’ walk.\n\n• Hokutetsu bus line 12 (Yuwaku line) runs to the end of the line, Yuwaku Onsen: about 50 minutes and ¥630 from Kanazawa Station, where it leaves from East Exit stop 6. On this map you board it on the way, at Musashigatsuji / Omicho Market stop 3 (Yuwaku tourist association, route planner).\n• Buses are few, so check the times there and back first. Times on this map are from a route planner for Thu 3 and Sat 5 December 2026.\n• Payment: cash or a contactless credit card (or Hokutetsu’s ICa). Suica and other transport IC cards don’t work on ordinary route buses (Hokutetsu).\n• Edomura and the Yumeji museum close on Tuesdays (the next weekday if a holiday); the bathhouse closes on the third Thursday of each month.\n• Photos: the Tsuzumi-mon gate on the East side.\n\nRecommended departure time: About 9:45 weekdays, 9:00 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "鼓門（金沢駅東口）",
+      "en": "Tsuzumi-mon (East Exit)"
+     },
+     "lat": 36.57779,
+     "lng": 136.6491,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%BC%93%E9%96%80%20%E9%87%91%E6%B2%A2%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "北鉄バスのタッチ決済",
+      "en": "Contactless payment on Hokutetsu buses"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/touch/",
+      "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "湯涌温泉観光協会",
+      "en": "Yuwaku Onsen Tourist Association (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.yuwaku.gr.jp/",
+      "en": "https://yuwaku.gr.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢 ひがし茶屋街と兼六園のマップ",
+      "en": "Kanazawa: teahouses & Kenrokuen map"
+     },
+     "url": {
+      "ja": "../kanazawa-city/",
+      "en": "../kanazawa-city/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始（12月29日〜1月3日）",
+      "en": "New Year (29 Dec–3 Jan)"
+     },
+     "text": {
+      "ja": "江戸村と夢二館は12月29日〜1月3日が休みです（公式サイト）。年末年始のバスの時刻と白鷺の湯の営業は、北陸鉄道と湯涌温泉観光協会で確かめてください。",
+      "en": "Edomura and the Yumeji museum close from 29 December to 3 January (official sites). Check New Year bus times and the bathhouse’s hours with Hokutetsu and the Yuwaku tourist association."
+     },
+     "url": "https://www.yuwaku.gr.jp/",
+     "from": "2026-12-15",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "金沢駅・武蔵ヶ辻→湯涌温泉 630円",
+       "en": "Kanazawa Station / Musashigatsuji → Yuwaku Onsen ¥630"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻と運賃は乗換案内（2026年12月3日・5日）と湯涌温泉観光協会、払い方は北陸鉄道の公式サイトで確かめました。",
+     "en": "Bus times and fares from a route planner (3 and 5 Dec 2026) and the Yuwaku tourist association; payment from Hokutetsu."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kanazawa-1.jpg",
+    "kanazawa-2.jpg",
+    "kanazawa-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "omicho",
+   "name": {
+    "ja": "近江町市場（おうみちょういちば）",
+    "en": "Omicho Market"
+   },
+   "kind": {
+    "ja": "市場（9時ごろから）",
+    "en": "Market (from about 9:00)"
+   },
+   "blurb": {
+    "ja": "金沢の台所。細い通路に魚、カニ、野菜の店と、海鮮丼の食堂が並びます。",
+    "en": "Kanazawa’s kitchen: narrow lanes of fish, crab and vegetable stalls, and small restaurants serving seafood bowls."
+   },
+   "lat": 36.57187,
+   "lng": 136.65578,
+   "text": {
+    "ja": "近江町市場（おうみちょういちば）\n\n湯涌では、公式に時間を確かめられた食事の店が見つかりませんでした。ここでしっかり食べて、パン（PETRA BAKE&COFFEE、8:00〜16:00）などを持って行くと安心です。平日は11:33、土日祝は10:33に、市場の前の「武蔵ヶ辻・近江町市場」3番のりばから12湯涌線へ（湯涌温泉まで42〜47分、630円）。\n\n金沢といえば海鮮。それをいちばんわかりやすく楽しめるのがここです。特に朝がおすすめ。京都の錦市場と比べると、全体的に値段が少し手頃です。\n\n・店はだいたい9:00〜16:00（店ごとに違う）。年末年始は休み（VISIT KANAZAWA）。\n・朝早くから開いている店：能加万菜 と成屋（7:00〜15:00、年中無休）、いきいき亭（7:00〜15:00、火曜休み）、PETRA BAKE&COFFEE（8:00〜16:00、無休）。どれも近江町市場の公式サイトの店舗情報です。\n・金沢駅から歩いて15分、バスなら「武蔵ヶ辻・近江町市場」で降りてすぐ。\n\nおすすめ訪問時間：平日10:00〜11:25・土日祝9:15〜10:25",
+    "en": "Omicho Market\n\nWe couldn’t find a place to eat in Yuwaku with officially confirmed hours, so eat well here and take some bread along (PETRA BAKE&COFFEE, 8:00–16:00). Board the line 12 bus at Musashigatsuji / Omicho Market stop 3, right outside the market: 11:33 on weekdays, 10:33 at weekends (42–47 minutes to Yuwaku Onsen, ¥630).\n\nWhen people think of Kanazawa, they think of seafood, and this is the most straightforward place to enjoy it, especially in the morning. Prices are a little more reasonable overall than at Nishiki Market in Kyoto.\n\n• Stalls are open roughly 9:00–16:00 (each sets its own hours); closed over New Year (VISIT KANAZAWA).\n• Open early: Noka Banzai Tonariya (7:00–15:00, open every day), Ikiiki-tei (7:00–15:00, closed Tuesdays) and PETRA BAKE&COFFEE (8:00–16:00, no closing day), per the market’s official shop pages.\n• 15 minutes’ walk from Kanazawa Station, or get off the bus at Musashigatsuji / Omicho Market.\n\nRecommended visit time: 10:00–11:25 weekdays; 9:15–10:25 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "近江町市場",
+      "en": "Omicho Market"
+     },
+     "lat": 36.57187,
+     "lng": 136.65578,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "近江町市場（店の一覧と時間）",
+      "en": "Omicho Market (shops and hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://ohmicho-ichiba.com/",
+      "en": "https://ohmicho-ichiba.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "近江町市場（VISIT KANAZAWA）",
+      "en": "Omicho Market (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+      "en": "https://visitkanazawa.jp/en/attractions/detail_10030.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "だいたい9:00〜16:00（店ごとに違う）",
+       "en": "About 9:00–16:00 (varies by shop)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "年末年始",
+       "en": "New Year holidays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "市場の時間はVISIT KANAZAWA、朝の店の時間は近江町市場の公式サイトの店舗情報で確かめました。",
+     "en": "Market hours from VISIT KANAZAWA; early-opening shops from the market’s official shop pages."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "omicho-1.jpg",
+    "omicho-2.jpg",
+    "omicho-3.jpg",
+    "omicho-4.jpg",
+    "omicho-5.jpg",
+    "omicho-6.jpg",
+    "omicho-7.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "edomura",
+   "name": {
+    "ja": "金沢湯涌江戸村（かなざわゆわくえどむら）",
+    "en": "Kanazawa Yuwaku Edo Village"
+   },
+   "kind": {
+    "ja": "江戸時代の民家の野外博物館（310円）",
+    "en": "Open-air museum of Edo-period houses (¥310)"
+   },
+   "blurb": {
+    "ja": "加賀藩の農家や商家、武士の家を移してきた野外博物館。どの家も中に入って見学できます。",
+    "en": "An open-air museum of farmhouses, merchant houses and a samurai house moved here from around the old Kaga domain. You can go inside every house."
+   },
+   "caution": {
+    "ja": "火曜休み（祝日なら次の平日）。入園17:00まで",
+    "en": "Closed Tuesdays (next weekday if a holiday). Last entry 17:00"
+   },
+   "lat": 36.49066,
+   "lng": 136.75661,
+   "text": {
+    "ja": "金沢湯涌江戸村（かなざわゆわくえどむら）\n\n平日は12:20、土日祝は11:15に終点「湯涌温泉」に着きます。北へ歩いて5分。家の中をゆっくり見て回ります。\n\n・江戸時代の加賀藩を中心とした民家を移して公開している野外博物館。2010年に農家・武士住宅・商家・宿場問屋・武家門など8棟で開き、2013年に紙漉き農家が加わりました（湯涌温泉観光協会）。どの住宅も、中に入って見学できます（公式サイト）。\n・9:00〜17:30（入園は17:00まで）。火曜休み（火曜が祝日なら次の平日）、12月29日〜1月3日休み。一般310円、65歳以上210円、高校生以下無料（公式サイト）。\n・夢二館にも入るなら、金沢市の文化施設の共通観覧券「1DAYパスポート」（520円）が少しお得です（両館の公式サイト）。\n・バスの終点「湯涌温泉」から北へ歩いて5分ほど。\n・写真は Wikimedia Commons（入口 2013年11月、雪の日 2014年2月）。\n\nおすすめ訪問時間：平日12:25〜13:35・土日祝11:20〜12:40",
+    "en": "Kanazawa Yuwaku Edo Village\n\nThe bus reaches Yuwaku Onsen at 12:20 on weekdays, 11:15 at weekends. Walk 5 minutes north and take your time inside the houses.\n\n• An open-air museum of houses from the Edo-period Kaga domain and around. It opened in 2010 with eight buildings, among them farmhouses, a samurai house, merchant houses, a post-town wholesaler’s house and a samurai gate; a papermaker’s farmhouse was added in 2013 (Yuwaku tourist association). You can go inside every house (official site).\n• 9:00–17:30 (last entry 17:00). Closed Tuesdays (the next weekday if Tuesday is a holiday) and 29 Dec–3 Jan. Adults ¥310, 65 and over ¥210, high-school age and under free (official site).\n• If you also visit the Yumeji museum, Kanazawa’s shared “1DAY Passport” for city cultural facilities (¥520) saves a little (both official sites).\n• About 5 minutes’ walk north of the Yuwaku Onsen bus stop.\n• Photos from Wikimedia Commons (the entrance, November 2013; snow, February 2014).\n\nRecommended visit time: 12:25–13:35 weekdays; 11:20–12:40 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢湯涌江戸村",
+      "en": "Kanazawa Yuwaku Edo Village"
+     },
+     "lat": 36.49066,
+     "lng": 136.75661,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E6%B9%AF%E6%B6%8C%E6%B1%9F%E6%88%B8%E6%9D%91"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "金沢湯涌江戸村（ご利用案内）",
+      "en": "Kanazawa Yuwaku Edo Village (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/edomura/guide/index.html",
+      "en": "https://www.kanazawa-museum.jp/edomura/guide/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢湯涌江戸村（公式トップ）",
+      "en": "Edo Village top page (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/edomura/",
+      "en": "https://www.kanazawa-museum.jp/edomura/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始（12月29日〜1月3日）",
+      "en": "New Year (29 Dec–3 Jan)"
+     },
+     "text": {
+      "ja": "江戸村と夢二館は12月29日〜1月3日が休みです（公式サイト）。年末年始のバスの時刻と白鷺の湯の営業は、北陸鉄道と湯涌温泉観光協会で確かめてください。",
+      "en": "Edomura and the Yumeji museum close from 29 December to 3 January (official sites). Check New Year bus times and the bathhouse’s hours with Hokutetsu and the Yuwaku tourist association."
+     },
+     "url": "https://www.yuwaku.gr.jp/",
+     "from": "2026-12-15",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:30（入園17:00まで）",
+       "en": "9:00–17:30 (last entry 17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般310円、65歳以上210円、高校生以下無料",
+       "en": "Adults ¥310; 65+ ¥210; high-school age and under free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝日なら次の平日）、12月29日〜1月3日",
+       "en": "Tuesdays (next weekday if a holiday); 29 Dec–3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは金沢湯涌江戸村の公式サイト、建物のことは湯涌温泉観光協会で確かめました。",
+     "en": "Hours, fees and closing days from the village’s website; the buildings from the Yuwaku tourist association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "edomura-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Yuwaku_Edomura_Kanazawa_Ishikawa_pref_Japan01bs5.jpg"
+     }
+    },
+    {
+     "file": "edomura-w4.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%91%EF%BC%93.jpg"
+     }
+    },
+    {
+     "file": "edomura-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%91%EF%BC%92.jpg"
+     }
+    },
+    {
+     "file": "edomura-w5.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%91%EF%BC%94.jpg"
+     }
+    },
+    {
+     "file": "edomura-w2.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%91%EF%BC%91.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "onsengai",
+   "name": {
+    "ja": "湯涌温泉の温泉街と湯涌稲荷神社",
+    "en": "Yuwaku Onsen village and Inari Shrine"
+   },
+   "kind": {
+    "ja": "山あいの温泉街（自由に歩ける）",
+    "en": "Hot-spring village in the hills (free)"
+   },
+   "blurb": {
+    "ja": "開湯1300年といわれる「金沢の奥座敷」。短い通りに湯宿が並び、夢二館の横には朱色の鳥居が続く稲荷神社。",
+    "en": "Kanazawa’s quiet hot-spring retreat, said to be 1,300 years old: a short street of inns, and a row of red torii beside the Yumeji museum."
+   },
+   "lat": 36.487,
+   "lng": 136.7565,
+   "text": {
+    "ja": "湯涌温泉の温泉街と湯涌稲荷神社\n\n江戸村から、湯宿の並ぶ通りを南へ。夢二館の横の稲荷神社の鳥居をくぐって。\n\n・養老2年（718年）、傷を癒す白鷺を見た農夫が見つけたと伝わる温泉。加賀藩の藩主も使い、「金沢の奥座敷」と呼ばれてきました。大正の詩人画家・竹久夢二が恋人の彦乃と過ごした湯としても知られます（湯涌温泉観光協会）。\n・アニメ『花咲くいろは』の舞台のモデルになった町としても知られています（VISIT KANAZAWA）。\n・江戸村から湯宿の並ぶ通りを南へ歩いて5分ほどで、夢二館と総湯 白鷺の湯の広場。夢二館のすぐ横に、朱色の鳥居が並ぶ湯涌稲荷神社があります。\n・冬は雪が積もります。滑りにくい靴で。\n・写真は Wikimedia Commons（2013年11月、2014年2月）。\n\nおすすめ訪問時間：平日13:35〜13:50・土日祝12:40〜13:05",
+    "en": "Yuwaku Onsen village and Inari Shrine\n\nFrom Edomura, walk south along the street of inns, and through the torii of the shrine beside the Yumeji museum.\n\n• Legend says a farmer found the spring in 718 after seeing a white heron healing its wounds in the water. The lords of Kaga bathed here, and it became known as Kanazawa’s quiet retreat in the hills. The Taisho-era poet and painter Takehisa Yumeji stayed here with his love, Hikono (Yuwaku tourist association).\n• The village is also known as a model for the setting of the anime “Hanasaku Iroha” (VISIT KANAZAWA).\n• From Edomura, walk about 5 minutes south along the street of inns to the square with the Yumeji museum and the Shirasagi bathhouse. Right beside the museum, a row of red torii leads to Yuwaku Inari Shrine.\n• Snow settles here in winter: wear shoes with grip.\n• Photos from Wikimedia Commons (November 2013 and February 2014).\n\nRecommended visit time: 13:35–13:50 weekdays; 12:40–13:05 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "湯涌温泉（温泉街）",
+      "en": "Yuwaku Onsen"
+     },
+     "lat": 36.487,
+     "lng": 136.7565,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "湯涌稲荷神社",
+      "en": "Yuwaku Inari Shrine"
+     },
+     "lat": 36.48591,
+     "lng": 136.75822,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%B6%8C%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "湯涌温泉観光協会",
+      "en": "Yuwaku Onsen Tourist Association (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.yuwaku.gr.jp/",
+      "en": "https://yuwaku.gr.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "湯涌温泉（VISIT KANAZAWA）",
+      "en": "Yuwaku Onsen (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/accommodations/detail_10255.html",
+      "en": "https://visitkanazawa.jp/en/accommodations/detail_10255.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料（自由に歩ける）",
+       "en": "Free to walk around"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "温泉の歴史は湯涌温泉観光協会、町の紹介はVISIT KANAZAWAで確かめました。",
+     "en": "History from the Yuwaku tourist association; background from VISIT KANAZAWA."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "onsengai-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan01s3.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan05s5.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%93.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w5.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan13n.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w6.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%97.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "yumeji",
+   "name": {
+    "ja": "金沢湯涌夢二館（かなざわゆわくゆめじかん）",
+    "en": "Kanazawa Yuwaku Yumeji-kan Museum"
+   },
+   "kind": {
+    "ja": "竹久夢二の記念館（310円）",
+    "en": "Takehisa Yumeji museum (¥310)"
+   },
+   "blurb": {
+    "ja": "大正の詩人画家・竹久夢二の記念館。夢二が「心の故郷」と書いた湯涌の、総湯のとなりに建っています。",
+    "en": "A museum of the Taisho-era poet and painter Takehisa Yumeji, next to the bathhouse in the village he called the home of his heart."
+   },
+   "caution": {
+    "ja": "火曜休み（祝日なら次の平日）。入館17:00まで",
+    "en": "Closed Tuesdays (next weekday if a holiday). Last entry 17:00"
+   },
+   "lat": 36.48593,
+   "lng": 136.75746,
+   "text": {
+    "ja": "金沢湯涌夢二館（かなざわゆわくゆめじかん）\n\n温泉街の奥の広場に面しています。\n\n・竹久夢二（1884〜1934年）は大正時代を代表する詩人画家。美人画やデザイン、子どもの絵で知られます。夢二は湯涌を「心の故郷」と書き、ここに画室を建てたいと語っていました。館は2000年4月に開きました（湯涌温泉観光協会）。\n・9:00〜17:30（入館は17:00まで）。火曜休み（祝日なら次の平日）、12月29日〜1月3日休み。一般・大学生310円、65歳以上210円、高校生以下無料。特別展のときは料金が変わることがあります（公式サイト）。\n・近くの薬師寺の境内に、夢二が湯涌で詠んだ歌の碑があります。「湯涌なる山ふところの小春日に眼閉ぢ死なむときみのいふなり」（湯涌温泉観光協会）。\n・写真は Wikimedia Commons（外観、2013年11月と2014年2月）。\n\nおすすめ訪問時間：平日13:50〜14:30・土日祝13:05〜13:55",
+    "en": "Kanazawa Yuwaku Yumeji-kan Museum\n\nOn the square at the end of the village street.\n\n• Takehisa Yumeji (1884–1934) was a leading poet and painter of the Taisho era, known for his paintings of women, his designs and his pictures for children. He called Yuwaku the home of his heart and dreamed of building a studio here. The museum opened in April 2000 (Yuwaku tourist association).\n• 9:00–17:30 (last entry 17:00). Closed Tuesdays (the next weekday if a holiday) and 29 Dec–3 Jan. Adults and university students ¥310, 65 and over ¥210, high-school age and under free; special exhibitions may cost more (official site).\n• In the grounds of nearby Yakushi-ji temple stands a stone carved with a poem Yumeji wrote at Yuwaku (Yuwaku tourist association).\n• Photos from Wikimedia Commons (outside, November 2013 and February 2014).\n\nRecommended visit time: 13:50–14:30 weekdays; 13:05–13:55 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢湯涌夢二館",
+      "en": "Kanazawa Yuwaku Yumeji-kan Museum"
+     },
+     "lat": 36.48593,
+     "lng": 136.75746,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E6%B9%AF%E6%B6%8C%E5%A4%A2%E4%BA%8C%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "金沢湯涌夢二館（ご利用案内）",
+      "en": "Yumeji-kan Museum (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/yumeji/guide/index.html",
+      "en": "https://www.kanazawa-museum.jp/yumeji/guide/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢湯涌夢二館（公式トップ）",
+      "en": "Yumeji-kan top page (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kanazawa-museum.jp/yumeji/",
+      "en": "https://www.kanazawa-museum.jp/yumeji/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始（12月29日〜1月3日）",
+      "en": "New Year (29 Dec–3 Jan)"
+     },
+     "text": {
+      "ja": "江戸村と夢二館は12月29日〜1月3日が休みです（公式サイト）。年末年始のバスの時刻と白鷺の湯の営業は、北陸鉄道と湯涌温泉観光協会で確かめてください。",
+      "en": "Edomura and the Yumeji museum close from 29 December to 3 January (official sites). Check New Year bus times and the bathhouse’s hours with Hokutetsu and the Yuwaku tourist association."
+     },
+     "url": "https://www.yuwaku.gr.jp/",
+     "from": "2026-12-15",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:30（入館17:00まで）",
+       "en": "9:00–17:30 (last entry 17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般・大学生310円、65歳以上210円、高校生以下無料",
+       "en": "Adults ¥310; 65+ ¥210; high-school age and under free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝日なら次の平日）、12月29日〜1月3日",
+       "en": "Tuesdays (next weekday if a holiday); 29 Dec–3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは金沢湯涌夢二館の公式サイト、夢二と湯涌の話は湯涌温泉観光協会で確かめました。",
+     "en": "Hours, fees and closing days from the museum’s website; Yumeji and Yuwaku from the Yuwaku tourist association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "yumeji-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Yuwaku_Yumeji-kan_Museum_Kanazawa_Ishikawa_pref_Japan02s3.jpg"
+     }
+    },
+    {
+     "file": "yumeji-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Yuwaku_Yumeji-kan_Museum_Kanazawa_Ishikawa_pref_Japan01s3.jpg"
+     }
+    },
+    {
+     "file": "yumeji-w3.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%94.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "gyokusen",
+   "name": {
+    "ja": "玉泉湖（ぎょくせんこ）と氷室小屋",
+    "en": "Gyokusen-ko pond and the Himuro snow hut"
+   },
+   "kind": {
+    "ja": "温泉街の奥の湖（無料）",
+    "en": "Pond above the village (free)"
+   },
+   "blurb": {
+    "ja": "温泉街の奥の、周り500mほどの小さな湖。ほとりの氷室小屋には、冬の雪を夏まで貯えます。",
+    "en": "A small pond, about 500 m around, at the back of the village. The thatched hut on its shore stores winter snow until summer."
+   },
+   "lat": 36.48353,
+   "lng": 136.75758,
+   "text": {
+    "ja": "玉泉湖（ぎょくせんこ）と氷室小屋\n\n白鷺の湯の広場から南へ歩いて5分ほど。湖をひと回りして、氷室小屋へ。\n\n・周りに遊歩道がある、ひと回り500mほどの人造湖（VISIT KANAZAWA）。\n・江戸時代、加賀藩は冬の雪を「氷室」に貯えて、夏に将軍家へ献上していました。湯涌ではそのならわしを今も続けていて、毎年1月に氷室小屋へ雪を詰め、6月30日の「氷室開き」で取り出します（VISIT KANAZAWA）。\n・白鷺の湯の広場から南へ歩いて5分ほど。冬は雪で足元が悪いことがあります。\n・写真は Wikimedia Commons（湖 2016年10月・2014年2月、氷室小屋 2023年7月・2014年2月）。\n\nおすすめ訪問時間：平日14:35〜14:55・土日祝14:00〜14:40",
+    "en": "Gyokusen-ko pond and the Himuro snow hut\n\nAbout 5 minutes’ walk south of the square. Walk round the pond to the snow hut.\n\n• A man-made pond about 500 m around, with a walking path (VISIT KANAZAWA).\n• In the Edo period the Kaga domain packed winter snow into icehouses (himuro) and sent it to the shogun in summer. Yuwaku keeps the custom: snow goes into the hut every January and is taken out at the Himuro-biraki on 30 June (VISIT KANAZAWA).\n• About 5 minutes’ walk south of the bathhouse square. In winter the path can be snowy.\n• Photos from Wikimedia Commons (the pond, October 2016 and February 2014; the hut, July 2023 and February 2014).\n\nRecommended visit time: 14:35–14:55 weekdays; 14:00–14:40 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "玉泉湖（湯涌）",
+      "en": "Gyokusen-ko (Yuwaku)"
+     },
+     "lat": 36.48353,
+     "lng": 136.75758,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%8E%89%E6%B3%89%E6%B9%96%20%E6%B9%AF%E6%B6%8C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "湯涌温泉（VISIT KANAZAWA）",
+      "en": "Yuwaku Onsen (VISIT KANAZAWA)"
+     },
+     "url": {
+      "ja": "https://visitkanazawa.jp/en/accommodations/detail_10255.html",
+      "en": "https://visitkanazawa.jp/en/accommodations/detail_10255.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "湖と氷室のことはVISIT KANAZAWAで確かめました。",
+     "en": "The pond and the snow hut from VISIT KANAZAWA."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "gyokusen-w1.jpg",
+     "credit": {
+      "author": "ハケ゛ラス・ケイジ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E6%B3%89%E6%B9%96.jpg"
+     }
+    },
+    {
+     "file": "gyokusen-w2.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%99.jpg"
+     }
+    },
+    {
+     "file": "gyokusen-w3.jpg",
+     "credit": {
+      "author": "運動会プロテインパワー",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himuro-Goya%2C_Gyokusen-ko.jpg"
+     }
+    },
+    {
+     "file": "gyokusen-w4.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%98.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "shirasagi",
+   "name": {
+    "ja": "総湯 白鷺の湯（そうゆ しらさぎのゆ）と白鷺の足湯",
+    "en": "Shirasagi-no-yu public bath and footbath"
+   },
+   "kind": {
+    "ja": "共同浴場（490円）・足湯（無料）",
+    "en": "Public bath (¥490), free footbath"
+   },
+   "blurb": {
+    "ja": "温泉街の広場に面した総湯（共同浴場）。前には無料の白鷺の足湯があります。",
+    "en": "The village’s public bathhouse on the main square, with a free footbath in front."
+   },
+   "caution": {
+    "ja": "毎月第3木曜休み。タトゥーの扱いは要確認",
+    "en": "Closed on the third Thursday of each month. Tattoo policy: check first"
+   },
+   "lat": 36.48543,
+   "lng": 136.75755,
+   "text": {
+    "ja": "総湯 白鷺の湯（そうゆ しらさぎのゆ）と白鷺の足湯\n\n平日は、お湯に入って15:57のバスへ（金沢駅16:59着。次は19:45までありません）。土日祝はゆっくり入って、足湯でひと休みしてから16:47のバスへ（金沢駅17:42着）。早めに戻るなら15:30（16:30着）。\n\n・7:00〜22:00、毎月第3木曜休み（臨時休業は湯涌温泉観光協会のお知らせで案内）。大人（中学生以上）490円、小学生130円（湯涌温泉観光協会）。\n・泉質はナトリウム-塩化物・硫酸塩泉（同）。\n・白鷺の足湯は無料、9:00〜21:00、毎月第3木曜休み（同）。\n・タトゥーの扱いは公式に書かれていないので要確認です。タオルの貸し出しや販売も公式に書かれていないので、持って行くと安心です。\n・帰りのバスは、終点「湯涌温泉」から（ここから北へ歩いて5分ほど）。\n・写真は Wikimedia Commons（建物 2013年11月・2014年2月、足湯 2014年2月）。\n\nおすすめ訪問時間：平日15:00〜15:50・土日祝14:45〜16:40",
+    "en": "Shirasagi-no-yu public bath and footbath\n\nOn weekdays, have your bath and catch the 15:57 bus (Kanazawa Station 16:59; the next is not until 19:45). At weekends take your time, rest at the footbath, then catch the 16:47 (arr. 17:42), or the 15:30 (arr. 16:30) to get back earlier.\n\n• 7:00–22:00, closed on the third Thursday of each month (extra closures are posted by the Yuwaku tourist association). Adults (junior-high age and over) ¥490, primary-school children ¥130 (Yuwaku tourist association).\n• The water is a sodium chloride–sulfate spring (same source).\n• The Shirasagi footbath is free, 9:00–21:00, closed on the third Thursday (same source).\n• The tattoo policy isn’t stated officially: check first. Towel rental or sales aren’t mentioned either, so bring one to be safe.\n• The bus back leaves from the Yuwaku Onsen stop, about 5 minutes’ walk north.\n• Photos from Wikimedia Commons (the building, November 2013 and February 2014; the footbath, February 2014).\n\nRecommended visit time: 15:00–15:50 weekdays; 14:45–16:40 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "総湯 白鷺の湯",
+      "en": "Shirasagi-no-yu"
+     },
+     "lat": 36.48543,
+     "lng": 136.75755,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%20%E7%B7%8F%E6%B9%AF%20%E7%99%BD%E9%B7%BA%E3%81%AE%E6%B9%AF"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ゆわくの湯（白鷺の湯・足湯）",
+      "en": "Shirasagi-no-yu (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.yuwaku.gr.jp/spa/",
+      "en": "https://www.yuwaku.gr.jp/spa/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "湯涌温泉観光協会",
+      "en": "Yuwaku Onsen Tourist Association (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.yuwaku.gr.jp/",
+      "en": "https://yuwaku.gr.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "北鉄バスのタッチ決済",
+      "en": "Contactless payment on Hokutetsu buses"
+     },
+     "url": {
+      "ja": "https://www.hokutetsu.co.jp/touch/",
+      "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "7:00〜22:00（足湯9:00〜21:00）",
+       "en": "7:00–22:00 (footbath 9:00–21:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人490円、小学生130円（足湯は無料）",
+       "en": "Adults ¥490; children ¥130 (footbath free)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "毎月第3木曜",
+       "en": "Third Thursday of each month"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "湯涌温泉→金沢駅：平日15:57・19:45、土日祝15:30・16:47・18:14",
+       "en": "To Kanazawa Station: weekdays 15:57, 19:45; weekends 15:30, 16:47, 18:14"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは湯涌温泉観光協会の公式サイト、帰りのバスは乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Hours, fees and closing days from the Yuwaku tourist association; buses from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "shirasagi-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:131109_Yuwaku_Onsen_Kanazawa_Ishikawa_pref_Japan04s5.jpg"
+     }
+    },
+    {
+     "file": "shirasagi-w2.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%95.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w4.jpg",
+     "credit": {
+      "author": "金沢市",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89%EF%BC%96.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "uogashi",
+   "name": {
+    "ja": "魚がし食堂（うおがししょくどう）",
+    "en": "Uogashi Shokudo"
+   },
+   "kind": {
+    "ja": "海鮮の食堂",
+    "en": "Seafood restaurant"
+   },
+   "blurb": {
+    "ja": "手頃で量が多い海鮮丼と定食。金沢駅の中のRinto店と、少し離れた中央市場店があります。",
+    "en": "Affordable, generous seafood bowls and set meals: one branch inside Kanazawa Station (Rinto) and one at the central market."
+   },
+   "lat": 36.57827,
+   "lng": 136.64776,
+   "text": {
+    "ja": "魚がし食堂（うおがししょくどう）\n\n帰りのバスは兼六園下や武蔵ヶ辻を通って、金沢駅に着きます（終点の金沢駅東口降車場）。駅の中のRinto店は平日16:30から夜の営業。\n\n金沢に来たら、海鮮はぜひ。このお店は手頃で量が多く、満足度がとても高い、おすすめの店です。\n\nRinto店（金沢駅）は、アクセスは抜群ですが、1時間ほど待つこともあります。日本の電話番号があれば、受付のときに「離れて待つ」を選ぶと、順番が近づいたら自動で電話がかかってきます。駅のカフェや本屋で待てるので便利です。\n\n中央市場店は駅から少し離れていてバスに乗る必要がありますが、こちらもとてもおすすめです。Rinto店より待たずに入れることが多く、少し手頃で量も多め。メニューも少し違います。\n\n・Rinto店：平日 11:00〜15:00（ラストオーダー14:30）・16:30〜21:00（ラストオーダー20:30）、土日祝 10:45〜21:00（ラストオーダー20:30）。カード・PayPay可。\n・中央市場店：昼 平日11:00〜14:30・土日祝11:00〜15:00、夜17:00〜21:00（ラストオーダー20:30）。支払いは現金かPayPay。金沢駅西口から歩いて20分、または西口6番のバスで「西念西」まで3分（250円）、そこから歩いて5分。\n・時間は運営する天とてんの公式サイトの店舗情報。\n\nおすすめ訪問時間：平日17:05〜・土日祝17:45〜",
+    "en": "Uogashi Shokudo\n\nThe bus back passes Kenrokuen-shita and Musashigatsuji on its way to Kanazawa Station (East Exit). The Rinto branch inside the station opens for dinner at 16:30 on weekdays.\n\nIf you come to Kanazawa, seafood is a must. This restaurant is affordable, the portions are generous and it is highly recommended.\n\nThe Rinto branch (Kanazawa Station) has unbeatable access, but the wait can sometimes be around an hour. If you have a Japanese phone number, when you get your queue ticket you can choose to wait away from the restaurant, and they’ll call you when your turn is close — so you can wait in a station café or bookstore.\n\nThe Central Wholesale Market branch is a little farther from the station and needs a bus, but it is highly recommended too: you can usually walk straight in, it is a little cheaper, the portions are a little larger and the menu is slightly different.\n\n• Rinto: weekdays 11:00–15:00 (last order 14:30) and 16:30–21:00 (last order 20:30); weekends and holidays 10:45–21:00 (last order 20:30). Cards and PayPay.\n• Central Market: lunch 11:00–14:30 weekdays, 11:00–15:00 weekends and holidays; dinner 17:00–21:00 (last order 20:30). Cash or PayPay only. 20 minutes’ walk from the station’s West Exit, or 3 minutes by bus from West Exit stop 6 to Sainen-nishi (¥250) and 5 minutes on foot.\n• Hours from the operator Tentoten’s official shop list.\n\nRecommended visit time: From 17:05 weekdays; 17:45 weekends"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "魚がし食堂 Rinto店（金沢駅）",
+      "en": "Uogashi Shokudo Rinto (Kanazawa Station)"
+     },
+     "lat": 36.57827,
+     "lng": 136.64776,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20Rinto%E5%BA%97%20%E9%87%91%E6%B2%A2"
+    },
+    {
+     "label": {
+      "ja": "魚がし食堂 中央市場店",
+      "en": "Uogashi Shokudo Central Market"
+     },
+     "lat": 36.58645,
+     "lng": 136.63345,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4%E5%BA%97%20%E9%87%91%E6%B2%A2"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "魚がし食堂（天とてん 店舗情報）",
+      "en": "Uogashi Shokudo (operator’s shop list, Japanese)"
+     },
+     "url": {
+      "ja": "http://tentoten.co.jp/home.html",
+      "en": "http://tentoten.co.jp/home.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢百番街 魚がし食堂",
+      "en": "Kanazawa Hyakubangai: Uogashi Shokudo (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.100bangai.co.jp/shop/detail.php?id=416",
+      "en": "https://www.100bangai.co.jp/shop/detail.php?id=416"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "Rinto店 平日11:00〜15:00・16:30〜21:00、土日祝10:45〜21:00",
+       "en": "Rinto: weekdays 11:00–15:00 and 16:30–21:00; weekends/holidays 10:45–21:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "中央市場店 昼11:00〜（平日14:30・土日祝15:00まで）、夜17:00〜21:00",
+       "en": "Central Market: lunch from 11:00 (to 14:30 weekdays, 15:00 weekends), dinner 17:00–21:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と支払い方法は、運営する天とてんの公式サイトと金沢百番街のページで確かめました。",
+     "en": "Hours and payment from the operator Tentoten’s website and the Kanazawa Hyakubangai page."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "uogashi-1.jpg",
+    "uogashi-2.jpg",
+    "uogashi-3.jpg",
+    "uogashi-4.jpg",
+    "uogashi-5.jpg",
+    "uogashi-6.jpg",
+    "uogashi-7.jpg",
+    "uogashi-8.jpg",
+    "uogashi-9.jpg"
+   ]
+  }
+ ]
+}
