@@ -1062,12 +1062,12 @@ window.GUIDE = {
    "body": {
     "ja": [
      "宮島のまん中にある標高535mの山です。山頂の展望台からは、瀬戸内海の島々がぐるりと見渡せます。厳島神社だけで帰る人が多いので、時間があればぜひ上まで。",
-     "紅葉谷（もみじだに）駅からロープウエーを乗り継いで獅子岩駅へ。そこから山頂までは、坂道と石段を歩いて約30分です。途中の霊火堂（れいかどう）では、弘法大師が修行したときの火が1200年以上燃え続けていると伝わります。",
+     "紅葉谷（もみじだに）駅からロープウエーを乗り継いで獅子岩駅へ。そこから山頂までは、坂道と石段を歩いて約30分です。途中の弘法大師の火を守ってきた霊火堂（れいかどう）は、2026年5月の火事で焼失しました（大聖院の公式サイト、2026年11月確認）。",
      "桟橋から紅葉谷駅までは歩いて約25分。無料の送迎バスもありますが、お昼（12:10〜13:10ごろ）は走っていません。下りの最終は16:30なので、遅くとも14時ごろまでに上り始めると安心です。靴はスニーカーで。"
     ],
     "en": [
      "A 535 m mountain in the middle of Miyajima. From the observatory on top you look out over the islands of the Seto Inland Sea in every direction. Many people leave after Itsukushima Shrine, so if you have time, go up.",
-     "From Momijidani Station, two ropeway rides take you to Shishiiwa Station; from there it is about 30 minutes on foot to the summit, up slopes and stone steps. On the way, the Reikado hall keeps a fire said to have burned for over 1,200 years since Kobo Daishi trained here.",
+     "From Momijidani Station, two ropeway rides take you to Shishiiwa Station; from there it is about 30 minutes on foot to the summit, up slopes and stone steps. On the way, the Reikado hall, which kept Kobo Daishi’s fire, burned down in May 2026 (Daisho-in’s official site, checked November 2026).",
      "Momijidani Station is about 25 min on foot from the pier. There is a free shuttle bus, but it stops around midday (about 12:10–13:10). The last ropeway down is at 16:30, so start up by about 14:00 to be safe. Wear trainers."
     ]
    },
