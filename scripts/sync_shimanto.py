@@ -10,7 +10,7 @@
       early （松山→高知、朝6:49発。しまんトロッコ2号の列車）     = data/routes/shimanto-early.json
       west  （高知→松山、9時半ごろ出発。しまんトロッコ1号の列車） = data/routes/shimanto-west.json
     ?course=west などでも開ける。ボタンの文言は shimanto/js/i18n.js の courseLate・courseEarly・courseWest
-- 「行った」印・回り方・選んだ場所の保存キーはコースごと（kyoto-maps-shimanto-visited-late など）
+- 「行った」印・回り方・選んだ場所の保存キーはコースごと（kyoto-maps-shimanto-visited-late-b など。2026-11-30 に魚浩鮮魚店を足して番号が変わったので末尾に -b）
 - shimanto/js/i18n.js はこのマップ専用なので触らない。テンプレートに新しい文言キーが増えたら、i18n.js に手で足す
 - このマップだけ更新したときは、data_v（データ）と bump（css・js）の数字を上げる
 - 置き換え先が見つからないと途中で止まる（そのときはこのスクリプトを直す）
@@ -19,7 +19,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='shimanto', i18n='SHIMANTO_I18N', count=10, data_v=1, bump=101,
+    id='shimanto', i18n='SHIMANTO_I18N', count=11, data_v=2, bump=102, keyv='-b',   # keyv: 2026-11-30 に魚浩鮮魚店を足して番号が変わった
     head='四万十川と宇和島（松山⇔高知を予土線で移る日）',
     title='四万十川と宇和島｜松山⇔高知を予土線・しまんトロッコで Shimanto &amp; Uwajima MAP',
     desc='松山から高知へ（または高知から松山へ）移る日を、予土線で四万十川に沿って。宇和島で江戸時代の天守と宇和島鯛めし、予土線の窓から四万十川と沈下橋、鰹の港町・久礼でお昼。しまんトロッコの運転日、1枚で途中下車できる乗車券、トイレのない車両、コインロッカーのある駅まで。A travel day between Matsuyama and Kochi along the Shimanto River on the Yodo Line: Uwajima’s original castle keep and sea bream rice, the river and its low bridges from the train, lunch in the bonito port of Kure, with Torocco running days, a stopover ticket, toilet-less cars and coin lockers.',

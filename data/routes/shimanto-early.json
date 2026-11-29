@@ -5,7 +5,7 @@
  "sections": [
   {
    "first": 1,
-   "last": 3,
+   "last": 4,
    "area": {
     "ja": "松山 → 宇和島",
     "en": "Matsuyama → Uwajima"
@@ -16,8 +16,8 @@
    }
   },
   {
-   "first": 4,
-   "last": 5,
+   "first": 5,
+   "last": 6,
    "area": {
     "ja": "予土線",
     "en": "Yodo Line"
@@ -28,8 +28,8 @@
    }
   },
   {
-   "first": 6,
-   "last": 9,
+   "first": 7,
+   "last": 10,
    "area": {
     "ja": "窪川 → 久礼 → 高知",
     "en": "Kubokawa → Kure → Kochi"
@@ -42,18 +42,20 @@
  ],
  "focus": {
   "first": 2,
-  "last": 8
+  "last": 9
  },
  "plan": {
   "_note": "defaultPicks は時間割どおりの組み合わせ。駅と列車のスポットは自動で入る。",
   "defaultMode": "pick",
   "picks": [
    3,
-   7,
-   8
+   4,
+   8,
+   9
   ],
   "defaultPicks": [
-   8
+   4,
+   9
   ],
   "auto": {
    "1": {
@@ -62,16 +64,16 @@
    "2": {
     "always": true
    },
-   "4": {
-    "always": true
-   },
    "5": {
     "always": true
    },
    "6": {
     "always": true
    },
-   "9": {
+   "7": {
+    "always": true
+   },
+   "10": {
     "always": true
    }
   },
@@ -89,13 +91,28 @@
     }
    },
    {
-    "spot": 7,
+    "spot": 3,
     "rule": {
      "any": [
-      7
+      3
      ],
      "andAny": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "お刺身と白ごはんも買う日は、城山は北の登城口のあたりまでにして、9:00にはフジ宇和島店へ（天守の前まで上がると、9:34に間に合いません）。",
+     "en": "If you’re also buying sashimi and rice, go only as far as the north entrance and be at Fuji Uwajima by 9:00 (climbing to the keep won’t leave time for the 9:34)."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "any": [
       8
+     ],
+     "andAny": [
+      9
      ]
     },
     "text": {
@@ -104,13 +121,13 @@
     }
    },
    {
-    "spot": 8,
+    "spot": 9,
     "rule": {
      "any": [
-      7
+      8
      ],
      "andAny": [
-      8
+      9
      ]
     },
     "text": {
@@ -119,13 +136,13 @@
     }
    },
    {
-    "spot": 9,
+    "spot": 10,
     "rule": {
      "any": [
-      7
+      8
      ],
      "andAny": [
-      8
+      9
      ]
     },
     "text": {
@@ -134,13 +151,13 @@
     }
    },
    {
-    "spot": 9,
+    "spot": 10,
     "rule": {
      "any": [
-      7
+      8
      ],
      "none": [
-      8
+      9
      ]
     },
     "text": {
@@ -409,6 +426,18 @@
    "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3912.html",
    "saw": "12月1日17:00、12月15日17:02、12月31日17:10",
    "checked": "2026-11-29"
+  },
+  {
+   "what": "魚浩鮮魚店（オーナーの写真 2026-09-12）",
+   "url": "",
+   "saw": "店の看板「魚浩鮮魚店」。商品のラベル「加工者 株式会社 魚浩 愛媛県宇和島市恵美須町2丁目2-7」。店先の立て看板「7時まで営業」。9:08〜9:10に店内で撮影（土曜）。公式サイトはなく、公式Xは @uokou911（検索で確認。中身はログインが必要で見られなかった）。開く時間・休みは確かめられず要確認",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "フジ宇和島店（フジ公式）",
+   "url": "https://www.the-fuji.com/fuji/store/shop/ehime/fuji_uwajima.php",
+   "saw": "愛媛県宇和島市恵美須町二丁目3番28号。営業時間 9:00〜22:00",
+   "checked": "2026-11-29"
   }
  ],
  "spots": [
@@ -530,8 +559,8 @@
    "lat": 33.225812,
    "lng": 132.567512,
    "text": {
-    "ja": "宇和島駅（うわじま）\n\n宇和島8:14着。9:34の列車まで1時間20分。駅前のヤシの通りを歩いて、列車の中で食べるものと飲み物を買っておきます（トロッコの日は車内販売もあります）。トイレも駅で。\n\n・宇和島から窪川まで通しで走る予土線は、1日4本だけ（5:46・9:34・13:27・17:27発、2026年12月の時刻）。ほかは江川崎か近永止まりです。乗り遅れると、次は4時間後。\n・駅にコインロッカーがあります（JR四国の駅の案内）。窪川駅にはないので、町を歩くあいだの荷物はここで。\n・トイレは改札の中と外にあります。予土線のトロッコ車両とホビートレインの車両にはトイレがないので、乗る前に駅で。\n・写真は2026年9月12日の朝。\n\nおすすめ訪問時間：8:14〜9:25",
-    "en": "Uwajima Station\n\nArrive 8:14, with 80 minutes before the 9:34. Walk the palm-lined street and buy food and drinks for the train (on Torocco days there are sales on board). Use the station toilets before boarding.\n\n• Only four Yodo Line trains a day run all the way to Kubokawa (5:46, 9:34, 13:27, 17:27 in December 2026); the rest stop short at Ekawasaki or Chikanaga. Miss one and the next is four hours later.\n• The station has coin lockers (JR Shikoku station guide). Kubokawa has none, so leave your bags here while you walk the town.\n• Toilets inside and outside the gates. The Torocco car and the Hobby Trains have no toilet, so go before boarding.\n• Photos from the morning of 12 September 2026.\n\nRecommended visit time: 8:14–9:25"
+    "ja": "宇和島駅（うわじま）\n\n宇和島8:14着。9:34の列車まで1時間20分。駅前のヤシの通りや商店街を歩いて、9時になったら、列車の中で食べるお刺身と白ごはんを買いに（トロッコの日は車内販売もあります）。トイレは駅で。\n\n・宇和島から窪川まで通しで走る予土線は、1日4本だけ（5:46・9:34・13:27・17:27発、2026年12月の時刻）。ほかは江川崎か近永止まりです。乗り遅れると、次は4時間後。\n・駅にコインロッカーがあります（JR四国の駅の案内）。窪川駅にはないので、町を歩くあいだの荷物はここで。\n・トイレは改札の中と外にあります。予土線のトロッコ車両とホビートレインの車両にはトイレがないので、乗る前に駅で。\n・写真は2026年9月12日の朝。\n\nおすすめ訪問時間：8:14〜9:25",
+    "en": "Uwajima Station\n\nArrive 8:14, with 80 minutes before the 9:34. Walk the palm-lined street and the arcade, then at 9:00 go and buy sashimi and white rice to eat on the train (on Torocco days there are sales on board). Use the station toilets before boarding.\n\n• Only four Yodo Line trains a day run all the way to Kubokawa (5:46, 9:34, 13:27, 17:27 in December 2026); the rest stop short at Ekawasaki or Chikanaga. Miss one and the next is four hours later.\n• The station has coin lockers (JR Shikoku station guide). Kubokawa has none, so leave your bags here while you walk the town.\n• Toilets inside and outside the gates. The Torocco car and the Hobby Trains have no toilet, so go before boarding.\n• Photos from the morning of 12 September 2026.\n\nRecommended visit time: 8:14–9:25"
    },
    "gmaps": [
     {
@@ -785,6 +814,114 @@
   },
   {
    "no": 4,
+   "id": "uoko",
+   "name": {
+    "ja": "魚浩鮮魚店（お刺身）",
+    "en": "Uokou fish shop (sashimi)"
+   },
+   "kind": {
+    "ja": "町の魚屋さん",
+    "en": "Town fishmonger"
+   },
+   "blurb": {
+    "ja": "安くておいしいお刺身が並ぶ、おすすめの魚屋さん。向かいのスーパーの白ごはんと合わせて、予土線の中のお昼に。",
+    "en": "Recommended: a town fishmonger with cheap, good sashimi. Add white rice from the supermarket opposite for lunch on the Yodo Line."
+   },
+   "caution": {
+    "ja": "開く時間と休みの日は要確認（2026年9月の店先の看板は「7時まで営業」）",
+    "en": "Opening time and closing days unconfirmed (the sign in September 2026 said “open until 7”)"
+   },
+   "lat": 33.22507,
+   "lng": 132.56466,
+   "text": {
+    "ja": "魚浩鮮魚店（お刺身）\n\nフジ宇和島店が開く9:00に白ごはんを買って、向かいの魚浩でお刺身を。9:20には駅へ（歩いて5分）。魚浩が開く時間は要確認です。\n\n・安くておいしいお刺身が並ぶ、おすすめの魚屋さんです。魚やタコのお刺身のほか、ハモの湯引きや手づくりのちらし寿司も。2026年9月の値札では、宇和海産のタコのお刺身が500円、ハモの湯引きが400円（どちらも税込）。\n・お刺身をここで、白ごはんを向かいのフジ宇和島店（9:00〜22:00、フジの公式サイト）で買って、予土線の中で川を見ながら食べるのがおすすめです。お箸やしょうゆがつくかは、買うときに確かめてください。\n・天気のいい日は、公園のベンチで食べるのもおすすめです。ごみは持ち帰ってください。\n・2026年9月の店先の看板は「7時まで営業」。開く時間と休みの日は確かめられませんでした（要確認）。\n・宇和島駅から歩いて5分ほど。\n・1枚目の写真は、お刺身を白ごはんにのせたところ。\n\nおすすめ訪問時間：9:00〜9:20",
+    "en": "Uokou fish shop (sashimi)\n\nBuy white rice at Fuji Uwajima when it opens at 9:00, then sashimi at Uokou opposite. Head to the station by 9:20 (5 minutes’ walk). Uokou’s opening time is unconfirmed.\n\n• Recommended: a town fishmonger with cheap, good sashimi of fish and octopus, plus blanched pike conger (hamo) and home-made chirashi-zushi. Price tags in September 2026: Uwa Sea octopus sashimi ¥500, hamo ¥400 (tax included).\n• Our tip: buy sashimi here and white rice at Fuji Uwajima opposite (9:00–22:00, Fuji’s website), and eat it on the Yodo Line with the river outside. Ask when you buy whether chopsticks and soy sauce come with it.\n• On a fine day, a park bench works well too. Please take your rubbish with you.\n• In September 2026 the sign outside said “open until 7”. Opening time and closing days could not be confirmed (please check).\n• About 5 minutes on foot from Uwajima Station.\n• The first photo shows the sashimi laid on white rice.\n\nRecommended visit time: 9:00–9:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "魚浩鮮魚店",
+      "en": "Uokou fish shop"
+     },
+     "lat": 33.22507,
+     "lng": 132.56466,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E6%B5%A9%E9%AE%AE%E9%AD%9A%E5%BA%97%20%E5%AE%87%E5%92%8C%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "フジ宇和島店",
+      "en": "Fuji Uwajima (supermarket)"
+     },
+     "lat": 33.225036,
+     "lng": 132.564088,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%B8%E5%AE%87%E5%92%8C%E5%B3%B6%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "魚浩鮮魚店（公式X）",
+      "en": "Uokou fish shop (official X, Japanese)"
+     },
+     "url": {
+      "ja": "https://x.com/uokou911",
+      "en": "https://x.com/uokou911"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "フジ宇和島店（公式）",
+      "en": "Fuji Uwajima (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.the-fuji.com/fuji/store/shop/ehime/fuji_uwajima.php",
+      "en": "https://www.the-fuji.com/fuji/store/shop/ehime/fuji_uwajima.php"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "2026年9月の店先の看板では「7時まで営業」。開く時間と休みは要確認",
+       "en": "Sign in September 2026: “open until 7”. Opening time and closing days unconfirmed"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "フジ宇和島店（白ごはん）9:00〜22:00",
+       "en": "Fuji Uwajima (white rice) 9:00–22:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店名と住所は商品のラベル（株式会社 魚浩、恵美須町2丁目2-7）、営業の看板と値札は2026年9月の写真、フジ宇和島店の時間はフジの公式サイト（2026年11月30日）で確かめました。",
+     "en": "Name and address from the product labels; the sign and prices from photos taken in September 2026; Fuji’s hours from its website (30 November 2026)."
+    },
+    "checked": "2026-11-29",
+    "verified": false
+   },
+   "photos": [
+    "uoko-1.jpg",
+    "uoko-2.jpg",
+    "uoko-3.jpg",
+    "uoko-4.jpg",
+    "uoko-5.jpg",
+    "uoko-6.jpg"
+   ]
+  },
+  {
+   "no": 5,
    "id": "yodo",
    "name": {
     "ja": "予土線と江川崎駅（えかわさき）",
@@ -898,7 +1035,7 @@
    ]
   },
   {
-   "no": 5,
+   "no": 6,
    "id": "river",
    "name": {
     "ja": "四万十川の車窓（江川崎〜土佐大正）",
@@ -915,8 +1052,8 @@
    "lat": 33.2145,
    "lng": 132.905,
    "text": {
-    "ja": "四万十川の車窓（江川崎〜土佐大正）\n\n半家10:54、土佐昭和11:08、土佐大正11:42発。トロッコの日は、半家〜土佐大正のあいだだけトロッコ車両に乗れます（座席指定券が要ります）。\n\n・JR四国の案内のとおり、江川崎〜土佐大正のあいだは四万十川に沿って走り、川の流れや沈下橋（大水のときは水の下に沈む、欄干のない橋）が見えます。川は右にも左にも出てくるので、窓の外を両側とも。\n・土佐昭和駅のそばでは、鉄橋・道路の橋・沈下橋が並んで見えます（4枚目、Wikimedia Commons）。\n・写真は2026年9月12日、しまんトロッコ2号の窓から。\n\nおすすめ訪問時間：半家10:54 → 土佐大正11:42（車窓）",
-    "en": "The Shimanto from the train (Ekawasaki–Tosa-Taisho)\n\nHage 10:54, Tosa-Showa 11:08, Tosa-Taisho dep. 11:42. On Torocco days you can ride the trolley car between Hage and Tosa-Taisho (seat ticket required).\n\n• As JR Shikoku says, between Ekawasaki and Tosa-Taisho the line follows the Shimanto: you see the river and its chinka-bashi, low bridges without parapets that go under water in a flood. The river appears on both sides, so watch both windows.\n• Near Tosa-Showa Station a railway bridge, a road bridge and a low chinka-bashi sit side by side (4th photo, Wikimedia Commons).\n• Photos from the Torocco No. 2 on 12 September 2026.\n\nRecommended visit time: Hage 10:54 → Tosa-Taisho 11:42 (from the train)"
+    "ja": "四万十川の車窓（江川崎〜土佐大正）\n\n半家10:54、土佐昭和11:08、土佐大正11:42発。トロッコの日は、半家〜土佐大正のあいだだけトロッコ車両に乗れます（座席指定券が要ります）。宇和島で買ったお刺身は、川を見ながら。\n\n・JR四国の案内のとおり、江川崎〜土佐大正のあいだは四万十川に沿って走り、川の流れや沈下橋（大水のときは水の下に沈む、欄干のない橋）が見えます。川は右にも左にも出てくるので、窓の外を両側とも。\n・土佐昭和駅のそばでは、鉄橋・道路の橋・沈下橋が並んで見えます（4枚目、Wikimedia Commons）。\n・写真は2026年9月12日、しまんトロッコ2号の窓から。\n\nおすすめ訪問時間：半家10:54 → 土佐大正11:42（車窓）",
+    "en": "The Shimanto from the train (Ekawasaki–Tosa-Taisho)\n\nHage 10:54, Tosa-Showa 11:08, Tosa-Taisho dep. 11:42. On Torocco days you can ride the trolley car between Hage and Tosa-Taisho (seat ticket required). Eat the sashimi from Uwajima with the river going by.\n\n• As JR Shikoku says, between Ekawasaki and Tosa-Taisho the line follows the Shimanto: you see the river and its chinka-bashi, low bridges without parapets that go under water in a flood. The river appears on both sides, so watch both windows.\n• Near Tosa-Showa Station a railway bridge, a road bridge and a low chinka-bashi sit side by side (4th photo, Wikimedia Commons).\n• Photos from the Torocco No. 2 on 12 September 2026.\n\nRecommended visit time: Hage 10:54 → Tosa-Taisho 11:42 (from the train)"
    },
    "gmaps": [
     {
@@ -1005,7 +1142,7 @@
    ]
   },
   {
-   "no": 6,
+   "no": 7,
    "id": "kubokawa",
    "name": {
     "ja": "窪川駅（くぼかわ）",
@@ -1105,7 +1242,7 @@
    ]
   },
   {
-   "no": 7,
+   "no": 8,
    "id": "iwamotoji",
    "name": {
     "ja": "岩本寺（いわもとじ）",
@@ -1214,7 +1351,7 @@
    ]
   },
   {
-   "no": 8,
+   "no": 9,
    "id": "kure",
    "name": {
     "ja": "久礼大正町市場（くれ たいしょうまち いちば）",
@@ -1348,7 +1485,7 @@
    ]
   },
   {
-   "no": 9,
+   "no": 10,
    "id": "kochi",
    "name": {
     "ja": "高知駅（到着）",

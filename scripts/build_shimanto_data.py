@@ -6,9 +6,9 @@
   松山のホテルを出て、宇和島で城と鯛めし、予土線で四万十川に沿って窪川へ、夜は高知のホテル。逆向きのコースも。
 - data/routes/shimanto.json        … late ＝松山→高知、9時ごろ出発（最初に開く）：
     松山9:07 宇和海7号→宇和島10:30→宇和島城→かどや 本店でお昼→宇和島13:27 予土線→江川崎→四万十川→窪川15:34→15:56 あしずり12号→高知17:04
-    （天赦園・岩本寺は選んだときだけ）
+    （天赦園・岩本寺・魚浩鮮魚店は選んだときだけ。魚浩はかどやの代わりにお刺身を列車で食べる案）
 - data/routes/shimanto-early.json  … early＝松山→高知、朝6:49発（しまんトロッコ2号の列車）：
-    松山6:49 宇和海3号→宇和島8:14→宇和島9:34 予土線→窪川12:11→12:33 普通→土佐久礼13:01 市場でお昼→14:12 あしずり10号→高知15:05
+    松山6:49 宇和海3号→宇和島8:14→9:00 フジ宇和島店で白ごはん・向かいの魚浩鮮魚店でお刺身（列車の中で食べる）→宇和島9:34 予土線→窪川12:11→12:33 普通→土佐久礼13:01 市場でお昼→14:12 あしずり10号→高知15:05
     （オーナーが 2026-09-12 に実際に回った順。宇和島城・岩本寺は選んだときだけ）
 - data/routes/shimanto-west.json   … west ＝高知→松山、9時半ごろ出発（しまんトロッコ1号の列車）：
     高知9:51 あしずり1号→土佐久礼10:39 市場でお昼→12:41 あしずり3号→窪川12:57→13:15 予土線→江川崎（27分停車）→宇和島16:08
@@ -21,6 +21,7 @@
 - スポットの文章は「名前 → コースごとの時間割（pre）→ 共通の説明（body）→ おすすめの時間」の順に組み立てる
 - 写真：オーナーの写真は images/shimanto/<スポットのid>-<番号>.jpg（写真アプリから。2026-09-12 の宇和島・予土線・窪川、松山駅は2026-09-12、
   高知駅は2025-09-12、久礼は images/kochi/kure-* と kurest-1 の写し＝2025-09-12）。
+  魚浩鮮魚店（uoko-*）は 2026-09-12 のオーナーの写真（1枚目は予土線の中でお刺身を白ごはんにのせたところ）。店名・住所は商品ラベル、「7時まで営業」は店先の看板の写真から。開く時間・休みは要確認（2026-11-30 オーナーの話で追加）。
   宇和島城・天赦園・かどやの鯛めし・岩本寺・土佐昭和の三つの橋は Wikimedia Commons（<スポットのid>-w<番号>.jpg。一覧は scripts/shimanto_web_photos.json）
 """
 import json, os, urllib.parse
@@ -85,6 +86,7 @@ PHOTOS = dict(
     castle=W("castle")[:3] + [W("castle")[4], W("castle")[5], W("castle")[3]] + own("castle", 1),
     tensha=W("tensha"),
     kadoya=W("kadoya"),
+    uoko=own("uoko", 1, 2, 3, 4, 5, 6),
     yodo=own("yodo", 1, 2, 3, 4, 5, 6),
     river=own("river", 1, 2, 3) + W("river") + own("river", 4, 5, 6, 7),
     kubokawa=own("kubokawa", 1, 2, 3),
@@ -132,6 +134,8 @@ U = dict(
     myojin="https://myojinmaru.jp/", myojin_vk="https://visitkochijapan.com/en/taste-of-kochi/10235",
     kochijo="https://kochipark.jp/kochijo/",
     sun_dec="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3912.html",
+    uoko_x="https://x.com/uokou911",
+    fuji="https://www.the-fuji.com/fuji/store/shop/ehime/fuji_uwajima.php",
     kochi_map="../kochi/", matsuyama_map="../matsuyama/",
 )
 
@@ -191,6 +195,8 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("ひろめ市場 2027年の休館日", U["hirome_news"], "2027年1月1日、2月16〜18日、6月9〜10日、10月6〜7日"),
     ("明神丸 本店（Visit Kochi・公式）", U["myojin_vk"], "17:00〜23:30（ラストオーダー23:00）。休みは月曜（公式サイトの2026年12月のお知らせ）"),
     ("日の入り（松山）12月", U["sun_dec"], "12月1日17:00、12月15日17:02、12月31日17:10"),
+    ("魚浩鮮魚店（オーナーの写真 2026-09-12）", "", "店の看板「魚浩鮮魚店」。商品のラベル「加工者 株式会社 魚浩 愛媛県宇和島市恵美須町2丁目2-7」。店先の立て看板「7時まで営業」。9:08〜9:10に店内で撮影（土曜）。公式サイトはなく、公式Xは @uokou911（検索で確認。中身はログインが必要で見られなかった）。開く時間・休みは確かめられず要確認"),
+    ("フジ宇和島店（フジ公式）", U["fuji"], "愛媛県宇和島市恵美須町二丁目3番28号。営業時間 9:00〜22:00"),
 ]]
 
 JR = link("info", "JR四国 列車運行情報", "JR Shikoku service status", U["jr_info"])
@@ -355,6 +361,34 @@ S = dict(
         tip=T("時間と休みは、お店の公式サイト（かどやグループ）と宇和島市観光物産協会の案内で確かめました。",
               "Hours and closures from the restaurant group’s website and the Uwajima tourist association.")),
 
+    uoko=dict(
+        name=T("魚浩鮮魚店（お刺身）", "Uokou fish shop (sashimi)"), kind=T("町の魚屋さん", "Town fishmonger"),
+        caution=T("開く時間と休みの日は要確認（2026年9月の店先の看板は「7時まで営業」）", "Opening time and closing days unconfirmed (the sign in September 2026 said “open until 7”)"),
+        blurb=T("安くておいしいお刺身が並ぶ、おすすめの魚屋さん。向かいのスーパーの白ごはんと合わせて、予土線の中のお昼に。",
+                "Recommended: a town fishmonger with cheap, good sashimi. Add white rice from the supermarket opposite for lunch on the Yodo Line."),
+        lat=33.22507, lng=132.56466,
+        body=T("・安くておいしいお刺身が並ぶ、おすすめの魚屋さんです。魚やタコのお刺身のほか、ハモの湯引きや手づくりのちらし寿司も。2026年9月の値札では、宇和海産のタコのお刺身が500円、ハモの湯引きが400円（どちらも税込）。\n"
+               "・お刺身をここで、白ごはんを向かいのフジ宇和島店（9:00〜22:00、フジの公式サイト）で買って、予土線の中で川を見ながら食べるのがおすすめです。お箸やしょうゆがつくかは、買うときに確かめてください。\n"
+               "・天気のいい日は、公園のベンチで食べるのもおすすめです。ごみは持ち帰ってください。\n"
+               "・2026年9月の店先の看板は「7時まで営業」。開く時間と休みの日は確かめられませんでした（要確認）。\n"
+               "・宇和島駅から歩いて5分ほど。\n"
+               "・1枚目の写真は、お刺身を白ごはんにのせたところ。",
+               "• Recommended: a town fishmonger with cheap, good sashimi of fish and octopus, plus blanched pike conger (hamo) and home-made chirashi-zushi. Price tags in September 2026: Uwa Sea octopus sashimi ¥500, hamo ¥400 (tax included).\n"
+               "• Our tip: buy sashimi here and white rice at Fuji Uwajima opposite (9:00–22:00, Fuji’s website), and eat it on the Yodo Line with the river outside. Ask when you buy whether chopsticks and soy sauce come with it.\n"
+               "• On a fine day, a park bench works well too. Please take your rubbish with you.\n"
+               "• In September 2026 the sign outside said “open until 7”. Opening time and closing days could not be confirmed (please check).\n"
+               "• About 5 minutes on foot from Uwajima Station.\n"
+               "• The first photo shows the sashimi laid on white rice."),
+        gmaps=[gm("魚浩鮮魚店", "Uokou fish shop", 33.22507, 132.56466, "魚浩鮮魚店 宇和島"),
+               gm("フジ宇和島店", "Fuji Uwajima (supermarket)", 33.225036, 132.564088, "フジ宇和島店")],
+        links=[link("official", "魚浩鮮魚店（公式X）", "Uokou fish shop (official X, Japanese)", U["uoko_x"]),
+               link("official", "フジ宇和島店（公式）", "Fuji Uwajima (official, Japanese)", U["fuji"])],
+        rows=[row("hours", "2026年9月の店先の看板では「7時まで営業」。開く時間と休みは要確認", "Sign in September 2026: “open until 7”. Opening time and closing days unconfirmed"),
+              row("hours", "フジ宇和島店（白ごはん）9:00〜22:00", "Fuji Uwajima (white rice) 9:00–22:00")],
+        verified=False,
+        tip=T("店名と住所は商品のラベル（株式会社 魚浩、恵美須町2丁目2-7）、営業の看板と値札は2026年9月の写真、フジ宇和島店の時間はフジの公式サイト（2026年11月30日）で確かめました。",
+              "Name and address from the product labels; the sign and prices from photos taken in September 2026; Fuji’s hours from its website (30 November 2026).")),
+
     yodo=dict(
         name=T("予土線と江川崎駅（えかわさき）", "The Yodo Line and Ekawasaki Station"), kind=T("予土線（しまんとグリーンライン）", "JR Yodo Line (Shimanto Green Line)"),
         caution=T("交通系ICカードは使えない。トロッコ車両とホビートレインにはトイレがない", "No IC cards. No toilet on the Torocco car or the Hobby Trains"),
@@ -489,8 +523,8 @@ S = dict(
 # ---------------------------------------------------------------------------
 LATE = dict(
     file="shimanto.json", course="late",
-    order=["matsuyama", "uwajima", "castle", "tensha", "kadoya", "yodo", "river", "kubokawa", "iwamotoji", "kochi"],
-    picks=["castle", "tensha", "kadoya", "iwamotoji"],
+    order=["matsuyama", "uwajima", "castle", "tensha", "kadoya", "uoko", "yodo", "river", "kubokawa", "iwamotoji", "kochi"],
+    picks=["castle", "tensha", "kadoya", "uoko", "iwamotoji"],
     default=["castle", "kadoya"],
     spots=dict(
         matsuyama=dict(
@@ -513,6 +547,10 @@ LATE = dict(
             pre=T("北の登城口から歩いて10分。お昼のあと駅へ戻って、13:20までに列車へ。列車の中は食べ物が買えないので、飲み物もここで。",
                   "Ten minutes’ walk from the north entrance. After lunch, be back on the platform by 13:20. You can’t buy food on the train, so get drinks now."),
             time=(VIS, "12:05〜12:55", "12:05–12:55")),
+        uoko=dict(
+            pre=T("かどやの代わりに、ここでお刺身、向かいのフジ宇和島店で白ごはんを買って、13:27の列車の中で川を見ながら食べる手もあります。駅まで歩いて5分。",
+                  "Instead of Kadoya, you can buy sashimi here and white rice at Fuji opposite, and eat on the 13:27 train with the river outside. Five minutes’ walk to the station."),
+            time=(VIS, "12:05〜13:15（選んだとき）", "12:05–13:15 (if chosen)")),
         yodo=dict(
             pre=T("13:27発の窪川行き。2026年9月のJR四国の案内では、この列車は「かっぱうようよ号」（トイレなし）。江川崎14:35着、ここから四万十川沿いへ。",
                   "The 13:27 for Kubokawa. JR Shikoku’s September 2026 list has the kappa Hobby Train on this run (no toilet). Ekawasaki at 14:35, where the Shimanto begins."),
@@ -538,29 +576,33 @@ LATE = dict(
 
 EARLY = dict(
     file="shimanto-early.json", course="early",
-    order=["matsuyama", "uwajima", "castle", "yodo", "river", "kubokawa", "iwamotoji", "kure", "kochi"],
-    picks=["castle", "iwamotoji", "kure"],
-    default=["kure"],
+    order=["matsuyama", "uwajima", "castle", "uoko", "yodo", "river", "kubokawa", "iwamotoji", "kure", "kochi"],
+    picks=["castle", "uoko", "iwamotoji", "kure"],
+    default=["uoko", "kure"],
     spots=dict(
         matsuyama=dict(
             pre=T("宇和島9:34発の予土線（トロッコの日は「しまんトロッコ2号」）に合わせて、松山6:49発の特急宇和海3号（自由席）へ。宇和島8:14着、毎日同じ時刻。大街道からは6:27発の路面電車（5系統）でJR松山駅前6:40着なので、切符は前の日に買っておくと安心。駅の近くに泊まると楽です。",
                   "To make the 9:34 Yodo Line train from Uwajima (the Torocco No. 2 on running days), take the 6:49 Uwakai 3 limited express (non-reserved), arriving Uwajima 8:14, same every day. From Okaido, the 6:27 No. 5 streetcar reaches JR Matsuyama-ekimae at 6:40, so buy your ticket the day before. Staying near the station makes this easier."),
             time=(DEP, "松山6:49 → 宇和島8:14", "Matsuyama 6:49 → Uwajima 8:14")),
         uwajima=dict(
-            pre=T("宇和島8:14着。9:34の列車まで1時間20分。駅前のヤシの通りを歩いて、列車の中で食べるものと飲み物を買っておきます（トロッコの日は車内販売もあります）。トイレも駅で。",
-                  "Arrive 8:14, with 80 minutes before the 9:34. Walk the palm-lined street and buy food and drinks for the train (on Torocco days there are sales on board). Use the station toilets before boarding."),
+            pre=T("宇和島8:14着。9:34の列車まで1時間20分。駅前のヤシの通りや商店街を歩いて、9時になったら、列車の中で食べるお刺身と白ごはんを買いに（トロッコの日は車内販売もあります）。トイレは駅で。",
+                  "Arrive 8:14, with 80 minutes before the 9:34. Walk the palm-lined street and the arcade, then at 9:00 go and buy sashimi and white rice to eat on the train (on Torocco days there are sales on board). Use the station toilets before boarding."),
             time=(VIS, "8:14〜9:25", "8:14–9:25")),
         castle=dict(
             pre=T("城山の門は朝6時から開いています。天守の中は9時からなので、この朝は外から。駅から天守まで35分ほどかかるので、9:00には下り始めて9:25までに駅へ。",
                   "The castle hill opens at 6:00, but the keep only at 9:00, so this morning you see it from outside. The keep is about 35 minutes from the station: start down by 9:00 and be back by 9:25."),
             time=(VIS, "8:20〜9:25（選んだとき）", "8:20–9:25 (if chosen)")),
+        uoko=dict(
+            pre=T("フジ宇和島店が開く9:00に白ごはんを買って、向かいの魚浩でお刺身を。9:20には駅へ（歩いて5分）。魚浩が開く時間は要確認です。",
+                  "Buy white rice at Fuji Uwajima when it opens at 9:00, then sashimi at Uokou opposite. Head to the station by 9:20 (5 minutes’ walk). Uokou’s opening time is unconfirmed."),
+            time=(VIS, "9:00〜9:20", "9:00–9:20")),
         yodo=dict(
             pre=T("9:34発の窪川行き（トロッコの日は「しまんトロッコ2号」）。江川崎10:41着・10:45発。トロッコの日は、予約した「にしべん」をここで受け取ります。",
                   "The 9:34 for Kubokawa (Torocco No. 2 on running days). Ekawasaki 10:41–10:45; on Torocco days, collect your pre-ordered Nishiben here."),
             time=(MOV, "宇和島9:34 → 江川崎10:45", "Uwajima 9:34 → Ekawasaki 10:45")),
         river=dict(
-            pre=T("半家10:54、土佐昭和11:08、土佐大正11:42発。トロッコの日は、半家〜土佐大正のあいだだけトロッコ車両に乗れます（座席指定券が要ります）。",
-                  "Hage 10:54, Tosa-Showa 11:08, Tosa-Taisho dep. 11:42. On Torocco days you can ride the trolley car between Hage and Tosa-Taisho (seat ticket required)."),
+            pre=T("半家10:54、土佐昭和11:08、土佐大正11:42発。トロッコの日は、半家〜土佐大正のあいだだけトロッコ車両に乗れます（座席指定券が要ります）。宇和島で買ったお刺身は、川を見ながら。",
+                  "Hage 10:54, Tosa-Showa 11:08, Tosa-Taisho dep. 11:42. On Torocco days you can ride the trolley car between Hage and Tosa-Taisho (seat ticket required). Eat the sashimi from Uwajima with the river going by."),
             time=(VIS, "半家10:54 → 土佐大正11:42（車窓）", "Hage 10:54 → Tosa-Taisho 11:42 (from the train)")),
         kubokawa=dict(
             pre=T("窪川12:11着。12:33発の普通列車で土佐久礼13:01着（430円、乗車券を通しで買っていれば追加なし）。",
@@ -583,8 +625,8 @@ EARLY = dict(
 
 WEST = dict(
     file="shimanto-west.json", course="west",
-    order=["kochi", "kure", "kubokawa", "river", "yodo", "uwajima", "castle", "kadoya", "matsuyama"],
-    picks=["kure", "castle", "kadoya"],
+    order=["kochi", "kure", "kubokawa", "river", "yodo", "uwajima", "castle", "uoko", "kadoya", "matsuyama"],
+    picks=["kure", "castle", "uoko", "kadoya"],
     default=["kure", "castle", "kadoya"],
     spots=dict(
         kochi=dict(
@@ -632,6 +674,10 @@ WEST = dict(
             pre=T("11〜2月は天守が16:00まで、城山の門は17:00に閉まります。夕方は北の登城口のあたりまでにして、日が暮れたら（12月は17時ごろ）ライトアップされた天守を見上げて。3〜10月は門が18:30まで開いているので、天守の前まで上がれます（天守の中は17:00まで）。",
                   "From November to February the keep closes at 16:00 and the castle-hill gates at 17:00. Stay around the north entrance, then look up at the keep lit after dark (sunset about 17:00 in December). From March to October the gates stay open until 18:30, so you can climb to the keep (inside until 17:00)."),
             time=(VIS, "16:15〜17:00", "16:15–17:00")),
+        uoko=dict(
+            pre=T("宇和島に泊まる日の晩ごはんや、松山へ戻る特急の中で食べるなら、かどやの代わりに、ここでお刺身、向かいのフジ宇和島店（22:00まで）で白ごはんを。店先の看板では7時まで。",
+                  "For dinner at your Uwajima hotel, or on the express back to Matsuyama, buy sashimi here instead of eating at Kadoya, with white rice from Fuji opposite (open until 22:00). The shop sign says it is open until 7."),
+            time=(VIS, "17:00〜17:20（選んだとき）", "17:00–17:20 (if chosen)")),
         kadoya=dict(
             caution=T("夜は17:00〜21:00（L.O.20:30）。12月31日・1月1日は休み", "Dinner 17:00–21:00 (L.O. 20:30). Closed 31 Dec and 1 Jan"),
             pre=T("夜の部は17:00から。宇和島鯛めしで晩ごはん。ラストオーダーは20:30。",
@@ -704,7 +750,7 @@ for C in (LATE, EARLY, WEST):
         sections = [
             {"first": 1, "last": N["uwajima"], "area": T("松山 → 宇和島", "Matsuyama → Uwajima"),
              "title": T("特急宇和海で、南の港町へ", "The Uwakai express to a southern port town")},
-            {"first": N["castle"], "last": N["kadoya"], "area": T("宇和島", "Uwajima"),
+            {"first": N["castle"], "last": N["uoko"], "area": T("宇和島", "Uwajima"),
              "title": T("山の上の天守と、宇和島鯛めし", "A hilltop keep and Uwajima sea bream rice")},
             {"first": N["yodo"], "last": N["river"], "area": T("予土線", "Yodo Line"),
              "title": T("四万十川に沿って", "Along the Shimanto")},
@@ -729,7 +775,7 @@ for C in (LATE, EARLY, WEST):
         focus = {"first": N["uwajima"], "last": N["kubokawa"]}
     elif C is EARLY:
         sections = [
-            {"first": 1, "last": N["castle"], "area": T("松山 → 宇和島", "Matsuyama → Uwajima"),
+            {"first": 1, "last": N["uoko"], "area": T("松山 → 宇和島", "Matsuyama → Uwajima"),
              "title": T("朝の特急で宇和島へ", "An early express to Uwajima")},
             {"first": N["yodo"], "last": N["river"], "area": T("予土線", "Yodo Line"),
              "title": T("しまんトロッコの列車で四万十川へ", "The Torocco train along the Shimanto")},
@@ -740,6 +786,9 @@ for C in (LATE, EARLY, WEST):
             h("castle", {"any": ns("castle")},
               "9:34の列車に乗り遅れると、次の窪川行きは13:27。石段は急なので、時間が足りなければ途中で引き返して。",
               "Miss the 9:34 and the next train to Kubokawa is 13:27. The steps are steep: turn back early if time runs short."),
+            h("castle", {"any": ns("castle"), "andAny": ns("uoko")},
+              "お刺身と白ごはんも買う日は、城山は北の登城口のあたりまでにして、9:00にはフジ宇和島店へ（天守の前まで上がると、9:34に間に合いません）。",
+              "If you’re also buying sashimi and rice, go only as far as the north entrance and be at Fuji Uwajima by 9:00 (climbing to the keep won’t leave time for the 9:34)."),
             h("iwamotoji", {"any": ns("iwamotoji"), "andAny": ns("kure")},
               "岩本寺と久礼の両方の日は、窪川13:56の特急で土佐久礼14:11着。市場は15時ごろ閉まる店が多いので急いで。高知へは土佐久礼16:11発→17:04着。",
               "With both the temple and Kure: the 13:56 express reaches Tosa-Kure at 14:11. Many market shops close around 15:00, so hurry. Then Tosa-Kure 16:11 → Kochi 17:04."),
@@ -767,7 +816,7 @@ for C in (LATE, EARLY, WEST):
              "title": T("特急宇和海で松山へ（宇和島に泊まる案も）", "The Uwakai express to Matsuyama (or stay in Uwajima)")},
         ]
         hints = [
-            h("matsuyama", {"none": ns("kadoya")},
+            h("matsuyama", {"none": ns("kadoya", "uoko")},
               "宇和島で晩ごはんを食べない日は、宇和島16:46発の特急宇和海24号で松山18:18着。",
               "Skipping dinner in Uwajima? The 16:46 Uwakai 24 reaches Matsuyama at 18:18."),
         ]

@@ -93,7 +93,7 @@ window.SHIMANTO_I18N = {
         },
         {
           "title": "行きたい場所を入れ替える",
-          "text": "最初は、時間割どおりに回れる場所が選んであります。天赦園・岩本寺、朝のコースの宇和島城は「行きたい」を押すと足せます。"
+          "text": "最初は、時間割どおりに回れる場所が選んであります。天赦園・岩本寺・魚浩鮮魚店（お刺身）、朝のコースの宇和島城は「行きたい」を押すと足せます。"
         },
         {
           "title": "いちばん上のお知らせを読む",
@@ -237,13 +237,13 @@ window.SHIMANTO_I18N = {
       "early": {
         "kicker": "松山から高知へ移る日（朝6:49に出発）",
         "h1": "朝の宇和島から、しまんトロッコの列車で四万十川へ。お昼は鰹の港町・久礼の市場で。",
-        "lead": "宇和島9:34発の予土線は、春〜秋の土日祝にトロッコの車両がつく列車（しまんトロッコ2号）。半家（はげ）から土佐大正までは、窓のない車両で四万十川の風を受けて走ります。窪川で乗りかえて、鰹の一本釣りの港町・久礼（くれ）の市場で鰹のたたきのお昼。高知に15:05に着くので、夕方は高知城やひろめ市場へ。松山を6:49の特急で出ます。トロッコのない冬も、同じ時刻の列車から川が見られます。",
+        "lead": "宇和島9:34発の予土線は、春〜秋の土日祝にトロッコの車両がつく列車（しまんトロッコ2号）。半家（はげ）から土佐大正までは、窓のない車両で四万十川の風を受けて走ります。宇和島の魚屋さんでお刺身、向かいのスーパーで白ごはんを買っておけば、川を見ながら列車の中で食べられます。窪川で乗りかえて、鰹の一本釣りの港町・久礼（くれ）の市場で鰹のたたきのお昼。高知に15:05に着くので、夕方は高知城やひろめ市場へ。松山を6:49の特急で出ます。トロッコのない冬も、同じ時刻の列車から川が見られます。",
         "who": [
           "日帰りではなく、松山と高知のあいだを移る日のマップです（夜は高知に泊まる）",
           "松山6:49発の特急に乗ります。大街道からは6:27の路面電車で、乗りかえは9分",
           "しまんトロッコは春〜秋の運転日だけ（2026年は11月29日まで、次は2027年3月20日から）。トロッコには座席指定券530円",
           "宇和島9:34の列車を逃すと、次の窪川行きは13:27",
-          "列車の中で食べ物が買えるのはトロッコの日だけ。宇和島で買っておく",
+          "列車の中で食べ物が買えるのはトロッコの日だけ。お刺身と白ごはんを宇和島で買っておく",
           "久礼大正町市場は水曜休みの店が多く、15時ごろ閉まる店が多い"
         ],
         "day": [
@@ -262,9 +262,19 @@ window.SHIMANTO_I18N = {
             "time": "8:14",
             "area": "宇和島",
             "title": "ヤシの並ぶ駅前を歩く",
-            "text": "列車で食べるものと飲み物を買っておきます。",
+            "text": "9時までは、駅前の通りと商店街を歩いて。",
             "photo": [
               "uwajima",
+              0
+            ]
+          },
+          {
+            "time": "9:00",
+            "area": "宇和島",
+            "title": "魚屋でお刺身、スーパーで白ごはん",
+            "text": "魚浩鮮魚店と、向かいのフジ宇和島店で。列車の中のお昼に。",
+            "photo": [
+              "uoko",
               0
             ]
           },
@@ -513,7 +523,7 @@ window.SHIMANTO_I18N = {
         },
         {
           "title": "Swap places",
-          "text": "The places that fit the timetable are selected to start with. Tap “Want to go” to add Tenshaen, Iwamoto-ji or, on the early course, Uwajima Castle."
+          "text": "The places that fit the timetable are selected to start with. Tap “Want to go” to add Tenshaen, Iwamoto-ji, the Uokou fish shop (sashimi) or, on the early course, Uwajima Castle."
         },
         {
           "title": "Read the notes at the top",
@@ -657,13 +667,13 @@ window.SHIMANTO_I18N = {
       "early": {
         "kicker": "Moving from Matsuyama to Kochi (leave at 6:49)",
         "h1": "From morning Uwajima on the Torocco train along the Shimanto, with lunch at the market in the bonito port of Kure.",
-        "lead": "The 9:34 Yodo Line train from Uwajima carries an open trolley car on spring-to-autumn weekends and holidays (Shimanto Torocco No. 2). From Hage to Tosa-Taisho you ride in the open air above the Shimanto. Change at Kubokawa for the pole-and-line bonito port of Kure and a seared-bonito lunch in its market. You reach Kochi at 15:05, in time for Kochi Castle or Hirome Market. Leave Matsuyama on the 6:49 express. In winter, without the trolley, the same train still gives you the river.",
+        "lead": "The 9:34 Yodo Line train from Uwajima carries an open trolley car on spring-to-autumn weekends and holidays (Shimanto Torocco No. 2). From Hage to Tosa-Taisho you ride in the open air above the Shimanto. Pick up sashimi at a fishmonger in Uwajima and white rice at the supermarket opposite, and eat on the train with the river outside. Change at Kubokawa for the pole-and-line bonito port of Kure and a seared-bonito lunch in its market. You reach Kochi at 15:05, in time for Kochi Castle or Hirome Market. Leave Matsuyama on the 6:49 express. In winter, without the trolley, the same train still gives you the river.",
         "who": [
           "This is not a day trip: it is the day you move from Matsuyama to Kochi (stay in Kochi tonight)",
           "Take the 6:49 express. From Okaido, the 6:27 streetcar leaves you 9 minutes",
           "The Torocco runs only on set days, spring to autumn (2026 ended on 29 Nov; next from 20 Mar 2027). Seat ticket ¥530",
           "Miss the 9:34 from Uwajima and the next train to Kubokawa is 13:27",
-          "Food is sold on board only on Torocco days: buy something in Uwajima",
+          "Food is sold on board only on Torocco days: buy sashimi and rice in Uwajima",
           "At Kure market many shops close on Wednesdays and around 15:00"
         ],
         "day": [
@@ -682,9 +692,19 @@ window.SHIMANTO_I18N = {
             "time": "8:14",
             "area": "Uwajima",
             "title": "Palm trees outside the station",
-            "text": "Buy food and drinks for the train.",
+            "text": "Until 9:00, walk the station street and the arcade.",
             "photo": [
               "uwajima",
+              0
+            ]
+          },
+          {
+            "time": "9:00",
+            "area": "Uwajima",
+            "title": "Sashimi from a fishmonger, rice from a supermarket",
+            "text": "At Uokou fish shop and Fuji Uwajima opposite: lunch for the train.",
+            "photo": [
+              "uoko",
               0
             ]
           },
