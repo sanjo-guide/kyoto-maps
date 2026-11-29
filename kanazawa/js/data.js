@@ -2157,59 +2157,54 @@ window.GUIDE = {
    },
    "photos": [
     {
+     "f": "toyama-glass-in-1.jpg",
+     "w": 1280,
+     "h": 720,
+     "cap": {
+      "ja": "富山市ガラス美術館の吹き抜け（2階から）",
+      "en": "The atrium of the Toyama Glass Art Museum, from the 2nd floor"
+     }
+    },
+    {
+     "f": "toyama-glass-in-2.jpg",
+     "w": 1280,
+     "h": 720,
+     "cap": {
+      "ja": "上の階から見た吹き抜けと図書館",
+      "en": "The atrium and library from an upper floor"
+     }
+    },
+    {
+     "f": "toyama-glass-in-3.jpg",
+     "w": 1280,
+     "h": 720,
+     "cap": {
+      "ja": "天窓へ向かって重なる木の板",
+      "en": "Timber slats layered up towards the skylight"
+     }
+    },
+    {
+     "f": "toyama-glass-in-4.jpg",
+     "w": 1280,
+     "h": 720,
+     "cap": {
+      "ja": "斜めの木の板と、下の階のエスカレーター",
+      "en": "Slanting timber slats and the escalators below"
+     }
+    },
+    {
      "f": "hq-dt-05-9.jpg",
      "w": 1280,
      "h": 851,
      "cap": {
-      "ja": "富山市ガラス美術館",
-      "en": "Toyama Glass Art Museum"
+      "ja": "富山市ガラス美術館の外観",
+      "en": "The Toyama Glass Art Museum building"
      },
      "credit": {
       "author": "Asturio Cantabrio",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_exterior_in_the_morning_ac_(3).jpg"
      }
-    },
-    {
-     "f": "hq-dt-05-10.jpg",
-     "w": 1280,
-     "h": 848,
-     "cap": {
-      "ja": "富山市ガラス美術館",
-      "en": "Toyama Glass Art Museum"
-     },
-     "credit": {
-      "author": "極地狐",
-      "license": "CC BY 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Toyama_Glass_Art_Museum_-_Dec_11,_2015_(1).jpg"
-     }
-    },
-    {
-     "f": "toyama-2.jpg",
-     "cap": {
-      "en": "Glass Art Museum (TOYAMA Kirari)",
-      "ja": "富山市ガラス美術館（TOYAMAキラリ）"
-     },
-     "w": 552,
-     "h": 310
-    },
-    {
-     "f": "toyama-3.jpg",
-     "cap": {
-      "en": "Glass Art Museum (TOYAMA Kirari)",
-      "ja": "富山市ガラス美術館（TOYAMAキラリ）"
-     },
-     "w": 552,
-     "h": 310
-    },
-    {
-     "f": "toyama-4.jpg",
-     "cap": {
-      "en": "Glass Art Museum (TOYAMA Kirari)",
-      "ja": "富山市ガラス美術館（TOYAMAキラリ）"
-     },
-     "w": 552,
-     "h": 310
     }
    ]
   },

@@ -1,0 +1,1153 @@
+{
+ "id": "fukui",
+ "course": "late",
+ "_note": "福井（金沢から日帰り。fukui/ のページ専用。形は eizan-line.json と同じ）。「東尋坊と三国・あわら温泉」。金沢9:05→芦原温泉9:31→バス9:40→雄島10:12→11:12のバス→東尋坊（お昼）→13:17のバス→三國湊北前通り13:25→三国15:11→あわら湯のまち15:19→芦湯・セントピアあわら→バス17:53→芦原温泉18:08→金沢。写真はオーナーの写真（2024-12・2025-06・2026-11）と、東尋坊・雄島・旧森田銀行・養浩館庭園の昼は Wikimedia Commons（一覧は scripts/fukui_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_fukui_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "金沢 → 芦原温泉",
+    "en": "Kanazawa → Awara-Onsen"
+   },
+   "title": {
+    "ja": "新幹線で26分、駅前からバス",
+    "en": "26 minutes by Shinkansen, then the bus"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "越前海岸",
+    "en": "Echizen coast"
+   },
+   "title": {
+    "ja": "朱色の橋の雄島と、東尋坊の断崖",
+    "en": "Oshima’s red bridge and the Tojinbo cliffs"
+   }
+  },
+  {
+   "first": 5,
+   "last": 5,
+   "area": {
+    "ja": "三国",
+    "en": "Mikuni"
+   },
+   "title": {
+    "ja": "北前船の港町を歩く",
+    "en": "An old Kitamaebune port"
+   }
+  },
+  {
+   "first": 6,
+   "last": 7,
+   "area": {
+    "ja": "あわら温泉",
+    "en": "Awara Onsen"
+   },
+   "title": {
+    "ja": "足湯と総湯、それから金沢へ",
+    "en": "Foot bath, public bath, then back to Kanazawa"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 7
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。自動で入るのは auto の場所。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "7": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "三国に寄らないなら、東尋坊13:24か14:24のバスでセントピアあわら13:51・14:51着（平日。土日祝は30分おき）。",
+     "en": "Skipping Mikuni? From Tojinbo, the 13:24 or 14:24 bus reaches Saint-Pia Awara at 13:51 / 14:51 (weekdays; every 30 minutes at weekends)."
+    }
+   },
+   {
+    "spot": 4,
+    "rule": {
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "雄島に寄らないなら、9:40のバスで東尋坊10:17着。三国まで時間に余裕ができます。",
+     "en": "Skipping Oshima? The 9:40 bus reaches Tojinbo at 10:17, leaving more time for Mikuni."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/fukui/",
+ "sources": [
+  {
+   "what": "金沢→芦原温泉 9時ごろ（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%87%91%E6%B2%A2&to=%E8%8A%A6%E5%8E%9F%E6%B8%A9%E6%B3%89&y=2026&m=12&d=03&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "つるぎ13号 金沢9:05→芦原温泉9:31（自由席2,860円＝乗車券990円＋特急1,870円）。在来線8:36→9:40（1,260円）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "芦原温泉→金沢 夕方〜夜（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%8A%A6%E5%8E%9F%E6%B8%A9%E6%B3%89&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=18&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "新幹線18:08→18:35、19:09→19:36、20:09→20:36、21:13→21:40。在来線18:24→19:34、19:29→20:32、20:35→21:39（1,260円）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福井→金沢 夕方〜夜（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E4%BA%95&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=17&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "つるぎ（自由席3,210円）17:59→18:35、19:00→19:36、20:00→20:36、20:40→21:06、22:03→22:39、22:49→23:25（最終）。かがやき（全席指定）17:31・18:54・20:33。在来線の最終22:10→23:31。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "あわら湯のまち→金沢（えちぜん鉄道経由）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E3%81%82%E3%82%8F%E3%82%89%E6%B9%AF%E3%81%AE%E3%81%BE%E3%81%A1&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=19&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "あわら湯のまち19:49→福井→金沢21:40、20:49→22:39（えちぜん鉄道＋新幹線）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "三国→あわら湯のまち（えちぜん鉄道）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%B8%89%E5%9B%BD%28%E7%A6%8F%E4%BA%95%E7%9C%8C%29&to=%E3%81%82%E3%82%8F%E3%82%89%E6%B9%AF%E3%81%AE%E3%81%BE%E3%81%A1&y=2026&m=12&d=03&hh=14&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:11→15:19、15:41→15:49（300円、30分おき）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス 東尋坊線 85・97系統（2024年10月1日改正）",
+   "url": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/",
+   "saw": "芦原温泉駅→雄島→東尋坊：平日9:40→10:12→10:17（97系統、あわら湯のまち9:48）、以後毎時40分発。土日祝は9:10・9:40から30分おき。東尋坊→三國湊北前通り→三国駅：平日は東尋坊の毎時17分発（13:17→13:25→13:27）、土日祝は17分・47分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス 東尋坊線 84・96系統（2024年10月1日改正）",
+   "url": "https://bus.keifuku.co.jp/rosen-list/rosen-time/84/",
+   "saw": "龍翔博物館前→三国駅→東尋坊→雄島→セントピアあわら→芦原温泉駅：平日 東尋坊の毎時24分発（13:24→セントピアあわら13:51）。あわら湯のまち駅→芦原温泉駅：15:53→16:08、16:53→17:08、17:53→18:08、18:53→19:08（最終）。土日祝は16:23→16:38も",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス 東尋坊線の運賃表（2024年10月1日）",
+   "url": "https://bus.keifuku.co.jp/contents/wp-content/uploads/2024/09/%E2%97%8F%E9%81%8B%E8%B3%83%E8%A1%A884%E3%83%BB85%E3%83%BB96%E3%83%BB97%E6%9D%B1%E5%B0%8B%E5%9D%8A%E7%B7%9A%E3%80%8020241001%E3%80%80.pdf",
+   "saw": "芦原温泉駅→雄島710円、雄島→東尋坊190円、東尋坊→三国駅280円、芦原温泉駅→あわら湯のまち駅300円、あわら湯のまち駅→東尋坊570円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス 芦原丸岡永平寺線（2026年4月1日改正）",
+   "url": "https://bus.keifuku.co.jp/rosen-list/rosen-time/87/",
+   "saw": "芦原温泉駅9:45→丸岡城10:03→永平寺10:44、10:25→10:43→11:24（毎日）。平日は10:55→11:13→11:54、11:55・12:55・14:55も。土日祝は11:25・12:30・13:25・14:25。永平寺→芦原温泉駅：11:15・12:15・13:15・14:15・15:15発（土日祝は16:15も、芦原温泉駅は1時間後）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス 芦原丸岡永平寺線の運賃表（2023年10月1日）",
+   "url": "https://bus.keifuku.co.jp/contents/wp-content/uploads/2023/09/%E3%80%8720231001%E3%80%80%E9%81%8B%E8%B3%83%E8%A1%A8%E8%8A%A6%E5%8E%9F%E4%B8%B8%E5%B2%A1%E6%B0%B8%E5%B9%B3%E5%AF%BA%E7%B7%9A%E3%80%81%E9%87%91%E6%B4%A5%E9%AB%98%E6%A0%A1%E7%B7%9A.pdf",
+   "saw": "芦原温泉駅→丸岡城570円、丸岡城→永平寺800円、芦原温泉駅→永平寺1,150円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "特急永平寺ライナー（京福バス、2026年10月1日改正）",
+   "url": "https://bus.keifuku.co.jp/rosen-season/eiheiji-liner/",
+   "saw": "福井駅東口→永平寺：9:50・10:50・11:50・12:50・13:50・14:50（土日祝は8:40も）、約28分。永平寺→福井駅東口：10:40・11:30・12:30・13:30・14:30・15:30・16:20、約29分。大人1,000円（2026年10月から）。座席定員制・予約なし。交通系ICカード・クレジットカードのタッチ決済可。永平寺からの乗車券は「一休」「井の上」で",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京福バス ICカード",
+   "url": "https://bus.keifuku.co.jp/rosen/iccard/",
+   "saw": "路線バスで10種類の交通系ICカード（ICOCA、Suica、PASMO など）が使える。PiTaPa のポストペイは不可",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "東尋坊2日フリーきっぷ（京福バス）",
+   "url": "https://bus.keifuku.co.jp/rosen-deals-ticket/1189/",
+   "saw": "大人1,500円。東尋坊線・金津本荘線が2日間乗り放題。販売：JR芦原温泉駅アフレア内の観光案内所、えちぜん鉄道あわら湯のまち駅、ケイカン交通",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "永平寺・丸岡城・東尋坊2日フリーきっぷ（京福バス）",
+   "url": "https://bus.keifuku.co.jp/rosen-deals-ticket/1191/",
+   "saw": "大人2,600円（2026年10月1日から）。販売：福井駅東口バスチケットセンター、JR芦原温泉駅アフレア内の観光案内所 ほか",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "えちぜん鉄道のICOCA（2024年10月）",
+   "url": "https://trafficnews.jp/post/134833",
+   "saw": "2024年10月11日から、えちぜん鉄道の勝山永平寺線・三国芦原線でICOCAなど全国相互利用の交通系ICカード",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "雄島（さかい旅ナビ・坂井市公式観光ガイド）",
+   "url": "https://kanko-sakai.com/spot/k006/",
+   "saw": "周囲2km・標高27m。224mの朱塗りの橋、78段の石段の先に大湊神社。島をひと回りする遊歩道は約1km。2月〜5月上旬に椿の花",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "荒磯遊歩道（さかい旅ナビ）",
+   "url": "https://kanko-sakai.com/spot/k008/",
+   "saw": "米ケ脇から東尋坊を経て雄島近くまで約4km。文学碑が点在",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "東尋坊（福いろ・福井市公式観光サイト）",
+   "url": "https://fuku-iro.jp/spot/detail_10144.html",
+   "saw": "散策は24時間自由。東尋坊商店街 9:00〜17:00（冬は16時ごろまで。店により違う）。遊覧船 大人2,000円。三国駅から京福バスで約15分、芦原温泉駅から約45分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "東尋坊観光遊覧船（公式）",
+   "url": "http://www.toujinbou-yuransen.jp/",
+   "saw": "1周30分。4/1〜10/31 9:00〜16:00、11/1〜3/31 9:00〜15:30（受付は5分前締切）。15〜20分の待ち時間で出航、平日の12時前後に30分休憩。12月29日〜1月31日は全便運休。毎週水曜定休。大人2,000円・小学生1,000円。天候で欠航・乗り場変更あり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "旧森田銀行本店（福いろ）",
+   "url": "https://fuku-iro.jp/spot/detail_10038.html",
+   "saw": "大正9年建設、県内最古の鉄筋コンクリート造り。9:00〜17:00、月曜（祝日は除く）と年末年始休み、無料。三国駅から徒歩7分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "三國湊レトロ（福いろ）",
+   "url": "https://fuku-iro.jp/spot/detail_10043.html",
+   "saw": "三国湊町家館 9:00〜17:00、水曜（祝日は開館）・12/29〜1/3休み、無料、休憩所とレンタサイクル。三国駅から徒歩7分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "あわら温泉 日帰り入浴（あわら市観光協会、2026年9月現在）",
+   "url": "https://awara.info/cat_contents/awara-onsen-day-trip-bathing",
+   "saw": "総湯セントピアあわら 大人600円、入浴10:00〜23:00（最終受付22:30）、食事11:00〜14:00・17:00〜20:00（LO19:30）、毎月第3火曜休み（祝日なら翌日）。旅館の日帰り入浴は各旅館に電話で",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "あわら温泉 芦湯（あわら市観光協会）",
+   "url": "https://awara.info/cat_course/awara-onsen-walking-spots",
+   "saw": "あわら湯のまち広場の無料の足湯。7:00〜23:00。温度の違う5つの浴槽、タオルの自動販売機あり。あわら湯のまち駅から徒歩約2分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "越前がに（あわら市観光協会）",
+   "url": "https://awara.info/cat_contents/echizen-gani-crab-awara-onsen",
+   "saw": "11月6日に漁が解禁",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "丸岡城（公式）",
+   "url": "https://maruoka-castle.jp/information/",
+   "saw": "入城料 大人450円（一筆啓上日本一短い手紙の館も入れる）、8:30〜17:00（最終入場16:30）、年中無休。※いまは天守改修工事中",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "丸岡城天守保存修理工事の予定（坂井市、2026年11月26日更新）",
+   "url": "https://www.city.fukui-sakai.lg.jp/bunka/schedyule_202612.html",
+   "saw": "2026年12月1日〜11日は天守に入れない。12月12日〜2027年1月17日、2月6日〜（予定）は1階の一部制限、2・3階は見学できるが窓から外は見えない。1月18日〜2月5日は入れない。工事の進み方で変わることあり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大本山永平寺 参拝（公式）",
+   "url": "https://daihonzan-eiheiji.com/sanpai.html",
+   "saw": "開門8:30、閉門16:30（16:00までに来寺）。拝観料 大人700円、小中学生300円。受付（総受処）8:30〜16:30。建物内は階段が多い",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大本山永平寺 年末年始の参拝（公式）",
+   "url": "https://daihonzan-eiheiji.com/news41.html",
+   "saw": "12月31日は通常どおり。1月1日は8:30〜16:00で拝観料無料。1月2日から通常",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "名勝 養浩館庭園（福井市）",
+   "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+   "saw": "福井藩主松平家の別邸の庭園、昭和57年に国の名勝。3月1日〜11月5日 9:00〜19:00、11月6日〜2月末日 9:00〜17:00（入園は閉園30分前まで）。休園 12月28日〜1月4日。一般220円。福井駅から徒歩約15分。4〜10月は早朝無料開園",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ヨーロッパ軒 総本店（福いろ）",
+   "url": "https://fuku-iro.jp/gourmet/detail_10645.html",
+   "saw": "福井市順化1-7-4、11:00〜19:50、月曜（祝日は営業）・火曜休み、JR福井駅から徒歩10分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "熟成とんかつ 天膳 ハピリン店（福いろ）",
+   "url": "https://fuku-iro.jp/gourmet/detail_10580.html",
+   "saw": "JR福井駅を出てすぐのハピリン1階、10:30〜21:30",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "越前大仏（福いろ）",
+   "url": "https://fuku-iro.jp/spot/detail_10016.html",
+   "saw": "勝山市。通常期8:00〜17:00（最終入館16:30）、冬季9:00〜16:00（15:30）、大人500円、現金のみ。えちぜん鉄道勝山駅からコミュニティバス、越前大仏前から徒歩8分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福井県立恐竜博物館（観覧券）",
+   "url": "https://www.dinosaur.pref.fukui.jp/guide/ticket.html",
+   "saw": "観覧券は日時指定の事前購入（事前決済）が原則",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "永平寺口→勝山（えちぜん鉄道）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B0%B8%E5%B9%B3%E5%AF%BA%E5%8F%A3&to=%E5%8B%9D%E5%B1%B1&y=2026&m=12&d=03&hh=12&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:50→13:19、13:20→13:48（約29分、620円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の出・日の入り（福井）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s1912.html",
+   "saw": "日の入り 12/1 16:41",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "kanazawa",
+   "name": {
+    "ja": "金沢駅（出発）",
+    "en": "Kanazawa Station (start)"
+   },
+   "kind": {
+    "ja": "駅（北陸新幹線）",
+    "en": "Station (Hokuriku Shinkansen)"
+   },
+   "blurb": {
+    "ja": "新幹線で芦原温泉（あわらおんせん）まで26分。そこからバスで福井の海へ、お寺へ。",
+    "en": "26 minutes by Shinkansen to Awara-Onsen, then buses to Fukui’s coast or its temples."
+   },
+   "lat": 36.57807,
+   "lng": 136.647904,
+   "text": {
+    "ja": "金沢駅（出発）\n\n海のコースです。雄島と東尋坊の断崖、北前船の港町・三国を回って、夕方はあわら温泉。永平寺と丸岡城は、もう一つのコースで。\n\n・北陸新幹線のつるぎは自由席で2,860円（乗車券990円＋特急券1,870円）。きっぷを券売機で買って乗ります。\n・在来線（IRいしかわ鉄道・ハピラインふくい）でも芦原温泉まで1時間ほど（1,260円）ですが、朝は9:40着でバスに間に合わないので、行きは新幹線で。\n・写真は金沢駅の鼓門（つづみもん）。2024年9月と2026年3月。\n\nおすすめ出発時間：金沢9:05（つるぎ13号）→芦原温泉9:31",
+    "en": "Kanazawa Station (start)\n\nThe coastal course: Oshima island, the Tojinbo cliffs and the old port of Mikuni, then Awara Onsen in the evening. Eiheiji and Maruoka Castle are in the other course.\n\n• The Tsurugi Shinkansen is ¥2,860 in a non-reserved seat (¥990 fare + ¥1,870 express). Buy a ticket at the machines.\n• The local line (IR Ishikawa / Hapi-Line Fukui) also reaches Awara-Onsen in about an hour (¥1,260), but in the morning it arrives at 9:40, too late for the buses, so take the Shinkansen out.\n• Photos: the Tsuzumi-mon gate of Kanazawa Station, September 2024 and March 2026.\n\nRecommended departure time: Kanazawa 9:05 (Tsurugi 13) → Awara-Onsen 9:31"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢駅",
+      "en": "Kanazawa Station"
+     },
+     "lat": 36.57807,
+     "lng": 136.647904,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（電車の時刻）",
+      "en": "Route planner (train times, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/",
+      "en": "https://transit.yahoo.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "金沢9:05→芦原温泉9:31（つるぎ13号、平日・土日とも）",
+       "en": "Kanazawa 9:05 → Awara-Onsen 9:31 (Tsurugi 13, every day)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "新幹線 自由席2,860円",
+       "en": "Shinkansen ¥2,860 non-reserved"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で、2026年12月3日（木）と5日（土）のダイヤを確かめました。北陸新幹線は2027年3月ごろダイヤ改正があるはずです。",
+     "en": "Times and fares from a route planner for 3 and 5 December 2026. The Hokuriku Shinkansen timetable usually changes around March."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "kanazawa-1.jpg",
+    "kanazawa-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "awarast",
+   "name": {
+    "ja": "芦原温泉駅（バスのりば）",
+    "en": "Awara-Onsen Station (bus stops)"
+   },
+   "kind": {
+    "ja": "新幹線の駅・京福バス",
+    "en": "Shinkansen station and Keifuku buses"
+   },
+   "blurb": {
+    "ja": "新幹線を降りたら、駅前から京福バスへ。乗り換えは10分ほどです。",
+    "en": "From the Shinkansen, change to a Keifuku bus in front of the station: about 10 minutes to make the connection."
+   },
+   "lat": 36.2146591,
+   "lng": 136.2327146,
+   "text": {
+    "ja": "芦原温泉駅（バスのりば）\n\n9:40発の東尋坊線（97系統、あわら湯のまち経由）で雄島へ。平日も土日も同じ時刻です。土日祝は9:10発もあります。\n\n・京福バスは交通系ICカード（ICOCA・Suica など10種類）で乗れます。現金なら降りるときに払います。\n・東尋坊へは東尋坊線、丸岡城・永平寺へは芦原丸岡永平寺線。行き先を確かめて乗ります（のりばの番号は駅の案内で）。\n・東尋坊線を2回以上乗るなら「東尋坊2日フリーきっぷ」（1,500円、2日間）でも。駅の観光案内所（アフレアの中）で売っています。永平寺・丸岡城も入る2日フリーきっぷは2,600円。\n・写真は2025年6月。\n\nおすすめ移動時間：芦原温泉駅9:40 → 雄島10:12",
+    "en": "Awara-Onsen Station (bus stops)\n\nTake the 9:40 Tojinbo Line bus (Route 97, via Awara-Yunomachi) to Oshima, every day. At weekends there’s also a 9:10.\n\n• Keifuku buses take IC cards (ten kinds, including ICOCA and Suica). Paying cash, pay as you get off.\n• For Tojinbo take the Tojinbo Line; for Maruoka Castle and Eiheiji, the Awara–Maruoka–Eiheiji Line. Check the destination (stop numbers are posted at the station).\n• Riding the Tojinbo Line several times? The Tojinbo 2-Day Pass (¥1,500) is sold at the tourist information inside the station’s Afurea building. A 2-day pass that also covers Eiheiji and Maruoka is ¥2,600.\n• Photos from June 2025.\n\nRecommended travel time: Awara-Onsen Station 9:40 → Oshima 10:12"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "芦原温泉駅",
+      "en": "Awara-Onsen Station"
+     },
+     "lat": 36.2146591,
+     "lng": 136.2327146,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "京福バス 東尋坊線の時刻表",
+      "en": "Keifuku Bus: Tojinbo Line timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/",
+      "en": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "京福バス 芦原丸岡永平寺線の時刻表",
+      "en": "Keifuku Bus: Awara–Maruoka–Eiheiji timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen-list/rosen-time/87/",
+      "en": "https://bus.keifuku.co.jp/rosen-list/rosen-time/87/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "京福バス 交通系ICカード",
+      "en": "Keifuku Bus IC cards (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen/iccard/",
+      "en": "https://bus.keifuku.co.jp/rosen/iccard/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "バスは交通系ICカード可。東尋坊2日フリーきっぷ1,500円",
+       "en": "IC cards OK on buses; Tojinbo 2-Day Pass ¥1,500"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻・運賃・きっぷは京福バスの公式サイト（時刻表と運賃表）で確かめました。",
+     "en": "Times, fares and passes from Keifuku Bus (official timetables and fare tables)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "awarast-1.jpg",
+    "awarast-2.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "oshima",
+   "name": {
+    "ja": "雄島（おしま）",
+    "en": "Oshima island"
+   },
+   "kind": {
+    "ja": "島と神社（無料）",
+    "en": "Island and shrine (free)"
+   },
+   "blurb": {
+    "ja": "朱色の長い橋を渡って、神の島へ。岩の柱が並ぶ島を、林の中の道でひと回り。",
+    "en": "Cross a long vermilion bridge to a sacred island, and walk round it on a path through the woods past columns of rock."
+   },
+   "lat": 36.25,
+   "lng": 136.121,
+   "text": {
+    "ja": "雄島（おしま）\n\n橋を渡って神社へ、島をひと回り。東尋坊へは11:12のバスで5分（土日祝は10:42・11:12）。\n\n・周囲2km・高さ27mの小さな島。224mの朱塗りの橋を渡り、78段の石段を上がると大湊（おおみなと）神社があります。島をひと回りする道は約1km（さかい旅ナビ）。\n・東尋坊とは逆に、岩の柱が上から下へ蜂の巣のように見える場所があります。2月〜5月上旬は椿の花。\n・海の風が強い日は、橋の上がとても寒く、帽子が飛ばされることも。冬は手袋を。\n・東尋坊までは海沿いの荒磯（ありそ）遊歩道でもつながっていますが、このコースではバスで移動します（雄島→東尋坊5分、190円）。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：10:12〜11:10",
+    "en": "Oshima island\n\nCross the bridge to the shrine and loop round the island. Then the 11:12 bus to Tojinbo, 5 minutes (weekends 10:42 or 11:12).\n\n• A small island, 2 km round and 27 m high. Cross the 224 m vermilion bridge and climb 78 stone steps to Ominato Shrine. A path of about 1 km loops round the island (Sakai City tourism).\n• Unlike at Tojinbo, the rock columns here look like a honeycomb seen from above. Camellias flower from February to early May.\n• On windy days the bridge is very cold and hats blow away. Bring gloves in winter.\n• The Ariso coastal path also links it to Tojinbo, but this course uses the bus (Oshima → Tojinbo 5 min, ¥190).\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 10:12–11:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "雄島",
+      "en": "Oshima"
+     },
+     "lat": 36.251753,
+     "lng": 136.11904,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%84%E5%B3%B6%20%E5%9D%82%E4%BA%95%E5%B8%82"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "雄島（さかい旅ナビ）",
+      "en": "Oshima (Sakai City tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://kanko-sakai.com/spot/k006/",
+      "en": "https://kanko-sakai.com/spot/k006/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "京福バス 東尋坊線の時刻表",
+      "en": "Keifuku Bus: Tojinbo Line timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/",
+      "en": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "芦原温泉駅→雄島 710円、雄島→東尋坊 190円",
+       "en": "Awara-Onsen → Oshima ¥710; Oshima → Tojinbo ¥190"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "島のことは坂井市公式観光ガイド「さかい旅ナビ」、運賃は京福バスの運賃表（2024年10月1日）で確かめました。",
+     "en": "Island details from Sakai City’s official tourism guide; fares from Keifuku Bus’s fare table (1 Oct 2024)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "oshima-w1.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sakai_Oshima_06.jpg"
+     }
+    },
+    {
+     "file": "oshima-w2.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sakai_Oshima_Br%C3%BCcke_3.jpg"
+     }
+    },
+    {
+     "file": "oshima-w3.jpg",
+     "credit": {
+      "author": "雷太",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tojinbo_cliffs%2C_Fukui_Prefecture%3B_September_2019_%2806%29.jpg"
+     }
+    },
+    {
+     "file": "oshima-w4.jpg",
+     "credit": {
+      "author": "禁樹なずな",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Haiden_of_Ominato_Shrine_of_Oshima.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "tojinbo",
+   "name": {
+    "ja": "東尋坊（とうじんぼう）",
+    "en": "Tojinbo cliffs"
+   },
+   "kind": {
+    "ja": "断崖（散策は無料）・遊覧船",
+    "en": "Sea cliffs (free) and boat trip"
+   },
+   "blurb": {
+    "ja": "岩の柱がびっしり並ぶ断崖が、海へ落ちていきます。写真で見るより、ずっと大きく、迫力があります。",
+    "en": "Cliffs of packed rock columns plunging into the sea, far bigger and more powerful in person than in photos."
+   },
+   "caution": {
+    "ja": "遊覧船は水曜休み、12月29日〜1月31日運休",
+    "en": "Boats: closed Wednesdays; none 29 Dec–31 Jan"
+   },
+   "lat": 36.237684,
+   "lng": 136.125281,
+   "text": {
+    "ja": "東尋坊（とうじんぼう）\n\n崖の上を歩いて、商店街でお昼。遊覧船に乗るなら30分。三国へは13:17のバスで（土日祝は13:17・13:47）。\n\n・福井を代表する景勝地。柱状節理（ちゅうじょうせつり）の断崖の上を、そのまま歩けます。散策は24時間自由で無料。\n・岩は雨や雪で滑ります。崖のふちに近づきすぎないように。冬は海からの風が強い日があります。\n・東尋坊観光遊覧船は1周30分、大人2,000円。4〜10月は9:00〜16:00、11〜3月は9:00〜15:30。水曜定休、12月29日〜1月31日は運休、波が高いと欠航します（公式サイト）。\n・崖の手前の商店街（9:00〜17:00ごろ、冬は16時ごろまで。店ごとに違う）に、海鮮丼や浜焼きの店が並びます。お昼はここで。冬（11月6日に漁が解禁）は越前がにの季節です。\n・夕日の名所でもあります。12月の日の入りは16時40分ごろ（福井、国立天文台）。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：11:17〜13:15",
+    "en": "Tojinbo cliffs\n\nWalk the clifftops and have lunch on the shopping street. The boat takes 30 minutes. For Mikuni, the 13:17 bus (weekends 13:17 or 13:47).\n\n• Fukui’s best-known scenic spot: you can walk right on top of the cliffs of columnar basalt. Open any time and free.\n• The rock is slippery in rain and snow; don’t go too near the edge. In winter the wind off the sea can be strong.\n• The Tojinbo sightseeing boat takes 30 minutes for ¥2,000: 9:00–16:00 April–October, 9:00–15:30 November–March. Closed Wednesdays, no boats 29 December–31 January, and cancelled in high seas (official site).\n• The shopping street before the cliffs (about 9:00–17:00, to around 16:00 in winter; varies by shop) has seafood-bowl and grilled-shellfish stalls: have lunch here. Winter is snow-crab season (fishing opens on 6 November).\n• It’s also a famous sunset spot: about 16:40 in December (Fukui, National Astronomical Observatory).\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 11:17–13:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "東尋坊",
+      "en": "Tojinbo"
+     },
+     "lat": 36.237684,
+     "lng": 136.125281,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%B0%8B%E5%9D%8A"
+    },
+    {
+     "label": {
+      "ja": "東尋坊観光遊覧船 乗り場",
+      "en": "Tojinbo boat pier"
+     },
+     "lat": 36.238,
+     "lng": 136.1262,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%B0%8B%E5%9D%8A%E8%A6%B3%E5%85%89%E9%81%8A%E8%A6%A7%E8%88%B9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "東尋坊（福いろ）",
+      "en": "Tojinbo (Fukui City tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://fuku-iro.jp/spot/detail_10144.html",
+      "en": "https://fuku-iro.jp/spot/detail_10144.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "東尋坊観光遊覧船",
+      "en": "Tojinbo sightseeing boat (Japanese)"
+     },
+     "url": {
+      "ja": "http://www.toujinbou-yuransen.jp/",
+      "en": "http://www.toujinbou-yuransen.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "京福バス 東尋坊線の時刻表",
+      "en": "Keifuku Bus: Tojinbo Line timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/",
+      "en": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "遊覧船は12月29日〜1月31日は運休",
+      "en": "No sightseeing boats 29 Dec–31 Jan"
+     },
+     "text": {
+      "ja": "東尋坊観光遊覧船は、毎年12月29日〜1月31日は全便運休、ほかの時期も水曜が定休です。冬は波が高く欠航が多いので、当日の運航は公式サイト（9時までに掲載）で。",
+      "en": "The Tojinbo sightseeing boats do not run from 29 December to 31 January and are closed on Wednesdays all year. Winter seas often cancel sailings: check the official site on the day (posted by 9:00)."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-31",
+     "url": "http://www.toujinbou-yuransen.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "散策は自由。遊覧船 9:00〜16:00（11〜3月は15:30まで）",
+       "en": "Cliffs any time; boat 9:00–16:00 (to 15:30 Nov–Mar)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "散策は無料。遊覧船 大人2,000円",
+       "en": "Cliffs free; boat ¥2,000"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "遊覧船は水曜、12月29日〜1月31日",
+       "en": "Boat: Wednesdays; 29 Dec–31 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "遊覧船は東尋坊観光遊覧船の公式サイト、商店街は福井市の観光サイト「福いろ」、越前がにの解禁日はあわら市観光協会で確かめました。",
+     "en": "Boat details from its official site; the shopping street from the Fukui City tourism site; the crab season from the Awara tourism association."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "tojinbo-w1.jpg",
+     "credit": {
+      "author": "雷太",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tojinbo_cliffs%2C_Fukui_Prefecture%3B_September_2019_%2801%29.jpg"
+     }
+    },
+    {
+     "file": "tojinbo-w2.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sakai_Tojinbo_Coast_107.jpg"
+     }
+    },
+    {
+     "file": "tojinbo-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_Tojinbo02n4592.jpg"
+     }
+    },
+    {
+     "file": "tojinbo-w4.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sakai_Tojinbo_Coast_021.jpg"
+     }
+    },
+    {
+     "file": "tojinbo-w5.jpg",
+     "credit": {
+      "author": "Brakeet",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tojinbo_2010_06.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "mikuni",
+   "name": {
+    "ja": "三國湊（みくにみなと）と旧森田銀行",
+    "en": "Mikuni-minato and the former Morita Bank"
+   },
+   "kind": {
+    "ja": "港町の町並み（無料）",
+    "en": "Old port town (free)"
+   },
+   "blurb": {
+    "ja": "北前船の交易で栄えた港町。格子戸の町家の通りに、大正の洋風の銀行が建っています。",
+    "en": "A port town that grew rich on Kitamaebune trade: latticed merchant houses, and a Western-style Taisho-era bank."
+   },
+   "caution": {
+    "ja": "旧森田銀行は月曜休み、町家館は水曜休み",
+    "en": "Morita Bank closed Mondays; Machiya-kan closed Wednesdays"
+   },
+   "lat": 36.2136,
+   "lng": 136.149562,
+   "text": {
+    "ja": "三國湊（みくにみなと）と旧森田銀行\n\nバス停「三國湊北前通り」で降りて（13:25着）、旧森田銀行と町並みを歩き、三国駅へ。えちぜん鉄道15:11発であわら湯のまち15:19着（300円、30分おき）。\n\n・旧森田銀行本店は、三国湊の豪商・森田家の銀行として大正9年（1920年）に建てられた、県内でいちばん古い鉄筋コンクリートの建物。中のしっくいの飾りも見られます。9:00〜17:00、無料、月曜（祝日は開館）と年末年始休み（福いろ）。\n・三国湊町家館は、町歩きの休憩所。レンタサイクルもあります。9:00〜17:00、無料、水曜（祝日は開館）と12月29日〜1月3日休み。\n・バス停「三國湊北前通り」で降りて、えちぜん鉄道の三国駅まで町を歩きます（三国駅から旧森田銀行まで徒歩7分）。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：13:25〜15:05",
+    "en": "Mikuni-minato and the former Morita Bank\n\nGet off at Mikuni-minato Kitamae-dori (13:25), walk past the Morita Bank and the old streets to Mikuni Station, and take the 15:11 Echizen Railway train to Awara-Yunomachi (15:19; ¥300; every 30 minutes).\n\n• The former Morita Bank head office was built in 1920 for the bank of the Morita merchant family and is the oldest reinforced-concrete building in the prefecture. Inside, the ornate plasterwork survives. 9:00–17:00, free, closed Mondays (except holidays) and over New Year (Fukui City tourism site).\n• The Mikuni-minato Machiya-kan is a rest stop for walkers in a merchant house, with rental bikes. 9:00–17:00, free, closed Wednesdays (except holidays) and 29 December–3 January.\n• Get off at the Mikuni-minato Kitamae-dori stop and walk through town to Mikuni Station on the Echizen Railway (the bank is 7 minutes from the station).\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 13:25–15:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "旧森田銀行本店",
+      "en": "Former Morita Bank"
+     },
+     "lat": 36.2136,
+     "lng": 136.149562,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E6%A3%AE%E7%94%B0%E9%8A%80%E8%A1%8C%E6%9C%AC%E5%BA%97"
+    },
+    {
+     "label": {
+      "ja": "えちぜん鉄道 三国駅",
+      "en": "Mikuni Station (Echizen Railway)"
+     },
+     "lat": 36.2166258,
+     "lng": 136.1478588,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%9B%BD%E9%A7%85%20%E3%81%88%E3%81%A1%E3%81%9C%E3%82%93%E9%89%84%E9%81%93"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "旧森田銀行本店（福いろ）",
+      "en": "Former Morita Bank (Fukui City tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://fuku-iro.jp/spot/detail_10038.html",
+      "en": "https://fuku-iro.jp/spot/detail_10038.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "三國湊レトロ（福いろ）",
+      "en": "Mikuni-minato (Fukui City tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://fuku-iro.jp/spot/detail_10043.html",
+      "en": "https://fuku-iro.jp/spot/detail_10043.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "旧森田銀行は年末年始、三国湊町家館は12月29日〜1月3日が休みです。東尋坊観光遊覧船は12月29日〜1月31日は運休します。",
+      "en": "The former Morita Bank closes over New Year and the Mikuni-minato Machiya-kan 29 December–3 January. The Tojinbo boats don’t run 29 December–31 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://fuku-iro.jp/spot/detail_10043.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "旧森田銀行・町家館 9:00〜17:00（無料）",
+       "en": "Morita Bank and Machiya-kan 9:00–17:00 (free)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "旧森田銀行は月曜、町家館は水曜（どちらも祝日は開館）",
+       "en": "Bank: Mondays; Machiya-kan: Wednesdays (both open on holidays)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休みは福井市の観光サイト「福いろ」で確かめました。",
+     "en": "Hours and closing days from the Fukui City tourism site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "mikuni-w1.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Morita_Bank_head_office_exterior_ac_%281%29.jpg"
+     }
+    },
+    {
+     "file": "mikuni-w2.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Morita_Bank_head_office_interior_ac.jpg"
+     }
+    },
+    {
+     "file": "mikuni-w3.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Morita_Bank_head_office_facade_ac.jpg"
+     }
+    },
+    {
+     "file": "mikuni-w4.jpg",
+     "credit": {
+      "author": "紫煙",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Morita_Bank_Drawing_room.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "awara",
+   "name": {
+    "ja": "あわら温泉（芦湯・セントピアあわら）",
+    "en": "Awara Onsen (Ashiyu foot bath, Saint-Pia Awara)"
+   },
+   "kind": {
+    "ja": "温泉（足湯は無料・総湯600円）",
+    "en": "Hot spring (foot bath free; public bath ¥600)"
+   },
+   "blurb": {
+    "ja": "歩いて疲れた足を、まず無料の足湯へ。それから総湯でゆっくり。東尋坊と組み合わせると、海と温泉の1日になります。",
+    "en": "Rest tired feet in the free foot bath, then soak at the public bath. With Tojinbo, it makes a day of sea views and hot springs."
+   },
+   "caution": {
+    "ja": "セントピアあわらは第3火曜休み。タトゥーの決まりは要確認",
+    "en": "Saint-Pia closed 3rd Tuesdays. Tattoo policy: please check"
+   },
+   "lat": 36.22398,
+   "lng": 136.1927,
+   "text": {
+    "ja": "あわら温泉（芦湯・セントピアあわら）\n\nまず芦湯で足を温めて、セントピアあわらでお風呂と晩ごはん（食事のラストオーダー19:30）。\n\n・芦湯（あしゆ）は、あわら湯のまち駅から歩いて2分の広場にある無料の足湯。7:00〜23:00。温度の違う5つの湯船があり、タオルの自動販売機もあります。\n・総湯セントピアあわらは日帰り入浴の施設。大人600円、10:00〜23:00（最終受付22:30）、毎月第3火曜休み（祝日なら翌日）。食事は11:00〜14:00・17:00〜20:00（ラストオーダー19:30）。以上、あわら市観光協会（2026年9月現在）。\n・タトゥー・入れ墨の決まりは、公式の案内に書かれていません（要確認）。入れない場合は、芦湯（足湯）なら服を着たまま入れます。旅館の日帰り入浴もありますが、時間と条件は各旅館に電話で。\n・写真は2025年6月の芦湯。\n\nおすすめ訪問時間：15:20〜17:50",
+    "en": "Awara Onsen (Ashiyu foot bath, Saint-Pia Awara)\n\nWarm your feet at Ashiyu first, then bathe and have dinner at Saint-Pia Awara (food last order 19:30).\n\n• Ashiyu is a free foot bath in the square 2 minutes from Awara-Yunomachi Station: 7:00–23:00, five tubs at different temperatures, and a towel vending machine.\n• Saint-Pia Awara is the town’s public day bath: ¥600, 10:00–23:00 (last entry 22:30), closed on the 3rd Tuesday of the month (the next day if that’s a holiday). Food 11:00–14:00 and 17:00–20:00 (last order 19:30). All per the Awara tourism association (as of September 2026).\n• Tattoo rules aren’t stated in the official information (please check). The Ashiyu foot bath is open to everyone, fully dressed. Ryokan inns also offer day bathing; call each one for times and conditions.\n• Photos: the Ashiyu foot bath, June 2025.\n\nRecommended visit time: 15:20–17:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "あわら温泉 芦湯",
+      "en": "Ashiyu foot bath"
+     },
+     "lat": 36.22398,
+     "lng": 136.1927,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E6%B9%AF%20%E3%81%82%E3%82%8F%E3%82%89%E6%B8%A9%E6%B3%89"
+    },
+    {
+     "label": {
+      "ja": "セントピアあわら",
+      "en": "Saint-Pia Awara"
+     },
+     "lat": 36.225825,
+     "lng": 136.193986,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%B3%E3%83%88%E3%83%94%E3%82%A2%E3%81%82%E3%82%8F%E3%82%89"
+    },
+    {
+     "label": {
+      "ja": "あわら湯のまち駅",
+      "en": "Awara-Yunomachi Station"
+     },
+     "lat": 36.223221,
+     "lng": 136.193649,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%82%8F%E3%82%89%E6%B9%AF%E3%81%AE%E3%81%BE%E3%81%A1%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "あわら温泉の日帰り入浴（あわら市観光協会）",
+      "en": "Day bathing in Awara (Awara tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://awara.info/cat_contents/awara-onsen-day-trip-bathing",
+      "en": "https://awara.info/cat_contents/awara-onsen-day-trip-bathing"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "芦湯（あわら市観光協会）",
+      "en": "Ashiyu foot bath (Awara tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://awara.info/cat_course/awara-onsen-walking-spots",
+      "en": "https://awara.info/cat_course/awara-onsen-walking-spots"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "芦湯 7:00〜23:00。セントピア 10:00〜23:00（受付22:30まで）",
+       "en": "Ashiyu 7:00–23:00; Saint-Pia 10:00–23:00 (last entry 22:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "芦湯 無料。セントピア 大人600円",
+       "en": "Ashiyu free; Saint-Pia ¥600"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "セントピアは毎月第3火曜",
+       "en": "Saint-Pia: 3rd Tuesday of each month"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金はあわら市観光協会のページ（2026年9月現在の情報）で確かめました。タトゥーの決まりは公式に書かれていません。",
+     "en": "Hours and fees from the Awara tourism association (as of Sept 2026). Tattoo rules are not stated officially."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "awara-1.jpg",
+    "awara-2.jpg",
+    "awara-3.jpg",
+    "awara-4.jpg"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "akaeri",
+   "name": {
+    "ja": "あわら湯のまち駅から金沢へ",
+    "en": "Back to Kanazawa from Awara-Yunomachi"
+   },
+   "kind": {
+    "ja": "バスで芦原温泉駅へ、新幹線・在来線",
+    "en": "Bus to Awara-Onsen Station, then train"
+   },
+   "blurb": {
+    "ja": "あわら湯のまちから駅までバスで15分。新幹線なら金沢まで27分です。",
+    "en": "Fifteen minutes by bus from the spa town to the station, then 27 minutes to Kanazawa by Shinkansen."
+   },
+   "lat": 36.223221,
+   "lng": 136.193649,
+   "text": {
+    "ja": "あわら湯のまち駅から金沢へ\n\nあわら湯のまち駅17:53のバスで芦原温泉駅18:08着。在来線18:24発（金沢19:34着）か、新幹線19:09発（19:36着）で。ゆっくりするなら18:53の最終バスで。\n\n・あわら湯のまち駅→芦原温泉駅のバス：17:53→18:08、18:53→19:08（これが最終）。土日祝は16:23→16:38もあります。300円。\n・芦原温泉→金沢：新幹線は19:09→19:36、20:09→20:36、21:13→21:40（自由席2,860円）。在来線は18:24→19:34、19:29→20:32、20:35→21:39（1,260円）。\n・最終バスのあとは、えちぜん鉄道で福井へ出て新幹線に乗り継げます（あわら湯のまち19:49発→金沢21:40着、20:49発→22:39着）。\n・写真は2025年6月、あわら湯のまち駅と芦原温泉駅へのバス。\n\nおすすめ出発時間：芦原温泉18:24（在来線）→金沢19:34",
+    "en": "Back to Kanazawa from Awara-Yunomachi\n\nThe 17:53 bus from Awara-Yunomachi reaches Awara-Onsen Station at 18:08. Then the 18:24 local train (Kanazawa 19:34) or the 19:09 Shinkansen (19:36). To stay longer, take the last bus at 18:53.\n\n• Buses Awara-Yunomachi Station → Awara-Onsen Station: 17:53→18:08, 18:53→19:08 (the last); at weekends also 16:23→16:38. ¥300.\n• Awara-Onsen → Kanazawa: Shinkansen 19:09→19:36, 20:09→20:36, 21:13→21:40 (¥2,860 non-reserved); local trains 18:24→19:34, 19:29→20:32, 20:35→21:39 (¥1,260).\n• After the last bus, take the Echizen Railway to Fukui and change to the Shinkansen (Awara-Yunomachi 19:49 → Kanazawa 21:40; 20:49 → 22:39).\n• Photos from June 2025: Awara-Yunomachi Station and the bus to Awara-Onsen Station.\n\nRecommended departure time: Awara-Onsen 18:24 (local) → Kanazawa 19:34"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "あわら湯のまち駅（バスのりば）",
+      "en": "Awara-Yunomachi Station (bus)"
+     },
+     "lat": 36.223221,
+     "lng": 136.193649,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%82%8F%E3%82%89%E6%B9%AF%E3%81%AE%E3%81%BE%E3%81%A1%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "芦原温泉駅",
+      "en": "Awara-Onsen Station"
+     },
+     "lat": 36.2146591,
+     "lng": 136.2327146,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%A6%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（電車の時刻）",
+      "en": "Route planner (train times, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/",
+      "en": "https://transit.yahoo.co.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "京福バス 東尋坊線の時刻表",
+      "en": "Keifuku Bus: Tojinbo Line timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/",
+      "en": "https://bus.keifuku.co.jp/rosen-list/rosen-time/85/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "あわら湯のまち駅→芦原温泉駅 17:53・18:53（最終）",
+       "en": "Awara-Yunomachi → Awara-Onsen Station 17:53, 18:53 (last)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "芦原温泉19:09→金沢19:36（新幹線）、19:29→20:32（在来線）ほか",
+       "en": "Awara-Onsen 19:09 → Kanazawa 19:36 (Shinkansen); 19:29 → 20:32 (local) and more"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは京福バスの時刻表（2024年10月1日改正）、電車は乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Buses from Keifuku Bus’s timetable (from 1 Oct 2024); trains from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "akaeri-1.jpg",
+    "akaeri-2.jpg"
+   ]
+  }
+ ]
+}
