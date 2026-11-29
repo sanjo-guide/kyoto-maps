@@ -1,0 +1,953 @@
+{
+ "id": "nokonoshima",
+ "course": "late",
+ "_note": "福岡 能古島の1日（nokonoshima/ のページ専用。形は eizan-line.json と同じ）。天神9:31→室見→愛宕神社→バス9番→小戸公園→姪浜12:15のフェリー→能古島の港→島のバス13:00→アイランドパーク→16:14のバス→17:00のフェリー。写真は images/nokonoshima/（すべて Wikimedia Commons、一覧は scripts/nokonoshima_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_nokonoshima_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "室見・姪浜",
+    "en": "Muromi / Meinohama"
+   },
+   "title": {
+    "ja": "丘の上と海辺から、島を眺める",
+    "en": "The island seen from a hill and a beach"
+   }
+  },
+  {
+   "first": 4,
+   "last": 5,
+   "area": {
+    "ja": "能古島",
+    "en": "Nokonoshima"
+   },
+   "title": {
+    "ja": "フェリーで10分、島の港と丘の花畑",
+    "en": "Ten minutes by ferry: the port and the flower fields"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 5
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。最初と最後（fixed）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   4
+  ],
+  "defaultPicks": [
+   2,
+   4
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "3": {
+    "always": true
+   },
+   "5": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "none": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "小戸公園に寄らない日は、バスを降りたらそのまま11:15のフェリーへ（11:25着）。島のバス11:32でアイランドパークへ行けます。",
+     "en": "Skipping Odo Park? Take the 11:15 ferry straight away (11:25) and the 11:32 island bus to the park."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "none": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "港を歩かない日は、渡船場前のバス停でそのまま13:00のバスを待ちます。",
+     "en": "Not walking around the port? Wait at the stop for the 13:00 bus."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/nokonoshima/",
+ "sources": [
+  {
+   "what": "天神→室見（地下鉄） 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E5%AE%A4%E8%A6%8B&y=2026&m=12&d=03&hh=09&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:31→9:42、9:34→9:45、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "天神→室見（地下鉄） 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E5%AE%A4%E8%A6%8B&y=2026&m=12&d=05&hh=09&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:33→9:44、9:38→9:49、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "博多→室見（地下鉄） 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E5%AE%A4%E8%A6%8B&y=2026&m=12&d=03&hh=09&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:22→9:39、9:25→9:42、300円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "鷲尾愛宕神社 公式",
+   "url": "https://atagojinja.com/",
+   "saw": "「日本三大愛宕 鷲尾愛宕神社」",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "鷲尾愛宕神社 アクセス",
+   "url": "https://atagojinja.com/access/",
+   "saw": "室見駅1番出口から室見橋を渡ると看板、看板から徒歩約15〜20分。3ルートとも急坂",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "愛宕神社（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/12516",
+   "saw": "室見駅から徒歩約15〜25分、無料。福岡タワーなど街を見渡す",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "愛宕下→能古渡船場 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%84%9B%E5%AE%95%E4%B8%8B%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&to=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&y=2026&m=12&d=03&hh=10&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "西鉄バス9番 10:49→11:02、210円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "愛宕下→能古渡船場 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%84%9B%E5%AE%95%E4%B8%8B%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&to=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&y=2026&m=12&d=05&hh=10&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "西鉄バス9番 10:47→10:59、210円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "小戸公園（指定管理者 環境開発）",
+   "url": "http://www.kankyo-k.co.jp/odopark/access.htm",
+   "saw": "開園 4〜9月 9:00〜19:00、10〜3月 9:00〜17:00。休園 12/29〜1/3。地下鉄姪浜駅から徒歩25分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡市営渡船 時刻表・運賃",
+   "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
+   "saw": "2026年11月19日更新。能古〜姪浜は10分。姪浜発 9:15・10:15・11:15・12:15…（毎時15分）、17:15・17:45・18:15・18:45・19:45・20:30・21:00・22:00。能古発 13:00・14:00・15:00・16:00・17:00・17:30・18:00・18:30・19:30…。大人230円。運航状況は市営渡船のInstagramか姪浜旅客待合所 092-881-8709",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "能古博物館（福岡市の文化財）",
+   "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/31",
+   "saw": "2月下旬〜12月中旬の金・土・日曜日、祝日開館。10時〜17時（入館は16時30分まで）。有料。能古島の南端、渡船場の山手",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "のこのしまアイランドパーク 行きかた",
+   "url": "https://nokonoshima.com/access",
+   "saw": "渡船場前→アイランドパーク 7:57・8:45・9:39・10:35・11:32・13:00・13:46・14:39・15:39・16:39（13分）。アイランドパーク発 8:20・9:14・10:08・11:07・12:35・13:21・14:14・15:14・16:14・17:28。＊の18:05・18:35は日祝のみ（12/1からの冬季を除く）。2025年10月1日改正。券売機は現金とキャッシュレス、5か国語",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "のこのしまアイランドパーク ポスター用ページ",
+   "url": "https://nokonoshima.com/access_poster",
+   "saw": "島のバス 大人260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "のこのしまアイランドパーク 利用案内",
+   "url": "https://nokonoshima.com/info",
+   "saw": "平日（月〜土）9:00〜17:30、日祝9:00〜18:30（冬季は日祝も17:30まで）、年中無休。入園料 大人1,500円・小中学生800円・幼児500円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "レストラン防人",
+   "url": "https://nokonoshima.com/restaurant_and_cafe/sakimori",
+   "saw": "月〜土 11:00〜17:30（オーダーストップ16:30）、日祝（冬季を除く）11:00〜18:30（OS17:30）。現金・PayPay・クレジットカード",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "耕ちゃんうどん",
+   "url": "https://nokonoshima.com/restaurant_and_cafe/kochan_udon",
+   "saw": "12月1日〜2月28日は休み。期間中はレストラン防人でうどんのメニュー（一部を除く）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "アイランドパーク 季節の花",
+   "url": "https://nokonoshima.com/flowers",
+   "saw": "春：菜の花・サクラ・チューリップ・ポピーなど。夏：ひまわり・あじさいなど。秋：コスモス・紅葉など。冬：梅・日本水仙・椿・サザンカ・寒緋桜など",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "能古渡船場→天神 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&to=%E5%A4%A9%E7%A5%9E&y=2026&m=12&d=03&hh=17&m1=1&m2=2&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:15（バス）→姪浜駅→地下鉄→天神17:46、510円。17:16の直通バス→天神17:56、430円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "能古渡船場→天神 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4%2F%E8%A5%BF%E9%89%84%E3%83%90%E3%82%B9&to=%E5%A4%A9%E7%A5%9E&y=2026&m=12&d=05&hh=17&m1=1&m2=2&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:13→天神17:45、510円。17:20→17:55、490円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "地下鉄 1日乗車券",
+   "url": "https://subway.city.fukuoka.lg.jp/fare/card/",
+   "saw": "地下鉄全線1日乗り放題、大人640円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "地下鉄 ICカード",
+   "url": "https://subway.city.fukuoka.lg.jp/hayakaken/fare/norikata/",
+   "saw": "全国相互利用サービス対象カードも利用可",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "SUGOCA 相互利用",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+   "saw": "SUGOCA1枚で福岡市地下鉄・西鉄電車・西鉄バス等に乗車可。Suica・ICOCA などのエリアとも相互利用",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html",
+   "saw": "12/1 17:10、12/15 17:12",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）3月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4103.html",
+   "saw": "3/1 18:15、3/15 18:26",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
+   "saw": "6/1 19:23、6/15 19:30",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）9月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4109.html",
+   "saw": "9/1 18:45、9/15 18:26",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "atago",
+   "name": {
+    "ja": "愛宕神社（あたごじんじゃ）",
+    "en": "Atago Shrine"
+   },
+   "kind": {
+    "ja": "丘の上の神社・街の眺め",
+    "en": "Hilltop shrine / city view"
+   },
+   "blurb": {
+    "ja": "福岡タワーと博多湾、これから渡る能古島まで見下ろす丘の上の神社。",
+    "en": "A hilltop shrine looking down on Fukuoka Tower, Hakata Bay and Nokonoshima, the island you are about to visit."
+   },
+   "caution": {
+    "ja": "急な坂と石段。歩きやすい靴で",
+    "en": "Steep slopes and steps; wear good shoes"
+   },
+   "lat": 33.58563,
+   "lng": 130.33484,
+   "text": {
+    "ja": "愛宕神社（あたごじんじゃ）\n\n丘の上の神社から、これから渡る島を見下ろして、海辺の公園から島を眺め、フェリーで10分。博多湾に浮かぶ能古島（のこのしま）の丘の上の花畑で、海を見ながらお昼。帰りは17:00の船で、冬なら船の上で日が沈みます。\n\n天神から地下鉄空港線で室見へ（平日9:31→9:42、土曜9:33→9:44、260円）。博多駅からは平日9:22→9:39（300円）。1番出口から室見橋を渡り、坂を上って15〜20分。\n\n室見川の河口の丘の上にある神社で、正式な名前は「鷲尾愛宕神社（わしおあたごじんじゃ）」。日本三大愛宕のひとつとされています（神社の公式サイト）。境内の端から、福岡タワーとももちの街、博多湾と能古島が見渡せます。夜景の名所としても知られています（写真5枚目）。\n\n室見駅の1番出口を出て室見橋を渡ると案内の看板があり、そこから歩いて15〜20分。上りの道は3つありますが、どれも急な坂です（公式サイト）。\n\nおすすめ出発時間：9:31（天神）",
+    "en": "Atago Shrine\n\nLook down on the island from a hilltop shrine, see it again from a seaside park, then cross on a 10-minute ferry. Lunch with a sea view among the flower fields on the hill of Nokonoshima in Hakata Bay. Back on the 17:00 ferry; in winter the sun sets while you are on the water.\n\nFrom Tenjin, the Kuko subway line to Muromi (weekdays 9:31 → 9:42, Saturdays 9:33 → 9:44, ¥260); from Hakata, weekdays 9:22 → 9:39 (¥300). From exit 1, cross Muromi Bridge and walk uphill for 15–20 minutes.\n\nIts full name is Washio Atago Shrine, on a hill at the mouth of the Muromi River, counted as one of Japan’s three great Atago shrines (shrine website). From the edge of the grounds you see Fukuoka Tower and Momochi, Hakata Bay and Nokonoshima. It is a well-known night-view spot too (photo 5).\n\nFrom Muromi Station exit 1, cross Muromi Bridge to the sign; from there it is a 15–20 minute walk. All three paths up are steep (official site).\n\nRecommended departure time: 9:31 (Tenjin)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "鷲尾愛宕神社",
+      "en": "Atago Shrine"
+     },
+     "lat": 33.58563,
+     "lng": 130.33484,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%B7%B2%E5%B0%BE%E6%84%9B%E5%AE%95%E7%A5%9E%E7%A4%BE"
+    },
+    {
+     "label": {
+      "ja": "地下鉄 室見駅",
+      "en": "Muromi Station"
+     },
+     "lat": 33.58064,
+     "lng": 130.34002,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%A4%E8%A6%8B%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "鷲尾愛宕神社 アクセス",
+      "en": "Atago Shrine access (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://atagojinja.com/access/",
+      "en": "https://atagojinja.com/access/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "愛宕神社（福岡県の観光サイト）",
+      "en": "Atago Shrine (Fukuoka tourism site)"
+     },
+     "url": {
+      "ja": "https://www.crossroadfukuoka.jp/spot/12516",
+      "en": "https://www.crossroadfukuoka.jp/en/spot/12516"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "フェリーの運航状況",
+      "en": "Is the ferry running?"
+     },
+     "text": {
+      "ja": "天気の悪い日は、出る前に運航状況を確かめてください。福岡市のページでは、市営渡船のInstagramか姪浜旅客待合所（092-881-8709）で確かめるよう案内しています。",
+      "en": "On a stormy day, check before you go. Fukuoka City points to the city ferry’s Instagram, or call the Meinohama terminal (092-881-8709)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "地下鉄 天神→室見 11分・260円",
+       "en": "Subway Tenjin → Muromi 11 min, ¥260"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "行き方は神社の公式サイト、眺めと料金は福岡県の観光サイト、地下鉄は乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Access from the shrine’s website; view and fee from the prefecture’s tourism site; subway from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "atago-w1.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyohama_view_from_Washio-atago_Jinja_Nishi-ku_Fukuoka_City_20221006.jpg"
+     }
+    },
+    {
+     "file": "atago-w4.jpg",
+     "credit": {
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mouth_of_Muromigawa_River_and_Fukuoka_Tower_from_Washio-Atago_Shrine.JPG"
+     }
+    },
+    {
+     "file": "atago-w3.jpg",
+     "credit": {
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torii_in_front_of_Shimmon_Gate_of_Washio-Atago_Shrine.JPG"
+     }
+    },
+    {
+     "file": "atago-w2.jpg",
+     "credit": {
+      "author": "Heartoftheworld",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Washio-Atago_Shrine_Haiden.jpg"
+     }
+    },
+    {
+     "file": "atago-w5.jpg",
+     "credit": {
+      "author": "Muneaki",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Fukuoka_from_Atago_jinja.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "odo",
+   "name": {
+    "ja": "小戸公園（おどこうえん）",
+    "en": "Odo Park"
+   },
+   "kind": {
+    "ja": "海辺の公園",
+    "en": "Seaside park"
+   },
+   "blurb": {
+    "ja": "博多湾に面した芝生と砂浜の公園。正面に能古島、となりにヨットハーバー。",
+    "en": "Lawns and a sandy beach on Hakata Bay, with Nokonoshima straight ahead and a yacht harbour next door."
+   },
+   "lat": 33.59315,
+   "lng": 130.31461,
+   "text": {
+    "ja": "小戸公園（おどこうえん）\n\n愛宕神社の下の「愛宕下」バス停から西鉄バス9番で「能古渡船場」へ（平日10:49→11:02、土曜10:47→10:59、210円）。渡船場から西へ歩いて20分ほど。\n\n姪浜の渡船場から西へ歩いて20分ほど、博多湾に面した公園です。松林の岬と砂浜、広い芝生があり、正面の海に能古島が浮かびます。となりはヨットの並ぶヨットハーバー。フェリーに乗る前に、島を外から眺めておくのにちょうどいい場所です。\n\n開園は10〜3月 9:00〜17:00、4〜9月 9:00〜19:00。12月29日〜1月3日は休み。地下鉄の姪浜駅からは歩いて25分ほどです。\n\nおすすめ訪問時間：11:25〜11:50",
+    "en": "Odo Park\n\nFrom the Atago-shita stop below the shrine, Nishitetsu bus 9 to Noko Tosenba (weekdays 10:49 → 11:02, Saturdays 10:47 → 10:59, ¥210). Then about 20 minutes’ walk west.\n\nAbout 20 minutes’ walk west of the Meinohama ferry terminal, a park on Hakata Bay with a pine-covered headland, a sandy beach and wide lawns, and Nokonoshima floating straight ahead. A yacht harbour lies next door. A good place to see the island from outside before you board.\n\nOpen 9:00–17:00 from October to March, 9:00–19:00 from April to September; closed 29 Dec–3 Jan. About 25 minutes’ walk from Meinohama subway station.\n\nRecommended visit time: 11:25–11:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "小戸公園",
+      "en": "Odo Park"
+     },
+     "lat": 33.59315,
+     "lng": 130.31461,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%88%B8%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "小戸公園（公式）",
+      "en": "Odo Park (official, Japanese)"
+     },
+     "url": {
+      "ja": "http://www.kankyo-k.co.jp/odopark/access.htm",
+      "en": "http://www.kankyo-k.co.jp/odopark/access.htm"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10〜3月 9:00〜17:00、4〜9月 9:00〜19:00。12/29〜1/3休み",
+       "en": "Oct–Mar 9:00–17:00, Apr–Sep 9:00–19:00; closed 29 Dec–3 Jan"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "開園時間と休みは小戸公園の公式サイト（管理者：環境開発）で確認しました。",
+     "en": "Hours and closing days from the park’s official site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "odo-w1.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Odo_Park_02.jpg"
+     }
+    },
+    {
+     "file": "odo-w4.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Nokonoshima_Island_from_Odo_Park.jpg"
+     }
+    },
+    {
+     "file": "odo-w3.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_City_Yacht_Harbor_and_Beach_floating_piers_58-1_Odo-3-ch%C5%8Dme_Nishi-ku_Fukuoka_City_20221010.jpg"
+     }
+    },
+    {
+     "file": "odo-w5.jpg",
+     "credit": {
+      "author": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Odo_Yacht_Harbor.jpg"
+     }
+    },
+    {
+     "file": "odo-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_view_from_My%C5%8Dken_Headland_6_Odo-2-ch%C5%8Dme_Nishi-ku_Fukuoka_City_20221027.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "meino",
+   "name": {
+    "ja": "姪浜渡船場（めいのはまとせんば）",
+    "en": "Meinohama ferry terminal"
+   },
+   "kind": {
+    "ja": "フェリー乗り場",
+    "en": "Ferry terminal"
+   },
+   "blurb": {
+    "ja": "能古島（のこのしま）へのフェリーは毎時15分発、島まで10分、片道230円。",
+    "en": "Ferries to Nokonoshima leave at quarter past each hour: 10 minutes, ¥230 one way."
+   },
+   "lat": 33.59722,
+   "lng": 130.32742,
+   "text": {
+    "ja": "姪浜渡船場（めいのはまとせんば）\n\n公園から渡船場へ歩いて戻り（20分ほど）、12:15のフェリーで能古島へ（12:25着）。\n\n乗船券は、姪浜旅客待合所に入って右手奥の券売機で（現金とキャッシュレス、5か国語の表示）。改札は券売機のそばです。\n\n姪浜発は 9:15・10:15・11:15・12:15…と毎時15分、能古島からの帰りは 13:00・14:00・15:00・16:00・17:00…と毎時0分（17時台からは30分ごとの時間帯も）。片道大人230円。\n\n船からは、福岡タワーやドームの並ぶ街の海側が見えます。\n\nおすすめ出発時間：12:15",
+    "en": "Meinohama ferry terminal\n\nWalk back to the terminal (about 20 minutes) and take the 12:15 ferry to Nokonoshima (12:25).\n\nBuy your ticket from the machines at the back right of the Meinohama passenger terminal (cash and cashless, five languages). The gate is next to the machines.\n\nFerries leave Meinohama at quarter past each hour (9:15, 10:15, 11:15, 12:15 …) and leave the island on the hour (13:00, 14:00, 15:00, 16:00, 17:00 …; some half-hourly in the evening). ¥230 one way.\n\nFrom the boat you see the city’s waterfront, with Fukuoka Tower and the dome.\n\nRecommended departure time: 12:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "姪浜旅客待合所",
+      "en": "Meinohama ferry terminal"
+     },
+     "lat": 33.59722,
+     "lng": 130.32742,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A7%AA%E6%B5%9C%E6%97%85%E5%AE%A2%E5%BE%85%E5%90%88%E6%89%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "福岡市営渡船 時刻表・運賃",
+      "en": "City ferry timetable and fares (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
+      "en": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "のこのしまアイランドパーク 行きかた",
+      "en": "Getting to Nokonoshima Island Park"
+     },
+     "url": {
+      "ja": "https://nokonoshima.com/access",
+      "en": "https://nokonoshima.com/en"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "フェリーの運航状況",
+      "en": "Is the ferry running?"
+     },
+     "text": {
+      "ja": "天気の悪い日は、出る前に運航状況を確かめてください。福岡市のページでは、市営渡船のInstagramか姪浜旅客待合所（092-881-8709）で確かめるよう案内しています。",
+      "en": "On a stormy day, check before you go. Fukuoka City points to the city ferry’s Instagram, or call the Meinohama terminal (092-881-8709)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "ferry",
+      "text": {
+       "ja": "姪浜発 毎時15分（9:15・10:15・11:15・12:15…）、能古発 毎時0分（13:00…16:00・17:00・17:30…）、10分",
+       "en": "From Meinohama at :15 past each hour; from Noko on the hour (and half-hourly in the evening); 10 minutes"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "片道 大人230円",
+       "en": "¥230 one way"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "渡船は福岡市のページ（2026年11月19日更新）、券売機はアイランドパークの公式サイトで確認しました。",
+     "en": "Ferry times from Fukuoka City (updated 19 November 2026); ticket machines from the Island Park website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "meino-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ferry_%22Flower-Noko%22_arriving_at_Meinohama_Port.jpg"
+     }
+    },
+    {
+     "file": "meino-w2.jpg",
+     "credit": {
+      "author": "320nepi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Meinohama_ferry_office.jpg"
+     }
+    },
+    {
+     "file": "meino-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Nokonoshima_Island_and_Ferry_%22New-Oroshima%22_from_Meinohama_Ferry_Passenger_Terminal.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "nokoport",
+   "name": {
+    "ja": "能古島の港と能古博物館",
+    "en": "Nokonoshima port and the Noko Museum"
+   },
+   "kind": {
+    "ja": "島の港・集落",
+    "en": "Island port / village"
+   },
+   "blurb": {
+    "ja": "船が着く島の南の港。山手には、島の歴史の博物館（金・土・日と祝日）。",
+    "en": "The island’s southern port; above it, a small museum of island history (Fridays, weekends and holidays)."
+   },
+   "lat": 33.61199,
+   "lng": 130.3107,
+   "text": {
+    "ja": "能古島の港と能古博物館\n\n13:00の島のバスまで、港のまわりを歩きます。\n\nフェリーが着くのは島の南の港。漁船と古い家の並ぶ港の前から、海の向こうに福岡の街が見えます。島のバスが出るまでの時間に、港のまわりを歩いてみてください。\n\n港の山手の「能古博物館」は、2月下旬〜12月中旬の金・土・日曜と祝日だけ開く小さな博物館です（10:00〜17:00、入館16:30まで、有料。料金は公式では確かめられませんでした）。\n\nおすすめ訪問時間：12:25〜13:00",
+    "en": "Nokonoshima port and the Noko Museum\n\nWalk around the port until the 13:00 island bus.\n\nThe ferry docks at the island’s southern port. From the harbour, with its fishing boats and old houses, the city of Fukuoka lies across the water. Walk around the port while you wait for the island bus.\n\nAbove the port, the small Noko Museum opens only on Fridays, weekends and holidays from late February to mid-December (10:00–17:00, last entry 16:30; there is a fee, amount not confirmed officially).\n\nRecommended visit time: 12:25–13:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "能古渡船場（能古島側）",
+      "en": "Noko ferry pier (island side)"
+     },
+     "lat": 33.61199,
+     "lng": 130.3107,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%83%BD%E5%8F%A4%E6%B8%A1%E8%88%B9%E5%A0%B4%20%E8%83%BD%E5%8F%A4%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "能古博物館",
+      "en": "Noko Museum"
+     },
+     "lat": 33.61419,
+     "lng": 130.30805,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%83%BD%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "能古博物館（福岡市の文化財）",
+      "en": "Noko Museum (Fukuoka City, Japanese)"
+     },
+     "url": {
+      "ja": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/31",
+      "en": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/31"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "能古博物館は12月中旬から2月下旬まで休み",
+      "en": "Noko Museum closed mid-December to late February"
+     },
+     "text": {
+      "ja": "能古博物館が開くのは2月下旬〜12月中旬の金・土・日曜と祝日です（福岡市の文化財のページ）。",
+      "en": "The Noko Museum opens on Fridays, weekends and holidays from late February to mid-December (Fukuoka City cultural property page)."
+     },
+     "from": "2026-12-10",
+     "to": "2027-02-28",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/31"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "能古博物館 2月下旬〜12月中旬の金・土・日・祝 10:00〜17:00（入館16:30まで）",
+       "en": "Noko Museum: Fri, weekends and holidays, late Feb–mid Dec, 10:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "能古博物館は福岡市の文化財のページで確認しました。",
+     "en": "Noko Museum details from Fukuoka City’s cultural property page."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "nokoport-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Nokonoshima_Island_from_Ferry_%22Flower-Noko%22_arriving_at_Noko_Port_1.JPG"
+     }
+    },
+    {
+     "file": "nokoport-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_Noko_Port.jpg"
+     }
+    },
+    {
+     "file": "nokoport-w4.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_field_on_Nokonoshima_Island_and_Hakata_Bay.JPG"
+     }
+    },
+    {
+     "file": "nokoport-w2.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nokonoshima_Island%2C_enkei.jpg"
+     }
+    },
+    {
+     "file": "nokoport-w5.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Noko_Port_from_Noko_Ferry_Passenger_Terminal_2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "noko",
+   "name": {
+    "ja": "のこのしまアイランドパーク",
+    "en": "Nokonoshima Island Park"
+   },
+   "kind": {
+    "ja": "島の花畑",
+    "en": "Island flower park"
+   },
+   "blurb": {
+    "ja": "島の北の丘に広がる花畑。春は菜の花と桜、秋はコスモス。海の向こうに志賀島（しかのしま）。",
+    "en": "Flower fields on the island’s northern hill: rapeseed and cherry in spring, cosmos in autumn, with Shikanoshima across the water."
+   },
+   "lat": 33.63252,
+   "lng": 130.30108,
+   "text": {
+    "ja": "のこのしまアイランドパーク\n\n13:00のバスでアイランドパークへ（13:13着）。お昼にして、花畑と海を見て回ります。16:14のバスで港へ（16:27着）、17:00のフェリーで姪浜へ（17:10着）。12月は17:10ごろが日の入りで、ちょうど船の上です。\n\n姪浜から天神へは、渡船場前のバス（平日17:15、土曜17:13）で姪浜駅へ出て地下鉄（天神17:46ごろ着、合わせて510円）、または天神行きの直通バス（平日17:16→17:56、430円）。晩ごはんは天神や中洲の屋台で。\n\n能古島の港から西鉄バスで13分（大人260円）。船が着く時間に合わせてバスが出ます。フェリーを降りて左へ、横断歩道を渡った先がバス停です（右に行くと帰りのバス停）。\n\n季節の花（公式サイトの花の案内）：春は菜の花・桜・チューリップ・ポピー、夏はひまわり・あじさい、秋はコスモス、冬は梅・日本水仙・サザンカなど。冬は花が少なめなので、海の眺めと丘の散歩が中心になります。\n\nお昼は、いちばん奥の丘の上の「レストラン防人（さきもり）」で（月〜土 11:00〜17:30、オーダーストップ16:30。現金・PayPay・クレジットカード）。昔の町並みを再現した「思ひ出通り」には、駄菓子屋や民芸品の店があります。\n\n帰りのバス（アイランドパーク発）：12:35・13:21・14:14・15:14・16:14・17:28。\n\nおすすめ訪問時間：13:15〜16:14（帰りの船は17:00）",
+    "en": "Nokonoshima Island Park\n\nTake the 13:00 bus to the park (13:13). Have lunch, then wander the flower fields and sea views. The 16:14 bus back to the port (16:27) and the 17:00 ferry to Meinohama (17:10). In December the sun sets around 17:10, just as you cross.\n\nFrom Meinohama to Tenjin, take the bus from the terminal (weekdays 17:15, Saturdays 17:13) to Meinohama Station and the subway (Tenjin around 17:46, ¥510 in all), or the direct bus to Tenjin (weekdays 17:16 → 17:56, ¥430). Dinner at the yatai in Tenjin or Nakasu.\n\nFrom the island’s port, a Nishitetsu bus takes 13 minutes (¥260), timed to meet the ferries. Off the ferry, turn left and cross the road to the stop (turning right takes you to the return stop).\n\nSeasonal flowers (from the park’s flower guide): rapeseed, cherry, tulips and poppies in spring; sunflowers and hydrangeas in summer; cosmos in autumn; plum, narcissus and sasanqua in winter. Winter has fewer flowers, so the sea views and the walk on the hill are the main draw.\n\nFor lunch, Restaurant Sakimori stands on the hill at the far end (Mon–Sat 11:00–17:30, last order 16:30; cash, PayPay, credit cards). Omoide-dori, a street of old-style buildings, has a sweet shop and folk-craft shops.\n\nBuses back from the park: 12:35, 13:21, 14:14, 15:14, 16:14, 17:28.\n\nRecommended visit time: 13:15–16:14 (ferry back at 17:00)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "のこのしまアイランドパーク",
+      "en": "Nokonoshima Island Park"
+     },
+     "lat": 33.63252,
+     "lng": 130.30108,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%AE%E3%81%93%E3%81%AE%E3%81%97%E3%81%BE%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%83%91%E3%83%BC%E3%82%AF"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "のこのしまアイランドパーク",
+      "en": "Nokonoshima Island Park (official)"
+     },
+     "url": {
+      "ja": "https://nokonoshima.com/info",
+      "en": "https://nokonoshima.com/en"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "今月のお花",
+      "en": "Flowers this month (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://nokonoshima.com/flowers",
+      "en": "https://nokonoshima.com/flowers"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "レストラン防人",
+      "en": "Restaurant Sakimori (Japanese)"
+     },
+     "url": {
+      "ja": "https://nokonoshima.com/restaurant_and_cafe/sakimori",
+      "en": "https://nokonoshima.com/restaurant_and_cafe/sakimori"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬は「耕ちゃんうどん」がお休み",
+      "en": "The udon shop closes in winter"
+     },
+     "text": {
+      "ja": "島の名物、能古うどんの店「耕ちゃんうどん」は12月1日〜2月28日はお休み。そのあいだは丘の上のレストラン防人で、うどんのメニュー（一部をのぞく）を出しています。",
+      "en": "Kochan Udon, the park’s Noko-udon shop, closes from 1 December to 28 February. During that time Restaurant Sakimori serves most of its udon menu."
+     },
+     "from": "2026-11-20",
+     "to": "2027-02-28",
+     "url": "https://nokonoshima.com/restaurant_and_cafe/kochan_udon"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:30（日祝は18:30まで。冬は日祝も17:30まで）、年中無休",
+       "en": "9:00–17:30 (Sundays and holidays until 18:30, except in winter); open every day"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "入園料 大人1,500円、小中学生800円",
+       "en": "Admission ¥1,500 adults, ¥800 children"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "島のバス 渡船場前→アイランドパーク 11:32・13:00・13:46…／アイランドパーク発 14:14・15:14・16:14・17:28、大人260円",
+       "en": "Island bus port → park 11:32, 13:00, 13:46 … / park → port 14:14, 15:14, 16:14, 17:28; ¥260"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日の入り（福岡）：12月1日17:10、1月1日17:21、3月1日18:15、5月1日19:01、6月15日19:30、7月1日19:33、9月1日18:45、11月1日17:27",
+       "en": "Sunset (Fukuoka): 1 Dec 17:10, 1 Jan 17:21, 1 Mar 18:15, 1 May 19:01, 15 Jun 19:30, 1 Jul 19:33, 1 Sep 18:45, 1 Nov 17:27"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・バスはアイランドパークの公式サイト（バスは2025年10月1日改正の時刻）、フェリーは福岡市のページ、帰りのバスは乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Hours, prices and buses from the Island Park’s official site (bus timetable revised 1 October 2025); ferries from Fukuoka City; buses back from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "noko-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shikanoshima_Island_and_canola_field_in_Nokonoshima_Island_Park_7.jpg"
+     }
+    },
+    {
+     "file": "noko-w1.jpg",
+     "credit": {
+      "author": "_steffen",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nokonoshima_island%2C_Fukuoka_Prefecture%3B_March_2019_%2814%29.jpg"
+     }
+    },
+    {
+     "file": "noko-w3.jpg",
+     "credit": {
+      "author": "水だらけのプール",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Late-blooming_cosmos_at_Nokonoshima_Island_Park.jpg"
+     }
+    },
+    {
+     "file": "noko-w4.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flowers_of_Papaver_rhoeas_in_Nokonoshima_Island_Park_2.jpg"
+     }
+    },
+    {
+     "file": "noko-w5.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hakata_Bay_from_Nokonoshima_Island_Park_10.jpg"
+     }
+    },
+    {
+     "file": "noko-w6.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Omoide_Street_in_Nokonoshima_Island_Park_4.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

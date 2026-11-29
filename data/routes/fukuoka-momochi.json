@@ -1,0 +1,1245 @@
+{
+ "id": "fukuoka-momochi",
+ "course": "late",
+ "_note": "福岡 ももちと西新の1日（fukuoka-momochi/ のページ専用。形は eizan-line.json と同じ）。天神9:40→西新→紅葉八幡宮→元寇防塁→福岡市博物館→BOSS E・ZO（お昼）→ももち浜→福岡タワー（夕日）。写真は images/fukuoka-momochi/（nishijin-1・2 と tower-1 はオーナーの写真、<id>-w<n>.jpg は Wikimedia Commons、一覧は scripts/fukuoka_momochi_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_fukuoka_momochi_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "西新",
+    "en": "Nishijin"
+   },
+   "title": {
+    "ja": "商店街と八幡宮、元寇の防塁",
+    "en": "Shopping streets, a shrine and the Mongol-invasion wall"
+   }
+  },
+  {
+   "first": 4,
+   "last": 5,
+   "area": {
+    "ja": "ももち・地行浜",
+    "en": "Momochi / Jigyohama"
+   },
+   "title": {
+    "ja": "金印の博物館と、ドームの前でお昼",
+    "en": "The Gold Seal museum and lunch by the dome"
+   }
+  },
+  {
+   "first": 6,
+   "last": 7,
+   "area": {
+    "ja": "ももち浜",
+    "en": "Momochi beach"
+   },
+   "title": {
+    "ja": "砂浜を歩いて、タワーから夕日",
+    "en": "The beach, then sunset from the tower"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 7
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。最初と最後（fixed）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "7": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 5,
+    "rule": {
+     "none": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "博物館に寄らない日（月曜など）は、防塁から歩いてドームの方へ。早めのお昼にして、屋上の絶景3兄弟（12月3日は11:00から）へ。",
+     "en": "Not visiting the museum (closed Mondays)? Walk from the wall towards the dome, have an early lunch and try the rooftop rides (from 11:00 on 3 December)."
+    }
+   },
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "BOSS E・ZO に寄らない日は、MARK IS 福岡ももちのレストラン（11:00〜22:00）でお昼にして、浜でゆっくり。",
+     "en": "Skipping BOSS E・ZO? Have lunch at the MARK IS restaurants (11:00–22:00) and take your time on the beach."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/fukuoka-momochi/",
+ "sources": [
+  {
+   "what": "天神→西新（地下鉄） 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E8%A5%BF%E6%96%B0&y=2026&m=12&d=03&hh=09&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:40→9:48（姪浜行）、9:43→9:51、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "天神→西新（地下鉄） 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A9%E7%A5%9E&to=%E8%A5%BF%E6%96%B0&y=2026&m=12&d=05&hh=09&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:41→9:48（筑前前原行）、9:51→9:58、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "博多→西新（地下鉄） 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E8%A5%BF%E6%96%B0&y=2026&m=12&d=03&hh=09&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:31→9:44、9:37→9:51、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "博多→西新（地下鉄） 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%9A%E5%A4%9A&to=%E8%A5%BF%E6%96%B0&y=2026&m=12&d=05&hh=09&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:35→9:48、9:45→9:58、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "西新商店街（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/10753",
+   "saw": "近郊で採れた新鮮な魚介類や野菜を、商店街の中央にリヤカーを並べて販売する「リヤカー部隊」が有名。出店の曜日・時間は公式のページでは確かめられず（要確認）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "早良区 よかとこみどころマップ（令和7年3月）",
+   "url": "https://www.city.fukuoka.lg.jp/sawaraku/c-shinko/documents/yokatokomidokoro_map.pdf",
+   "saw": "サザエさん商店街通り：西新中央商店街など5つの商店街をつなぐ通り。紅葉八幡宮は地下鉄藤崎駅から徒歩7分。元寇防塁は全長 今津〜香椎浜 約20km、西新駅・藤崎駅から徒歩10分。シーサイドももち海浜公園は東西1.4kmの砂浜、博多湾に沈む夕日",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "蜂楽饅頭 福岡西新店（クロスロードふくおか）",
+   "url": "https://www.crossroadfukuoka.jp/spot/10657",
+   "saw": "10:00〜18:00（売り切れ次第閉店）、店内飲食 10:00〜16:30、火曜休（祝日の場合は前後いずれか休み）。西新駅から徒歩約3分。1955年に熊本県水俣市に創業",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紅葉八幡宮 境内",
+   "url": "https://momijihachimangu.or.jp/keidai/",
+   "saw": "大鳥居は寛文6年（1666）に藩主光之が奉納した鳥居を再建、高さ7.5mほど。御神門をくぐって見返ると福岡タワーを正面に。鳥居の所に家士をおいたのが西新町の発祥と伝わる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紅葉八幡宮 由緒",
+   "url": "https://momijihachimangu.or.jp/history/",
+   "saw": "文明14年（1482）創建。寛文6年（1666）百道松原へ。大正2年（1913）高取へ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紅葉八幡宮 アクセス",
+   "url": "https://momijihachimangu.or.jp/access/",
+   "saw": "藤崎駅4番出口から徒歩7分、西新駅4番出口から徒歩14分。参拝時間の掲載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "紅葉八幡宮 紅葉の便り（2026-11-28）",
+   "url": "https://momijihachimangu.or.jp/202611282666/",
+   "saw": "本殿周りは見頃を迎えました",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "元寇防塁（福岡市の文化財）",
+   "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/36",
+   "saw": "国指定史跡。早良区西新七丁目。西新地区の防塁は昭和44年度の発掘調査後に整備され、見学できる。基部幅3.4mで石を積み上げる。文永の役（1274年）で元軍は百道浜に上陸。西南学院大学で検出された防塁は1号館内に移築復元・公開。時間・料金の記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡市博物館",
+   "url": "https://museum.city.fukuoka.jp/",
+   "saw": "9:30〜17:30（入館17:00まで）。※現在レストランの営業は終了。金印は2026年11月21日から当面レプリカ展示",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡市博物館 観覧料・休館日",
+   "url": "https://museum.city.fukuoka.jp/about/information.html",
+   "saw": "常設展示 一般200円。月曜休館（祝休日なら翌平日）、年末年始12/28〜1/4。カード・電子マネー・QR決済可",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡市博物館 リニューアル",
+   "url": "https://museum.city.fukuoka.jp/topics/renewal/",
+   "saw": "休館の予定は入札中止で未定。博物館ガーデン（令和8年10月18日オープン）5:00〜22:00、ガーデンテラス 開館日の9:30〜17:30",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "BOSS E・ZO FUKUOKA 営業時間",
+   "url": "https://e-zofukuoka.com/schedule/",
+   "saw": "王貞治ベースボールミュージアム・チームラボフォレスト 12/3（木）11:00〜19:00、12/5（土）10:00〜19:00（最終入場18:30）。絶景3兄弟 11:00〜18:00／10:00〜18:00（最終入場17:45）。試合・コンサートの日は時間が変わることがある",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "BOSS E・ZO FUKUOKA 料金",
+   "url": "https://e-zofukuoka.com/ticket/price/",
+   "saw": "王貞治ベースボールミュージアム 16歳以上1,800円。チームラボフォレスト 16歳以上 レギュラー2,400円／ピーク2,700円。すべZO 当面1,200円。つりZO 1,800円／2,500円（13〜64歳）。のぼZO クライミング900円／1,000円。12/26〜31はピーク",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "BOSS E・ZO つりZO 運休",
+   "url": "https://e-zofukuoka.com/news/info/2026112838724/",
+   "saw": "12月7日（月）〜12月11日（金）定期点検のため終日運休を予定（2026-11-28掲載）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "BOSS E・ZO The FOODHALL",
+   "url": "https://e-zofukuoka.com/the-foodhall/",
+   "saw": "3階。12/3（木）多くの店 11:00〜21:00、12/5（土）11:00〜22:00。ラストオーダーは閉店1時間前",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "BOSS E・ZO チケット",
+   "url": "https://e-zofukuoka.com/ticket/how/",
+   "saw": "3Fチケットブース：現金・クレジット・Alipay+・WeChatPay",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ドームツアー",
+   "url": "https://dometour.softbankhawks.co.jp/course/",
+   "saw": "ドーム満喫コース おとな1,800円、60分、受付はBOSS E・ZO 3F。実施日は公式で",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "みずほPayPayドーム イベント日程",
+   "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/",
+   "saw": "2026年12月4日〜6日 コンサート",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "MARK IS 福岡ももち 営業時間",
+   "url": "https://www.mec-markis.jp/fukuoka-momochi/open/",
+   "saw": "ショップ・フードコート 10:00〜21:00、レストラン 11:00〜22:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "シーサイドももち海浜公園（指定管理者）",
+   "url": "https://www.marizon-kankyo.jp/",
+   "saw": "海水浴は例年7月上旬〜9月初旬、百道浜地区東側のみ。それ以外は膝下までの水遊び程度",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー 料金・営業時間",
+   "url": "https://www.fukuokatower.co.jp/charge/",
+   "saw": "9:30〜22:00（最終入館21:30）、大人1,000円。休館日 2027年6月28日・29日。現金・クレジットカード・QRコード決済",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー アクセス",
+   "url": "https://www.fukuokatower.co.jp/access/",
+   "saw": "帰りは天神方面 302・W2・W1ほか、博多方面 312・306・139",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー南口→天神 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E5%A4%A9%E7%A5%9E&y=2026&m=12&d=03&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "西鉄バス302 17:41→天神ワンビル前18:02、18:06→18:27、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー南口→天神 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E5%A4%A9%E7%A5%9E&y=2026&m=12&d=05&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "302 17:47→18:08、18:19→18:40、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー→キャナルシティ博多 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=03&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "福岡タワー南口17:52（西鉄バス312 博多駅行）→祇園町18:12、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "福岡タワー→キャナルシティ博多 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&to=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A&y=2026&m=12&d=05&hh=17&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "福岡タワー南口17:46（西鉄バス306 博多駅行）→祇園町18:12、260円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "地下鉄 1日乗車券",
+   "url": "https://subway.city.fukuoka.lg.jp/fare/card/",
+   "saw": "地下鉄全線1日乗り放題、大人640円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "地下鉄 ICカード",
+   "url": "https://subway.city.fukuoka.lg.jp/hayakaken/fare/norikata/",
+   "saw": "全国相互利用サービス対象カードも利用可",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "SUGOCA 相互利用",
+   "url": "https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+   "saw": "SUGOCA1枚で福岡市地下鉄・西鉄電車・西鉄バス等に乗車可。Suica・ICOCA などのエリアとも相互利用",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html",
+   "saw": "12/1 17:10、12/15 17:12",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）3月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4103.html",
+   "saw": "3/1 18:15、3/15 18:26",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
+   "saw": "6/1 19:23、6/15 19:30",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（福岡）9月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4109.html",
+   "saw": "9/1 18:45、9/15 18:26",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "nishijin",
+   "name": {
+    "ja": "西新（にしじん）の商店街",
+    "en": "Nishijin shopping streets"
+   },
+   "kind": {
+    "ja": "駅・商店街",
+    "en": "Station / shopping street"
+   },
+   "blurb": {
+    "ja": "西新駅の上にのびる昔からの商店街。午後は、リヤカーで野菜や魚を売る「リヤカー部隊」が並ぶことも。",
+    "en": "Old shopping streets above Nishijin Station. In the afternoon, vendors may line up selling vegetables and fish from handcarts."
+   },
+   "caution": {
+    "ja": "月曜は福岡市博物館が休み",
+    "en": "Fukuoka City Museum closed Mondays"
+   },
+   "lat": 33.58373,
+   "lng": 130.35946,
+   "text": {
+    "ja": "西新（にしじん）の商店街\n\n昔の城下町の西の入口・西新の商店街から、1482年からの八幡宮、モンゴル軍に備えた石の防塁、金印の博物館へ。お昼はドームの前のフードホール。午後は野球の博物館や屋上の遊び、海辺の砂浜を歩いて、最後は福岡タワーから博多湾の夕日。\n\n天神から地下鉄空港線で西新へ（平日9:40→9:48、土曜9:41→9:48、260円）。博多駅からは平日9:31→9:44、土曜9:35→9:48。\n\n天神から地下鉄で8分の西新。駅の南側に、西新中央商店街など5つの商店街をつなぐ「サザエさん商店街通り」がのびています（早良区のマップ）。近郊でとれた野菜や魚介をリヤカーに積んで道の真ん中で売る「リヤカー部隊」が知られていますが、出る曜日と時間は公式のページでは確かめられませんでした（要確認。午後のことが多いようです）。\n\n・駅から歩いて3分ほどの「蜂楽饅頭（ほうらくまんじゅう）」は、1955年に熊本県水俣市で始まったおやつの店（10:00〜18:00、売り切れ次第終わり、火曜休み）。\n\nおすすめ出発時間：9:40（天神）",
+    "en": "Nishijin shopping streets\n\nFrom Nishijin’s shopping streets at the old western entrance to the castle town, to a shrine founded in 1482, a stone wall built against the Mongols and the museum of the Gold Seal. Lunch in the food hall by the dome; in the afternoon, the baseball museum or the rooftop rides, a walk on the beach, and finally sunset over Hakata Bay from Fukuoka Tower.\n\nFrom Tenjin, the Kuko subway line to Nishijin (weekdays 9:40 → 9:48, Saturdays 9:41 → 9:48, ¥260). From Hakata: weekdays 9:31 → 9:44, Saturdays 9:35 → 9:48.\n\nNishijin is eight minutes from Tenjin by subway. South of the station, the “Sazae-san shopping street” links five shopping streets, including Nishijin Chuo (ward map). The neighbourhood is known for its “rear-car brigade”, vendors selling local vegetables and seafood from handcarts in the middle of the street; their days and hours could not be confirmed officially (please check; mostly afternoons, it seems).\n\n• Three minutes from the station, Houraku Manju is a sweet-snack shop founded in Minamata, Kumamoto, in 1955 (10:00–18:00 or until sold out, closed Tuesdays).\n\nRecommended departure time: 9:40 (Tenjin)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "地下鉄 西新駅",
+      "en": "Nishijin Station"
+     },
+     "lat": 33.58373,
+     "lng": 130.35946,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%96%B0%E9%A7%85%20%E7%A6%8F%E5%B2%A1"
+    },
+    {
+     "label": {
+      "ja": "西新中央商店街",
+      "en": "Nishijin Chuo shopping street"
+     },
+     "lat": 33.5826,
+     "lng": 130.3577,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%96%B0%E4%B8%AD%E5%A4%AE%E5%95%86%E5%BA%97%E8%A1%97"
+    },
+    {
+     "label": {
+      "ja": "蜂楽饅頭 西新店",
+      "en": "Houraku Manju Nishijin"
+     },
+     "lat": 33.5822,
+     "lng": 130.3596,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%9C%82%E6%A5%BD%E9%A5%85%E9%A0%AD%20%E8%A5%BF%E6%96%B0%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "西新商店街（福岡県の観光サイト）",
+      "en": "Nishijin shopping street (Fukuoka tourism site)"
+     },
+     "url": {
+      "ja": "https://www.crossroadfukuoka.jp/spot/10753",
+      "en": "https://www.crossroadfukuoka.jp/spot/10753"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "早良区 よかとこみどころマップ",
+      "en": "Sawara ward sightseeing map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.fukuoka.lg.jp/sawaraku/c-shinko/documents/yokatokomidokoro_map.pdf",
+      "en": "https://www.city.fukuoka.lg.jp/sawaraku/c-shinko/documents/yokatokomidokoro_map.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ドームで試合やコンサートがある日",
+      "en": "Game or concert days at the dome"
+     },
+     "text": {
+      "ja": "みずほPayPayドームで試合やコンサートがある日は、まわりの道とバスが混み、BOSS E・ZO の営業時間が変わることもあります。日程はドームの公式サイトで（2026年12月4日〜6日はコンサート）。",
+      "en": "On game and concert days around the dome, streets and buses get crowded and BOSS E・ZO may change its hours. See the dome’s event schedule (concerts on 4–6 December 2026)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "地下鉄 天神・博多〜西新 260円",
+       "en": "Subway Tenjin or Hakata to Nishijin ¥260"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "蜂楽饅頭 10:00〜18:00（売り切れ次第終了）、火曜休み",
+       "en": "Houraku Manju 10:00–18:00 (until sold out), closed Tuesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "商店街は福岡県の観光サイトと早良区のマップ、蜂楽饅頭は福岡県の観光サイト、運賃は乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Shopping streets from the prefecture’s tourism site and the ward map; Houraku from the tourism site; fares from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "nishijin-1.jpg",
+    "nishijin-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "momiji",
+   "name": {
+    "ja": "紅葉八幡宮（もみじはちまんぐう）",
+    "en": "Momiji Hachimangu Shrine"
+   },
+   "kind": {
+    "ja": "神社",
+    "en": "Shrine"
+   },
+   "blurb": {
+    "ja": "高さ7.5mの大鳥居。御神門をくぐって振り返ると、正面に福岡タワー。",
+    "en": "A 7.5-metre stone torii. Turn round inside the gate and Fukuoka Tower stands straight ahead."
+   },
+   "lat": 33.57846,
+   "lng": 130.35129,
+   "text": {
+    "ja": "紅葉八幡宮（もみじはちまんぐう）\n\n商店街を南西へ歩いて15分ほど（西新駅4番出口から14分）。\n\n1482年に建てられ、江戸時代は福岡藩・黒田家の守り神とされた八幡宮です（神社の公式サイト）。1666年に藩主が百道（ももち）の松原へ移し、大正2年（1913年）に今の高取の丘へ。県内でも大きな、高さ7.5mほどの石の大鳥居は、1666年に藩主が奉納した鳥居を再建したもの。鳥居の場所に藩主が見張りの家来を置いたのが、西新の町の始まりと伝わります。\n\n御神門をくぐって振り返ると、正面に福岡タワーが見えます。名前のとおり秋はもみじがきれいで、山の上の一部は公園になっています。参拝時間は公式に書かれていません。\n\nおすすめ訪問時間：10:35〜11:05",
+    "en": "Momiji Hachimangu Shrine\n\nAbout 15 minutes’ walk south-west through the shopping streets (14 minutes from Nishijin Station exit 4).\n\nFounded in 1482, this Hachiman shrine was the guardian of the Kuroda lords of Fukuoka in the Edo period (shrine website). A lord moved it to the pine groves of Momochi in 1666, and it came to this hill in Takatori in 1913. The stone torii, about 7.5 m tall and one of the largest in the prefecture, rebuilds one given by the lord in 1666; the guard post he set at the torii is said to be how Nishijin town began.\n\nWalk through the inner gate and look back: Fukuoka Tower stands right in front of you. As the name says, the maples are lovely in autumn, and part of the hilltop is a park. Visiting hours are not published.\n\nRecommended visit time: 10:35–11:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "紅葉八幡宮",
+      "en": "Momiji Hachimangu"
+     },
+     "lat": 33.57846,
+     "lng": 130.35129,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E8%91%89%E5%85%AB%E5%B9%A1%E5%AE%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "紅葉八幡宮（公式）",
+      "en": "Momiji Hachimangu (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://momijihachimangu.or.jp/",
+      "en": "https://momijihachimangu.or.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "境内のご案内",
+      "en": "Shrine grounds (Japanese)"
+     },
+     "url": {
+      "ja": "https://momijihachimangu.or.jp/keidai/",
+      "en": "https://momijihachimangu.or.jp/keidai/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "紅葉は11月下旬が見ごろ",
+      "en": "Autumn leaves at their best in late November"
+     },
+     "text": {
+      "ja": "神社のお知らせでは、2026年11月28日に本殿まわりのもみじが見ごろになりました。ライトアップ（11月21日〜29日）は終わっています。",
+      "en": "The shrine reported the maples around the main hall at their best on 28 November 2026. The evening illumination (21–29 November) has ended."
+     },
+     "from": "2026-11-20",
+     "to": "2026-12-10",
+     "url": "https://momijihachimangu.or.jp/202611282666/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "由緒・境内・行き方は紅葉八幡宮の公式サイト、料金は福岡県の観光サイトで確認しました。",
+     "en": "History, grounds and access from the shrine’s official site; fee from the prefecture’s tourism site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "momiji-w1.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Hachimang%C5%AB_the_haiden_Takatori_1-ch%C5%8Dme_Sawara-ku_Fukuoka_20231205.jpg"
+     }
+    },
+    {
+     "file": "momiji-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Hachiman_Shrine_Honden_Haiden_20220729.jpg"
+     }
+    },
+    {
+     "file": "momiji-w3.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Hachimang%C5%AB_the_ema_Takatori_1-ch%C5%8Dme_Sawara-ku_Fukuoka_20231205.jpg"
+     }
+    },
+    {
+     "file": "momiji-w4.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Hachiman_Shrine_%C5%8Ctorii_20220729.jpg"
+     }
+    },
+    {
+     "file": "momiji-w5.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_Hachiman_Shrine_Shinmon_20220729.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "genko",
+   "name": {
+    "ja": "元寇防塁（げんこうぼうるい）西新地区",
+    "en": "Genko Borui defensive wall (Nishijin)"
+   },
+   "kind": {
+    "ja": "史跡",
+    "en": "Historic site"
+   },
+   "blurb": {
+    "ja": "13世紀、モンゴル軍に備えて海岸に築いた石の防塁。発掘されたまま見学できます。",
+    "en": "A 13th-century stone wall built along the shore against the Mongol invasions, shown as excavated."
+   },
+   "lat": 33.584167,
+   "lng": 130.352833,
+   "text": {
+    "ja": "元寇防塁（げんこうぼうるい）西新地区\n\n北へ歩いて10分ほど。\n\n1274年の文永の役では、元（モンゴル）の軍がこの百道浜に上陸し、まわり一帯が戦場になりました。その後、博多湾の海岸に今津から香椎浜まで約20kmにわたって築かれたのが元寇防塁です。1281年の弘安の役では、この防塁が上陸を断念させたといわれます（福岡市の文化財のページ・早良区のマップ）。\n\n西新地区の防塁は、1969年度の発掘調査のあと整えられ、見学できます。砂の上に粘土を敷いて、幅3.4mの石を積み上げた造り。近くの西南学院大学で見つかった防塁は、大学の1号館の中に移して公開されています（見学の時間は要確認）。国の史跡です。\n\nおすすめ訪問時間：11:15〜11:30",
+    "en": "Genko Borui defensive wall (Nishijin)\n\nAbout ten minutes’ walk north.\n\nIn 1274 the Mongol (Yuan) army landed on this very beach, Momochi, and the area became a battlefield. Afterwards a stone wall was built along about 20 km of the Hakata Bay shore, from Imazu to Kashiihama; in 1281 it is said to have kept the second invasion from landing (Fukuoka City cultural property page, ward map).\n\nThe Nishijin section was excavated in 1969 and laid out so you can see it: stones piled 3.4 m wide on a clay base over the sand. A section found at nearby Seinan Gakuin University was moved into the university’s Building 1 and is on display (viewing hours: please check). It is a National Historic Site.\n\nRecommended visit time: 11:15–11:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "元寇防塁（西新地区）",
+      "en": "Genko Borui (Nishijin)"
+     },
+     "lat": 33.584167,
+     "lng": 130.352833,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E5%AF%87%E9%98%B2%E5%A1%81%20%E8%A5%BF%E6%96%B0"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "元寇防塁（福岡市の文化財）",
+      "en": "Genko Borui (Fukuoka City cultural properties, Japanese)"
+     },
+     "url": {
+      "ja": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/36",
+      "en": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/36"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "見学の時間・料金は公式のページに記載なし（屋外の史跡）",
+       "en": "No hours or fee listed (outdoor historic site)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "福岡市の文化財のページと早良区のマップで確認しました。",
+     "en": "From Fukuoka City’s cultural property page and the ward map."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "genko-w1.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genkou-Bourui_Stone-Wall_at_Hakata_Bay_Nishijin-Chiku_01.jpg"
+     }
+    },
+    {
+     "file": "genko-w2.jpg",
+     "credit": {
+      "author": "Tanuki (Wikivoyage user)",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Genko-Borui.JPG"
+     }
+    },
+    {
+     "file": "genko-w3.jpg",
+     "credit": {
+      "author": "震天動地",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genko_Borui_in_Nishizin.JPG"
+     }
+    },
+    {
+     "file": "genko-w4.jpg",
+     "credit": {
+      "author": "Momotarou2012",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genko_Borui_Nishijin_Fukuoka_01.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "museum",
+   "name": {
+    "ja": "福岡市博物館",
+    "en": "Fukuoka City Museum"
+   },
+   "kind": {
+    "ja": "博物館",
+    "en": "Museum"
+   },
+   "blurb": {
+    "ja": "国宝の金印「漢委奴国王」と、福岡・博多の歴史の常設展示。",
+    "en": "Home of the national-treasure Gold Seal and a permanent exhibition on Fukuoka’s history."
+   },
+   "caution": {
+    "ja": "月曜休館。館内のレストランは営業していません",
+    "en": "Closed Mondays. The museum restaurant is closed"
+   },
+   "lat": 33.58973,
+   "lng": 130.35307,
+   "text": {
+    "ja": "福岡市博物館\n\n防塁から北へ歩いて10分ほど。\n\n常設展示（一般200円）では、福岡・博多の歴史を時代を追って見られます。いちばんの目玉は国宝の金印「漢委奴国王（かんのわのなのこくおう）」ですが、展示ケースの調整のため、2026年11月21日から当面はレプリカの展示です。\n\n正面の大きな水盤に建物と空が映ります。2026年10月にできた「博物館ガーデン」には、開館日の9:30〜17:30に使える休憩所もあります。館内のレストランは今は営業していないので、お昼は次のBOSS E・ZOで。\n\n9:30〜17:30（入館は17:00まで）、月曜休館（祝休日なら翌平日）、12月28日〜1月4日休み。カード・電子マネー・QRコード決済も使えます。\n\nおすすめ訪問時間：11:40〜13:05",
+    "en": "Fukuoka City Museum\n\nAbout ten minutes’ walk north of the wall.\n\nThe permanent exhibition (¥200) walks you through the history of Fukuoka and Hakata. Its star is the national-treasure Gold Seal, but because the display case is being adjusted, a replica has been shown since 21 November 2026, for the time being.\n\nThe building is reflected in a large pool at the front. The new Museum Garden (opened October 2026) has a rest area open 9:30–17:30 on museum days. The museum restaurant is not operating, so have lunch at BOSS E・ZO next.\n\nOpen 9:30–17:30 (last entry 17:00), closed Mondays (or the next weekday after a holiday) and 28 Dec–4 Jan. Cards, e-money and QR payment accepted.\n\nRecommended visit time: 11:40–13:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "福岡市博物館",
+      "en": "Fukuoka City Museum"
+     },
+     "lat": 33.58973,
+     "lng": 130.35307,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "福岡市博物館",
+      "en": "Fukuoka City Museum (official)"
+     },
+     "url": {
+      "ja": "https://museum.city.fukuoka.jp/",
+      "en": "https://museum.city.fukuoka.jp/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "金印は当面レプリカの展示",
+      "en": "The Gold Seal is shown as a replica for now"
+     },
+     "text": {
+      "ja": "国宝の金印「漢委奴国王」は、展示ケースの調整のため、2026年11月21日から当面のあいだレプリカが展示されています。本物に戻る日は博物館のサイトで。",
+      "en": "Because the display case is being adjusted, the national-treasure Gold Seal has been replaced by a replica since 21 November 2026, for the time being. Check the museum’s website for when the original returns."
+     },
+     "from": null,
+     "to": "2027-03-31",
+     "url": "https://museum.city.fukuoka.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:30（入館17:00まで）、月曜休館（祝休日なら翌平日）",
+       "en": "9:30–17:30 (last entry 17:00); closed Mondays, or the next weekday after a holiday"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "常設展示 一般200円（特別展は別料金）",
+       "en": "Permanent exhibition ¥200 (special exhibitions extra)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "福岡市博物館の公式サイトで確認しました。",
+     "en": "Checked on the museum’s official website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "museum-w1.jpg",
+     "credit": {
+      "author": "Nkmr844",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:FukuokaCity_Museum_2018.jpg"
+     }
+    },
+    {
+     "file": "museum-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_City_Museum_the_view_of_the_main_entrance_from_the_reflecting_pool_Sawara-ku_Fukuoka_20231121.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "ezo",
+   "name": {
+    "ja": "BOSS E・ZO FUKUOKA とみずほPayPayドーム",
+    "en": "BOSS E・ZO FUKUOKA and Mizuho PayPay Dome"
+   },
+   "kind": {
+    "ja": "お昼・遊ぶ",
+    "en": "Lunch / attractions"
+   },
+   "blurb": {
+    "ja": "ドームの前のエンタメビル。3階のフードホールでお昼、王貞治ベースボールミュージアムやチームラボ、屋上の絶景3兄弟。",
+    "en": "The entertainment building by the dome: lunch in the 3rd-floor food hall, the Sadaharu Oh Baseball Museum, teamLab and the rooftop rides."
+   },
+   "caution": {
+    "ja": "営業時間は日によって違います。試合やコンサートの日は混みます",
+    "en": "Hours change by day. Busy on game and concert days"
+   },
+   "lat": 33.59504,
+   "lng": 130.36377,
+   "text": {
+    "ja": "BOSS E・ZO FUKUOKA とみずほPayPayドーム\n\n博物館から東へ歩いて15分ほど。バスなら博物館南口から301番（平日13:05→みずほPayPayドーム13:10、210円）。\n\nみずほPayPayドームの目の前、ドームのデッキから3階につながるビルです。3階の「The FOODHALL」には、ラーメン・うどん・とんかつ・寿司などの店が並びます（2026年12月3日（木）は多くの店が11:00〜21:00、5日（土）は11:00〜22:00。ラストオーダーは閉店1時間前）。\n\n・王貞治ベースボールミュージアム（16歳以上1,800円）。\n・チームラボフォレスト福岡（16歳以上2,400円、年末などは2,700円）：サンダルやヒールでは入れない場所があり、ベビーカーも不可。\n・屋上の「絶景3兄弟」：すべり台の「すべZO」（いまは1,200円）、吊り下がって進む「つりZO」（13〜64歳、1,800円）、壁を登る「のぼZO」（900円）。天気で止まることがあります。\n・時間は日によって違います（12月3日（木）は11:00〜19:00、5日（土）は10:00〜19:00、屋上は18:00まで）。その日の時間は公式サイトの営業時間のページで。チケットは3階で現金・カードなど。\n\nドームの中を歩く「ドームツアー」（おとな1,800円、60分）もあります。実施日は公式サイトで。\n\nおすすめ訪問時間：13:20〜15:45（お昼を含む）",
+    "en": "BOSS E・ZO FUKUOKA and Mizuho PayPay Dome\n\nAbout 15 minutes’ walk east from the museum, or bus 301 from Hakubutsukan-minamiguchi (weekdays 13:05 → Mizuho PayPay Dome 13:10, ¥210).\n\nRight in front of Mizuho PayPay Dome, connected to the dome’s deck on the 3rd floor. The FOODHALL on the 3rd floor has ramen, udon, tonkatsu, sushi and more (on Thursday 3 December 2026 most shops 11:00–21:00, Saturday 5 December 11:00–22:00; last orders an hour before closing).\n\n• Sadaharu Oh Baseball Museum (16+ ¥1,800).\n• teamLab Forest Fukuoka (16+ ¥2,400; ¥2,700 at peak times such as year-end): sandals and heels are refused in some areas, and no pushchairs.\n• Rooftop rides: the SuberZO slide (¥1,200 for now), the hanging TsuriZO (ages 13–64, ¥1,800) and the climbing NoboZO (¥900). They stop in bad weather.\n• Hours change by day (11:00–19:00 on Thursday 3 December, 10:00–19:00 on Saturday 5 December; rooftop until 18:00). Check the official schedule page for your day. Tickets on the 3rd floor, cash or card.\n\nThere is also a Dome Tour inside the stadium (adults ¥1,800, 60 minutes); dates on the official site.\n\nRecommended visit time: 13:20–15:45 (including lunch)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "BOSS E・ZO FUKUOKA",
+      "en": "BOSS E・ZO FUKUOKA"
+     },
+     "lat": 33.59504,
+     "lng": 130.36377,
+     "url": "https://www.google.com/maps/search/?api=1&query=BOSS%20E%E3%83%BBZO%20FUKUOKA"
+    },
+    {
+     "label": {
+      "ja": "MARK IS 福岡ももち",
+      "en": "MARK IS Fukuoka Momochi"
+     },
+     "lat": 33.5936,
+     "lng": 130.361,
+     "url": "https://www.google.com/maps/search/?api=1&query=MARK%20IS%20%E7%A6%8F%E5%B2%A1%E3%82%82%E3%82%82%E3%81%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "BOSS E・ZO 営業時間",
+      "en": "BOSS E・ZO opening hours"
+     },
+     "url": {
+      "ja": "https://e-zofukuoka.com/schedule/",
+      "en": "https://e-zofukuoka.com/en/schedule/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "BOSS E・ZO 料金",
+      "en": "BOSS E・ZO prices"
+     },
+     "url": {
+      "ja": "https://e-zofukuoka.com/ticket/price/",
+      "en": "https://e-zofukuoka.com/ticket/price/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ドームツアー",
+      "en": "Dome Tour (Japanese)"
+     },
+     "url": {
+      "ja": "https://dometour.softbankhawks.co.jp/course/",
+      "en": "https://dometour.softbankhawks.co.jp/course/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "つりZOは12月7日〜11日運休",
+      "en": "TsuriZO closed 7–11 December"
+     },
+     "text": {
+      "ja": "屋上のつりZO（吊り下がって進むアトラクション）は、定期点検のため2026年12月7日（月）〜11日（金）は終日運休の予定です。",
+      "en": "The rooftop TsuriZO ride is planned to be closed all day from Monday 7 to Friday 11 December 2026 for inspection."
+     },
+     "from": "2026-11-28",
+     "to": "2026-12-11",
+     "url": "https://e-zofukuoka.com/news/info/2026112838724/"
+    },
+    {
+     "head": {
+      "ja": "ドームで試合やコンサートがある日",
+      "en": "Game or concert days at the dome"
+     },
+     "text": {
+      "ja": "みずほPayPayドームで試合やコンサートがある日は、まわりの道とバスが混み、BOSS E・ZO の営業時間が変わることもあります。日程はドームの公式サイトで（2026年12月4日〜6日はコンサート）。",
+      "en": "On game and concert days around the dome, streets and buses get crowded and BOSS E・ZO may change its hours. See the dome’s event schedule (concerts on 4–6 December 2026)."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ミュージアム・チームラボ 12/3（木）11:00〜19:00、12/5（土）10:00〜19:00（日によって違う）",
+       "en": "Museum and teamLab: 11:00–19:00 Thu 3 Dec, 10:00–19:00 Sat 5 Dec (varies by day)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "王貞治ベースボールミュージアム1,800円、チームラボ2,400円（ピーク2,700円）、すべZO1,200円、つりZO1,800円、のぼZO900円",
+       "en": "Oh Museum ¥1,800, teamLab ¥2,400 (peak ¥2,700), SuberZO ¥1,200, TsuriZO ¥1,800, NoboZO ¥900"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・フードホールはBOSS E・ZO FUKUOKAの公式サイト（営業時間のページと料金のページ）、ドームツアーはソフトバンクホークスの公式サイトで確認しました。",
+     "en": "Hours, prices and the food hall from BOSS E・ZO’s official site; the Dome Tour from the SoftBank Hawks site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "dome-w3.jpg",
+     "credit": {
+      "author": "Peachkk",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:E-zo_fukuoka.jpg"
+     }
+    },
+    {
+     "file": "dome-w4.jpg",
+     "credit": {
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_dome_-_alt_-_2024_Sep_25_various_16_59_53_612000.jpeg"
+     }
+    },
+    {
+     "file": "dome-w1.jpg",
+     "credit": {
+      "author": "Keeteria",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mizuho_PayPay_dome_Fukuoka_2025.jpg"
+     }
+    },
+    {
+     "file": "dome-w2.jpg",
+     "credit": {
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Dome_-_2024_September_25_various_16_35_41_196000.jpeg"
+     }
+    },
+    {
+     "file": "dome-w5.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hilton_Fukuoka_Sea_Hawk_Hotel_and_Fukuoka_Dome.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "beach",
+   "name": {
+    "ja": "ももち浜（シーサイドももち海浜公園）",
+    "en": "Momochi beach (Seaside Momochi)"
+   },
+   "kind": {
+    "ja": "海辺",
+    "en": "Seaside"
+   },
+   "blurb": {
+    "ja": "福岡タワーの前に広がる砂浜。海の上に建つマリゾンの桟橋も。",
+    "en": "A sandy beach in front of Fukuoka Tower, with the Marizon pier standing out over the sea."
+   },
+   "lat": 33.5915,
+   "lng": 130.3535,
+   "text": {
+    "ja": "ももち浜（シーサイドももち海浜公園）\n\nドームの西側から海辺へ出て、浜沿いを福岡タワーの方へ歩いて15分ほど。\n\n東西に1.4kmの砂浜が続く人工の海浜公園で、博多湾に沈む夕日もきれいです（早良区のマップ）。真ん中の、海に突き出た建物が「マリゾン」。浜を歩いてから福岡タワーへ上がると、夕日の時間にちょうど合います。\n\n泳げるのは夏（例年7月上旬〜9月初旬、東側のみ）。ほかの季節は、波打ちぎわで膝下までの水遊びくらいです。冬は海風が冷たいので、上着を1枚。\n\nおすすめ訪問時間：16:00〜16:35",
+    "en": "Momochi beach (Seaside Momochi)\n\nFrom the west side of the dome down to the shore, then about 15 minutes along the beach towards Fukuoka Tower.\n\nA man-made beach of 1.4 km, with sunsets over Hakata Bay (ward map). The building standing out on the water in the middle is Marizon. Walk the sand, then go up Fukuoka Tower in time for sunset.\n\nSwimming is for summer only (usually early July to early September, east end only); at other times you can paddle up to your knees. The sea wind is cold in winter, so bring a layer.\n\nRecommended visit time: 16:00–16:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "シーサイドももち海浜公園 中央プラザ",
+      "en": "Seaside Momochi central plaza"
+     },
+     "lat": 33.5915,
+     "lng": 130.3535,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%82%82%E3%82%82%E3%81%A1%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "シーサイドももち海浜公園",
+      "en": "Seaside Momochi beach park (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.marizon-kankyo.jp/",
+      "en": "https://www.marizon-kankyo.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "浜のことは早良区のマップと、公園の管理者（マリゾン・博多湾環境整備共同事業体）の公式サイトで確認しました。",
+     "en": "From the ward map and the park operator’s official website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "beach-w1.jpg",
+     "credit": {
+      "author": "新幹線",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside-momochi_20160731.jpg"
+     }
+    },
+    {
+     "file": "beach-w2.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20100718_Fukuoka_2870.jpg"
+     }
+    },
+    {
+     "file": "beach-w3.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marizon_01.jpg"
+     }
+    },
+    {
+     "file": "beach-w4.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pier_of_Marizon_on_the_beach_E_elevation_area_around_902-1_Momochihama_2-ch%C5%8Dme_Sawara-ku_Fukuoka_20231103.jpg"
+     }
+    },
+    {
+     "file": "beach-w5.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside_Momochi_Seaside_Park_Fukuoka_Tower_and_Marizon_at_sunset_Sawara-ku_Fukuoka_20240116.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "tower",
+   "name": {
+    "ja": "福岡タワー",
+    "en": "Fukuoka Tower"
+   },
+   "kind": {
+    "ja": "展望タワー・夕日",
+    "en": "Observation tower / sunset"
+   },
+   "blurb": {
+    "ja": "海辺のタワーから、博多湾に沈む夕日と街の灯り。",
+    "en": "From the seaside tower, the sun sets over Hakata Bay and the city lights come on."
+   },
+   "lat": 33.59327,
+   "lng": 130.35149,
+   "text": {
+    "ja": "福岡タワー\n\n12月なら16:40に上がると、17:10ごろの日の入りに間に合います。春から秋は日の入りが遅いので、浜でゆっくりしてから上がってください。\n\n博多湾に面した、福岡でいちばん高いタワーです。展望室からは、海と能古島、街の向こうの山並みまで見渡せます。夕日の30分ほど前に上がると、明るい景色と夕焼けと夜景を続けて見られます。\n\n晩ごはんは、BOSS E・ZO の The FOODHALL（平日は21:00まで、土曜は22:00まで）か、となりの MARK IS 福岡ももち（レストランは11:00〜22:00）で。屋台に行くなら、福岡タワー南口のバス停から西鉄バス302番で天神へ（20分ほど、260円）、306・312番の博多駅行きで祇園町へ（中洲の屋台・キャナルシティへ）。\n\nおすすめ訪問時間：16:40〜17:45（12月の日の入りは17:10ごろ）",
+    "en": "Fukuoka Tower\n\nIn December, going up at 16:40 catches the sunset around 17:10. From spring to autumn the sun sets later, so spend longer on the beach first.\n\nThe tallest tower in Fukuoka, right on Hakata Bay. From the observation deck you see the sea, Nokonoshima Island and the hills beyond the city. Go up about half an hour before sunset to see daylight, the sunset and the night view in one go.\n\nFor dinner, try The FOODHALL at BOSS E・ZO (until 21:00 on weekdays, 22:00 on Saturdays) or MARK IS Fukuoka Momochi next door (restaurants 11:00–22:00). For yatai, take Nishitetsu bus 302 from the Fukuoka Tower Minamiguchi stop to Tenjin (about 20 minutes, ¥260), or 306 / 312 towards Hakata Station to Gionmachi (for the Nakasu yatai and Canal City).\n\nRecommended visit time: 16:40–17:45 (December sunset around 17:10)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "福岡タワー",
+      "en": "Fukuoka Tower"
+     },
+     "lat": 33.59327,
+     "lng": 130.35149,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC"
+    },
+    {
+     "label": {
+      "ja": "福岡タワー南口バス停",
+      "en": "Fukuoka Tower Minamiguchi bus stop"
+     },
+     "lat": 33.59171,
+     "lng": 130.35165,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC%E5%8D%97%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "福岡タワー 料金・営業時間",
+      "en": "Fukuoka Tower hours and prices (official)"
+     },
+     "url": {
+      "ja": "https://www.fukuokatower.co.jp/charge/",
+      "en": "https://www.fukuokatower.co.jp/charge/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "福岡タワー アクセス（バス）",
+      "en": "Fukuoka Tower access by bus (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.fukuokatower.co.jp/access/",
+      "en": "https://www.fukuokatower.co.jp/access/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "6月28日・29日は福岡タワーが休館",
+      "en": "Fukuoka Tower closed 28–29 June"
+     },
+     "text": {
+      "ja": "2027年6月28日（月）・29日（火）は休館日です。",
+      "en": "The tower is closed on Monday 28 and Tuesday 29 June 2027."
+     },
+     "from": "2027-06-01",
+     "to": "2027-06-29",
+     "url": "https://www.fukuokatower.co.jp/charge/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜22:00（最終入館21:30）",
+       "en": "9:30–22:00 (last entry 21:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,000円（現金・クレジットカード・QRコード決済）",
+       "en": "Adults ¥1,000 (cash, credit card, QR payment)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "福岡タワー南口→天神 302番：平日17:41・18:06、土曜17:47・18:19（260円）",
+       "en": "Tower Minamiguchi → Tenjin, bus 302: weekdays 17:41, 18:06; Saturdays 17:47, 18:19 (¥260)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日の入り（福岡）：12月1日17:10、1月1日17:21、3月1日18:15、5月1日19:01、6月15日19:30、7月1日19:33、9月1日18:45、11月1日17:27",
+       "en": "Sunset (Fukuoka): 1 Dec 17:10, 1 Jan 17:21, 1 Mar 18:15, 1 May 19:01, 15 Jun 19:30, 1 Jul 19:33, 1 Sep 18:45, 1 Nov 17:27"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "料金と時間は福岡タワーの公式サイト、日の入りは国立天文台（福岡）、バスは乗換案内（2026年12月3日・5日）、晩ごはんの店の時間はBOSS E・ZOとMARK ISの公式サイトで確認しました。",
+     "en": "Prices and hours from the tower’s official site; sunsets from the National Astronomical Observatory; buses from a route planner for 3 and 5 December 2026; restaurant hours from BOSS E・ZO and MARK IS."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "tower-w1.jpg",
+     "credit": {
+      "author": "新幹線",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside-momochi_20160731.jpg"
+     }
+    },
+    {
+     "file": "tower-w2.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside_Momochi_Seaside_Park_Fukuoka_Tower_and_Marizon_at_sunset_Sawara-ku_Fukuoka_20240116.jpg"
+     }
+    },
+    {
+     "file": "tower-w4.jpg",
+     "credit": {
+      "author": "新幹線",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seaside-momochi_20180829_at_night.jpg"
+     }
+    },
+    {
+     "file": "tower-w3.jpg",
+     "credit": {
+      "author": "Hirho",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Tower_view_SW_from_Seaside_Momochi_Seaside_Park_3-26_Momochi-hama_2-ch%C5%8Dme_Sawara-ku_Fukuoka_City_20230703.jpg"
+     }
+    },
+    "tower-1.jpg"
+   ]
+  }
+ ]
+}

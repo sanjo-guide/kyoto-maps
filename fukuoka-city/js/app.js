@@ -1,6 +1,6 @@
-/* 福岡市内の1日（博多・天神・大濠・ももち・中洲） — map, list, spot detail, intro and language switch.
-   Data: ../data/routes/fukuoka-city.json と fukuoka-city-noko.json（コースで読み分ける。写真は ../images/fukuoka-city/）. Texts: js/i18n.js
-   eizan-line/js/app.js の複製。違いは scripts/sync_fukuoka_city.py と scripts/sync_higashiyama.py の説明を参照
+/* 福岡 博多の1日（住吉神社・楽水園・櫛田神社・旧市街の寺・川端・キャナルシティ・中洲の屋台） — map, list, spot detail, intro and language switch.
+   Data: ../data/routes/fukuoka-city.json（コースは1つ。写真は ../images/fukuoka-city/）. Texts: js/i18n.js
+   eizan-line/js/app.js の複製。違いは scripts/sync_higashiyama.py と scripts/sync_fukuoka_city.py の説明を参照
    （テンプレートを更新したら python3 scripts/sync_fukuoka_city.py で写し直す） */
 (function () {
   'use strict';
@@ -34,11 +34,14 @@
   // コース: early（早朝に出発）か late（9〜10時に出発）。コースごとにデータファイルが別で、スポットの番号も変わる。
   // 一覧の上のボタン（data-course）で切り替える。?course=early でも開ける
   var KEY_COURSE = 'kyoto-maps-fukuoka-city-course';
-  var course = { id: (location.search.match(/[?&]course=(early|late)/) || [])[1] || load(KEY_COURSE) };
+  // 前に配った ?course=early のリンクは、別のマップに分けた ../nokonoshima/ へ
+  if (/[?&]course=early(&|$)/.test(location.search)) location.replace('../nokonoshima/');
+  var course = { id: 'late' };
   if (course.id !== 'early') course.id = 'late';
-  course.file = course.id === 'early' ? 'fukuoka-city-noko.json' : 'fukuoka-city.json';
+  course.file = 'fukuoka-city' + (course.id === 'early' ? '-early' : '') + '.json';
   // 「行った」印・回り方・選んだ場所はコースごとに別に保存する（番号がコースで変わるため）
-  KEY_VISITED += '-' + course.id; KEY_MODE += '-' + course.id; KEY_PICKS += '-' + course.id;
+  // 番号を振り直したので、保存キーの末尾に -b を付けてある
+  KEY_VISITED += '-' + course.id + '-b'; KEY_MODE += '-' + course.id; KEY_PICKS += '-' + course.id + '-b';
   // 紹介ページ: i18n.js の introFor[コース] に書いてある項目で intro を上書きする
   Object.keys(I18N).forEach(function (l) {
     var o = I18N[l].introFor && I18N[l].introFor[course.id];
@@ -879,7 +882,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=1')
+  fetch('../data/routes/' + course.file + '?v=2')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

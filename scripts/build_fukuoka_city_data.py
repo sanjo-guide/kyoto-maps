@@ -1,26 +1,30 @@
 #!/usr/bin/env python3
-"""福岡市内の1日（fukuoka-city）のデータを書き出す。コースごとに1ファイル。
+"""福岡 博多の1日（fukuoka-city）のデータを書き出す。あわせて、福岡市内のほかのマップ（天神・ももち・能古島・志賀島）が使う共通の部品もここに置く。
 
 使い方: python3 scripts/build_fukuoka_city_data.py   （そのあと python3 scripts/sync_fukuoka_city.py）
-- data/routes/fukuoka-city.json       … late ＝9〜10時に出る街なかの1日（10か所）。博多旧市街→ひらお→福岡城→大濠公園→博物館→福岡タワー→キャナルシティ→中洲の屋台
-- data/routes/fukuoka-city-noko.json  … early＝能古島へ渡る日（7か所）。姪浜からフェリー→アイランドパーク→博物館→福岡タワー→キャナルシティ→屋台
-  （late / early はコース切り替えの仕組みの名前を借りているだけ。ファイル名の違いは scripts/sync_fukuoka_city.py）
-- 起点は博多駅〜天神のホテル（九州のマップの決まり、2026-11-29）。オーナーが行った場所・店は fukuoka/js/data.js にある範囲だけ一人称を使う
+- data/routes/fukuoka-city.json … 博多駅9:30→住吉神社→楽水園→櫛田神社→博多一双（お昼）→承天寺→東長寺→聖福寺→川端通・アジア美術館→キャナルシティ→中洲の屋台（11か所）
+- 2026-11-30 に、福岡市内の1日（最初は2コース）を、エリアごとの別のマップに分けた（オーナーの決まり：大きな街はエリアごとに1日マップを何枚でも）:
+    fukuoka-city（博多）・fukuoka-tenjin（天神と大濠公園）・fukuoka-momochi（ももちと西新）・nokonoshima（能古島）・shikanoshima（志賀島）
+  ほかの4つは scripts/build_<id>_data.py が、このファイルの共通の部品（T・gm・link・row・notice・q・web_photos・build）を読み込んで書き出す。
+  共通の部品を直したら、5つの build スクリプトを全部実行し直す
+- 前の「能古島へ渡る」コース（data/routes/fukuoka-city-noko.json）は nokonoshima/ に移した。?course=early のリンクは sync_fukuoka_city.py が nokonoshima/ へ転送する
+- 起点は博多駅〜天神のホテル。文章は中立に（オーナーの体験の話は書かない。2026-11-30 オーナーの決まり）。おすすめは「おすすめです」でよい
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
-- スポットの文章は「名前 → コースごとの時間割（pre）→ 共通の説明（body）→ おすすめの時間」の順に組み立てる
-- 地下鉄・西鉄バスの時刻は乗換案内の2026年12月3日（木）・5日（土）。能古島の渡船は福岡市のページ（2026年11月19日更新）、島のバスはアイランドパークの公式サイト（2025年10月1日改正）
-- 写真：オーナーの写真は fukuoka/img/ と同じもの（長辺1280px、<スポットのid>-<番号>.jpg）。ネットの写真は Wikimedia Commons（<スポットのid>-w<番号>.jpg、
-  クレジットは scripts/fukuoka_city_web_photos.json）。オーナーの写真が増えたら PHOTOS の先頭にファイル名を足す
+- スポットの文章は「名前 → 時間割（pre）→ 共通の説明（body）→ おすすめの時間」の順に組み立てる
+- 写真：<スポットのid>-<番号>.jpg はオーナーの写真（fukuoka/img/ と同じもの）、<id>-w<番号>.jpg は Wikimedia Commons（クレジットは scripts/fukuoka_city_web_photos.json）
 """
 import json, os, urllib.parse
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-IMG = f"{R}/images/fukuoka-city"
-CHECKED = "2026-11-29"
+CHECKED = "2026-11-30"
 DEP = ("おすすめ出発時間", "Recommended departure time")
 VIS = ("おすすめ訪問時間", "Recommended visit time")
+D1, D2 = "2026-12-03", "2026-12-05"     # 乗換案内で確かめた日：木曜と土曜
 
 
+# ---------------------------------------------------------------------------
+# 共通の部品（ほかの福岡市内のマップも使う）
+# ---------------------------------------------------------------------------
 def T(ja, en):
     return {"ja": ja, "en": en}
 
@@ -53,581 +57,416 @@ def q(f, t, day, hm, kind="d"):
     return "https://transit.yahoo.co.jp/search/result?" + urllib.parse.urlencode(p)
 
 
-def cc(x):
-    """Wikimedia Commons の写真。"""
-    return {"file": x["file"], "credit": {"author": x["author"], "license": x["license"],
-            "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(x["title"].replace(" ", "_"))}}
+def web_photos(mid):
+    """Wikimedia Commons の写真の一覧（scripts/<id>_web_photos.json）を読み、W(グループ) と w(グループ, 番号) を返す"""
+    web = json.load(open(f"{R}/scripts/{mid.replace('-', '_')}_web_photos.json", encoding="utf-8"))
+
+    def cc(x):
+        return {"file": x["file"], "credit": {"author": x["author"], "license": x["license"],
+                "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(x["title"].replace(" ", "_"))}}
+    W = lambda g, *ns: [cc(x) for x in web[g] if not ns or int(x["file"].rsplit("-w", 1)[1][:-4]) in ns]
+    w = lambda g, n: cc(next(x for x in web[g] if x["file"].endswith(f"-w{n}.jpg")))
+    return W, w
 
 
-WEB = json.load(open(f"{R}/scripts/fukuoka_city_web_photos.json", encoding="utf-8"))
-W = lambda sid: [cc(x) for x in WEB.get(sid, [])]
-w = lambda sid, n: cc(next(x for x in WEB[sid] if x["file"] == f"{sid}-w{n}.jpg"))
 own = lambda sid, *ns: [f"{sid}-{n}.jpg" for n in ns]
-PHOTOS = {
-    "hakata": own("hakata", 1, 2, 3, 4, 5, 6, 7),
-    "tochoji": W("tochoji"),
-    "kushida": own("kushida", 1) + W("kushida") + own("kushida", 2, 3),
-    "hirao": own("hirao", 1, 2, 3, 4, 5),
-    "castle": W("castle"),
-    "ohori": W("ohori"),
-    "museum": W("museum"),
-    "tower": [w("tower", 1), w("tower", 2), w("tower", 4), w("tower", 3)] + own("tower", 1),
-    "canal": own("canal", 1, 2, 3, 4),
-    "yatai": own("yatai", 1) + [w("yatai", 1)] + own("yatai", 2) + [w("yatai", 2)] + own("yatai", 3, 4) + [w("yatai", 3)],
-    "meino": W("meino"),
-    "noko": [w("noko", 2), w("noko", 1), w("noko", 3), w("noko", 4), w("noko", 5), w("noko", 6)],
-}
-
-D1, D2 = "2026-12-03", "2026-12-05"     # 乗換案内で確かめた日：木曜と土曜
-U = dict(
-    tochoji="https://www.crossroadfukuoka.jp/spot/12556", jotenji="https://www.crossroadfukuoka.jp/spot/11507",
-    tochoji_city="https://www.city.fukuoka.lg.jp/hakataku/t-shinko/luw/tochoji.html",
-    kushida="https://www.crossroadfukuoka.jp/spot/12510", kushida_feat="https://www.crossroadfukuoka.jp/feature/kushidashrine",
-    machiya="https://hakatamachiya.com/access/",
-    hirao_hours="https://www.hirao-foods.net/open-hour/open-hour-783/", hirao_shop="https://www.hirao-foods.net/shop/",
-    step="https://www.acros.or.jp/r_facilities/stepgarden.html",
-    castle="https://fukuokajyo.com/", castle_tenshu="https://fukuokajyo.com/24704/", castle_kourokan="https://fukuokajyo.com/24803/",
-    castle_shiomi="https://fukuokajyo.com/restored-shiomiyagura", castle_sannomaru="https://fukuokajyo.com/facility/sannomaru-square/",
-    castle_tanbou="https://fukuokajyo.com/facility/mukashi-tanboukan/", castle_cr="https://www.crossroadfukuoka.jp/spot/12579",
-    ohori="https://www.ohorikouen.jp/about/", teien="https://www.ohoriteien.jp/",
-    museum="https://museum.city.fukuoka.jp/", museum_info="https://museum.city.fukuoka.jp/about/information.html",
-    tower="https://www.fukuokatower.co.jp/charge/", tower_access="https://www.fukuokatower.co.jp/access/",
-    canal_show="https://canalcity.co.jp/event/detail/40", canal="https://canalcity.co.jp/",
-    yatai_qa="https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html", yatai_yoka="https://yokanavi.com/features/257750",
-    subway_1day="https://subway.city.fukuoka.lg.jp/fare/card/", subway_ic="https://subway.city.fukuoka.lg.jp/hayakaken/fare/norikata/",
-    sugoca="https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
-    ferry="https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html",
-    noko_access="https://nokonoshima.com/access", noko_info="https://nokonoshima.com/info", noko_poster="https://nokonoshima.com/access_poster",
-    noko_sakimori="https://nokonoshima.com/restaurant_and_cafe/sakimori", noko_udon="https://nokonoshima.com/restaurant_and_cafe/kochan_udon",
-    noko_flowers="https://nokonoshima.com/flowers", noko_en="https://nokonoshima.com/en",
-    sun_dec="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html", sun_jun="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html",
-    sun_jul="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4107.html", sun_mar="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4103.html",
-    sun_sep="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4109.html",
-)
-
-# 出典。what＝何を確かめたか、saw＝そのページで見た内容、checked＝確かめた日
-SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
-    ("天神→大濠公園（地下鉄）", q("天神", "大濠公園", D1, "12:45"), "12:48→赤坂12:50→大濠公園12:52、210円"),
-    ("大濠公園→福岡タワー", q("大濠公園", "福岡タワー", D1, "14:40"), "地下鉄 大濠公園→西新（2駅・4分・210円）、西新から歩いて19分。または藤崎から西鉄バス306で福岡タワー南口"),
-    ("福岡タワー→キャナルシティ博多 平日", q("福岡タワー", "キャナルシティ博多", D1, "17:40"), "福岡タワー南口17:52（西鉄バス312 博多駅行）→祇園町18:12、歩いて9分、18:23着、260円"),
-    ("福岡タワー→キャナルシティ博多 土曜", q("福岡タワー", "キャナルシティ博多", D2, "17:40"), "福岡タワー南口17:46（西鉄バス306 博多駅行）→祇園町18:12、歩いて9分、18:23着、260円"),
-    ("博多→能古渡船場 平日", q("博多駅", "能古渡船場", D1, "10:05", "a"), "地下鉄 博多9:25→姪浜9:45（300円）、姪浜駅北口9:51（西鉄バス98）→能古渡船場10:05（210円）。博多9:13発の西鉄バス312（直通）は9:53着、500円"),
-    ("博多→能古渡船場 土曜", q("博多駅", "能古渡船場", D2, "10:05", "a"), "地下鉄 博多9:17→姪浜9:36、姪浜駅北口9:46（西鉄バス98）→能古渡船場10:02、510円"),
-    ("天神→能古渡船場 土曜", q("天神", "能古渡船場", D2, "10:05", "a"), "地下鉄 天神9:25→姪浜9:39、バス98で10:02着、510円"),
-    ("能古渡船場→福岡タワー 平日", q("能古渡船場", "福岡タワー", D1, "15:12"), "15:14（西鉄バス312）→福岡タワー南口15:30ごろ、240円。15:16発の300番も"),
-    ("能古渡船場→福岡タワー 土曜", q("能古渡船場", "福岡タワー", D2, "15:12"), "15:17（西鉄バス312）→15:37着、240円"),
-    ("能古渡船場→博物館北口 平日", q("能古渡船場", "博物館北口", D1, "15:12"), "15:14→博物館北口15:29、240円"),
-    ("能古渡船場→博物館北口 平日16時台", q("能古渡船場", "博物館北口", D1, "16:10"), "16:18（312）→16:33"),
-    ("能古渡船場→博物館北口 土曜16時台", q("能古渡船場", "博物館北口", D2, "16:10"), "16:17（312）→16:33"),
-    ("中洲川端→博多 終電 平日", q("中洲川端", "博多", D1, "23:59", "l"), "最終 0:40→博多0:44、210円"),
-    ("中洲川端→博多 終電 土曜", q("中洲川端", "博多", D2, "23:59", "l"), "最終 0:40→博多0:44"),
-    ("福岡市営渡船 時刻表・運賃", U["ferry"], "2026年11月19日更新。能古〜姪浜は10分。姪浜発 9:15・10:15・11:15・12:15…（毎時15分）、17:15・17:45・18:15・18:45・19:45・20:30・21:00・22:00。能古発 13:00・14:00・15:00・16:00・17:00…。大人230円。運航状況は市営渡船のInstagramか姪浜旅客待合所 092-881-8709"),
-    ("のこのしまアイランドパーク 行きかた", U["noko_access"], "渡船場前→アイランドパーク 7:57・8:45・9:39・10:35・11:32・13:00・13:46・14:39・15:39・16:39（13分）。アイランドパーク発 8:20・9:14・10:08・11:07・12:35・13:21・14:14・15:14・16:14・17:28。＊の18:05・18:35は日祝のみ（12/1からの冬季を除く）。2025年10月1日改正。博多駅・天神から能古渡船場行きの西鉄バス300・301・302・312、姪浜駅北口から98。券売機は現金とキャッシュレス、5か国語"),
-    ("のこのしまアイランドパーク ポスター用ページ", U["noko_poster"], "島のバス 大人260円"),
-    ("のこのしまアイランドパーク 利用案内", U["noko_info"], "平日（月〜土）9:00〜17:30、日祝9:00〜18:30（冬季は日祝も17:30まで）、年中無休。入園料 大人1,500円・小中学生800円・幼児500円。留学生は学生証で1,000円"),
-    ("レストラン防人", U["noko_sakimori"], "月〜土 11:00〜17:30（オーダーストップ16:30）、日祝（冬季を除く）11:00〜18:30（OS17:30）。現金・PayPay・クレジットカード"),
-    ("耕ちゃんうどん", U["noko_udon"], "12月1日〜2月28日は休み。期間中はレストラン防人でうどんのメニュー（一部を除く）"),
-    ("アイランドパーク 季節の花", U["noko_flowers"], "春：菜の花・サクラ・チューリップ・ポピーなど。夏：ひまわり・あじさいなど。秋：コスモス（早咲き・遅咲き）・紅葉など。冬：梅・日本水仙・椿・サザンカ・寒緋桜など"),
-    ("東長寺（クロスロードふくおか）", U["tochoji"], "9:00〜17:00（大仏殿は16:45まで）。福岡大仏は高さ約16.1mの木造釈迦仏で、坐像として日本一の大きさ。806年頃に空海が建立と伝わる"),
-    ("承天寺（クロスロードふくおか）", U["jotenji"], "博多駅前1-29-9、祇園駅から徒歩約5分。石庭「洗濤庭」や川上音二郎の墓"),
-    ("櫛田神社（クロスロードふくおか）", U["kushida"], "開門 4:00〜22:00、社務 9:00〜17:00、無休"),
-    ("櫛田神社の特集（クロスロードふくおか）", U["kushida_feat"], "飾り山笠は6月を除く通年展示、高さ約13m、毎年7月1日に新しいものに。「櫛田の銀杏」は樹齢1,000年を超えるとされる"),
-    ("博多町家ふるさと館", U["machiya"], "10:00〜18:00（入館17:30まで）、第4月曜休み（祝休日は翌平日）、一般200円"),
-    ("天麩羅処ひらお 営業時間", U["hirao_hours"], "2025-03-24。天神アクロス店 10:30〜20:00（オーダーストップ20:00、20:30閉店）"),
-    ("天麩羅処ひらお 店舗一覧", U["hirao_shop"], "天神アクロス店：アクロス福岡地下2F。全店舗予約不可"),
-    ("アクロス福岡 ステップガーデン", U["step"], "3〜10月 9:00〜18:00、11〜2月 9:00〜17:00、無料。屋上展望台は土日祝（10:00〜16:00）のみ。12/31〜1/2・雨天は利用不可"),
-    ("福岡城天守台 入場制限（2026-05-19）", U["castle_tenshu"], "発掘調査のため2026年5月26日から12月末（予定）まで立ち入り不可"),
-    ("鴻臚館跡展示館 休館（2026-09-18）", U["castle_kourokan"], "展示リニューアルのため令和8年10月1日〜令和9年3月下旬（予定）休館"),
-    ("潮見櫓 復元・公開", U["castle_shiomi"], "令和7年5月13日から通常公開、10時〜16時、月曜休館（祝日なら翌平日）、公開は1階。無料ガイドツアー10:00〜・13:00〜（休みの場合あり）"),
-    ("三の丸スクエア", U["castle_sannomaru"], "9:00〜17:00（入館16:30まで）、年末年始12/29〜1/3休館、入館無料。着物レンタル（店休日 月曜ほか）"),
-    ("福岡城むかし探訪館", U["castle_tanbou"], "9:00〜17:00、年末年始12/29〜1/3休館、入館無料"),
-    ("福岡城跡（クロスロードふくおか）", U["castle_cr"], "黒田長政が1601年から7年かけて築城。現存する多聞櫓（重要文化財）。入場無料"),
-    ("大濠公園 概要", U["ohori"], "福岡城の外濠として利用。池の周辺約2kmの周遊道、浮見堂、日本庭園"),
-    ("大濠公園日本庭園", U["teien"], "10〜4月 9:00〜17:00（入園16:45まで）、5〜9月 9:00〜18:00（17:45まで）。月曜休み（休日なら翌日）、12/29〜1/3休み。一般250円"),
-    ("福岡市博物館", U["museum"], "9:30〜17:30（入館17:00まで）、月曜休館（祝休日なら翌平日）、年末年始12/28〜1/4。金印は展示ケースの調整のため2026年11月21日から当面レプリカ展示"),
-    ("福岡市博物館 観覧料", U["museum_info"], "常設展示・企画展示 一般200円。カード・電子マネー・QR決済可"),
-    ("福岡タワー 料金・営業時間", U["tower"], "9:30〜22:00（最終入館21:30）、大人1,000円。休館日 2027年6月28日・29日。現金・クレジットカード・QRコード決済"),
-    ("福岡タワー アクセス", U["tower_access"], "博多バスターミナル6番のりばから西鉄バス306。天神バスセンター前1Aのりばから W1・302。帰りは天神方面 302・W2・W1ほか、博多方面 312・306・139"),
-    ("キャナルシティ博多 噴水ショー", U["canal_show"], "11/13〜2/28：昼10:00〜17:30は毎時（17:30も）、夜18:00 ダンシングウォーター、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 ダンシングウォーター"),
-    ("福岡市 屋台Q&A", U["yatai_qa"], "料金は見やすい場所に明示、時価表示は不可。お通しや注文のしかたを事前に確認"),
-    ("よかなび 屋台特集", U["yatai_yoka"], "中洲・天神の屋台の例：営業時間18:00〜（閉店は24:00〜2:30など店ごと）、定休日は店ごと"),
-    ("地下鉄 1日乗車券", U["subway_1day"], "地下鉄全線1日乗り放題、大人640円"),
-    ("地下鉄 ICカード", U["subway_ic"], "全国相互利用サービス対象カードも利用可"),
-    ("SUGOCA 相互利用", U["sugoca"], "SUGOCA1枚で福岡市地下鉄・西鉄電車・西鉄バス等に乗車可。Suica・ICOCA などのエリアとも相互利用"),
-    ("日の入り（福岡）12月", U["sun_dec"], "12/1 17:10、12/15 17:12"),
-    ("日の入り（福岡）3月", U["sun_mar"], "3/1 18:15、3/15 18:26"),
-    ("日の入り（福岡）6月", U["sun_jun"], "6/1 19:23、6/15 19:30"),
-    ("日の入り（福岡）7月", U["sun_jul"], "7/1 19:33"),
-    ("日の入り（福岡）9月", U["sun_sep"], "9/1 18:45、9/15 18:26"),
-]]
 
 SUN = row("hours", "日の入り（福岡）：12月1日17:10、1月1日17:21、3月1日18:15、5月1日19:01、6月15日19:30、7月1日19:33、9月1日18:45、11月1日17:27",
           "Sunset (Fukuoka): 1 Dec 17:10, 1 Jan 17:21, 1 Mar 18:15, 1 May 19:01, 15 Jun 19:30, 1 Jul 19:33, 1 Sep 18:45, 1 Nov 17:27")
-
-# ---------------------------------------------------------------------------
-# 何か所かに出すお知らせ
-# ---------------------------------------------------------------------------
-N_TENSHU = notice(
-    "天守台は2026年12月末まで入れません", "Castle keep platform closed until end of December 2026",
-    "発掘調査のため、2026年5月26日から12月末（予定）まで天守台には立ち入りできません。石垣のまわりと潮見櫓、三の丸スクエアは見られます。2027年からの再開は公式サイトのお知らせで確かめてください。",
-    "Because of an excavation, the keep platform is closed from 26 May to the end of December 2026 (planned). You can still walk around the walls and visit the Shiomi Turret and Sannomaru Square. Check the official site for the reopening.",
-    U["castle_tenshu"], to="2027-01-15")
-N_KININ = notice(
-    "金印は当面レプリカの展示", "The Gold Seal is shown as a replica for now",
-    "国宝の金印「漢委奴国王」は、展示ケースの調整のため、2026年11月21日から当面のあいだレプリカが展示されています。本物に戻る日は博物館のサイトで。",
-    "Because the display case is being adjusted, the national-treasure Gold Seal has been replaced by a replica since 21 November 2026, for the time being. Check the museum’s website for when the original returns.",
-    U["museum"], to="2027-03-31")
-N_KOUROKAN = notice(
-    "鴻臚館跡展示館は2027年3月下旬まで休館", "Korokan exhibition hall closed until late March 2027",
-    "展示のリニューアルのため、2026年10月1日から2027年3月下旬（予定）まで休館です。",
-    "Closed for renewal from 1 October 2026 until late March 2027 (planned).",
-    U["castle_kourokan"], to="2027-03-31")
-N_YEAREND = notice(
-    "年末年始は休む場所があります", "Some places close over New Year",
-    "大濠公園日本庭園・三の丸スクエア・福岡城むかし探訪館は12月29日〜1月3日、福岡市博物館は12月28日〜1月4日が休みです。ステップガーデンは12月31日〜1月2日に入れません。屋台やお店の年末年始は店ごとに違います。",
-    "The Ohori Japanese Garden, Sannomaru Square and the Fukuoka Castle history hall close 29 Dec–3 Jan, and the City Museum 28 Dec–4 Jan. The ACROS Step Garden is closed 31 Dec–2 Jan. Yatai and shops set their own New Year days.",
-    U["teien"], start="2026-12-15", to="2027-01-04")
-N_TOWER_OFF = notice(
-    "6月28日・29日は福岡タワーが休館", "Fukuoka Tower closed 28–29 June",
-    "2027年6月28日（月）・29日（火）は休館日です。", "The tower is closed on Monday 28 and Tuesday 29 June 2027.",
-    U["tower"], start="2027-06-01", to="2027-06-29")
-N_UDON = notice(
-    "冬は「耕ちゃんうどん」がお休み", "The udon shop closes in winter",
-    "島の名物、能古うどんの店「耕ちゃんうどん」は12月1日〜2月28日はお休み。そのあいだは丘の上のレストラン防人で、うどんのメニュー（一部をのぞく）を出しています。",
-    "Kochan Udon, the park’s Noko-udon shop, closes from 1 December to 28 February. During that time Restaurant Sakimori serves most of its udon menu.",
-    U["noko_udon"], start="2026-11-20", to="2027-02-28")
-N_FERRY = notice(
-    "フェリーの運航状況", "Is the ferry running?",
-    "天気の悪い日は、出る前に運航状況を確かめてください。福岡市のページでは、市営渡船のInstagramか姪浜旅客待合所（092-881-8709）で確かめるよう案内しています。",
-    "On a stormy day, check before you go. Fukuoka City points to the city ferry’s Instagram, or call the Meinohama terminal (092-881-8709).",
-    U["ferry"])
-
-# ---------------------------------------------------------------------------
-# スポットの共通部分
-# ---------------------------------------------------------------------------
-S = dict(
-    hakata=dict(
-        name=T("博多駅（JR博多シティ）", "Hakata Station (JR Hakata City)"), kind=T("駅・スタート", "Station / start"),
-        blurb=T("博多口から歩いて10分ほどで、古い寺の集まる博多旧市街。天神のホテルからは地下鉄で。",
-                "Ten minutes’ walk from the Hakata exit brings you to the old temple quarter. From a Tenjin hotel, take the subway."),
-        lat=33.58966, lng=130.42063,
-        body=T("・地下鉄と西鉄バスは、Suica・SUGOCA・nimoca・はやかけんなどの交通系ICカードで乗れます。地下鉄に何度も乗る日は「1日乗車券」（大人640円、地下鉄全線）がお得です。\n"
-               "・駅の中で実際に行ったお店：焼きたてのミニクロワッサンを量り売りする「イル・フォルノ・デル・ミニヨン」（写真6枚目）と、地下街の「名代ラーメン亭」（7枚目）。どちらも営業時間は公式では確かめられませんでした（要確認）。\n"
-               "・冬は駅前広場がイルミネーションで明るくなります。",
-               "• The subway and Nishitetsu buses take IC cards such as Suica, SUGOCA, nimoca and Hayakaken. If you will ride the subway several times, the one-day pass (¥640, all subway lines) pays off.\n"
-               "• Two places in the station I have been to: il FORNO del MIGNON, selling fresh mini croissants by weight (photo 6), and Nadai Ramen-tei in the underground mall (photo 7). Their hours could not be confirmed on an official site (please check).\n"
-               "• In winter the station square is lit up with illuminations."),
-        gmaps=[gm("JR博多シティ", "JR Hakata City", 33.58966, 130.42063, "JR博多シティ")],
-        links=[link("timetable", "福岡市地下鉄 1日乗車券", "Fukuoka subway one-day pass (Japanese)", U["subway_1day"]),
-               link("info", "交通系ICカードの使える範囲（SUGOCA）", "Where IC cards work (JR Kyushu, Japanese)", U["sugoca"])],
-        rows=[row("fee", "地下鉄 1日乗車券 大人640円。博多〜天神・祇園・大濠公園などは1回210円", "Subway one-day pass ¥640. A single ride between Hakata and Tenjin, Gion or Ohori-koen is ¥210")],
-        tip=T("1日乗車券は福岡市地下鉄、ICカードはJR九州（SUGOCA）と福岡市地下鉄のページ、運賃は乗換案内（2026年12月3日・5日）で確認しました。",
-              "Pass and IC card details from Fukuoka City Subway and JR Kyushu; fares from a route planner for 3 and 5 December 2026.")),
-
-    tochoji=dict(
-        name=T("東長寺（とうちょうじ）と博多千年門", "Tochoji Temple and Hakata Sennen-mon Gate"), kind=T("寺・博多旧市街", "Temples / old Hakata"),
-        blurb=T("朱色の五重塔と、木造の福岡大仏。手前の博多千年門をくぐると承天寺（じょうてんじ）。",
-                "A vermilion pagoda and the wooden Fukuoka Daibutsu. Nearby, the Sennen-mon gate leads to Jotenji Temple."),
-        lat=33.59523, lng=130.41387,
-        body=T("東長寺は、唐から帰った空海（弘法大師）が806年ごろに建てたと伝わる寺です。大仏殿の「福岡大仏」は高さ約16.1mの木造の釈迦如来の座像で、座像としては日本一の大きさとされています。大仏殿は16:45まで。拝観の料金は公式では確かめられませんでした（要確認）。\n\n"
-               "博多駅側から来ると、まず木造の博多千年門。くぐった先が承天寺で、石庭「洗濤庭（せんとうてい）」や、川上音二郎の墓がある寺です。境内に入るときは入口の掲示に従ってください。\n\n"
-               "このあたりは博多の古い寺が並ぶ地区で、門の前の承天寺通りは石畳と塀が続く静かな道。朝の早い時間は人も車も少なめです。",
-               "Tochoji is said to have been founded around 806 by Kukai (Kobo Daishi) on his return from China. In its Daibutsu hall sits the Fukuoka Daibutsu, a wooden seated Buddha about 16.1 m tall, said to be the largest seated wooden Buddha in Japan. The hall is open until 16:45. The fee could not be confirmed on an official site (please check).\n\n"
-               "Coming from Hakata Station you pass the wooden Hakata Sennen-mon gate first. Beyond it is Jotenji, a temple with a dry stone garden, Sentei, and the grave of the performer Kawakami Otojiro. Follow the signs at the entrance about where you may go.\n\n"
-               "This is Hakata’s old temple quarter. Jotenji-dori in front of the gate is a quiet street of stone paving and temple walls, with few people and cars in the morning."),
-        gmaps=[gm("東長寺", "Tochoji Temple", 33.59523, 130.41387, "東長寺 福岡市博多区"),
-               gm("博多千年門", "Hakata Sennen-mon Gate", 33.59441, 130.41712, "博多千年門"),
-               gm("承天寺", "Jotenji Temple", 33.59514, 130.41710, "承天寺 福岡市博多区")],
-        links=[link("info", "東長寺（福岡県の観光サイト）", "Tochoji (Fukuoka tourism site)", U["tochoji"], "https://www.crossroadfukuoka.jp/en/spot/12556"),
-               link("info", "承天寺（福岡県の観光サイト）", "Jotenji (Fukuoka tourism site)", U["jotenji"], "https://www.crossroadfukuoka.jp/en/spot/11507")],
-        rows=[row("hours", "東長寺 9:00〜17:00（大仏殿は16:45まで）", "Tochoji 9:00–17:00 (Daibutsu hall until 16:45)")],
-        tip=T("東長寺・承天寺は福岡県の公式観光サイト「クロスロードふくおか」で確認しました（東長寺の公式サイトには拝観の案内がありません）。",
-              "Checked on Crossroad Fukuoka, the prefecture’s official tourism site (the temple’s own site has no visiting information).")),
-
-    kushida=dict(
-        name=T("櫛田神社（くしだじんじゃ）と川端通商店街", "Kushida Shrine and Kawabata shopping arcade"), kind=T("神社", "Shrine"),
-        blurb=T("祭りで使う高さ約13mの飾り山笠が、6月をのぞいて一年中境内に。北へ続く古いアーケードも。",
-                "A 13-metre festival float stands in the grounds all year except June. An old covered arcade runs north."),
-        lat=33.59307, lng=130.41068,
-        body=T("博多の総鎮守で、地元では「お櫛田さん」。7月の博多祇園山笠で飾る「飾り山笠（かざりやま）」が、6月をのぞいて一年中境内に置かれています。高さ約13m、表と裏（見送り）で別の場面の人形が飾られていて、毎年7月1日に新しいものに替わります。\n\n"
-               "楼門のそばの大イチョウ「櫛田の銀杏（ぎなん）」は、樹齢1,000年を超えるとされる御神木です。夜の境内も静かでいい雰囲気です（写真1枚目）。\n\n"
-               "神社の北には昔からの川端通商店街のアーケード。神社の向かいの「博多町家ふるさと館」（10:00〜18:00、200円、第4月曜休み）では、明治・大正の博多の町家と暮らしを見られます。",
-               "Hakata’s guardian shrine, known locally as O-Kushida-san. A decorated float (kazariyama) from the July Hakata Gion Yamakasa festival stands in the grounds all year except June. It is about 13 m tall, with different scenes of dolls on the front and the back, and is replaced with a new one every 1 July.\n\n"
-               "The huge ginkgo by the gate, Kushida no Ginnan, is a sacred tree said to be over 1,000 years old. The grounds are quiet and lovely at night too (photo 1).\n\n"
-               "North of the shrine runs the old Kawabata shopping arcade. Opposite the shrine, the Hakata Machiya Folk Museum (10:00–18:00, ¥200, closed fourth Monday) shows a Meiji–Taisho era merchant house and daily life."),
-        gmaps=[gm("櫛田神社", "Kushida Shrine", 33.59307, 130.41068, "櫛田神社 福岡"),
-               gm("博多町家ふるさと館", "Hakata Machiya Folk Museum", 33.59343, 130.41123, "博多町家ふるさと館"),
-               gm("川端通商店街", "Kawabata arcade", 33.59496, 130.40793, "川端通商店街")],
-        links=[link("info", "櫛田神社（福岡県の観光サイト）", "Kushida Shrine (Fukuoka tourism site)", U["kushida"], "https://www.crossroadfukuoka.jp/en/spot/12510"),
-               link("official", "博多町家ふるさと館", "Hakata Machiya Folk Museum (Japanese)", U["machiya"], "https://hakatamachiya.com/en/")],
-        rows=[row("hours", "開門 4:00〜22:00（社務所 9:00〜17:00）", "Gates open 4:00–22:00 (shrine office 9:00–17:00)"),
-              row("fee", "境内は無料。博多町家ふるさと館 200円", "Shrine grounds free. Hakata Machiya Folk Museum ¥200")],
-        tip=T("時間と飾り山笠は福岡県の公式観光サイト、ふるさと館は館の公式サイトで確認しました。",
-              "Hours and the float from the prefecture’s official tourism site; the folk museum from its own website.")),
-
-    hirao=dict(
-        name=T("天麩羅処ひらお 天神アクロス店", "Tempura Hirao (Tenjin ACROS)"), kind=T("お昼：天ぷら定食", "Lunch: tempura set"),
-        caution=T("予約はできません。昼どきは行列ができることも", "No reservations; expect a queue at lunchtime"),
-        blurb=T("揚げたての天ぷらを、目の前のお皿に1品ずつ。食券を買ってカウンターへ。",
-                "Tempura straight from the fryer, one piece at a time onto your plate. Buy a meal ticket and take a counter seat."),
-        lat=33.59144, lng=130.40234,
-        body=T("揚げたての天ぷらを、目の前のお皿に1品ずつ出してくれる天ぷら定食の店です。入口の券売機で食券を買って、カウンターへ。カウンターに置いてある「いかの塩辛」が白ごはんによく合います。\n\n"
-               "アクロス福岡の地下2階。人気の店で、予約はできません（公式サイト）。昼どきは店の前に並ぶことがあります。\n\n"
-               "食べたあとは、アクロス福岡の階段状の屋上庭園「ステップガーデン」へ（無料、11〜2月は9:00〜17:00、3〜10月は18:00まで）。天神中央公園側から緑の段を上がっていけます。いちばん上の屋上展望台は土日祝の10:00〜16:00だけ。雨の日は入れません。",
-               "A tempura set-meal shop that serves each piece straight from the fryer onto the plate in front of you. Buy a ticket at the machine by the door and sit at the counter. The squid shiokara set out on the counter goes very well with rice.\n\n"
-               "It is on the second basement floor of ACROS Fukuoka. It is popular and takes no reservations (official site). There can be a queue at lunchtime.\n\n"
-               "After lunch, climb the ACROS Step Garden, the terraced green roof of the building (free; 9:00–17:00 from November to February, until 18:00 from March to October). The steps go up from the Tenjin Central Park side. The rooftop lookout at the very top opens only on weekends and holidays, 10:00–16:00. Closed in the rain."),
-        gmaps=[gm("ひらお 天神アクロス店", "Hirao Tenjin ACROS", 33.59144, 130.40234, "天麩羅処ひらお 天神アクロス店"),
-               gm("アクロス福岡 ステップガーデン", "ACROS Step Garden", 33.59148, 130.40244, "アクロス福岡 ステップガーデン")],
-        links=[link("official", "天麩羅処ひらお 営業時間", "Tempura Hirao hours (Japanese)", U["hirao_hours"]),
-               link("official", "アクロス福岡 ステップガーデン", "ACROS Step Garden (Japanese)", U["step"])],
-        rows=[row("hours", "10:30〜20:00（オーダーストップ20:00、20:30閉店）", "10:30–20:00 (last order 20:00, closes 20:30)"),
-              row("hours", "ステップガーデン 9:00〜17:00（3〜10月は18:00まで）、無料", "Step Garden 9:00–17:00 (until 18:00 Mar–Oct), free")],
-        tip=T("営業時間はひらおの公式サイト（2025年3月24日のお知らせ）、ステップガーデンはアクロス福岡の公式サイトで確認しました。",
-              "Hours from Hirao’s official site (notice of 24 March 2025); the Step Garden from ACROS Fukuoka’s site.")),
-
-    castle=dict(
-        name=T("福岡城跡（ふくおかじょうあと）", "Fukuoka Castle ruins"), kind=T("城跡", "Castle ruins"),
-        caution=T("天守台は2026年12月末（予定）まで立ち入りできません", "Keep platform closed until end of Dec 2026 (planned)"),
-        blurb=T("高い石垣と櫓が残る城跡。入場は無料。2025年から公開の潮見櫓（しおみやぐら）の中にも入れます。",
-                "High stone walls and turrets, free to enter. The restored Shiomi Turret has been open inside since 2025."),
-        lat=33.58654, lng=130.38048,
-        body=T("関ケ原の戦いのあと、黒田長政が1601年から7年かけて築いた城の跡です。建物の多くは明治のあとに失われましたが、石垣と縄張りはほぼ当時のまま残り、多聞櫓（たもんやぐら）は国の重要文化財です。\n\n"
-               "・潮見櫓：大濠公園側の櫓で、2025年5月13日から1階を公開しています（10:00〜16:00、月曜休み）。10:00と13:00には無料のガイドツアーがあります（休みの日もあります）。\n"
-               "・三の丸スクエア（9:00〜17:00、無料）：福岡城と鴻臚館の歴史の展示と休憩所。着物のレンタルもあります。\n"
-               "・福岡城むかし探訪館（9:00〜17:00、無料）：古地図や再現模型で城の姿がわかります。\n"
-               "・天守台は、2026年12月末（予定）まで発掘調査で入れません。鴻臚館跡展示館も2027年3月下旬（予定）まで休館です。\n\n"
-               "春は桜の名所です（写真4枚目は4月）。",
-               "Kuroda Nagamasa built this castle over seven years from 1601, after the Battle of Sekigahara. Most buildings were lost after the Meiji era, but the walls and layout survive almost unchanged, and the Tamon Turret is an Important Cultural Property.\n\n"
-               "• Shiomi Turret: on the Ohori Park side, its ground floor has been open since 13 May 2025 (10:00–16:00, closed Mondays). Free guided tours start at 10:00 and 13:00 (sometimes cancelled).\n"
-               "• Sannomaru Square (9:00–17:00, free): exhibits on the castle and the ancient Korokan guesthouse, a rest area and kimono rental.\n"
-               "• Fukuoka Castle Mukashi Tanbokan (9:00–17:00, free): old maps and a model of the castle.\n"
-               "• The keep platform is closed for excavation until the end of December 2026 (planned), and the Korokan exhibition hall until late March 2027 (planned).\n\n"
-               "In spring the grounds are full of cherry blossoms (photo 4, April)."),
-        gmaps=[gm("三の丸スクエア", "Sannomaru Square", 33.58654, 130.38048, "三の丸スクエア 福岡城"),
-               gm("潮見櫓", "Shiomi Turret", 33.58890, 130.37950, "福岡城 潮見櫓"),
-               gm("福岡城むかし探訪館", "Mukashi Tanbokan", 33.58734, 130.38476, "福岡城むかし探訪館")],
-        links=[link("official", "福岡城・鴻臚館（公式）", "Fukuoka Castle & Korokan (official, Japanese)", U["castle"]),
-               link("official", "潮見櫓の公開", "Shiomi Turret opening (Japanese)", U["castle_shiomi"])],
-        rows=[row("hours", "潮見櫓 10:00〜16:00（月曜休み、祝日なら翌平日）。三の丸スクエア・むかし探訪館 9:00〜17:00", "Shiomi Turret 10:00–16:00 (closed Mondays, or the next weekday after a holiday). Sannomaru Square and Mukashi Tanbokan 9:00–17:00"),
-              row("fee", "無料", "Free")],
-        tip=T("福岡城・鴻臚館の公式サイト（天守台のお知らせは2026年5月19日、鴻臚館跡展示館は9月18日）と、福岡県の公式観光サイトで確認しました。",
-              "From the official Fukuoka Castle & Korokan site (notices of 19 May and 18 September 2026) and the prefecture’s tourism site.")),
-
-    ohori=dict(
-        name=T("大濠公園（おおほりこうえん）と日本庭園", "Ohori Park and its Japanese garden"), kind=T("公園", "Park"),
-        blurb=T("城の外濠だった大きな池を、約2kmの道でぐるり。南の端に日本庭園（250円）。",
-                "A big pond that was once the castle’s outer moat, with a 2 km path around it. A Japanese garden (¥250) at the south end."),
-        lat=33.58612, lng=130.37636,
-        body=T("福岡城を築くときに、博多湾の入江を外濠として使ったのが始まりの公園です。池のまわりに約2kmの周遊道があり、地元の人が散歩やジョギングをしています。池の中ほどの浮見堂（うきみどう）へは橋を渡って行けます。\n\n"
-               "城跡から近い南の端の日本庭園は、池と滝、石を組んだ静かな庭（一般250円、月曜休み）。日本庭園を見てから、池の西側を歩いて浮見堂へ、最後に北東の大濠公園駅へ出ると、ちょうど一周の半分ほどです。",
-               "The park began when the castle builders used an inlet of Hakata Bay as the outer moat. A path of about 2 km circles the pond, busy with locals walking and jogging. Bridges lead to Ukimido, a pavilion in the middle of the pond.\n\n"
-               "At the south end, close to the castle, the Japanese garden is a quiet garden of ponds, a waterfall and set stones (¥250, closed Mondays). See the garden, walk up the west side of the pond to Ukimido, then out to Ohori-koen Station in the north-east: about half the loop."),
-        gmaps=[gm("大濠公園日本庭園", "Ohori Park Japanese Garden", 33.58279, 130.37875, "大濠公園日本庭園"),
-               gm("浮見堂", "Ukimido", 33.58777, 130.37559, "大濠公園 浮見堂"),
-               gm("地下鉄 大濠公園駅", "Ohori-koen Station", 33.59010, 130.37876, "大濠公園駅")],
-        links=[link("official", "大濠公園日本庭園", "Ohori Park Japanese Garden (official)", U["teien"], "https://www.ohoriteien.jp/en/"),
-               link("official", "大濠公園", "Ohori Park (Japanese)", U["ohori"])],
-        rows=[row("hours", "日本庭園 9:00〜17:00（入園16:45まで）、5〜9月は18:00まで。月曜休み（休日なら翌日）", "Japanese garden 9:00–17:00 (last entry 16:45), until 18:00 May–Sep. Closed Mondays (or the next day after a holiday)"),
-              row("fee", "公園は無料。日本庭園 一般250円", "Park free. Japanese garden ¥250")],
-        tip=T("大濠公園と日本庭園の公式サイトで確認しました。", "Checked on the official sites of Ohori Park and its Japanese garden.")),
-
-    museum=dict(
-        name=T("福岡市博物館", "Fukuoka City Museum"), kind=T("博物館", "Museum"),
-        caution=T("月曜休館。金印は2026年11月21日から当面レプリカ", "Closed Mondays. Gold Seal shown as a replica from 21 Nov 2026"),
-        blurb=T("国宝の金印「漢委奴国王」と、福岡・博多の歴史の常設展示。ももち浜のすぐ南。",
-                "Home of the national-treasure Gold Seal and a permanent exhibition on Fukuoka’s history, just south of Momochi beach."),
-        lat=33.58973, lng=130.35307,
-        body=T("常設展示（一般200円）では、福岡・博多の歴史を時代を追って見られます。いちばんの目玉は国宝の金印「漢委奴国王（かんのわのなのこくおう）」ですが、展示ケースの調整のため、2026年11月21日から当面はレプリカの展示です。\n\n"
-               "正面の大きな水盤に建物と空が映り、晴れた夕方はきれいです（写真1枚目は11月）。\n\n"
-               "9:30〜17:30（入館は17:00まで）、月曜休館（祝休日なら翌平日）。カード・電子マネー・QRコード決済も使えます。",
-               "The permanent exhibition (¥200) walks you through the history of Fukuoka and Hakata. Its star is the national-treasure Gold Seal, but because the display case is being adjusted, a replica has been shown since 21 November 2026, for the time being.\n\n"
-               "The building is reflected in a large pool at the front, lovely on a clear late afternoon (photo 1, November).\n\n"
-               "Open 9:30–17:30 (last entry 17:00), closed Mondays (or the next weekday after a holiday). Cards, e-money and QR payment accepted."),
-        gmaps=[gm("福岡市博物館", "Fukuoka City Museum", 33.58973, 130.35307, "福岡市博物館")],
-        links=[link("official", "福岡市博物館", "Fukuoka City Museum (official)", U["museum"])],
-        rows=[row("hours", "9:30〜17:30（入館17:00まで）、月曜休館（祝休日なら翌平日）", "9:30–17:30 (last entry 17:00); closed Mondays, or the next weekday after a holiday"),
-              row("fee", "常設展示 一般200円（特別展は別料金）", "Permanent exhibition ¥200 (special exhibitions extra)")],
-        tip=T("福岡市博物館の公式サイトで確認しました。", "Checked on the museum’s official website.")),
-
-    tower=dict(
-        name=T("福岡タワーとももち浜", "Fukuoka Tower and Momochi beach"), kind=T("展望タワー・海辺", "Observation tower / seaside"),
-        blurb=T("海辺のタワーから、博多湾に沈む夕日と街の灯り。足もとは砂浜のももち浜。",
-                "From the seaside tower, the sun sets over Hakata Bay and the city lights come on. Momochi beach lies at its foot."),
-        lat=33.59327, lng=130.35149,
-        body=T("博多湾に面した、福岡でいちばん高いタワーです。展望室からは、海と能古島、街の向こうの山並みまで見渡せます。夕日の30分ほど前に上がると、明るい景色と夕焼けと夜景を続けて見られます。\n\n"
-               "タワーの前は人工の砂浜「ももち浜」。上がる前か後に、海沿いを少し歩いてみてください（写真2枚目は1月の夕暮れ）。\n\n"
-               "帰りは、福岡タワー南口のバス停から西鉄バスで。博多駅方面は306・312番（キャナルシティは「祇園町」で降りて歩いて9分）、天神方面は302・W1番です。",
-               "The tallest tower in Fukuoka, right on Hakata Bay. From the observation deck you see the sea, Nokonoshima Island and the hills beyond the city. Go up about half an hour before sunset to see daylight, the sunset and the night view in one go.\n\n"
-               "In front of the tower is Momochi, a man-made sandy beach. Take a short walk along the water before or after (photo 2: a January dusk).\n\n"
-               "Back to the centre by Nishitetsu bus from the Fukuoka Tower Minamiguchi stop: 306 or 312 towards Hakata Station (for Canal City, get off at Gionmachi and walk 9 minutes), or 302 / W1 towards Tenjin."),
-        gmaps=[gm("福岡タワー", "Fukuoka Tower", 33.59327, 130.35149, "福岡タワー"),
-               gm("福岡タワー南口バス停", "Fukuoka Tower Minamiguchi bus stop", 33.59171, 130.35165, "福岡タワー南口 バス停")],
-        links=[link("official", "福岡タワー 料金・営業時間", "Fukuoka Tower hours and prices (official)", U["tower"]),
-               link("timetable", "福岡タワー アクセス（バス）", "Fukuoka Tower access by bus (Japanese)", U["tower_access"])],
-        rows=[row("hours", "9:30〜22:00（最終入館21:30）", "9:30–22:00 (last entry 21:30)"),
-              row("fee", "大人1,000円（現金・クレジットカード・QRコード決済）", "Adults ¥1,000 (cash, credit card, QR payment)"),
-              SUN],
-        tip=T("料金と時間は福岡タワーの公式サイト、日の入りは国立天文台（福岡）、バスは乗換案内（2026年12月3日・5日）で確認しました。",
-              "Prices and hours from the tower’s official site; sunsets from the National Astronomical Observatory (Fukuoka); buses from a route planner for 3 and 5 December 2026.")),
-
-    canal=dict(
-        name=T("キャナルシティ博多", "Canal City Hakata"), kind=T("噴水ショー", "Fountain show"),
-        blurb=T("建物の中を運河が流れるショッピングモール。夜は音楽に合わせた噴水と映像のショー。",
-                "A shopping mall with a canal running through it. At night, fountains and projections dance to music."),
-        lat=33.58967, lng=130.41114,
-        body=T("建物に囲まれた運河の広場（サンプラザ）で、噴水ショーが毎時あります。夜は建物の壁とガラスに映像を映す「キャナルアクアパノラマ」も。地下1階から上の階の通路から見られます。\n\n"
-               "2026年11月13日〜2027年2月28日の夜のスケジュール：18:00 噴水、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 噴水。3月からの時間は公式サイトで。\n\n"
-               "ショーが終わったら、運河の西側から中洲の屋台までは歩いて5分ほどです。雨の日は、ここでお店を見て過ごすのもいいと思います。",
-               "There is a fountain show every hour in Sun Plaza, the canal-side court in the middle of the buildings. At night the Canal Aqua Panorama adds projections on the walls and glass. Watch from the walkways from B1 upward.\n\n"
-               "Evening schedule from 13 November 2026 to 28 February 2027: 18:00 fountains, 18:30 / 19:30 / 20:30 / 21:30 illumination show, 19:00 and 21:00 Aqua Panorama (about 10 min), 20:00 Aqua Panorama (about 5 min), 22:00 fountains. Check the official site for March onward.\n\n"
-               "After the show, the yatai in Nakasu are about five minutes’ walk from the west side of the canal. On a rainy evening, the shops here are a good place to spend time."),
-        gmaps=[gm("キャナルシティ博多", "Canal City Hakata", 33.58967, 130.41114, "キャナルシティ博多")],
-        links=[link("official", "噴水ショーのスケジュール", "Fountain show schedule (official)", U["canal_show"]),
-               link("official", "キャナルシティ博多", "Canal City Hakata (official)", U["canal"])],
-        rows=[row("hours", "夜のショー 18:00〜22:00（30分ごと。19:00・21:00 がアクアパノラマ）", "Evening shows 18:00–22:00 every 30 min (Aqua Panorama at 19:00 and 21:00)", until="2027-02-28"),
-              row("fee", "無料", "Free")],
-        tip=T("ショーの時間はキャナルシティ博多の公式サイト（11月13日〜2月28日のスケジュール）で確認しました。予告なく変わることがあります。",
-              "Show times from Canal City’s official site (schedule for 13 November–28 February); they can change without notice.")),
-
-    yatai=dict(
-        name=T("中洲の屋台", "Nakasu yatai food stalls"), kind=T("晩ごはん：屋台", "Dinner: yatai"),
-        caution=T("雨の日や定休日は休む店も。座る前に料金と注文のしかたを確認", "Some close in rain or on their day off. Check prices and how ordering works before you sit"),
-        blurb=T("那珂川に中洲のネオンが映る川沿いに、夕方から屋台が並びます。",
-                "In the evening, food stalls line the river where Nakasu’s neon shines on the water."),
-        lat=33.58985, lng=130.40780,
-        body=T("夜の福岡らしさをいちばん感じられる場所です。夕方、那珂川（なかがわ）沿いに屋台が並びはじめます。ラーメンやおでん、焼き鳥を、小さな屋台でほかのお客さんと肩を並べて。1軒で長居せず、軽く食べて次へ行くのが屋台の楽しみ方です。\n\n"
-               "・開く時間は店ごとに違いますが、福岡市の観光サイトで紹介されている屋台は18:00ごろから。閉店は24時〜深夜2時台までさまざまです。\n"
-               "・福岡市の条例で、屋台は料金を見やすい場所に表示することになっています（「時価」は不可）。「お通し」や注文のしかたは店ごとなので、座る前に確かめると安心です。\n"
-               "・支払い方法も店ごとに違うので、現金も持っておくと困りません。\n"
-               "・天神のあたりにも屋台が並んでいます。\n\n"
-               "帰りは、中洲川端駅から地下鉄で博多駅・天神へ。博多行きの最終は0:40です（2026年12月の平日・土曜）。",
-               "This is where Fukuoka’s nights feel most like Fukuoka. In the evening the yatai stalls set up along the Naka River. Sit shoulder to shoulder with other customers for ramen, oden or yakitori. Don’t settle in at one stall: eat a little and move on.\n\n"
-               "• Opening times vary, but the stalls on the city’s tourism site open from about 18:00 and close anywhere from midnight to after 2:00.\n"
-               "• By city rules, every stall must show its prices where you can see them (no “market price”). Table charges and how to order differ, so check before you sit down.\n"
-               "• Payment methods vary too, so carry some cash.\n"
-               "• There are also yatai around Tenjin.\n\n"
-               "To get back, take the subway from Nakasu-Kawabata to Hakata or Tenjin. The last train to Hakata leaves at 0:40 (weekdays and Saturdays, December 2026)."),
-        gmaps=[gm("中洲 清流公園の屋台", "Nakasu yatai (Seiryu Park)", 33.58985, 130.40780, "中洲 屋台 清流公園")],
-        links=[link("info", "屋台の利用について（福岡市）", "Using the yatai (Fukuoka City, Japanese)", U["yatai_qa"]),
-               link("info", "屋台の紹介（よかなび）", "Yatai guide (Yokanavi)", U["yatai_yoka"])],
-        rows=[row("hours", "多くは18:00ごろから深夜まで（店ごとに違う）", "Most open from about 18:00 until late (varies by stall)"),
-              row("train", "地下鉄 中洲川端→博多 最終0:40", "Subway: last train Nakasu-Kawabata → Hakata 0:40")],
-        tip=T("屋台のルールは福岡市の屋台Q&A、時間はよかなび（福岡市の観光サイト）、最終の地下鉄は乗換案内（2026年12月3日・5日）で確認しました。",
-              "Rules from Fukuoka City’s yatai Q&A; hours from Yokanavi (the city’s tourism site); last train from a route planner for 3 and 5 December 2026.")),
-
-    meino=dict(
-        name=T("姪浜渡船場（めいのはまとせんば）", "Meinohama ferry terminal"), kind=T("フェリー乗り場", "Ferry terminal"),
-        blurb=T("能古島（のこのしま）へのフェリーは毎時15分発、島まで10分、片道230円。",
-                "Ferries to Nokonoshima leave at quarter past each hour: 10 minutes, ¥230 one way."),
-        lat=33.59722, lng=130.32742,
-        body=T("乗船券は、姪浜旅客待合所に入って右手奥の券売機で（現金とキャッシュレス、5か国語の表示）。改札は券売機のそばです。\n\n"
-               "姪浜発は 9:15・10:15・11:15・12:15…と毎時15分、能古島の帰りは 13:00・14:00・15:00・16:00…と毎時0分（17時台からは30分ごとの時間帯も）。片道大人230円。\n\n"
-               "船からは、福岡タワーやドームの並ぶ街の海側が見えます。",
-               "Buy your ticket from the machines at the back right of the Meinohama passenger terminal (cash and cashless, five languages). The gate is next to the machines.\n\n"
-               "Ferries leave Meinohama at quarter past each hour (9:15, 10:15, 11:15, 12:15 …) and leave the island on the hour (13:00, 14:00, 15:00, 16:00 …; some half-hourly in the evening). ¥230 one way.\n\n"
-               "From the boat you see the city’s waterfront, with Fukuoka Tower and the dome."),
-        gmaps=[gm("姪浜旅客待合所", "Meinohama ferry terminal", 33.59722, 130.32742, "姪浜旅客待合所"),
-               gm("能古渡船場バス停（姪浜側）", "Noko Tosenba bus stop", 33.59757, 130.32690, "能古渡船場 バス停")],
-        links=[link("timetable", "福岡市営渡船 時刻表・運賃", "City ferry timetable and fares (Japanese)", U["ferry"]),
-               link("official", "のこのしまアイランドパーク 行きかた", "Getting to Nokonoshima Island Park", U["noko_access"], U["noko_en"])],
-        rows=[row("ferry", "姪浜発 毎時15分（9:15・10:15・11:15…）、能古発 毎時0分（13:00・14:00・15:00・16:00…）、10分", "From Meinohama at :15 past each hour; from Noko on the hour; 10 minutes"),
-              row("fee", "片道 大人230円", "¥230 one way")],
-        tip=T("渡船は福岡市のページ（2026年11月19日更新）、券売機はアイランドパークの公式サイトで確認しました。",
-              "Ferry times from Fukuoka City (updated 19 November 2026); ticket machines from the Island Park website.")),
-
-    noko=dict(
-        name=T("のこのしまアイランドパーク", "Nokonoshima Island Park"), kind=T("島の花畑", "Island flower park"),
-        blurb=T("島の北の丘に広がる花畑。春は菜の花と桜、秋はコスモス。海の向こうに志賀島（しかのしま）。",
-                "Flower fields on the island’s northern hill: rapeseed and cherry in spring, cosmos in autumn, with Shikanoshima across the water."),
-        lat=33.63252, lng=130.30108,
-        body=T("能古島の港から西鉄バスで13分（大人260円）。船が着く時間に合わせてバスが出ます。フェリーを降りて左へ、横断歩道を渡った先がバス停です（右に行くと帰りのバス停）。\n\n"
-               "季節の花（公式サイトの花の案内）：春は菜の花・桜・チューリップ・ポピー、夏はひまわり・あじさい、秋はコスモス、冬は梅・日本水仙・サザンカなど。冬は花が少なめなので、海の眺めと丘の散歩が中心になります。\n\n"
-               "お昼は、いちばん奥の丘の上の「レストラン防人（さきもり）」で（月〜土 11:00〜17:30、オーダーストップ16:30。現金・PayPay・クレジットカード）。昔の町並みを再現した「思ひ出通り」には、駄菓子屋や民芸品の店があります。\n\n"
-               "帰りのバス（アイランドパーク発）：12:35・13:21・14:14・15:14・16:14・17:28。",
-               "From the island’s port, a Nishitetsu bus takes 13 minutes (¥260), timed to meet the ferries. Off the ferry, turn left and cross the road to the stop (turning right takes you to the return stop).\n\n"
-               "Seasonal flowers (from the park’s flower guide): rapeseed, cherry, tulips and poppies in spring; sunflowers and hydrangeas in summer; cosmos in autumn; plum, narcissus and sasanqua in winter. Winter has fewer flowers, so the sea views and the walk on the hill are the main draw.\n\n"
-               "For lunch, Restaurant Sakimori stands on the hill at the far end (Mon–Sat 11:00–17:30, last order 16:30; cash, PayPay, credit cards). Omoide-dori, a street of old-style buildings, has a sweet shop and folk-craft shops.\n\n"
-               "Buses back from the park: 12:35, 13:21, 14:14, 15:14, 16:14, 17:28."),
-        gmaps=[gm("のこのしまアイランドパーク", "Nokonoshima Island Park", 33.63252, 130.30108, "のこのしまアイランドパーク")],
-        links=[link("official", "のこのしまアイランドパーク", "Nokonoshima Island Park (official)", U["noko_info"], U["noko_en"]),
-               link("official", "今月のお花", "Flowers this month (official, Japanese)", U["noko_flowers"]),
-               link("official", "レストラン防人", "Restaurant Sakimori (Japanese)", U["noko_sakimori"])],
-        rows=[row("hours", "9:00〜17:30（日祝は18:30まで。冬は日祝も17:30まで）、年中無休", "9:00–17:30 (Sundays and holidays until 18:30, except in winter); open every day"),
-              row("fee", "入園料 大人1,500円、小中学生800円", "Admission ¥1,500 adults, ¥800 children"),
-              row("bus", "島のバス（渡船場前→アイランドパーク）10:35・11:32・13:00・13:46…、大人260円", "Island bus (port → park) 10:35, 11:32, 13:00, 13:46 …, ¥260")],
-        tip=T("時間・料金・バスはアイランドパークの公式サイト（バスは2025年10月1日改正の時刻）で確認しました。",
-              "Hours, prices and buses from the Island Park’s official site (bus timetable revised 1 October 2025).")),
-)
-
-# ---------------------------------------------------------------------------
-# コースごとの時間割
-# ---------------------------------------------------------------------------
-LATE = dict(
-    file="fukuoka-city.json", course="late",
-    order=["hakata", "tochoji", "kushida", "hirao", "castle", "ohori", "museum", "tower", "canal", "yatai"],
-    spots=dict(
-        hakata=dict(
-            pre=T("朝は博多の古い寺町を歩き、天神で揚げたての天ぷら。午後は福岡城跡と大濠公園、博物館を見て、福岡タワーから夕日。夜はキャナルシティの噴水ショーから、川沿いの屋台へ。\n\n"
-                  "9:30に博多口を出て、北へ歩いて10分ほどで博多千年門（Googleマップの徒歩ルートで）。天神のホテルからは、地下鉄空港線で祇園駅へ（2駅、210円）。祇園駅から東長寺は歩いてすぐです。",
-                  "Morning in Hakata’s old temple quarter, freshly fried tempura in Tenjin, then the castle ruins, Ohori Park and the city museum, and sunset from Fukuoka Tower. In the evening, the Canal City fountain show and the riverside yatai.\n\n"
-                  "Leave the Hakata exit at 9:30 and walk north for about ten minutes to the Sennen-mon gate (follow Google Maps on foot). From a Tenjin hotel, take the Kuko subway line to Gion (two stops, ¥210); Tochoji is right by the station."),
-            caution=T("月曜は日本庭園・潮見櫓・博物館が休み", "Japanese garden, Shiomi Turret and museum closed Mondays"),
-            notices=[N_YEAREND],
-            time=(DEP, "9:30", "9:30")),
-        tochoji=dict(
-            pre=T("博多千年門から承天寺通りを歩いて、東長寺へ。", "Through the Sennen-mon gate and along Jotenji-dori to Tochoji."),
-            time=(VIS, "9:40〜10:35", "9:40–10:35")),
-        kushida=dict(
-            pre=T("東長寺から歩いて7分ほど。", "About seven minutes’ walk from Tochoji."),
-            time=(VIS, "10:45〜11:25", "10:45–11:25")),
-        hirao=dict(
-            pre=T("川端通商店街を抜けて、中洲を渡って天神へ（歩いて15〜20分）。11時台に着けば、昼のいちばん混む時間より少し前です。",
-                  "Through the Kawabata arcade and across Nakasu to Tenjin (15–20 minutes on foot). Arriving before noon puts you a little ahead of the busiest lunch hour."),
-            time=(VIS, "11:45〜12:40（ステップガーデンを含む）", "11:45–12:40 (including the Step Garden)")),
-        castle=dict(
-            pre=T("天神駅から地下鉄で大濠公園駅へ（2駅・4分・210円）。5番出口から歩いて10分ほどで三の丸スクエア。",
-                  "From Tenjin, the subway to Ohori-koen (two stops, 4 minutes, ¥210). Exit 5, then about ten minutes’ walk to Sannomaru Square."),
-            notices=[N_TENSHU, N_KOUROKAN],
-            time=(VIS, "13:05〜13:50", "13:05–13:50")),
-        ohori=dict(
-            pre=T("城跡から南へ歩いて日本庭園へ（10分ほど）。庭園を見たら池の西側を歩いて浮見堂へ、15:10ごろに大濠公園駅。",
-                  "Walk south from the castle to the Japanese garden (about 10 minutes). Then up the west side of the pond to Ukimido, reaching Ohori-koen Station around 15:10."),
-            time=(VIS, "13:55〜15:10", "13:55–15:10")),
-        museum=dict(
-            pre=T("大濠公園駅から地下鉄で西新駅へ（2駅・4分・210円）。1番出口から北へ歩いて15分ほど。",
-                  "Subway from Ohori-koen to Nishijin (two stops, 4 minutes, ¥210). From exit 1, about 15 minutes’ walk north."),
-            notices=[N_KININ],
-            time=(VIS, "15:35〜16:30", "15:35–16:30")),
-        tower=dict(
-            pre=T("博物館から歩いて5分ほど。12月なら16:40に上がると、17:10ごろの日の入りに間に合います。春から秋は日の入りが遅いので、ももち浜でゆっくりしてから上がってください。帰りは17:46（土曜）か17:52（平日）のバスで祇園町へ（18:12着）。",
-                  "About five minutes’ walk from the museum. In December, going up at 16:40 catches the sunset around 17:10. From spring to autumn the sun sets later, so spend longer on Momochi beach first. Back by the 17:46 (Saturday) or 17:52 (weekday) bus to Gionmachi (18:12)."),
-            notices=[N_TOWER_OFF],
-            time=(VIS, "16:40〜17:45（12月の日の入りは17:10ごろ）", "16:40–17:45 (December sunset around 17:10)")),
-        canal=dict(
-            pre=T("祇園町のバス停から歩いて9分。11月〜2月は19:00にアクアパノラマ（約10分）。",
-                  "Nine minutes’ walk from the Gionmachi stop. From November to February, the Aqua Panorama starts at 19:00 (about 10 minutes)."),
-            time=(VIS, "18:25〜19:10", "18:25–19:10")),
-        yatai=dict(
-            pre=T("キャナルシティから川の方へ歩いて5分ほど。", "About five minutes’ walk from Canal City towards the river."),
-            time=(VIS, "19:15〜21:30", "19:15–21:30")),
-    ),
-)
-
-EARLY = dict(
-    file="fukuoka-city-noko.json", course="early",
-    order=["hakata", "meino", "noko", "museum", "tower", "canal", "yatai"],
-    spots=dict(
-        hakata=dict(
-            pre=T("博多湾に浮かぶ能古島へフェリーで渡り、丘の上の花畑で海を眺めてお昼。午後は博物館とももち浜、福岡タワーから夕日。夜はキャナルシティの噴水ショーと中洲の屋台。\n\n"
-                  "平日は博多9:25の地下鉄（姪浜行き）で姪浜9:45着、姪浜駅北口9:51発の西鉄バス98番で能古渡船場10:05着。土曜は博多9:17→姪浜9:36、バス9:46→10:02。天神のホテルなら、同じ地下鉄に天神から乗れます（博多の6分ほどあと）。博多駅・天神からは能古渡船場行きの直通の西鉄バス（300・301・302・312番）もあります。",
-                  "Take the ferry to Nokonoshima in Hakata Bay, look out over the sea from the flower fields on the hill and have lunch there. In the afternoon, the city museum, Momochi beach and sunset from Fukuoka Tower; in the evening, the Canal City fountain show and the Nakasu yatai.\n\n"
-                  "On weekdays, take the 9:25 subway from Hakata (for Meinohama) to Meinohama (9:45), then the 9:51 Nishitetsu bus 98 from Meinohama Station north exit to Noko Tosenba (10:05). On Saturdays: Hakata 9:17 → Meinohama 9:36, bus 9:46 → 10:02. From Tenjin, catch the same train about six minutes later. Direct Nishitetsu buses to Noko Tosenba (300, 301, 302, 312) also run from Hakata Station and Tenjin."),
-            notices=[N_FERRY, N_YEAREND],
-            time=(DEP, "9:25（土曜は9:17）", "9:25 (Saturdays 9:17)")),
-        meino=dict(
-            pre=T("10:15のフェリーで能古島へ（10:25着）。", "Take the 10:15 ferry to Nokonoshima (arrive 10:25)."),
-            notices=[N_FERRY],
-            time=(DEP, "10:15", "10:15")),
-        noko=dict(
-            pre=T("10:35のバスでアイランドパークへ（10:48着）。11時ごろからお昼にして、花畑と海を見て回ります。14:14のバスで港へ（14:27着）、港のまわりを歩いて15:00のフェリーで姪浜へ（15:10着）。",
-                  "Take the 10:35 bus to the park (10:48). Lunch from about 11:00, then wander the flower fields and sea views. The 14:14 bus back to the port (14:27), a stroll around the harbour, and the 15:00 ferry to Meinohama (15:10)."),
-            notices=[N_UDON],
-            time=(VIS, "10:50〜14:14", "10:50–14:14")),
-        museum=dict(
-            pre=T("姪浜の渡船場の前から西鉄バス312番（平日15:14、土曜15:17）で「博物館北口」へ（15時半ごろ着、240円）。",
-                  "From the stop in front of the Meinohama terminal, Nishitetsu bus 312 (weekdays 15:14, Saturdays 15:17) to Hakubutsukan-kitaguchi (around 15:30, ¥240)."),
-            notices=[N_KININ],
-            time=(VIS, "15:35〜16:30", "15:35–16:30")),
-        tower=dict(
-            pre=T("博物館から歩いて5分ほど。12月なら16:40に上がると、17:10ごろの日の入りに間に合います。春から秋は日の入りが遅いので、ももち浜でゆっくりしてから。帰りは17:46（土曜）か17:52（平日）のバスで祇園町へ（18:12着）。",
-                  "About five minutes’ walk from the museum. In December, going up at 16:40 catches the sunset around 17:10. From spring to autumn the sun sets later, so spend longer on the beach first. Back by the 17:46 (Saturday) or 17:52 (weekday) bus to Gionmachi (18:12)."),
-            notices=[N_TOWER_OFF],
-            time=(VIS, "16:40〜17:45（12月の日の入りは17:10ごろ）", "16:40–17:45 (December sunset around 17:10)")),
-        canal=dict(
-            pre=T("祇園町のバス停から歩いて9分。11月〜2月は19:00にアクアパノラマ（約10分）。",
-                  "Nine minutes’ walk from the Gionmachi stop. From November to February, the Aqua Panorama starts at 19:00 (about 10 minutes)."),
-            time=(VIS, "18:25〜19:10", "18:25–19:10")),
-        yatai=dict(
-            pre=T("キャナルシティから川の方へ歩いて5分ほど。", "About five minutes’ walk from Canal City towards the river."),
-            time=(VIS, "19:15〜21:30", "19:15–21:30")),
-    ),
-)
+SUN_SOURCES = [
+    ("日の入り（福岡）12月", "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4112.html", "12/1 17:10、12/15 17:12"),
+    ("日の入り（福岡）3月", "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4103.html", "3/1 18:15、3/15 18:26"),
+    ("日の入り（福岡）6月", "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4106.html", "6/1 19:23、6/15 19:30"),
+    ("日の入り（福岡）9月", "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4109.html", "9/1 18:45、9/15 18:26"),
+]
+SUBWAY_SOURCES = [
+    ("地下鉄 1日乗車券", "https://subway.city.fukuoka.lg.jp/fare/card/", "地下鉄全線1日乗り放題、大人640円"),
+    ("地下鉄 ICカード", "https://subway.city.fukuoka.lg.jp/hayakaken/fare/norikata/", "全国相互利用サービス対象カードも利用可"),
+    ("SUGOCA 相互利用", "https://www.jrkyushu.co.jp/sugoca/area/each/index.html", "SUGOCA1枚で福岡市地下鉄・西鉄電車・西鉄バス等に乗車可。Suica・ICOCA などのエリアとも相互利用"),
+]
+YATAI_ROWS = dict(
+    qa="https://www.city.fukuoka.lg.jp/keizai/yatai/charm/yataiQA.html", yoka="https://yokanavi.com/features/257750")
+YATAI_SOURCES = [
+    ("福岡市 屋台Q&A", YATAI_ROWS["qa"], "料金は見やすい場所に明示、時価表示は不可。お通しや注文のしかたを事前に確認"),
+    ("よかなび 屋台特集", YATAI_ROWS["yoka"], "中洲・天神の屋台の例：営業時間18:00〜（閉店は24:00〜2:30など店ごと）、定休日は店ごと"),
+]
 
 
-def spot(C, no, sid):
-    b, o = S[sid], C["spots"][sid]
-    (label, tja, ten), pre = o["time"], o.get("pre")
-    text = {}
-    for i, l in enumerate(("ja", "en")):
-        parts = [b["name"][l]] + ([pre[l]] if pre else []) + [b["body"][l]]
-        parts.append(f"{label[0]}：{tja}" if l == "ja" else f"{label[1]}: {ten}")
-        text[l] = "\n\n".join(parts)
-    out = {"no": no, "id": sid, "name": b["name"], "kind": b["kind"], "blurb": b["blurb"]}
-    caution = o.get("caution", b.get("caution"))
-    if caution:
-        out["caution"] = caution
-    out.update(lat=b["lat"], lng=b["lng"], text=text, gmaps=b["gmaps"], links=b["links"],
-               notices=o.get("notices", []),
-               info={"rows": o.get("rows", []) + b["rows"], "cash": False, "tip": b["tip"], "checked": CHECKED},
-               photos=PHOTOS[sid])
-    assert out["photos"], sid
-    for p in out["photos"]:
-        f = p if isinstance(p, str) else p["file"]
-        assert os.path.exists(f"{IMG}/{f}"), f
-    return out
+def sources(rows):
+    return [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in rows]
 
 
-for C in (LATE, EARLY):
+def build(mid, script, C, S, PHOTOS, SOURCES, sections, hints, fixed, note, photo_note):
+    """1つのコース C を data/routes/<C['file']> に書き出す。sections(N) と hints(N, h, ns) は番号に合わせて作る関数"""
+    img = f"{R}/images/{mid}"
     N = {k: i for i, k in enumerate(C["order"], 1)}
-    ns = lambda *ks: [N[k] for k in ks]
+    ns = lambda *ks: [N[k] for k in ks if k in N]
     h = lambda sid, rule, ja, en: {"spot": N[sid], "rule": rule, "text": T(ja, en)}
-    if C is LATE:
-        fixed = ("hakata", "yatai")
-        sections = [{"first": 1, "last": N["kushida"], "area": T("博多旧市街", "Old Hakata"), "title": T("博多駅から歩いて、寺と神社の町へ", "On foot from Hakata Station to the temple quarter")},
-                    {"first": N["hirao"], "last": N["hirao"], "area": T("天神", "Tenjin"), "title": T("揚げたての天ぷらでお昼", "Lunch: tempura from the fryer")},
-                    {"first": N["castle"], "last": N["ohori"], "area": T("城内・大濠", "Castle and Ohori"), "title": T("福岡城跡と大濠公園", "The castle ruins and Ohori Park")},
-                    {"first": N["museum"], "last": N["tower"], "area": T("ももち", "Momochi"), "title": T("博物館と、タワーから夕日", "The museum and sunset from the tower")},
-                    {"first": N["canal"], "last": N["yatai"], "area": T("中洲", "Nakasu"), "title": T("噴水のショーと、川沿いの屋台", "Fountains and the riverside yatai")}]
-        hints = [
-            h("ohori", {"none": ns("castle")},
-              "福岡城跡を外すなら、天神から地下鉄で大濠公園駅へ（4分）。浮見堂から池を回って、南の日本庭園へ。",
-              "Skipping the castle? Take the subway from Tenjin straight to Ohori-koen (4 minutes), walk round the pond via Ukimido to the Japanese garden at the south end."),
-            h("tower", {"none": ns("museum")},
-              "博物館に寄らない日（月曜など）は、西新駅から歩いて20分ほどでももち浜へ。日の入りまで砂浜を散歩してからタワーへ。",
-              "Not visiting the museum (it closes on Mondays)? Walk about 20 minutes from Nishijin Station to Momochi beach and stroll the sand until it is time to go up the tower."),
-            h("yatai", {"none": ns("canal")},
-              "キャナルシティに寄らない日は、タワーから西鉄バス302番かW1番で天神へ出て、歩いて中洲へ（15分ほど）。",
-              "Skipping Canal City? Take Nishitetsu bus 302 or W1 from the tower to Tenjin and walk to Nakasu (about 15 minutes)."),
-        ]
-        note = "「9〜10時に出る」。博多駅9:30→東長寺・承天寺→櫛田神社→ひらお（天神）→地下鉄→福岡城跡→大濠公園→地下鉄で西新→福岡市博物館→福岡タワー（夕日）→バスで祇園町→キャナルシティ→中洲の屋台。"
-    else:
-        fixed = ("hakata", "meino", "noko", "yatai")
-        sections = [{"first": 1, "last": N["noko"], "area": T("姪浜・能古島", "Meinohama and Nokonoshima"), "title": T("フェリーで10分の島の花畑へ", "Ten minutes by ferry to the island’s flower fields")},
-                    {"first": N["museum"], "last": N["tower"], "area": T("ももち", "Momochi"), "title": T("博物館と、タワーから夕日", "The museum and sunset from the tower")},
-                    {"first": N["canal"], "last": N["yatai"], "area": T("中洲", "Nakasu"), "title": T("噴水のショーと、川沿いの屋台", "Fountains and the riverside yatai")}]
-        hints = [
-            h("tower", {"none": ns("museum")},
-              "博物館に寄らない日（月曜など）は、島でもう1時間。アイランドパーク15:14のバス、16:00のフェリーで姪浜へ（16:10着）、渡船場前から16:17（土曜）・16:18（平日）の西鉄バス312番で「博物館北口」（16:33着）、歩いてタワーへ。",
-              "Not visiting the museum (it closes on Mondays)? Stay an hour longer on the island: the 15:14 bus from the park, the 16:00 ferry to Meinohama (16:10), then Nishitetsu bus 312 at 16:17 (Saturdays) or 16:18 (weekdays) to Hakubutsukan-kitaguchi (16:33) and walk to the tower."),
-            h("yatai", {"none": ns("canal")},
-              "キャナルシティに寄らない日は、タワーから西鉄バス302番かW1番で天神へ出て、歩いて中洲へ（15分ほど）。",
-              "Skipping Canal City? Take Nishitetsu bus 302 or W1 from the tower to Tenjin and walk to Nakasu (about 15 minutes)."),
-        ]
-        note = "「能古島へ渡る」。博多9:25（土曜9:17）→地下鉄で姪浜→バス98→姪浜渡船場10:15のフェリー→島のバス10:35→アイランドパーク→14:14のバス→15:00のフェリー→バス312で博物館北口→福岡市博物館→福岡タワー（夕日）→バスで祇園町→キャナルシティ→中洲の屋台。"
+
+    def spot(no, sid):
+        b, o = S[sid], C["spots"][sid]
+        (label, tja, ten), pre = o["time"], o.get("pre")
+        text = {}
+        for l in ("ja", "en"):
+            parts = [b["name"][l]] + ([pre[l]] if pre else []) + [b["body"][l]]
+            parts.append(f"{label[0]}：{tja}" if l == "ja" else f"{label[1]}: {ten}")
+            text[l] = "\n\n".join(parts)
+        out = {"no": no, "id": sid, "name": b["name"], "kind": b["kind"], "blurb": b["blurb"]}
+        caution = o.get("caution", b.get("caution"))
+        if caution:
+            out["caution"] = caution
+        out.update(lat=b["lat"], lng=b["lng"], text=text, gmaps=b["gmaps"], links=b["links"],
+                   notices=o.get("notices", []) + b.get("notices", []),
+                   info={"rows": o.get("rows", []) + b["rows"], "cash": False, "tip": b["tip"], "checked": CHECKED},
+                   photos=PHOTOS[sid])
+        if b.get("verified") is False:
+            out["info"]["verified"] = False
+        assert out["photos"], sid
+        for p in out["photos"]:
+            f = p if isinstance(p, str) else p["file"]
+            assert os.path.exists(f"{img}/{f}"), f
+        return out
+
     picks = [N[k] for k in C["order"] if k not in fixed]
-    auto = {str(N[k]): {"always": True} for k in fixed}
     data = {
-        "id": "fukuoka-city", "course": C["course"],
-        "_note": "福岡市内の1日（fukuoka-city/ のページ専用。形は eizan-line.json と同じ）。" + note
-                 + "写真は images/fukuoka-city/（<id>-<n>.jpg はオーナーの写真＝fukuoka/img/ と同じ、<id>-w<n>.jpg は Wikimedia Commons。一覧は scripts/fukuoka_city_web_photos.json）。"
-                 + "info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_fukuoka_city_data.py で作る（直接直さない）。",
-        "sections": sections, "focus": {"first": 1, "last": len(C["order"])},
-        "plan": {"_note": "defaultPicks は時間割どおりの組み合わせ。最初と最後（と能古島のコースの島）は自動で入る。",
-                 "defaultMode": "pick", "picks": picks, "defaultPicks": picks, "auto": auto, "hints": hints},
-        "photoBase": "../images/fukuoka-city/", "sources": SOURCES,
-        "spots": [spot(C, i, k) for i, k in enumerate(C["order"], 1)],
+        "id": mid, "course": C["course"],
+        "_note": note + photo_note + "info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
+                 + f"このファイルは scripts/{script} で作る（直接直さない）。",
+        "sections": sections(N), "focus": {"first": 1, "last": len(C["order"])},
+        "plan": {"_note": "defaultPicks は時間割どおりの組み合わせ。最初と最後（fixed）は自動で入る。",
+                 "defaultMode": "pick", "picks": picks, "defaultPicks": picks,
+                 "auto": {str(N[k]): {"always": True} for k in fixed}, "hints": hints(N, h, ns)},
+        "photoBase": f"../images/{mid}/", "sources": SOURCES,
+        "spots": [spot(i, k) for i, k in enumerate(C["order"], 1)],
     }
     with open(f"{R}/data/routes/{C['file']}", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
-    print("wrote", C["file"], [(s["no"], s["id"]) for s in data["spots"]], "picks", picks)
+    print("wrote", C["file"], [(s["no"], s["id"], len(s["photos"])) for s in data["spots"]], "picks", picks)
+    return data
+
+
+# ---------------------------------------------------------------------------
+# 博多のマップ
+# ---------------------------------------------------------------------------
+if __name__ == "__main__":
+    MID = "fukuoka-city"
+    W, w = web_photos(MID)
+    PHOTOS = {
+        "hakata": own("hakata", 1, 2, 3, 4, 5, 6, 7),
+        "sumiyoshi": W("sumiyoshi"),
+        "rakusuien": W("rakusuien"),
+        "kushida": own("kushida", 1) + [w("kushida", 2), w("kushida", 3), w("kushida", 1), w("kushida", 4), w("kushida", 5)],
+        "issou": own("issou", 1, 2, 3, 4),
+        "jotenji": [w("jotenji", 1), w("jotenji", 6), w("jotenji", 2), w("jotenji", 3), w("jotenji", 4), w("jotenji", 7), w("jotenji", 5)],
+        "tochoji": W("tochoji"),
+        "shofukuji": W("shofukuji"),
+        "ajibi": own("kawabata", 1, 2) + W("ajibi", 1, 2, 3),
+        "canal": own("canal", 1, 2, 3, 4),
+        "yatai": own("yatai", 1) + [w("yatai", 1)] + own("yatai", 2) + [w("yatai", 2)] + own("yatai", 3, 4) + [w("yatai", 3)],
+    }
+
+    U = dict(
+        sumiyoshi="https://www.nihondaiichisumiyoshigu.jp/", sumiyoshi_about="https://www.nihondaiichisumiyoshigu.jp/about/",
+        sumiyoshi_map="https://www.nihondaiichisumiyoshigu.jp/map/",
+        rakusui="https://fukuoka-teien.com/rakusuien/", rakusui_info="https://fukuoka-teien.com/rakusuien/information/",
+        rakusui_serv="https://fukuoka-teien.com/rakusuien/service/", rakusui_cal="https://fukuoka-teien.com/rakusuien/calendar/",
+        kushida="https://www.crossroadfukuoka.jp/spot/12510", kushida_feat="https://www.crossroadfukuoka.jp/feature/kushidashrine",
+        machiya="https://hakatamachiya.com/access/",
+        issou="https://www.hakata-issou.com/access/",
+        tochoji="https://www.crossroadfukuoka.jp/spot/12556", jotenji="https://www.crossroadfukuoka.jp/spot/11507",
+        shofukuji="https://www.crossroadfukuoka.jp/spot/12554",
+        ajibi="https://faam.city.fukuoka.lg.jp/visit/", ajibi_top="https://faam.city.fukuoka.lg.jp/",
+        canal_show="https://canalcity.co.jp/event/detail/40", canal="https://canalcity.co.jp/",
+        subway_1day="https://subway.city.fukuoka.lg.jp/fare/card/", sugoca="https://www.jrkyushu.co.jp/sugoca/area/each/index.html",
+    )
+    SOURCES = sources([
+        ("天神→博多（地下鉄）", q("天神", "博多", D1, "09:10"), "空港線 3駅 210円"),
+        ("住吉神社 公式", U["sumiyoshi_about"], "全国2,129社の住吉神社の最初の神社といわれる。「住吉本社」「日本第一住吉宮」。大阪の住吉大社・下関の住吉神社と日本三大住吉。社殿は住吉造、国の重要文化財"),
+        ("住吉神社 境内のご案内", U["sumiyoshi_map"], "御神木 一夜松、古代力士像、恵比須神像、のぞき稲荷。御朱印 9:00〜17:00（社務所）"),
+        ("楽水園 ご利用案内", U["rakusui_info"], "9:00〜17:00、火曜休（休日なら翌日）、12/29〜1/1休（1/2・3、5/4・5は開園）。入園料 大人100円、小人50円"),
+        ("楽水園 サービス内容", U["rakusui_serv"], "茶室の一服 1,100円（入園料別、干菓子付き）。不定期開催。10:00・10:40・11:20・14:00・14:40・15:20。未就学児は入室不可。撮影は遠慮"),
+        ("楽水園 公式トップ", U["rakusui"], "明治39年（1906）に博多商人 下澤善右衛門親正が住吉別荘を建てた跡。平成7年（1995）に福岡市が池泉回遊式の日本庭園として整備。博多塀、水琴窟"),
+        ("櫛田神社（クロスロードふくおか）", U["kushida"], "開門 4:00〜22:00、社務 9:00〜17:00、無休"),
+        ("櫛田神社の特集（クロスロードふくおか）", U["kushida_feat"], "飾り山笠は6月を除く通年展示、高さ約13m、毎年7月1日に新しいものに。「櫛田の銀杏」は樹齢1,000年を超えるとされる"),
+        ("博多町家ふるさと館", U["machiya"], "10:00〜18:00（入館17:30まで）、第4月曜休み（祝休日は翌平日）、一般200円"),
+        ("博多一双 アクセス", U["issou"], "祇園店：祇園町3-2、祇園駅 徒歩4分、11:00〜24:00、不定休、スープ売り切れ次第終了。博多駅東本店 11:00〜24:00。中洲店 19:00〜4:30"),
+        ("承天寺（クロスロードふくおか）", U["jotenji"], "開祖 聖一国師（円爾）。山笠は聖一国師の祈祷がもととされる。うどん・そば・饅頭の製法を伝えたともいわれる。石庭「洗濤庭」、川上音二郎の墓。祇園駅から徒歩約5分"),
+        ("東長寺（クロスロードふくおか）", U["tochoji"], "9:00〜17:00（大仏殿は16:45まで）。福岡大仏は高さ約16.1mの木造釈迦仏。806年頃に空海が建立と伝わる"),
+        ("聖福寺（クロスロードふくおか）", U["shofukuji"], "禅宗の始祖 栄西が建立した日本最初の禅寺（1195年）。山門の勅額「扶桑最初禅窟」は後鳥羽上皇の宸筆。寺域は国指定史跡。祇園駅から徒歩約5分"),
+        ("福岡アジア美術館 来館案内", U["ajibi"], "ギャラリー 9:30〜18:00（金・土は20:00まで、入室は閉室30分前まで）。毎週水曜休（休日なら翌平日）、12/26〜1/1休。リバレインセンタービル7・8階"),
+        ("福岡アジア美術館 トップ", U["ajibi_top"], "アジア美術の歩き方 南アジア特別編 2026/9/19〜2027/1/11 一般1,000円。東南アジア編 2027/2/4〜 一般200円"),
+        ("キャナルシティ博多 噴水ショー", U["canal_show"], "11/13〜2/28：昼10:00〜17:30は毎時、夜18:00 ダンシングウォーター、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 ダンシングウォーター"),
+        ("中洲川端→博多 終電 平日", q("中洲川端", "博多", D1, "23:59", "l"), "最終 0:40→博多0:44、210円"),
+        ("中洲川端→博多 終電 土曜", q("中洲川端", "博多", D2, "23:59", "l"), "最終 0:40→博多0:44"),
+    ] + YATAI_SOURCES + SUBWAY_SOURCES + SUN_SOURCES)
+
+    N_YEAREND = notice(
+        "年末年始は休む場所があります", "Some places close over New Year",
+        "楽水園は12月29日〜1月1日、福岡アジア美術館は12月26日〜1月1日が休みです。屋台やお店の年末年始は店ごとに違います。",
+        "Rakusuien closes 29 Dec–1 Jan and the Asian Art Museum 26 Dec–1 Jan. Yatai and shops set their own New Year days.",
+        U["rakusui_info"], start="2026-12-15", to="2027-01-04")
+
+    S = dict(
+        hakata=dict(
+            name=T("博多駅（JR博多シティ）", "Hakata Station (JR Hakata City)"), kind=T("駅・スタート", "Station / start"),
+            blurb=T("博多口から南西へ歩いて15分ほどで住吉神社。天神のホテルからは地下鉄で。",
+                    "Fifteen minutes’ walk south-west from the Hakata exit to Sumiyoshi Shrine. From a Tenjin hotel, take the subway."),
+            lat=33.58966, lng=130.42063,
+            body=T("・地下鉄と西鉄バスは、Suica・SUGOCA・nimoca・はやかけんなどの交通系ICカードで乗れます。この日は歩くのが中心で、地下鉄は帰りに1回乗るくらいです。\n"
+                   "・駅の中のおすすめ：焼きたてのミニクロワッサンを量り売りする「イル・フォルノ・デル・ミニヨン」（写真6枚目）と、地下街の「名代ラーメン亭」（7枚目）。どちらも営業時間は公式では確かめられませんでした（要確認）。\n"
+                   "・冬は駅前広場がイルミネーションで明るくなります。",
+                   "• The subway and Nishitetsu buses take IC cards such as Suica, SUGOCA, nimoca and Hayakaken. Today is mostly on foot; you may ride the subway once on the way back.\n"
+                   "• Recommended in the station: il FORNO del MIGNON, selling fresh mini croissants by weight (photo 6), and Nadai Ramen-tei in the underground mall (photo 7). Their hours could not be confirmed on an official site (please check).\n"
+                   "• In winter the station square is lit up with illuminations."),
+            gmaps=[gm("JR博多シティ", "JR Hakata City", 33.58966, 130.42063, "JR博多シティ")],
+            links=[link("timetable", "福岡市地下鉄 1日乗車券", "Fukuoka subway one-day pass (Japanese)", U["subway_1day"]),
+                   link("info", "交通系ICカードの使える範囲（SUGOCA）", "Where IC cards work (JR Kyushu, Japanese)", U["sugoca"])],
+            rows=[row("fee", "地下鉄 天神〜博多・中洲川端・祇園は1回210円。1日乗車券 640円", "Subway: Tenjin to Hakata, Nakasu-Kawabata or Gion ¥210 a ride; one-day pass ¥640")],
+            tip=T("運賃は乗換案内（2026年12月3日・5日）、1日乗車券は福岡市地下鉄、ICカードはJR九州（SUGOCA）のページで確認しました。",
+                  "Fares from a route planner for 3 and 5 December 2026; pass from Fukuoka City Subway; IC cards from JR Kyushu.")),
+
+        sumiyoshi=dict(
+            name=T("住吉神社（すみよしじんじゃ）", "Sumiyoshi Shrine"), kind=T("神社・筑前国一之宮", "Shrine"),
+            blurb=T("朱の柱に白い壁、まっすぐな屋根。最も古い神社建築の形のひとつ「住吉造」の本殿は国の重要文化財。",
+                    "Vermilion pillars, white walls and a straight gabled roof: the main hall, in one of the oldest shrine styles, is an Important Cultural Property."),
+            lat=33.58566, lng=130.41425,
+            body=T("博多駅のすぐ南西にある、筑前国（ちくぜんのくに）の一之宮です。全国に2,129社ある住吉神社の中で最初の神社といわれ、古い書物には「住吉本社」「日本第一住吉宮」とも書かれています（神社の公式サイト）。大阪の住吉大社、下関の住吉神社とあわせて日本三大住吉のひとつです。\n\n"
+                   "本殿は「住吉造（すみよしづくり）」。柱や垂木は丹塗り、壁は白、屋根はまっすぐな切妻で、国の重要文化財に指定されています。境内には御神木の「一夜松」、手に触れると力をもらえるという古代力士像、岩の鳥居の奥をのぞく「のぞき稲荷」も。\n\n"
+                   "朝の境内は静かで、ビルの街の中とは思えない木立です。御朱印は社務所で9:00〜17:00。",
+                   "Just south-west of Hakata Station, this is the first shrine of the old Chikuzen province. It is said to be the very first of Japan’s 2,129 Sumiyoshi shrines, and old texts call it the “head Sumiyoshi” (shrine website). With Sumiyoshi Taisha in Osaka and Sumiyoshi Shrine in Shimonoseki it is one of Japan’s three great Sumiyoshi shrines.\n\n"
+                   "The main hall is in the Sumiyoshi style: vermilion pillars and rafters, white walls and a straight gabled roof. It is an Important Cultural Property. Also in the grounds: the sacred Ichiya pine, a statue of an ancient sumo wrestler whose hand is said to give you strength, and the Nozoki Inari, where you peer through a rock gate.\n\n"
+                   "In the morning the grounds are quiet and green, hard to believe you are among office blocks. Goshuin stamps at the office, 9:00–17:00."),
+            gmaps=[gm("住吉神社", "Sumiyoshi Shrine", 33.58566, 130.41425, "住吉神社 福岡市博多区住吉")],
+            links=[link("official", "住吉神社（公式）", "Sumiyoshi Shrine (official, Japanese)", U["sumiyoshi"]),
+                   link("info", "境内のご案内", "Shrine grounds guide (Japanese)", U["sumiyoshi_map"])],
+            rows=[row("hours", "社務所・御朱印 9:00〜17:00", "Shrine office and goshuin 9:00–17:00"), row("fee", "境内は無料", "Grounds free")],
+            tip=T("由緒と境内は住吉神社の公式サイトで確認しました。", "History and grounds from the shrine’s official website.")),
+
+        rakusuien=dict(
+            name=T("楽水園（らくすいえん）", "Rakusuien garden"), kind=T("日本庭園・茶室", "Japanese garden / tea room"),
+            caution=T("火曜休み（休日なら翌日）", "Closed Tuesdays (next day if a holiday)"),
+            blurb=T("ビルの谷間の池泉回遊式の庭。入園100円。開催日には茶室で抹茶の一服も。",
+                    "A stroll garden with a pond, tucked between office blocks. ¥100. On some days, a bowl of matcha in the tea room."),
+            lat=33.58655, lng=130.41327,
+            body=T("明治39年（1906年）に博多の商人・下澤善右衛門親正（しもざわぜんえもんちかまさ）が住吉の別荘を建てた跡を、1995年に福岡市が日本庭園として整えた庭です。池のまわりを歩いて回る池泉回遊式で、滝の石組み、地中の水音を聴く水琴窟（すいきんくつ）があります。\n\n"
+                   "入口の塀は「博多塀」。豊臣秀吉が戦で焼けた博多の町を立て直したとき、焼けた石や瓦を粘土で固めて築いた塀の様式です。\n\n"
+                   "・茶室の一服（1,100円、入園料は別、干菓子付き）：10:00・10:40・11:20・14:00・14:40・15:20の各回、約30分。開くのは不定期なので、公式サイトの催し物カレンダーで日を確かめてください。受付は当日窓口。茶室の中の撮影はできません。未就学児は茶室に入れません。\n"
+                   "・入園料 大人100円。9:00〜17:00、火曜休み（休日なら翌日）、12月29日〜1月1日休み。",
+                   "Rakusuien stands on the site of a villa built in 1906 by the Hakata merchant Shimozawa Zen’emon Chikamasa; the city opened it as a Japanese garden in 1995. You walk around a pond past a stone waterfall and a suikinkutsu, a buried jar that rings when water drips into it.\n\n"
+                   "The wall at the entrance is a “Hakata wall”, built the way Hakata was rebuilt under Toyotomi Hideyoshi: burnt stones and roof tiles from the war, set in clay.\n\n"
+                   "• Matcha in the tea room (¥1,100 plus admission, with dry sweets): sittings at 10:00, 10:40, 11:20, 14:00, 14:40 and 15:20, about 30 minutes. It runs on some days only, so check the event calendar on the official site. Sign up at the counter on the day. No photos inside the tea room; no preschool children.\n"
+                   "• Admission ¥100. 9:00–17:00, closed Tuesdays (next day if a holiday) and 29 Dec–1 Jan."),
+            gmaps=[gm("楽水園", "Rakusuien", 33.58655, 130.41327, "楽水園 福岡市博多区住吉")],
+            links=[link("official", "楽水園 ご利用案内", "Rakusuien visitor info (Japanese)", U["rakusui_info"]),
+                   link("official", "催し物カレンダー（茶室の一服の日）", "Event calendar: tea-room days (Japanese)", U["rakusui_cal"])],
+            rows=[row("hours", "9:00〜17:00、火曜休み（休日なら翌日）、12/29〜1/1休み", "9:00–17:00; closed Tuesdays (next day if a holiday) and 29 Dec–1 Jan"),
+                  row("fee", "入園 大人100円。茶室の一服 1,100円（開催日のみ）", "Admission ¥100. Matcha in the tea room ¥1,100 (on some days)")],
+            tip=T("時間・料金・茶室の一服は楽水園の公式サイト（福岡市の日本庭園）で確認しました。", "Hours, prices and the tea-room sittings from Rakusuien’s official site.")),
+
+        kushida=dict(
+            name=T("櫛田神社（くしだじんじゃ）と博多町家ふるさと館", "Kushida Shrine and Hakata Machiya Folk Museum"), kind=T("神社", "Shrine"),
+            blurb=T("祭りで使う高さ約13mの飾り山笠が、6月をのぞいて一年中境内に。向かいに明治の町家。",
+                    "A 13-metre festival float stands in the grounds all year except June. A Meiji-era merchant house opposite."),
+            lat=33.59307, lng=130.41068,
+            body=T("博多の総鎮守で、地元では「お櫛田さん」。7月の博多祇園山笠で飾る「飾り山笠（かざりやま）」が、6月をのぞいて一年中境内に置かれています。高さ約13m、表と裏（見送り）で別の場面の人形が飾られていて、毎年7月1日に新しいものに替わります。\n\n"
+                   "楼門のそばの大イチョウ「櫛田の銀杏（ぎなん）」は、樹齢1,000年を超えるとされる御神木です。楼門の天井には十二支と方位の盤。夜の境内も静かでいい雰囲気です（写真1枚目）。\n\n"
+                   "神社の向かいの「博多町家ふるさと館」（10:00〜18:00、200円、第4月曜休み）では、明治・大正の博多の町家と暮らしを見られます。",
+                   "Hakata’s guardian shrine, known locally as O-Kushida-san. A decorated float (kazariyama) from the July Hakata Gion Yamakasa festival stands in the grounds all year except June. It is about 13 m tall, with different scenes of dolls on the front and the back, and is replaced with a new one every 1 July.\n\n"
+                   "The huge ginkgo by the gate, Kushida no Ginnan, is a sacred tree said to be over 1,000 years old. Look up at the gate’s ceiling for a wheel of the twelve zodiac animals. The grounds are quiet and lovely at night too (photo 1).\n\n"
+                   "Opposite the shrine, the Hakata Machiya Folk Museum (10:00–18:00, ¥200, closed fourth Monday) shows a Meiji–Taisho era merchant house and daily life."),
+            gmaps=[gm("櫛田神社", "Kushida Shrine", 33.59307, 130.41068, "櫛田神社 福岡"),
+                   gm("博多町家ふるさと館", "Hakata Machiya Folk Museum", 33.59343, 130.41123, "博多町家ふるさと館")],
+            links=[link("info", "櫛田神社（福岡県の観光サイト）", "Kushida Shrine (Fukuoka tourism site)", U["kushida"], "https://www.crossroadfukuoka.jp/en/spot/12510"),
+                   link("official", "博多町家ふるさと館", "Hakata Machiya Folk Museum", U["machiya"], "https://hakatamachiya.com/en/")],
+            rows=[row("hours", "開門 4:00〜22:00（社務所 9:00〜17:00）", "Gates open 4:00–22:00 (shrine office 9:00–17:00)"),
+                  row("fee", "境内は無料。博多町家ふるさと館 200円", "Shrine grounds free. Hakata Machiya Folk Museum ¥200")],
+            tip=T("時間と飾り山笠は福岡県の公式観光サイト、ふるさと館は館の公式サイトで確認しました。",
+                  "Hours and the float from the prefecture’s official tourism site; the folk museum from its own website.")),
+
+        issou=dict(
+            name=T("博多一双（はかたいっそう）祇園店", "Hakata Issou (Gion)"), kind=T("お昼：豚骨ラーメン", "Lunch: tonkotsu ramen"),
+            caution=T("スープが売り切れると閉店。昼どきは並ぶことも", "Closes when the soup runs out; there can be a queue at lunchtime"),
+            blurb=T("泡立つように濃い豚骨スープ。旧市街の真ん中、祇園駅から歩いて4分。",
+                    "A rich, frothy tonkotsu broth, in the middle of the old town, four minutes from Gion Station."),
+            lat=33.59195, lng=130.4128,
+            body=T("泡立つような、とろっと濃い豚骨スープで知られるラーメン店です。細い麺で、食べ終わったら「替え玉」で麺だけおかわりもできます。おすすめです。\n\n"
+                   "博多駅の東側には本店（博多駅東3-1-6、11:00〜24:00）、中洲には夜だけ開く中洲店（19:00〜翌4:30）もあります。写真は博多駅東本店。\n\n"
+                   "祇園店は11:00〜24:00、不定休。スープが売り切れ次第終わります。",
+                   "A ramen shop known for its rich, almost frothy tonkotsu (pork bone) broth with thin noodles. When you finish, order a kaedama: a second serving of noodles for the same bowl. Recommended.\n\n"
+                   "There is also the main shop east of Hakata Station (11:00–24:00) and a late-night shop in Nakasu (19:00–4:30). The photos are from the main shop.\n\n"
+                   "The Gion shop is open 11:00–24:00, closed on irregular days, and closes early if the soup runs out."),
+            gmaps=[gm("博多一双 祇園店", "Hakata Issou Gion", 33.59195, 130.4128, "博多一双 祇園店"),
+                   gm("博多一双 博多駅東本店", "Hakata Issou main shop", 33.58651, 130.42509, "博多一双 博多駅東本店")],
+            links=[link("official", "博多一双 店舗と営業時間", "Hakata Issou shops and hours (Japanese)", U["issou"])],
+            rows=[row("hours", "祇園店 11:00〜24:00、不定休（スープ売り切れ次第終了）", "Gion shop 11:00–24:00, irregular closing days (until the soup runs out)")],
+            tip=T("店舗と営業時間は博多一双の公式サイトで確認しました。", "Shops and hours from Hakata Issou’s official site.")),
+
+        jotenji=dict(
+            name=T("承天寺（じょうてんじ）と博多千年門", "Jotenji Temple and Hakata Sennen-mon Gate"), kind=T("寺・博多旧市街", "Temple / old Hakata"),
+            blurb=T("うどん・そば・饅頭の製法を伝えたといわれる聖一国師の寺。白い砂の石庭「洗濤庭」。",
+                    "The temple of the monk Shoichi Kokushi, said to have brought udon, soba and manju to Japan. A white-gravel garden, Sentei."),
+            lat=33.59514, lng=130.4171,
+            body=T("宋で学んだ聖一国師（円爾）が開いた寺です。博多祇園山笠は、聖一国師が疫病を払うために行った祈祷がもとになったといわれ、うどん・そば・饅頭の作り方を中国から伝えたとも伝わります（福岡県の観光サイト）。\n\n"
+                   "白い砂に波を描いた石庭「洗濤庭（せんとうてい）」、明治の興行師・川上音二郎の墓があります。境内で入れる場所は入口の掲示に従ってください。\n\n"
+                   "寺の前の「承天寺通り」は、石畳と塀が続く静かな道。その入口に立つ木造の門が「博多千年門」です。",
+                   "Founded by Shoichi Kokushi (Enni), a monk who studied in Song China. The Hakata Gion Yamakasa festival is said to have begun with his prayers against an epidemic, and he is said to have brought the making of udon, soba and manju from China (prefecture tourism site).\n\n"
+                   "The temple has Sentei, a white-gravel garden raked into waves, and the grave of the Meiji showman Kawakami Otojiro. Follow the signs at the entrance about where you may go.\n\n"
+                   "Jotenji-dori in front of the temple is a quiet street of stone paving and walls, with the wooden Hakata Sennen-mon gate at its entrance."),
+            gmaps=[gm("承天寺", "Jotenji Temple", 33.59514, 130.4171, "承天寺 福岡市博多区"),
+                   gm("博多千年門", "Hakata Sennen-mon Gate", 33.59441, 130.41712, "博多千年門")],
+            links=[link("info", "承天寺（福岡県の観光サイト）", "Jotenji (Fukuoka tourism site)", U["jotenji"], "https://www.crossroadfukuoka.jp/en/spot/11507")],
+            rows=[row("fee", "拝観の時間・料金は公式では確かめられませんでした（要確認）", "Visiting hours and fees could not be confirmed officially (please check)")],
+            tip=T("由緒は福岡県の公式観光サイト「クロスロードふくおか」で確認しました。", "History from Crossroad Fukuoka, the prefecture’s official tourism site.")),
+
+        tochoji=dict(
+            name=T("東長寺（とうちょうじ）", "Tochoji Temple"), kind=T("寺・福岡大仏", "Temple / Fukuoka Daibutsu"),
+            blurb=T("朱色の五重塔と、高さ約16mの木造の福岡大仏。", "A vermilion pagoda and the 16-metre wooden Fukuoka Daibutsu."),
+            lat=33.59523, lng=130.41387,
+            body=T("唐から帰った空海（弘法大師）が806年ごろに建てたと伝わる寺です。大仏殿の「福岡大仏」は高さ約16.1mの木造の釈迦如来の座像で、座像としては日本一の大きさとされています。大仏殿は16:45まで。拝観の料金は公式では確かめられませんでした（要確認）。\n\n"
+                   "大通り（大博通り）に面した朱色の五重塔が目印。地下鉄の祇園駅を出てすぐです。",
+                   "Tochoji is said to have been founded around 806 by Kukai (Kobo Daishi) on his return from China. In its Daibutsu hall sits the Fukuoka Daibutsu, a wooden seated Buddha about 16.1 m tall, said to be the largest seated wooden Buddha in Japan. The hall is open until 16:45. The fee could not be confirmed on an official site (please check).\n\n"
+                   "Look for the vermilion pagoda on Taihaku-dori, right by Gion subway station."),
+            gmaps=[gm("東長寺", "Tochoji Temple", 33.59523, 130.41387, "東長寺 福岡市博多区")],
+            links=[link("info", "東長寺（福岡県の観光サイト）", "Tochoji (Fukuoka tourism site)", U["tochoji"], "https://www.crossroadfukuoka.jp/en/spot/12556")],
+            rows=[row("hours", "9:00〜17:00（大仏殿は16:45まで）", "9:00–17:00 (Daibutsu hall until 16:45)")],
+            tip=T("時間と由緒は福岡県の公式観光サイト「クロスロードふくおか」で確認しました（東長寺の公式サイトには拝観の案内がありません）。",
+                  "Checked on Crossroad Fukuoka, the prefecture’s official tourism site (the temple’s own site has no visiting information).")),
+
+        shofukuji=dict(
+            name=T("聖福寺（しょうふくじ）", "Shofukuji Temple"), kind=T("寺・日本最初の禅寺", "Temple / Japan’s first Zen temple"),
+            blurb=T("1195年、栄西が開いた日本最初の禅寺。山門の額は後鳥羽上皇の筆。", "Japan’s first Zen temple, founded by Eisai in 1195. The gate’s plaque was written by Emperor Go-Toba."),
+            lat=33.59701, lng=130.4142,
+            body=T("禅宗を日本に伝えた栄西（えいさい）が1195年に建てた、日本最初の禅寺です。山門に掲げられた「扶桑最初禅窟（ふそうさいしょぜんくつ）」の額は後鳥羽上皇の筆。総門・山門・仏殿がまっすぐ並ぶ禅寺らしい伽藍で、寺の範囲は国の史跡です。\n\n"
+                   "池にかかる石の橋と、その奥の山門の眺めが見どころ。秋は池のまわりのモミジも色づきます。拝観の時間と入れる範囲は公式では確かめられませんでした（要確認）。",
+                   "Founded in 1195 by Eisai, who brought Zen to Japan, this is Japan’s first Zen temple. The plaque on the main gate, “the first Zen temple in Japan”, was written by Emperor Go-Toba. The outer gate, main gate and Buddha hall stand in a straight line, a classic Zen layout; the precinct is a National Historic Site.\n\n"
+                   "The view across the stone bridge over the pond to the main gate is the one to see, with maples around the pond in autumn. Visiting hours and which parts are open could not be confirmed officially (please check)."),
+            gmaps=[gm("聖福寺", "Shofukuji Temple", 33.59701, 130.4142, "聖福寺 福岡市博多区")],
+            links=[link("info", "聖福寺（福岡県の観光サイト）", "Shofukuji (Fukuoka tourism site)", U["shofukuji"], "https://www.crossroadfukuoka.jp/en/spot/12554")],
+            rows=[row("hours", "拝観の時間は要確認", "Visiting hours: please check")],
+            tip=T("由緒は福岡県の公式観光サイト「クロスロードふくおか」で確認しました。", "History from Crossroad Fukuoka, the prefecture’s official tourism site.")),
+
+        ajibi=dict(
+            name=T("川端通商店街と福岡アジア美術館", "Kawabata arcade and Fukuoka Asian Art Museum"), kind=T("商店街・美術館", "Arcade / museum"),
+            caution=T("美術館は水曜休み（休日なら翌平日）", "The museum is closed on Wednesdays (next weekday if a holiday)"),
+            blurb=T("櫛田神社の北へ続く古いアーケードを抜けて、アジアの近現代美術の美術館へ。", "Through the old covered arcade north of Kushida Shrine to a museum of modern Asian art."),
+            lat=33.59504, lng=130.40576,
+            body=T("櫛田神社の北には、昔からの川端通商店街のアーケード（写真1・2枚目）。抜けた先の博多リバレインの7・8階が福岡アジア美術館です。アジアの近現代美術を集めた美術館で、展覧会は時期ごとに替わります。\n\n"
+                   "・2027年1月11日までは「アジア美術の歩き方 南アジア特別編」（一般1,000円）、2月4日からは「東南アジア編」（一般200円）。そのあいだの展示は公式サイトで。\n"
+                   "・ギャラリーは9:30〜18:00（金・土は20:00まで）。入室は閉室の30分前まで。水曜休み、12月26日〜1月1日休み。\n\n"
+                   "見終わったら、那珂川沿いを南へ歩いて「福博であい橋」へ。夕方は中洲のネオンが川に映りはじめます。",
+                   "North of Kushida Shrine runs the old Kawabata shopping arcade (photos 1–2). At its far end, floors 7–8 of Hakata Riverain hold the Fukuoka Asian Art Museum, devoted to modern and contemporary Asian art, with changing exhibitions.\n\n"
+                   "• Until 11 January 2027: “South Asia special” (¥1,000); from 4 February: “Southeast Asia” (¥200). Check the website for the weeks in between.\n"
+                   "• Galleries 9:30–18:00 (Fridays and Saturdays until 20:00); last entry 30 minutes before closing. Closed Wednesdays and 26 Dec–1 Jan.\n\n"
+                   "Afterwards, walk south along the Naka River to Fukuhaku Deai Bridge, where Nakasu’s neon starts to shine on the water in the evening."),
+            gmaps=[gm("福岡アジア美術館", "Fukuoka Asian Art Museum", 33.59504, 130.40576, "福岡アジア美術館"),
+                   gm("川端通商店街", "Kawabata arcade", 33.59496, 130.40793, "川端通商店街")],
+            links=[link("official", "福岡アジア美術館 来館案内", "Fukuoka Asian Art Museum: visit", U["ajibi"], "https://faam.city.fukuoka.lg.jp/en/visit/")],
+            rows=[row("hours", "ギャラリー 9:30〜18:00（金・土は20:00まで）、水曜休み、12/26〜1/1休み", "Galleries 9:30–18:00 (Fri–Sat until 20:00); closed Wednesdays and 26 Dec–1 Jan"),
+                  row("fee", "南アジア特別編 一般1,000円（2027年1月11日まで）", "South Asia special ¥1,000 (until 11 Jan 2027)", until="2027-01-11"),
+                  row("fee", "東南アジア編 一般200円（2027年2月4日から）", "Southeast Asia ¥200 (from 4 Feb 2027)", start="2027-01-12")],
+            tip=T("時間・休み・観覧料は福岡アジア美術館の公式サイトで確認しました。", "Hours, closing days and prices from the museum’s official website.")),
+
+        canal=dict(
+            name=T("キャナルシティ博多", "Canal City Hakata"), kind=T("噴水ショー", "Fountain show"),
+            blurb=T("建物の中を運河が流れるショッピングモール。夜は音楽に合わせた噴水と映像のショー。",
+                    "A shopping mall with a canal running through it. At night, fountains and projections dance to music."),
+            lat=33.58967, lng=130.41114,
+            body=T("建物に囲まれた運河の広場（サンプラザ）で、噴水ショーが毎時あります。夜は建物の壁とガラスに映像を映す「キャナルアクアパノラマ」も。地下1階から上の階の通路から見られます。\n\n"
+                   "2026年11月13日〜2027年2月28日の夜のスケジュール：18:00 噴水、18:30・19:30・20:30・21:30 イルミネーションショー、19:00・21:00 アクアパノラマ（約10分）、20:00 アクアパノラマ（約5分）、22:00 噴水。3月からの時間は公式サイトで。\n\n"
+                   "ショーが終わったら、運河の西側から中洲の屋台までは歩いて5分ほどです。雨の日は、ここでお店を見て過ごすのもいいと思います。",
+                   "There is a fountain show every hour in Sun Plaza, the canal-side court in the middle of the buildings. At night the Canal Aqua Panorama adds projections on the walls and glass. Watch from the walkways from B1 upward.\n\n"
+                   "Evening schedule from 13 November 2026 to 28 February 2027: 18:00 fountains, 18:30 / 19:30 / 20:30 / 21:30 illumination show, 19:00 and 21:00 Aqua Panorama (about 10 min), 20:00 Aqua Panorama (about 5 min), 22:00 fountains. Check the official site for March onward.\n\n"
+                   "After the show, the yatai in Nakasu are about five minutes’ walk from the west side of the canal. On a rainy evening, the shops here are a good place to spend time."),
+            gmaps=[gm("キャナルシティ博多", "Canal City Hakata", 33.58967, 130.41114, "キャナルシティ博多"),
+                   gm("福博であい橋", "Fukuhaku Deai Bridge", 33.59137, 130.40498, "福博であい橋")],
+            links=[link("official", "噴水ショーのスケジュール", "Fountain show schedule (official)", U["canal_show"]),
+                   link("official", "キャナルシティ博多", "Canal City Hakata (official)", U["canal"])],
+            rows=[row("hours", "夜のショー 18:00〜22:00（30分ごと。19:00・21:00 がアクアパノラマ）", "Evening shows 18:00–22:00 every 30 min (Aqua Panorama at 19:00 and 21:00)", until="2027-02-28"),
+                  row("fee", "無料", "Free"), SUN],
+            tip=T("ショーの時間はキャナルシティ博多の公式サイト（11月13日〜2月28日のスケジュール）、日の入りは国立天文台で確認しました。予告なく変わることがあります。",
+                  "Show times from Canal City’s official site (schedule for 13 November–28 February); sunsets from the National Astronomical Observatory. Times can change without notice.")),
+
+        yatai=dict(
+            name=T("中洲の屋台", "Nakasu yatai food stalls"), kind=T("晩ごはん：屋台", "Dinner: yatai"),
+            caution=T("雨の日や定休日は休む店も。座る前に料金と注文のしかたを確認", "Some close in rain or on their day off. Check prices and how ordering works before you sit"),
+            blurb=T("那珂川に中洲のネオンが映る川沿いに、夕方から屋台が並びます。",
+                    "In the evening, food stalls line the river where Nakasu’s neon shines on the water."),
+            lat=33.58985, lng=130.4078,
+            body=T("夜の福岡らしさをいちばん感じられる場所です。夕方、那珂川（なかがわ）沿いに屋台が並びはじめます。ラーメンやおでん、焼き鳥を、小さな屋台でほかのお客さんと肩を並べて。1軒で長居せず、軽く食べて次へ行くのが屋台の楽しみ方です。\n\n"
+                   "・開く時間は店ごとに違いますが、福岡市の観光サイトで紹介されている屋台は18:00ごろから。閉店は24時〜深夜2時台までさまざまです。\n"
+                   "・福岡市の条例で、屋台は料金を見やすい場所に表示することになっています（「時価」は不可）。「お通し」や注文のしかたは店ごとなので、座る前に確かめると安心です。\n"
+                   "・支払い方法も店ごとに違うので、現金も持っておくと困りません。\n\n"
+                   "帰りは、中洲川端駅から地下鉄で博多駅・天神へ。博多行きの最終は0:40です（2026年12月の平日・土曜）。",
+                   "This is where Fukuoka’s nights feel most like Fukuoka. In the evening the yatai stalls set up along the Naka River. Sit shoulder to shoulder with other customers for ramen, oden or yakitori. Don’t settle in at one stall: eat a little and move on.\n\n"
+                   "• Opening times vary, but the stalls on the city’s tourism site open from about 18:00 and close anywhere from midnight to after 2:00.\n"
+                   "• By city rules, every stall must show its prices where you can see them (no “market price”). Table charges and how to order differ, so check before you sit down.\n"
+                   "• Payment methods vary too, so carry some cash.\n\n"
+                   "To get back, take the subway from Nakasu-Kawabata to Hakata or Tenjin. The last train to Hakata leaves at 0:40 (weekdays and Saturdays, December 2026)."),
+            gmaps=[gm("中洲 清流公園の屋台", "Nakasu yatai (Seiryu Park)", 33.58985, 130.4078, "中洲 屋台 清流公園")],
+            links=[link("info", "屋台の利用について（福岡市）", "Using the yatai (Fukuoka City, Japanese)", YATAI_ROWS["qa"]),
+                   link("info", "屋台の紹介（よかなび）", "Yatai guide (Yokanavi)", YATAI_ROWS["yoka"])],
+            rows=[row("hours", "多くは18:00ごろから深夜まで（店ごとに違う）", "Most open from about 18:00 until late (varies by stall)"),
+                  row("train", "地下鉄 中洲川端→博多 最終0:40", "Subway: last train Nakasu-Kawabata → Hakata 0:40")],
+            tip=T("屋台のルールは福岡市の屋台Q&A、時間はよかなび（福岡市の観光サイト）、最終の地下鉄は乗換案内（2026年12月3日・5日）で確認しました。",
+                  "Rules from Fukuoka City’s yatai Q&A; hours from Yokanavi (the city’s tourism site); last train from a route planner for 3 and 5 December 2026.")),
+    )
+
+    C = dict(
+        file="fukuoka-city.json", course="late",
+        order=["hakata", "sumiyoshi", "rakusuien", "kushida", "issou", "jotenji", "tochoji", "shofukuji", "ajibi", "canal", "yatai"],
+        spots=dict(
+            hakata=dict(
+                pre=T("朝は住吉神社の木立と、ビルの谷間の日本庭園。昼は泡立つ豚骨ラーメン。午後は寺の並ぶ博多の旧市街と古いアーケードを歩き、夕方は川沿いで中洲のネオンが灯るのを見て、夜は噴水のショーと屋台。博多駅から歩いて回れる1日です。\n\n"
+                      "9:30に博多口を出て、住吉通りを南西へ歩いて13分ほどで住吉神社（Googleマップの徒歩ルートで）。天神のホテルからは、地下鉄空港線で博多駅へ（3駅、210円）。",
+                      "Morning among the trees of Sumiyoshi Shrine and in a garden hidden between office blocks; frothy tonkotsu ramen for lunch; an afternoon in Hakata’s old temple quarter and an old arcade; dusk by the river as Nakasu’s neon comes on; fountains and yatai at night. A day on foot from Hakata Station.\n\n"
+                      "Leave the Hakata exit at 9:30 and walk south-west along Sumiyoshi-dori for about 13 minutes to the shrine (follow Google Maps on foot). From a Tenjin hotel, take the Kuko subway line to Hakata (three stops, ¥210)."),
+                caution=T("火曜は楽水園、水曜はアジア美術館が休み", "Rakusuien closed Tuesdays, Asian Art Museum closed Wednesdays"),
+                notices=[N_YEAREND],
+                time=(DEP, "9:30", "9:30")),
+            sumiyoshi=dict(time=(VIS, "9:45〜10:10", "9:45–10:10")),
+            rakusuien=dict(pre=T("住吉神社の北の入口から歩いて2分。開催日なら10:40の回の茶室の一服に間に合います。",
+                                 "Two minutes’ walk from the shrine’s north gate. On tea-room days you can join the 10:40 sitting."),
+                           time=(VIS, "10:15〜11:00", "10:15–11:00")),
+            kushida=dict(pre=T("キャナルシティの横を抜けて北へ、歩いて13分ほど。", "North past Canal City, about 13 minutes on foot."),
+                         time=(VIS, "11:15〜12:00", "11:15–12:00")),
+            issou=dict(pre=T("櫛田神社から東へ歩いて5分ほど。", "About five minutes’ walk east of Kushida Shrine."),
+                       time=(VIS, "12:05〜12:50", "12:05–12:50")),
+            jotenji=dict(pre=T("大博通りを渡って、承天寺通りへ（歩いて5分ほど）。", "Across Taihaku-dori to Jotenji-dori (about five minutes)."),
+                         time=(VIS, "12:55〜13:20", "12:55–13:20")),
+            tochoji=dict(pre=T("承天寺から歩いて4分ほど。", "About four minutes’ walk from Jotenji."), time=(VIS, "13:25〜14:05", "13:25–14:05")),
+            shofukuji=dict(pre=T("東長寺から北へ歩いて3分ほど。", "About three minutes’ walk north of Tochoji."), time=(VIS, "14:10〜14:35", "14:10–14:35")),
+            ajibi=dict(pre=T("聖福寺から西へ歩いて10分ほどで川端通商店街の北の端。博多リバレインの7階へ。",
+                             "About ten minutes’ walk west to the north end of the Kawabata arcade, then up to the 7th floor of Hakata Riverain."),
+                       time=(VIS, "14:45〜16:30", "14:45–16:30")),
+            canal=dict(pre=T("那珂川沿いを南へ歩いて福博であい橋へ（10分ほど）。12月は17:10ごろが日の入りで、川沿いのネオンが灯りはじめます。そこから歩いて12分ほどでキャナルシティ。お店を見ながら、18:30のイルミネーションショーと19:00のアクアパノラマへ。",
+                             "Walk south along the Naka River to Fukuhaku Deai Bridge (about 10 minutes). In December the sun sets around 17:10 and the riverside neon starts to glow. Canal City is about 12 minutes on foot from there; browse the shops until the 18:30 illumination show and the 19:00 Aqua Panorama."),
+                       time=(VIS, "16:45〜19:10（であい橋の夕暮れを含む）", "16:45–19:10 (including dusk at Deai Bridge)")),
+            yatai=dict(pre=T("キャナルシティから川の方へ歩いて5分ほど。", "About five minutes’ walk from Canal City towards the river."),
+                       time=(VIS, "19:15〜21:30", "19:15–21:30")),
+        ),
+    )
+
+    def sections(N):
+        return [{"first": 1, "last": N["rakusuien"], "area": T("博多駅・住吉", "Hakata Station / Sumiyoshi"), "title": T("朝の神社と、ビルの谷間の庭", "A morning shrine and a hidden garden")},
+                {"first": N["kushida"], "last": N["shofukuji"], "area": T("博多旧市街", "Old Hakata"), "title": T("櫛田神社と、寺の並ぶ旧市街", "Kushida Shrine and the temple quarter")},
+                {"first": N["ajibi"], "last": N["yatai"], "area": T("川端・中洲", "Kawabata / Nakasu"), "title": T("古いアーケードから、川沿いの屋台へ", "From the old arcade to the riverside yatai")}]
+
+    def hints(N, h, ns):
+        return [
+            h("kushida", {"none": ns("rakusuien")},
+              "楽水園に寄らない日（火曜など）は、住吉神社からそのまま北へ。キャナルシティの昼の噴水（毎時0分）を見てから櫛田神社へ。",
+              "Skipping Rakusuien (it closes on Tuesdays)? Walk straight north from Sumiyoshi Shrine and catch Canal City’s daytime fountain show (on the hour) on the way to Kushida Shrine."),
+            h("canal", {"none": ns("ajibi")},
+              "アジア美術館に寄らない日（水曜など）は、川端通商店街をゆっくり歩いて、中洲の川沿いへ。夕暮れまでキャナルシティでお店を見るのもいいと思います。",
+              "Not going to the Asian Art Museum (it closes on Wednesdays)? Take your time in the Kawabata arcade, then the Nakasu riverside, and browse Canal City until dusk."),
+            h("jotenji", {"none": ns("issou")},
+              "お昼をラーメンにしない日は、キャナルシティや博多駅のレストラン街も近くです。",
+              "Not having ramen? The restaurant floors of Canal City and Hakata Station are close by."),
+            h("yatai", {"none": ns("canal")},
+              "キャナルシティに寄らない日は、福博であい橋から川沿いを南へ歩いてそのまま屋台へ（5分ほど）。",
+              "Skipping Canal City? From Fukuhaku Deai Bridge, walk south along the river straight to the yatai (about five minutes)."),
+        ]
+
+    build(MID, "build_fukuoka_city_data.py", C, S, PHOTOS, SOURCES, sections, hints, fixed=("hakata", "yatai"),
+          note="福岡 博多の1日（fukuoka-city/ のページ専用。形は eizan-line.json と同じ）。博多駅9:30→住吉神社→楽水園→櫛田神社→博多一双 祇園店→承天寺→東長寺→聖福寺→川端通・福岡アジア美術館→福博であい橋の夕暮れ→キャナルシティ→中洲の屋台。",
+          photo_note="写真は images/fukuoka-city/（<id>-<n>.jpg はオーナーの写真＝fukuoka/img/ と同じ。kawabata-1・2 は川端通商店街、issou は博多駅東本店。<id>-w<n>.jpg は Wikimedia Commons、一覧は scripts/fukuoka_city_web_photos.json）。")
