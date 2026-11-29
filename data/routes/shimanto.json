@@ -1,0 +1,1631 @@
+{
+ "id": "shimanto",
+ "course": "late",
+ "_note": "四万十川と宇和島（松山⇔高知を予土線で移る日。shimanto/ のページ専用。形は eizan-line.json と同じ）。「松山→高知、9時ごろ出発」。松山9:07→宇和島10:30。宇和島城→かどや 本店→宇和島13:27→江川崎14:35→窪川15:34→15:56→高知17:04。写真はオーナーの写真（2026-09-12 宇和島・予土線・窪川・松山駅、2025-09-12 高知駅・久礼）と Wikimedia Commons（宇和島城・天赦園・かどやの鯛めし・岩本寺・土佐昭和の三つの橋。一覧は scripts/shimanto_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_shimanto_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "松山 → 宇和島",
+    "en": "Matsuyama → Uwajima"
+   },
+   "title": {
+    "ja": "特急宇和海で、南の港町へ",
+    "en": "The Uwakai express to a southern port town"
+   }
+  },
+  {
+   "first": 3,
+   "last": 5,
+   "area": {
+    "ja": "宇和島",
+    "en": "Uwajima"
+   },
+   "title": {
+    "ja": "山の上の天守と、宇和島鯛めし",
+    "en": "A hilltop keep and Uwajima sea bream rice"
+   }
+  },
+  {
+   "first": 6,
+   "last": 7,
+   "area": {
+    "ja": "予土線",
+    "en": "Yodo Line"
+   },
+   "title": {
+    "ja": "四万十川に沿って",
+    "en": "Along the Shimanto"
+   }
+  },
+  {
+   "first": 8,
+   "last": 10,
+   "area": {
+    "ja": "窪川 → 高知",
+    "en": "Kubokawa → Kochi"
+   },
+   "title": {
+    "ja": "特急に乗りかえて、夜は高知",
+    "en": "A limited express to Kochi for the evening"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 8
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。駅と列車のスポットは自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   9
+  ],
+  "defaultPicks": [
+   3,
+   5
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "6": {
+    "always": true
+   },
+   "7": {
+    "always": true
+   },
+   "8": {
+    "always": true
+   },
+   "10": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 4,
+    "rule": {
+     "any": [
+      4
+     ],
+     "andAny": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "城と両方の日は、先に天赦園（駅から歩いて25分、10:55〜11:25）。南の上り立ち門から城山に上って天守（11:50ごろ）、北へ下りて、かどやは12:30ごろ。13:20には駅へ。",
+     "en": "With the castle as well: Tenshaen first (25 minutes from the station, 10:55–11:25), then up from Noboritachi Gate to the keep (about 11:50), down the north side to Kadoya around 12:30, and back at the station by 13:20."
+    }
+   },
+   {
+    "spot": 4,
+    "rule": {
+     "any": [
+      4
+     ],
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "天赦園だけの日は、となりの伊達博物館（火曜休み）も。かどやへは歩いて20分ほど。",
+     "en": "Without the castle, add the Date Museum next door (closed Tuesdays). Kadoya is about 20 minutes’ walk."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "any": [
+      4
+     ],
+     "andAny": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "天赦園と城の両方に行った日は、ここは12:30ごろから。13:15には店を出て駅へ。",
+     "en": "If you did both the garden and the castle, you’ll arrive around 12:30: leave by 13:15 for the station."
+    }
+   },
+   {
+    "spot": 10,
+    "rule": {
+     "any": [
+      9
+     ]
+    },
+    "text": {
+     "ja": "岩本寺に寄った日は、窪川17:19発の特急あしずり14号で高知18:29着。",
+     "en": "With Iwamoto-ji, take the 17:19 Ashizuri 14 from Kubokawa, arriving Kochi 18:29."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/shimanto/",
+ "sources": [
+  {
+   "what": "松山→宇和島 朝（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E5%B1%B1&to=%E5%AE%87%E5%92%8C%E5%B3%B6&y=2026&m=12&d=03&hh=06&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急宇和海3号 松山6:49→宇和島8:14。3,210円（乗車券2,010円＋自由席1,200円）。土曜（12/5）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "松山→宇和島 9時ごろ（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E5%B1%B1&to=%E5%AE%87%E5%92%8C%E5%B3%B6&y=2026&m=12&d=03&hh=08&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急宇和海7号 松山9:07→宇和島10:30。次は10:30→12:03（宇和海9号）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "路面電車 大街道→JR松山駅前（土曜の朝）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E8%A1%97%E9%81%93&to=%EF%BC%AA%EF%BC%B2%E6%9D%BE%E5%B1%B1%E9%A7%85%E5%89%8D&y=2026&m=12&d=05&hh=06&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "5系統 大街道6:27→JR松山駅前6:40、230円。6:12発は南堀端で乗り換えて6:39着。平日も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "路面電車 大街道→JR松山駅前（平日 9時前）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E8%A1%97%E9%81%93&to=%EF%BC%AA%EF%BC%B2%E6%9D%BE%E5%B1%B1%E9%A7%85%E5%89%8D&y=2026&m=12&d=03&hh=08&m1=4&m2=5&type=4&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "5系統 8:22→8:35、8:32→8:45（230円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島→窪川 朝（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%87%E5%92%8C%E5%B3%B6&to=%E7%AA%AA%E5%B7%9D&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "予土線 宇和島9:34→江川崎10:45→半家10:54→土佐昭和11:08→土佐大正11:42発→窪川12:11、2,040円。土曜（12/5）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島→窪川 昼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%87%E5%92%8C%E5%B3%B6&to=%E7%AA%AA%E5%B7%9D&y=2026&m=12&d=03&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "予土線 宇和島13:27→江川崎14:35→半家14:44→土佐大正15:07→窪川15:34。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "予土線 上り（宇和島→窪川）の時刻表（JRおでかけネット、2026年11月29日）",
+   "url": "https://timetable.jr-odekake.net/line-timetable/2478",
+   "saw": "宇和島発 5:46・7:27・9:34・11:27・13:27・15:27・17:27・19:27・21:11。窪川まで行くのは5:46・9:34・13:27・17:27（江川崎発7:10・10:45・14:35・18:41）。ほかは江川崎・近永止まり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "予土線 下り（窪川→宇和島）の時刻表（JRおでかけネット、2026年11月29日）",
+   "url": "https://timetable.jr-odekake.net/line-timetable/2477",
+   "saw": "窪川発 5:50・9:39・13:15・17:41（江川崎着6:45・10:39・14:33・18:40）。江川崎発 7:00・9:00・11:00・13:00・15:00・17:00・19:00・20:44、宇和島着は8:07・10:11・12:07・14:07・16:08・18:07・20:07・21:49",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "窪川→高知 夕方（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%AA%AA%E5%B7%9D&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急あしずり12号 15:56→17:04、あしずり14号 17:19→18:29（2,840円＝乗車券1,640円＋自由席1,200円）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "窪川→土佐久礼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%AA%AA%E5%B7%9D&to=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&y=2026&m=12&d=03&hh=12&m1=1&m2=1&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 12:33→13:01（430円）、特急あしずり10号 13:56→14:11。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "土佐久礼→高知（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=14&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急あしずり10号 14:12→15:05、12号 16:11→17:04（2,440円＝乗車券1,240円＋自由席1,200円）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→土佐久礼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急あしずり1号 9:51→10:39（2,440円）。土曜は観光列車「志国土佐 時代の夜明けのものがたり」10:02→11:58 もある",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "土佐久礼→窪川（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&to=%E7%AA%AA%E5%B7%9D&y=2026&m=12&d=03&hh=11&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急あしずり3号 12:41→12:57（880円＝430円＋450円）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "窪川→宇和島 昼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%AA%AA%E5%B7%9D&to=%E5%AE%87%E5%92%8C%E5%B3%B6&y=2026&m=12&d=03&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "予土線 窪川13:15→宇和島16:08、2,040円。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島→松山 夕方〜夜（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%87%E5%92%8C%E5%B3%B6&to=%E6%9D%BE%E5%B1%B1&y=2026&m=12&d=03&hh=18&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急宇和海28号 18:46→20:18、30号 19:46→21:19、最終32号 21:25→22:47。17:00から探すと26号 17:46→19:17。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "松山→高知（予土線経由）の運賃",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E5%B1%B1&to=%E9%AB%98%E7%9F%A5&via=%E6%B1%9F%E5%B7%9D%E5%B4%8E&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "江川崎経由、251.2km。乗車券5,380円＋特急券（自由席1,200円×2）＝7,780円。松山11:30→宇和島13:03／13:27→窪川15:34／15:56→高知17:04の例",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→松山（予土線経由）の運賃",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E6%9D%BE%E5%B1%B1&via=%E6%B1%9F%E5%B7%9D%E5%B4%8E&y=2026&m=12&d=03&hh=09&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "乗車券5,380円。高知11:49→窪川12:57／13:15→宇和島16:08／16:46→松山18:18の例",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 きっぷのご利用案内（乗車券）",
+   "url": "https://www.jr-shikoku.co.jp/02_information/kippu_info/jyosyaken.shtm",
+   "saw": "片道101km以上の乗車券は途中下車ができる。有効期間は営業キロ÷200km＋1日（小数点以下切り上げ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 ICOCAのご利用可能エリア（2024年3月現在）",
+   "url": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+   "saw": "四国でICOCAが使えるのは香川県の高松〜多度津〜観音寺・琴平と栗林公園北口〜屋島だけ（地図）。愛媛・高知の駅は入っていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 しまんトロッコ",
+   "url": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html",
+   "saw": "2号は宇和島9:34発の普通列車（窪川行き）に、1号は窪川13:15発の普通列車（宇和島行き）にトロッコ車両を連結。当分の間、トロッコ乗車区間は2号が半家〜土佐大正、1号が土佐昭和〜半家（2026年7月15日のお知らせ）。座席指定券 おとな530円・こども260円（乗車券は別）、乗る日の1か月前の10:00から。車両にトイレなし、窓がなく葉や虫が入ることがある。運転日カレンダー：2026年10月は3・4・10〜12・17・18・24・25・31日、11月は1・3・7・8・14・15・21〜23・28・29日。12月〜2027年3月19日は運転日なし、2027年3月は20〜22・27・28日。お弁当「にしべん」700円（道の駅よって西土佐、3日前までに電話予約、江川崎駅で受け取り、2号だけ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "KSBニュース（2026年1月23日）JR四国の観光列車 春〜夏の運行計画",
+   "url": "https://news.ksb.co.jp/article/16304659",
+   "saw": "しまんトロッコは2026年4月4日〜9月27日の土日祝と8・9月の金曜を中心に57日",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 予土線（しまんとグリーンライン）",
+   "url": "https://www.jr-shikoku.co.jp/yodo_line/",
+   "saw": "江川崎〜土佐大正の区間は四万十川沿いを右へ左へ走り、川の流れや沈下橋が見える。2026年9月現在の車両：宇和島13:27発がかっぱうようよ号、宇和島17:27発・窪川5:50発・9:39発が鉄道ホビートレイン。事故や大雨などで予告なく車両が変わることがある",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 海洋堂ホビートレイン かっぱうようよ号",
+   "url": "https://www.jr-shikoku.co.jp/yodo_line/kaiyodohobby.html",
+   "saw": "車両にトイレ設備はない。親かっぱがしゃべるのは日中の宇和島〜窪川の一往復のみ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 鉄道ホビートレイン",
+   "url": "https://www.jr-shikoku.co.jp/yodo_line/tetsudohobby.html",
+   "saw": "初代新幹線0系をイメージした車両。トイレ設備はない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 宇和島駅の案内",
+   "url": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/uwajima/",
+   "saw": "コインロッカー 有。きっぷ売り場あり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 窪川駅の案内",
+   "url": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/kubokawa/",
+   "saw": "コインロッカー なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 松山駅・高知駅の案内",
+   "url": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/matsuyama/",
+   "saw": "どちらもコインロッカー 有",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "らくらくおでかけネット 宇和島駅",
+   "url": "https://www.ecomo-rakuraku.jp/ja/station/%E5%AE%87%E5%92%8C%E5%B3%B6/",
+   "saw": "トイレは改札の中と外にある",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島城（宇和島市）アクセス・開城時間・料金（2026年4月15日更新）",
+   "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html",
+   "saw": "開門 11〜2月6:00〜17:00、3〜10月6:00〜18:30。天守 11〜2月9:00〜16:00、3〜10月9:00〜17:00。天守ライトアップ 日没〜22時。天守 大人200円、65歳以上160円、高校生以下無料。天守は無休（台風などで臨時閉城あり）。JR宇和島駅から登城口まで徒歩約15分（約1km）、天守まで約35分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島城のお知らせ（宇和島市）",
+   "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/",
+   "saw": "北側登城口：桑折氏武家長屋門の修理（令和8年3月〜令和9年3月）。徒歩の登城はでき、登城口の右手の迂回路を使う",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島城 南側登城口の暫定通行（2026年7月31日）",
+   "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/r8-01tsuukoudome.html",
+   "saw": "8月1日から上り立ち門〜城山郷土館の登城道を暫定通行。上り立ち門〜児童公園の区間は通行止めのまま",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "天赦園（うわじま観光ガイド・宇和島市観光物産協会）",
+   "url": "https://www.uwajima.org/spot/index2.html",
+   "saw": "4〜6月8:30〜17:00、7〜3月8:30〜16:30。大人500円、高校生・65歳以上300円、中学生200円、小学生100円。休み：12月第2月曜〜2月末の月曜（祝日なら翌日）、12/28〜1/1。池の太鼓橋の藤棚と白玉藤、伊達家の家紋にちなむ竹、6月上旬の花菖蒲、潜渕館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島市立伊達博物館 利用案内（2025年11月16日更新）",
+   "url": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html",
+   "saw": "9:00〜17:00（入館16:30まで）、火曜休み（祝日なら翌平日）、12/29〜1/3休み。一般500円。3館共通券（宇和島城天守・伊達博物館・天赦園）700円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "かどや 本店（公式）",
+   "url": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyaekimae/",
+   "saw": "宇和島市鶴島町1-23、JR宇和島駅から徒歩3分。11:00〜14:30（L.O.14:00）、17:00〜21:00（L.O.20:30）。年中無休、12/31〜1/1は休み。駐車場なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "かどや 弁天町店（公式）",
+   "url": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyabentencho/",
+   "saw": "宇和島市弁天町1-4-6、JR宇和島駅から891m。11:00〜14:30（L.O.14:00）、17:00〜21:00（L.O.20:30）。年中無休、1月1日は休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "宇和島の鯛めし 店舗一覧（宇和島市観光物産協会）",
+   "url": "https://www.uwajima.org/restaurant/uwajimataimeshi.html",
+   "saw": "かどや 駅前本店は「木曜日は17:00〜21:00のみ」と書かれている（お店の公式サイトの時間と違う）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "岩本寺（公式）",
+   "url": "https://iwamotoji.or.jp/guide",
+   "saw": "1978年に新築した本堂の天井に、画家や一般の人が描いた575枚の天井絵。マリリン・モンローの絵もある。大師堂は200年ほど前の建物。拝観時間・料金の記載はない。所在地 四万十町茂串町3-13、宿坊あり（要予約）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "久礼大正町市場（中土佐町）",
+   "url": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=168",
+   "saw": "昼前〜夕方（店ごとに違う）。1月1〜3日と、海が荒れて漁に出られない日は休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "久礼大正町市場（公式 よくある質問）",
+   "url": "https://xn--3iqz5v2uac6ljot32netg.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e3%81%94%e8%b3%aa%e5%95%8fq%ef%bc%86a",
+   "saw": "水曜が定休日の店が多い。10時〜15時ごろの店が多い。食堂は予約を受けていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひろめ市場（公式）",
+   "url": "https://www.hirome.co.jp/",
+   "saw": "月〜土10:00〜23:00、日9:00〜23:00（店ごとに違う）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひろめ市場 2027年の休館日",
+   "url": "https://www.hirome.co.jp/notice.php",
+   "saw": "2027年1月1日、2月16〜18日、6月9〜10日、10月6〜7日",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "明神丸 本店（Visit Kochi・公式）",
+   "url": "https://visitkochijapan.com/en/taste-of-kochi/10235",
+   "saw": "17:00〜23:30（ラストオーダー23:00）。休みは月曜（公式サイトの2026年12月のお知らせ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（松山）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3912.html",
+   "saw": "12月1日17:00、12月15日17:02、12月31日17:10",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "matsuyama",
+   "name": {
+    "ja": "松山駅（出発）",
+    "en": "Matsuyama Station (start)"
+   },
+   "kind": {
+    "ja": "JR予讃線・特急宇和海",
+    "en": "JR Yosan Line, Uwakai limited express"
+   },
+   "blurb": {
+    "ja": "宇和島行きの特急宇和海は松山駅が始発。1時間25分ほどで宇和島に着きます。",
+    "en": "The Uwakai limited express starts here and reaches Uwajima in about 1 hr 25 min."
+   },
+   "lat": 33.839782,
+   "lng": 132.750762,
+   "text": {
+    "ja": "松山駅（出発）\n\n8時半すぎにホテルを出て、9:07発の特急宇和海7号（自由席）で宇和島へ。毎日同じ時刻で、宇和島10:30着。大街道からは8:32発の路面電車（5系統）でJR松山駅前8:45着。\n\n・街なかのホテルからは、大街道から路面電車の5系統でJR松山駅前まで13分、230円。\n・切符は「松山→高知（予土線経由）」の1枚の乗車券（5,380円）にします。区間ごとに買うより安く、100kmを超える乗車券なので、宇和島や窪川で改札を出ても（途中下車）そのまま使えます。この距離だと3日間有効（JR四国の案内）。特急に乗る区間は、別に特急券（自由席1,200円）が要ります。駅の窓口で「予土線経由で高知まで」と言えば通じます。\n・JRでは交通系ICカード（Suica・ICOCAなど）が使えません。JR四国でICOCAが使えるのは香川県の一部の区間だけです（JR四国、2024年3月現在）。\n・駅にコインロッカーがあります（JR四国の駅の案内）。\n\nおすすめ出発時間：松山9:07 → 宇和島10:30",
+    "en": "Matsuyama Station (start)\n\nLeave the hotel after 8:30 for the 9:07 Uwakai 7 limited express (non-reserved) to Uwajima, arriving 10:30, same every day. From Okaido, the 8:32 No. 5 streetcar reaches JR Matsuyama-ekimae at 8:45.\n\n• From central hotels, the No. 5 streetcar runs from Okaido to JR Matsuyama-ekimae in 13 minutes (¥230).\n• Buy one ticket “Matsuyama → Kochi via the Yodo Line” (¥5,380). It is cheaper than buying each leg, and because it is over 100 km you may leave the station on the way (at Uwajima or Kubokawa) and carry on with the same ticket; it is valid for 3 days (JR Shikoku rules). Limited-express legs need a separate express ticket (non-reserved ¥1,200 each). At the ticket office, “Yodo-sen keiyu, Kochi made” is enough.\n• IC cards (Suica, ICOCA, etc.) do not work on JR here: on JR Shikoku, ICOCA covers only part of Kagawa (JR Shikoku, March 2024).\n• The station has coin lockers (JR Shikoku station guide).\n\nRecommended departure time: Matsuyama 9:07 → Uwajima 10:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR松山駅",
+      "en": "JR Matsuyama Station"
+     },
+     "lat": 33.839782,
+     "lng": 132.750762,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%9D%BE%E5%B1%B1%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "JR四国 きっぷのご利用案内（途中下車）",
+      "en": "JR Shikoku ticket rules (stopovers)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/02_information/kippu_info/jyosyaken.shtm",
+      "en": "https://www.jr-shikoku.co.jp/global/en/kippu_info/jyosyaken.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ダイヤ改正",
+      "en": "Timetable change"
+     },
+     "text": {
+      "ja": "JR四国は例年3月ごろにダイヤ改正があります。このマップの時刻は2026年12月の時刻なので、乗る前に乗換案内やJR四国で確かめてください。",
+      "en": "JR Shikoku usually revises its timetable around March. The times on this map are for December 2026, so check a route planner or JR Shikoku before you travel."
+     },
+     "from": "2027-03-01",
+     "to": null,
+     "url": "https://www.jr-shikoku.co.jp/info/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "乗車券 松山→高知（予土線経由）5,380円。特急券（自由席）1,200円",
+       "en": "Ticket Matsuyama → Kochi via the Yodo Line ¥5,380; limited express (non-reserved) ¥1,200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（どちらも同じ時刻）。写真は2026年9月。",
+     "en": "Times and fares from a route planner for 3 and 5 December 2026 (same both days). Photos from September 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "matsuyama-1.jpg",
+    "matsuyama-2.jpg",
+    "matsuyama-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "uwajima",
+   "name": {
+    "ja": "宇和島駅（うわじま）",
+    "en": "Uwajima Station"
+   },
+   "kind": {
+    "ja": "予讃線の終点・予土線の始発",
+    "en": "End of the Yosan Line, start of the Yodo Line"
+   },
+   "blurb": {
+    "ja": "駅前の通りにヤシの木が並ぶ、南の港町の駅。ここから予土線で四万十川へ向かいます。",
+    "en": "Palm trees line the street outside this southern port-town station, where the Yodo Line sets off for the Shimanto."
+   },
+   "caution": {
+    "ja": "窪川まで行く予土線は1日4本（宇和島5:46・9:34・13:27・17:27発）",
+    "en": "Only four Yodo Line trains a day run through to Kubokawa (5:46, 9:34, 13:27, 17:27)"
+   },
+   "lat": 33.225812,
+   "lng": 132.567512,
+   "text": {
+    "ja": "宇和島駅（うわじま）\n\n宇和島10:30着。荷物はコインロッカーへ。帰りの予土線は13:27発なので、それまでの3時間で城とお昼を。\n\n・宇和島から窪川まで通しで走る予土線は、1日4本だけ（5:46・9:34・13:27・17:27発、2026年12月の時刻）。ほかは江川崎か近永止まりです。乗り遅れると、次は4時間後。\n・駅にコインロッカーがあります（JR四国の駅の案内）。窪川駅にはないので、町を歩くあいだの荷物はここで。\n・トイレは改札の中と外にあります。予土線のトロッコ車両とホビートレインの車両にはトイレがないので、乗る前に駅で。\n・写真は2026年9月12日の朝。\n\nおすすめ訪問時間：10:30〜10:40",
+    "en": "Uwajima Station\n\nArrive 10:30 and put your bags in a locker. The Yodo Line train leaves at 13:27, giving you three hours for the castle and lunch.\n\n• Only four Yodo Line trains a day run all the way to Kubokawa (5:46, 9:34, 13:27, 17:27 in December 2026); the rest stop short at Ekawasaki or Chikanaga. Miss one and the next is four hours later.\n• The station has coin lockers (JR Shikoku station guide). Kubokawa has none, so leave your bags here while you walk the town.\n• Toilets inside and outside the gates. The Torocco car and the Hobby Trains have no toilet, so go before boarding.\n• Photos from the morning of 12 September 2026.\n\nRecommended visit time: 10:30–10:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宇和島駅",
+      "en": "Uwajima Station"
+     },
+     "lat": 33.225812,
+     "lng": 132.567512,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E5%92%8C%E5%B3%B6%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 宇和島駅の案内",
+      "en": "JR Shikoku: Uwajima Station (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/uwajima/",
+      "en": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/uwajima/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "予土線（JR四国）",
+      "en": "Yodo Line (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ダイヤ改正",
+      "en": "Timetable change"
+     },
+     "text": {
+      "ja": "JR四国は例年3月ごろにダイヤ改正があります。このマップの時刻は2026年12月の時刻なので、乗る前に乗換案内やJR四国で確かめてください。",
+      "en": "JR Shikoku usually revises its timetable around March. The times on this map are for December 2026, so check a route planner or JR Shikoku before you travel."
+     },
+     "from": "2027-03-01",
+     "to": null,
+     "url": "https://www.jr-shikoku.co.jp/info/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "宇和島→窪川の直通：5:46・9:34・13:27・17:27発",
+       "en": "Through trains to Kubokawa: 5:46, 9:34, 13:27, 17:27"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻はJRおでかけネットの時刻表（2026年11月29日）と乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Times from the JR Odekake timetable (29 Nov 2026) and a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "uwajima-1.jpg",
+    "uwajima-2.jpg",
+    "uwajima-3.jpg",
+    "uwajima-4.jpg",
+    "uwajima-5.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "castle",
+   "name": {
+    "ja": "宇和島城（うわじまじょう）",
+    "en": "Uwajima Castle"
+   },
+   "kind": {
+    "ja": "江戸時代の天守が残る城",
+    "en": "Castle with an original Edo-period keep"
+   },
+   "blurb": {
+    "ja": "町の真ん中の森の山の上に、小さな白い三重の天守。本丸からは宇和島の港と島が見えます。",
+    "en": "A small white three-storey keep on a wooded hill in the middle of town, with the harbour and islands below."
+   },
+   "caution": {
+    "ja": "天守は9:00〜16:00（3〜10月は17:00まで）。城山の門は11〜2月は17:00に閉まる",
+    "en": "Keep 9:00–16:00 (to 17:00 Mar–Oct). Gates close at 17:00 Nov–Feb"
+   },
+   "lat": 33.21946,
+   "lng": 132.565246,
+   "text": {
+    "ja": "宇和島城（うわじまじょう）\n\n駅から北の登城口へ歩いて15分、石段を上って天守まで35分ほど。天守を見たら、北の登城口へ下りて、お昼へ。\n\n・江戸時代に建てられた天守が、そのまま残っています（国の重要文化財）。\n・駅から北の登城口まで歩いて15分、天守までは35分ほど（宇和島市の案内）。石段と坂が続くので、歩きやすい靴で。\n・天守は大人200円（65歳以上160円、高校生以下は無料）。休みはありません（台風などで閉めることはあります）。天守・伊達博物館・天赦園の3館共通券は700円。\n・日が暮れると、22時まで天守がライトアップされます。\n・写真は Wikimedia Commons（天守、本丸からの眺め、石垣と石段、上り立ち門、桜）。最後の1枚は2026年9月、町から城山を見上げたところ。\n\nおすすめ訪問時間：10:40〜11:55",
+    "en": "Uwajima Castle\n\nFifteen minutes on foot to the north entrance, then up the stone steps: about 35 minutes to the keep. Afterwards, come back down the north side for lunch.\n\n• The keep is the original one built in the Edo period (a national Important Cultural Property).\n• From the station it is 15 minutes on foot to the north entrance and about 35 minutes to the keep (Uwajima City). Stone steps and slopes all the way, so wear good shoes.\n• Keep ¥200 (65+ ¥160, high-school age and under free). Open every day (may close for typhoons). A combined ticket for the keep, Date Museum and Tenshaen is ¥700.\n• After dark the keep is lit up until 22:00.\n• Photos from Wikimedia Commons (keep, view from the main enclosure, walls and steps, Noboritachi Gate, cherry blossom); the last is from September 2026, looking up at the castle hill from town.\n\nRecommended visit time: 10:40–11:55"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宇和島城 天守",
+      "en": "Uwajima Castle keep"
+     },
+     "lat": 33.21946,
+     "lng": 132.565246,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E"
+    },
+    {
+     "label": {
+      "ja": "北の登城口（桑折氏武家長屋門）",
+      "en": "North entrance (Koori Gate)"
+     },
+     "lat": 33.220924,
+     "lng": 132.565152,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A1%91%E6%8A%98%E6%B0%8F%E6%AD%A6%E5%AE%B6%E9%95%B7%E5%B1%8B%E9%96%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "宇和島城（宇和島市）",
+      "en": "Uwajima Castle (Uwajima City, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/",
+      "en": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "アクセス・開城時間・料金",
+      "en": "Access, hours and fees (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html",
+      "en": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "北の登城口は工事中（2027年3月まで）",
+      "en": "North entrance under repair (until March 2027)"
+     },
+     "text": {
+      "ja": "桑折氏武家長屋門の修理のため、北の登城口は右手の迂回路から上ります（歩いて上れます）。南の上り立ち門からは、城山郷土館までの道が暫定で通れます（児童公園へ下りる道は通行止め）。",
+      "en": "While the Koori Samurai Longhouse Gate is repaired, use the detour on the right at the north entrance (open on foot). From the south, the path from Noboritachi Gate to the Shiroyama local museum is provisionally open (the path down to the children’s park is closed)."
+     },
+     "from": null,
+     "to": "2027-03-31",
+     "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "天守 9:00〜16:00（11〜2月）、9:00〜17:00（3〜10月）。城山の門 6:00〜17:00（11〜2月）、6:00〜18:30（3〜10月）",
+       "en": "Keep 9:00–16:00 (Nov–Feb), 9:00–17:00 (Mar–Oct). Castle-hill gates 6:00–17:00 (Nov–Feb), 6:00–18:30 (Mar–Oct)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "天守 大人200円、65歳以上160円、高校生以下無料。3館共通券700円",
+       "en": "Keep ¥200 adults, ¥160 aged 65+, free for high-school age and under; combined ticket ¥700"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "休みなし（台風などで臨時に閉めることあり）",
+       "en": "Open every day (may close for typhoons)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・道の様子は宇和島市の宇和島城のページ（2026年4月15日更新・7月31日のお知らせ）で確かめました。",
+     "en": "Hours, fees and path conditions from Uwajima City’s castle pages (updated 15 April and 31 July 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle_Keep_Tower_20170611.jpg"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle%2C_honmaru-2.jpg"
+     }
+    },
+    {
+     "file": "castle-w3.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle%2C_honmaru_ishigaki-2.jpg"
+     }
+    },
+    {
+     "file": "castle-w5.jpg",
+     "credit": {
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle_09.JPG"
+     }
+    },
+    {
+     "file": "castle-w6.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle%2C_Noboritachimon-1.jpg"
+     }
+    },
+    {
+     "file": "castle-w4.jpg",
+     "credit": {
+      "author": "PekePON (talk)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uwajima_Castle_and_cherry_blossom.jpg"
+     }
+    },
+    "castle-1.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "tensha",
+   "name": {
+    "ja": "天赦園（てんしゃえん）",
+    "en": "Tenshaen Garden"
+   },
+   "kind": {
+    "ja": "伊達家の庭園",
+    "en": "Garden of the Date lords"
+   },
+   "blurb": {
+    "ja": "池にかかる藤棚の太鼓橋と、伊達家の家紋にちなんで植えた竹。城の南にある、宇和島藩の伊達家の庭です。",
+    "en": "A wisteria-covered arched bridge over the pond and bamboo planted for the Date family crest, just south of the castle."
+   },
+   "caution": {
+    "ja": "12月第2月曜〜2月末は月曜休み。8:30〜16:30（4〜6月は17:00まで）",
+    "en": "Closed Mondays mid-Dec to end Feb. 8:30–16:30 (to 17:00 Apr–Jun)"
+   },
+   "lat": 33.21575,
+   "lng": 132.5616,
+   "text": {
+    "ja": "天赦園（てんしゃえん）\n\n城と両方入れると忙しい日になります（下の一言）。天赦園だけにするなら、駅から歩いて25分。\n\n・池の上の太鼓橋は白玉藤の藤棚。伊達家の家紋「竹に雀」にちなんで、池のまわりに珍しい竹が植えてあります。花菖蒲は6月上旬が見ごろ（宇和島市観光物産協会）。\n・大人500円（高校生・65歳以上300円）。8:30〜16:30（4〜6月は17:00まで）。\n・となりの伊達博物館は9:00〜17:00（入館16:30まで）、火曜休み、500円。天守・伊達博物館・天赦園の3館共通券は700円。\n・駅から歩いて25分ほど。城の南の上り立ち門からは歩いて8分ほど。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：10:55〜11:25（選んだとき）",
+    "en": "Tenshaen Garden\n\nDoing this and the castle makes for a busy morning (see the note below). On its own, it is 25 minutes’ walk from the station.\n\n• The arched bridge over the pond carries a trellis of white wisteria. Rare bamboos surround the pond, a nod to the Date family crest of bamboo and sparrows. Irises peak in early June (Uwajima tourist association).\n• ¥500 (high-school students and 65+ ¥300). 8:30–16:30 (to 17:00 April–June).\n• Next door, the Date Museum: 9:00–17:00 (last entry 16:30), closed Tuesdays, ¥500. Combined ticket for the castle keep, museum and garden ¥700.\n• About 25 minutes on foot from the station, 8 minutes from Noboritachi Gate at the south of the castle.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 10:55–11:25 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "天赦園",
+      "en": "Tenshaen"
+     },
+     "lat": 33.21575,
+     "lng": 132.5616,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E8%B5%A6%E5%9C%92%20%E5%AE%87%E5%92%8C%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "伊達博物館",
+      "en": "Date Museum"
+     },
+     "lat": 33.21598,
+     "lng": 132.562659,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82%E7%AB%8B%E4%BC%8A%E9%81%94%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "天赦園（うわじま観光ガイド）",
+      "en": "Tenshaen (Uwajima tourist guide, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.uwajima.org/spot/index2.html",
+      "en": "https://www.uwajima.org/spot/index2.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "伊達博物館（宇和島市）",
+      "en": "Date Museum (Uwajima City, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html",
+      "en": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月14日〜2月末は月曜休み",
+      "en": "Closed Mondays, 14 Dec–end Feb"
+     },
+     "text": {
+      "ja": "天赦園は、12月の第2月曜から2月末まで月曜が休み（祝日なら翌日）。12月28日〜1月1日も休みです。",
+      "en": "Tenshaen closes on Mondays from the second Monday of December to the end of February (the next day if Monday is a holiday), and 28 Dec–1 Jan."
+     },
+     "from": "2026-12-07",
+     "to": "2027-02-28",
+     "url": "https://www.uwajima.org/spot/index2.html"
+    },
+    {
+     "head": {
+      "ja": "年末年始",
+      "en": "New Year"
+     },
+     "text": {
+      "ja": "かどや 本店は12月31日・1月1日、天赦園は12月28日〜1月1日、伊達博物館は12月29日〜1月3日、久礼大正町市場は1月1〜3日が休みです。",
+      "en": "Kadoya main shop closes 31 Dec–1 Jan, Tenshaen 28 Dec–1 Jan, the Date Museum 29 Dec–3 Jan, and Kure market 1–3 Jan."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "8:30〜16:30（4〜6月は8:30〜17:00）",
+       "en": "8:30–16:30 (8:30–17:00 April–June)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人500円、高校生・65歳以上300円、中学生200円、小学生100円",
+       "en": "¥500 adults, ¥300 high school and 65+, ¥200 junior high, ¥100 elementary"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月第2月曜〜2月末の月曜（祝日なら翌日）、12月28日〜1月1日",
+       "en": "Mondays from the 2nd Monday of Dec to end Feb (next day if a holiday); 28 Dec–1 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは宇和島市観光物産協会の「うわじま観光ガイド」、伊達博物館は宇和島市のページ（2025年11月16日更新）で確かめました。",
+     "en": "Hours, fees and closures from the Uwajima tourist association’s guide; the museum from Uwajima City (updated 16 Nov 2025)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "tensha-w1.jpg",
+     "credit": {
+      "author": "As6673",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tenshaen.jpg"
+     }
+    },
+    {
+     "file": "tensha-w2.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shiratamafuji_20160902.jpg"
+     }
+    },
+    {
+     "file": "tensha-w3.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tensyaen20210406_04.jpg"
+     }
+    },
+    {
+     "file": "tensha-w4.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tenshaen_20160902.jpg"
+     }
+    },
+    {
+     "file": "tensha-w5.jpg",
+     "credit": {
+      "author": "Jim O'Neil",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tenshaen_Garden%2C_Uwajima_-_Dec_1%2C_2010.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "kadoya",
+   "name": {
+    "ja": "かどや 本店（宇和島鯛めし）",
+    "en": "Kadoya main shop (Uwajima tai-meshi)"
+   },
+   "kind": {
+    "ja": "宇和島鯛めしの店",
+    "en": "Sea bream rice restaurant"
+   },
+   "blurb": {
+    "ja": "宇和島鯛めしは、鯛のお刺身を卵入りのたれにからめて、ごはんにのせて食べる宇和島の料理。駅から歩いて3分。",
+    "en": "Uwajima tai-meshi: raw sea bream dipped in an egg sauce and spooned over rice. Three minutes from the station."
+   },
+   "caution": {
+    "ja": "昼11:00〜14:30（L.O.14:00）、夜17:00〜21:00（L.O.20:30）。木曜のお昼は下のお知らせを",
+    "en": "Lunch 11:00–14:30 (L.O. 14:00), dinner 17:00–21:00 (L.O. 20:30). Thursday lunch: see the notice"
+   },
+   "lat": 33.22552,
+   "lng": 132.56583,
+   "text": {
+    "ja": "かどや 本店（宇和島鯛めし）\n\n北の登城口から歩いて10分。お昼のあと駅へ戻って、13:20までに列車へ。列車の中は食べ物が買えないので、飲み物もここで。\n\n・宇和島鯛めしは、炊き込みごはんではありません。生の鯛の切り身を、卵を溶いたたれにからめて、温かいごはんにのせます。\n・駅から歩いて3分。お店の公式サイトでは、昼11:00〜14:30（ラストオーダー14:00）、夜17:00〜21:00（20:30）、休みは12月31日と1月1日。駐車場はありません。\n・写真は、宇和島のかどやで撮られた鯛めし（Wikimedia Commons）。\n\nおすすめ訪問時間：12:05〜12:55",
+    "en": "Kadoya main shop (Uwajima tai-meshi)\n\nTen minutes’ walk from the north entrance. After lunch, be back on the platform by 13:20. You can’t buy food on the train, so get drinks now.\n\n• Uwajima tai-meshi is not rice cooked with fish: slices of raw sea bream are mixed with a sauce of beaten egg and poured over warm rice.\n• Three minutes on foot from the station. The restaurant’s website lists lunch 11:00–14:30 (last order 14:00), dinner 17:00–21:00 (20:30), closed 31 Dec and 1 Jan.\n• Photo: tai-meshi at Kadoya in Uwajima (Wikimedia Commons).\n\nRecommended visit time: 12:05–12:55"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "かどや 本店",
+      "en": "Kadoya main shop"
+     },
+     "lat": 33.22552,
+     "lng": 132.56583,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A9%E3%82%84%20%E6%9C%AC%E5%BA%97%20%E5%AE%87%E5%92%8C%E5%B3%B6%20%E9%B6%B4%E5%B3%B6%E7%94%BA"
+    },
+    {
+     "label": {
+      "ja": "かどや 弁天町店",
+      "en": "Kadoya Bentencho"
+     },
+     "lat": 33.224239,
+     "lng": 132.558446,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A9%E3%82%84%20%E5%BC%81%E5%A4%A9%E7%94%BA%E5%BA%97%20%E5%AE%87%E5%92%8C%E5%B3%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "かどや 本店（公式）",
+      "en": "Kadoya main shop (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyaekimae/",
+      "en": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyaekimae/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "かどや 弁天町店（公式）",
+      "en": "Kadoya Bentencho (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyabentencho/",
+      "en": "https://www.kadoya-taimeshi.com/kadoyamanage/shoplist/kadoyabentencho/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "木曜のお昼は要確認",
+      "en": "Thursday lunch: please check"
+     },
+     "text": {
+      "ja": "お店の公式サイトでは昼も夜も毎日営業ですが、宇和島市観光物産協会の案内には「木曜は夜だけ」とあります。木曜のお昼は、同じかどやの弁天町店（駅から891m、11:00〜14:30、元日休み）が確実です。",
+      "en": "The restaurant’s own site says it opens for lunch and dinner every day, but the Uwajima tourist association lists it as dinner-only on Thursdays. On a Thursday, the Bentencho branch of Kadoya (891 m from the station, 11:00–14:30, closed 1 Jan) is the safe choice for lunch."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.uwajima.org/restaurant/uwajimataimeshi.html"
+    },
+    {
+     "head": {
+      "ja": "年末年始",
+      "en": "New Year"
+     },
+     "text": {
+      "ja": "かどや 本店は12月31日・1月1日、天赦園は12月28日〜1月1日、伊達博物館は12月29日〜1月3日、久礼大正町市場は1月1〜3日が休みです。",
+      "en": "Kadoya main shop closes 31 Dec–1 Jan, Tenshaen 28 Dec–1 Jan, the Date Museum 29 Dec–3 Jan, and Kure market 1–3 Jan."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-03"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "11:00〜14:30（L.O.14:00）、17:00〜21:00（L.O.20:30）",
+       "en": "11:00–14:30 (L.O. 14:00), 17:00–21:00 (L.O. 20:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月31日・1月1日",
+       "en": "31 Dec and 1 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と休みは、お店の公式サイト（かどやグループ）と宇和島市観光物産協会の案内で確かめました。",
+     "en": "Hours and closures from the restaurant group’s website and the Uwajima tourist association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "kadoya-w1.jpg",
+     "credit": {
+      "author": "Snap55",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Taimeshi_at_Nanyo.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "yodo",
+   "name": {
+    "ja": "予土線と江川崎駅（えかわさき）",
+    "en": "The Yodo Line and Ekawasaki Station"
+   },
+   "kind": {
+    "ja": "予土線（しまんとグリーンライン）",
+    "en": "JR Yodo Line (Shimanto Green Line)"
+   },
+   "blurb": {
+    "ja": "宇和島を出ると広見川に沿って山へ。江川崎から先は、四万十川に沿って走ります。",
+    "en": "From Uwajima the line follows the Hiromi River into the hills; from Ekawasaki it runs beside the Shimanto."
+   },
+   "caution": {
+    "ja": "交通系ICカードは使えない。トロッコ車両とホビートレインにはトイレがない",
+    "en": "No IC cards. No toilet on the Torocco car or the Hobby Trains"
+   },
+   "lat": 33.178114,
+   "lng": 132.783136,
+   "text": {
+    "ja": "予土線と江川崎駅（えかわさき）\n\n13:27発の窪川行き。2026年9月のJR四国の案内では、この列車は「かっぱうようよ号」（トイレなし）。江川崎14:35着、ここから四万十川沿いへ。\n\n・宇和島〜窪川は2時間〜2時間50分ほど、普通列車で2,040円（「松山→高知（予土線経由）」の乗車券なら追加はいりません）。\n・しまんトロッコ：春〜秋の土日祝を中心に、宇和島9:34発（2号）と窪川13:15発（1号）の普通列車に、窓のないトロッコ車両がつきます。トロッコに乗れるのは、当分の間、2号は半家〜土佐大正、1号は土佐昭和〜半家だけ。ほかの区間は、つながっている普通の車両に乗ります。トロッコには座席指定券（530円）が要り、乗る日の1か月前の10時から、駅のみどりの窓口や旅行会社、JR四国のネット予約で買えます。車内販売があり、日によってボランティアのガイドが乗ります。\n・2026年の運転日は、春〜夏が4〜9月の土日祝と8・9月の金曜、秋が10・11月の土日祝で、11月29日が最後。次は2027年3月20日から（JR四国）。トロッコのない日も、同じ時刻の列車は毎日走ります。\n・予土線には、かっぱの「海洋堂ホビートレイン かっぱうようよ号」と、0系新幹線の形の「鉄道ホビートレイン」も走ります。2026年9月のJR四国の案内では、宇和島13:27発がかっぱうようよ号、窪川9:39発と宇和島17:27発が鉄道ホビートレイン（車両は予告なく変わることがあります）。\n・江川崎駅のそばに道の駅よって西土佐（7:30〜18:00）。しまんトロッコ2号の日は、ここの四万十牛の丼「にしべん」（700円、乗る日の3日前までに道の駅へ電話予約）を江川崎駅で受け取れます。\n・写真は2026年9月12日、しまんトロッコ2号に乗った日（江川崎駅、窪川駅のトロッコ車両、宇和島駅）。\n\nおすすめ移動時間：宇和島13:27 → 江川崎14:35",
+    "en": "The Yodo Line and Ekawasaki Station\n\nThe 13:27 for Kubokawa. JR Shikoku’s September 2026 list has the kappa Hobby Train on this run (no toilet). Ekawasaki at 14:35, where the Shimanto begins.\n\n• Uwajima to Kubokawa takes 2 hours to 2 hours 50 minutes on a local train, ¥2,040 (nothing extra on a “Matsuyama → Kochi via the Yodo Line” ticket).\n• Shimanto Torocco: mainly on weekends and holidays from spring to autumn, an open-sided trolley car is added to the 9:34 from Uwajima (No. 2) and the 13:15 from Kubokawa (No. 1). For now you can ride the trolley car only between Hage and Tosa-Taisho on No. 2, and between Tosa-Showa and Hage on No. 1; for the rest you sit in the ordinary car attached. The trolley needs a seat ticket (¥530), on sale from 10:00 one month before at JR ticket offices, travel agents and JR Shikoku’s online booking. Local goods are sold on board, and volunteer guides ride on some days.\n• In 2026 it ran on weekends and holidays from April to September (plus Fridays in August and September) and in October–November, ending on 29 November; the next season starts 20 March 2027 (JR Shikoku). On other days the same trains run as ordinary trains.\n• The line also has the kappa-themed Kaiyodo Hobby Train and the “Railway Hobby Train” shaped like the first Shinkansen. JR Shikoku’s September 2026 list has the kappa train on the 13:27 from Uwajima and the Railway Hobby Train on the 9:39 from Kubokawa and the 17:27 from Uwajima (cars can change without notice).\n• Michi-no-Eki Yotte Nishitosa (7:30–18:00) is beside Ekawasaki Station. On Torocco No. 2 days you can collect its Shimanto beef rice bowl “Nishiben” (¥700) at Ekawasaki Station if you phone the roadside station at least three days ahead (Japanese).\n• Photos from 12 September 2026, a Torocco No. 2 day (Ekawasaki, the trolley car at Kubokawa, Uwajima).\n\nRecommended travel time: Uwajima 13:27 → Ekawasaki 14:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "江川崎駅",
+      "en": "Ekawasaki Station"
+     },
+     "lat": 33.178114,
+     "lng": 132.783136,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E5%B7%9D%E5%B4%8E%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "しまんトロッコ（JR四国）",
+      "en": "Shimanto Torocco (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "しまんトロッコのネット予約（JR四国）",
+      "en": "Torocco online booking (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko_web/",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko_web/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "予土線（JR四国）",
+      "en": "Yodo Line (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬はしまんトロッコが走りません",
+      "en": "No Shimanto Torocco in winter"
+     },
+     "text": {
+      "ja": "JR四国の運転日カレンダーでは、2026年12月〜2027年3月19日は運転日がなく、次は3月20日（土）から。同じ時刻の普通列車は毎日走るので、窓から四万十川を見る旅はそのままできます。",
+      "en": "JR Shikoku’s calendar shows no Torocco days from December 2026 to 19 March 2027; the next run is Saturday 20 March. The ordinary train at the same time runs every day, so you still see the Shimanto from the window."
+     },
+     "from": "2026-11-30",
+     "to": "2027-03-19",
+     "url": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "宇和島→窪川 2,040円。しまんトロッコの座席指定券 530円（こども260円）",
+       "en": "Uwajima → Kubokawa ¥2,040. Torocco seat ticket ¥530 (children ¥260)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "トロッコの運転日・時刻・料金・乗れる区間はJR四国のしまんトロッコのページ、ホビートレインはJR四国の予土線のページ（2026年9月現在の情報）で確かめました。",
+     "en": "Torocco days, times, fares and sections from JR Shikoku’s Torocco page; the Hobby Trains from its Yodo Line page (as of September 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "yodo-1.jpg",
+    "yodo-2.jpg",
+    "yodo-3.jpg",
+    "yodo-4.jpg",
+    "yodo-5.jpg",
+    "yodo-6.jpg"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "river",
+   "name": {
+    "ja": "四万十川の車窓（江川崎〜土佐大正）",
+    "en": "The Shimanto from the train (Ekawasaki–Tosa-Taisho)"
+   },
+   "kind": {
+    "ja": "列車の窓から見る川と沈下橋",
+    "en": "River and low bridges from the window"
+   },
+   "blurb": {
+    "ja": "線路は四万十川を何度も渡り、川を右に左に見ながら走ります。欄干のない低い沈下橋も見えます。",
+    "en": "The line crosses the Shimanto again and again, the river switching from side to side, with low parapet-less bridges along the way."
+   },
+   "lat": 33.2145,
+   "lng": 132.905,
+   "text": {
+    "ja": "四万十川の車窓（江川崎〜土佐大正）\n\n江川崎14:35、半家14:44、土佐大正15:07。この列車にはトロッコはつきません。午後の光の川を窓から。\n\n・JR四国の案内のとおり、江川崎〜土佐大正のあいだは四万十川に沿って走り、川の流れや沈下橋（大水のときは水の下に沈む、欄干のない橋）が見えます。川は右にも左にも出てくるので、窓の外を両側とも。\n・土佐昭和駅のそばでは、鉄橋・道路の橋・沈下橋が並んで見えます（4枚目、Wikimedia Commons）。\n・写真は2026年9月12日、しまんトロッコ2号の窓から。\n\nおすすめ訪問時間：江川崎14:35 → 土佐大正15:07（車窓）",
+    "en": "The Shimanto from the train (Ekawasaki–Tosa-Taisho)\n\nEkawasaki 14:35, Hage 14:44, Tosa-Taisho 15:07. No trolley car on this train: watch the river in the afternoon light from the window.\n\n• As JR Shikoku says, between Ekawasaki and Tosa-Taisho the line follows the Shimanto: you see the river and its chinka-bashi, low bridges without parapets that go under water in a flood. The river appears on both sides, so watch both windows.\n• Near Tosa-Showa Station a railway bridge, a road bridge and a low chinka-bashi sit side by side (4th photo, Wikimedia Commons).\n• Photos from the Torocco No. 2 on 12 September 2026.\n\nRecommended visit time: Ekawasaki 14:35 → Tosa-Taisho 15:07 (from the train)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "土佐昭和駅",
+      "en": "Tosa-Showa Station"
+     },
+     "lat": 33.2165,
+     "lng": 132.9068,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%9F%E4%BD%90%E6%98%AD%E5%92%8C%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "半家駅",
+      "en": "Hage Station"
+     },
+     "lat": 33.201536,
+     "lng": 132.791531,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%8A%E5%AE%B6%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "予土線（JR四国）",
+      "en": "Yodo Line (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "しまんトロッコ（JR四国）",
+      "en": "Shimanto Torocco (JR Shikoku, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html",
+      "en": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬はしまんトロッコが走りません",
+      "en": "No Shimanto Torocco in winter"
+     },
+     "text": {
+      "ja": "JR四国の運転日カレンダーでは、2026年12月〜2027年3月19日は運転日がなく、次は3月20日（土）から。同じ時刻の普通列車は毎日走るので、窓から四万十川を見る旅はそのままできます。",
+      "en": "JR Shikoku’s calendar shows no Torocco days from December 2026 to 19 March 2027; the next run is Saturday 20 March. The ordinary train at the same time runs every day, so you still see the Shimanto from the window."
+     },
+     "from": "2026-11-30",
+     "to": "2027-03-19",
+     "url": "https://www.jr-shikoku.co.jp/yodo_line/shimantorokko.html"
+    }
+   ],
+   "info": {
+    "rows": [],
+    "cash": false,
+    "tip": {
+     "ja": "区間の説明はJR四国の予土線のページで確かめました。時刻は乗換案内（2026年12月3日・5日）。",
+     "en": "Route description from JR Shikoku’s Yodo Line page; times from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "river-1.jpg",
+    "river-2.jpg",
+    "river-3.jpg",
+    {
+     "file": "river-w1.jpg",
+     "credit": {
+      "author": "r18 INO (PACHIMO)",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E7%A8%AE%E3%81%AE%E6%A9%8B_-_panoramio.jpg"
+     }
+    },
+    "river-4.jpg",
+    "river-5.jpg",
+    "river-6.jpg",
+    "river-7.jpg"
+   ]
+  },
+  {
+   "no": 8,
+   "id": "kubokawa",
+   "name": {
+    "ja": "窪川駅（くぼかわ）",
+    "en": "Kubokawa Station"
+   },
+   "kind": {
+    "ja": "予土線と土讃線の乗りかえ",
+    "en": "Change between the Yodo and Dosan lines"
+   },
+   "blurb": {
+    "ja": "四万十町の中心の駅。予土線はここまで。高知へは特急あしずり・しまんとで1時間10分ほど。",
+    "en": "The main station of Shimanto Town and the end of the Yodo Line. Limited expresses reach Kochi in about 70 minutes."
+   },
+   "caution": {
+    "ja": "コインロッカーはありません",
+    "en": "No coin lockers"
+   },
+   "lat": 33.212425,
+   "lng": 133.137357,
+   "text": {
+    "ja": "窪川駅（くぼかわ）\n\n窪川15:34着。15:56発の特急あしずり12号（自由席）で高知17:04着。\n\n・窪川→高知は特急で2,840円（乗車券1,640円＋自由席1,200円）。「松山→高知（予土線経由）」の乗車券があれば、特急券だけ買い足します。\n・駅にコインロッカーはありません（JR四国の駅の案内）。\n・歩いて10分ほどのところに、四国八十八か所の37番札所・岩本寺。\n・写真は2026年9月12日。\n\nおすすめ移動時間：窪川15:34着 → 15:56発",
+    "en": "Kubokawa Station\n\nArrive Kubokawa 15:34 and change to the 15:56 Ashizuri 12 limited express (non-reserved), reaching Kochi at 17:04.\n\n• Kubokawa → Kochi by limited express is ¥2,840 (¥1,640 fare + ¥1,200 non-reserved). With a “via the Yodo Line” ticket you only add the express ticket.\n• No coin lockers (JR Shikoku station guide).\n• Iwamoto-ji, temple 37 of the Shikoku pilgrimage, is about 10 minutes’ walk away.\n• Photos from 12 September 2026.\n\nRecommended travel time: Kubokawa 15:34 → 15:56"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "窪川駅",
+      "en": "Kubokawa Station"
+     },
+     "lat": 33.212425,
+     "lng": 133.137357,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%AA%AA%E5%B7%9D%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 窪川駅の案内",
+      "en": "JR Shikoku: Kubokawa Station (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/kubokawa/",
+      "en": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/kubokawa/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ダイヤ改正",
+      "en": "Timetable change"
+     },
+     "text": {
+      "ja": "JR四国は例年3月ごろにダイヤ改正があります。このマップの時刻は2026年12月の時刻なので、乗る前に乗換案内やJR四国で確かめてください。",
+      "en": "JR Shikoku usually revises its timetable around March. The times on this map are for December 2026, so check a route planner or JR Shikoku before you travel."
+     },
+     "from": "2027-03-01",
+     "to": null,
+     "url": "https://www.jr-shikoku.co.jp/info/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "窪川→高知 特急2,840円（乗車券1,640円＋自由席1,200円）",
+       "en": "Kubokawa → Kochi ¥2,840 by limited express (¥1,640 + ¥1,200)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました。",
+     "en": "Times and fares from a route planner for 3 and 5 December 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kubokawa-1.jpg",
+    "kubokawa-2.jpg",
+    "kubokawa-3.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "iwamotoji",
+   "name": {
+    "ja": "岩本寺（いわもとじ）",
+    "en": "Iwamoto-ji Temple"
+   },
+   "kind": {
+    "ja": "四国八十八か所 37番札所",
+    "en": "Temple 37 of the Shikoku pilgrimage"
+   },
+   "blurb": {
+    "ja": "本堂の天井に575枚の絵。花や鳥のあいだに、マリリン・モンローもいます。",
+    "en": "575 paintings on the main hall ceiling: flowers, birds, and Marilyn Monroe."
+   },
+   "lat": 33.208173,
+   "lng": 133.134667,
+   "text": {
+    "ja": "岩本寺（いわもとじ）\n\n寄るなら、窪川から歩いて10分。高知へは17:19発の特急あしずり14号で18:29着になります。\n\n・本堂の天井絵は、1978年に本堂を新しくしたとき、全国から募った575枚（お寺の公式サイト）。境内のあちこちに、アーティスト SHETA のポップアートもあります。大師堂は200年ほど前の建物です。\n・窪川駅から歩いて10分ほど（約600m）。拝観の時間と料金は、お寺の公式サイトに書かれていません（要確認）。\n・宿坊があります（要予約）。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：15:45〜16:50（選んだとき）",
+    "en": "Iwamoto-ji Temple\n\nIf you go, it is 10 minutes’ walk from Kubokawa. You then take the 17:19 Ashizuri 14, arriving in Kochi at 18:29.\n\n• The ceiling of the main hall, rebuilt in 1978, holds 575 paintings sent in from all over Japan (temple website). Pop art by the artist SHETA is dotted around the grounds; the Daishi hall is about 200 years old.\n• About 10 minutes (600 m) on foot from Kubokawa Station. Visiting hours and fees are not given on the temple’s website (please check).\n• The temple has pilgrim lodging (booking required).\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 15:45–16:50 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "岩本寺",
+      "en": "Iwamoto-ji"
+     },
+     "lat": 33.208173,
+     "lng": 133.134667,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E6%9C%AC%E5%AF%BA%20%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "岩本寺（公式）",
+      "en": "Iwamoto-ji (official)"
+     },
+     "url": {
+      "ja": "https://iwamotoji.or.jp/",
+      "en": "https://iwamotoji.or.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "拝観の時間は公式サイトに書かれていない（要確認）",
+       "en": "Hours not given on the official site (please check)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "天井絵と建物のことはお寺の公式サイトで確かめました。歩く時間は地図（OpenStreetMap）の道のりから。",
+     "en": "Ceiling and buildings from the temple website; walking time from OpenStreetMap."
+    },
+    "checked": "2026-11-29",
+    "verified": false
+   },
+   "photos": [
+    {
+     "file": "iwamotoji-w1.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwamotozi02.jpg"
+     }
+    },
+    {
+     "file": "iwamotoji-w2.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwamotozi_01.jpg"
+     }
+    },
+    {
+     "file": "iwamotoji-w3.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwamotoji20210406_1.jpg"
+     }
+    },
+    {
+     "file": "iwamotoji-w4.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwamotoji_20221122_2.jpg"
+     }
+    },
+    {
+     "file": "iwamotoji-w5.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwamotpji20210406_2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "id": "kochi",
+   "name": {
+    "ja": "高知駅（到着）",
+    "en": "Kochi Station (arrival)"
+   },
+   "kind": {
+    "ja": "JR土讃線",
+    "en": "JR Dosan Line"
+   },
+   "blurb": {
+    "ja": "高知の夜は、ひろめ市場か、藁で焼く鰹のたたきの店へ。",
+    "en": "In Kochi, spend the evening at Hirome Market or over straw-seared bonito."
+   },
+   "lat": 33.56721,
+   "lng": 133.54349,
+   "text": {
+    "ja": "高知駅（到着）\n\n高知17:04着（岩本寺に寄った日は18:29着）。ホテルに荷物を置いて、夜の高知へ。\n\n・駅前から路面電車で、はりまや橋・ひろめ市場のあたりへ（市内230円）。\n・ひろめ市場は月〜土10:00〜23:00、日9:00〜23:00（店ごとに違う）。鰹のたたきの明神丸 本店は17:00〜23:30（ラストオーダー23:00）、月曜休み。高知の1日は、このサイトの「高知の1日」のマップへ。\n・駅にコインロッカーがあります（JR四国の駅の案内）。\n・写真は2025年9月。\n\n到着の目安：高知17:04",
+    "en": "Kochi Station (arrival)\n\nArrive Kochi 17:04 (18:29 if you stopped at Iwamoto-ji). Drop your bags at the hotel and head out.\n\n• From the station, take the streetcar to Harimaya-bashi and Hirome Market (¥230 in the city zone).\n• Hirome Market: Mon–Sat 10:00–23:00, Sun 9:00–23:00 (stalls vary). Myojinmaru main shop for straw-seared bonito: 17:00–23:30 (last order 23:00), closed Mondays. For a full day in Kochi, see the “A day in Kochi” map on this site.\n• The station has coin lockers (JR Shikoku station guide).\n• Photos from September 2025.\n\nArrival: Kochi 17:04"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR高知駅",
+      "en": "JR Kochi Station"
+     },
+     "lat": 33.56721,
+     "lng": 133.54349,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%AB%98%E7%9F%A5%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "ひろめ市場",
+      "en": "Hirome Market"
+     },
+     "lat": 33.56045,
+     "lng": 133.53569,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高知の1日（このサイトのマップ）",
+      "en": "A day in Kochi (map on this site)"
+     },
+     "url": {
+      "ja": "../kochi/",
+      "en": "../kochi/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひろめ市場（公式）",
+      "en": "Hirome Market (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hirome.co.jp/",
+      "en": "https://www.hirome.co.jp/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ダイヤ改正",
+      "en": "Timetable change"
+     },
+     "text": {
+      "ja": "JR四国は例年3月ごろにダイヤ改正があります。このマップの時刻は2026年12月の時刻なので、乗る前に乗換案内やJR四国で確かめてください。",
+      "en": "JR Shikoku usually revises its timetable around March. The times on this map are for December 2026, so check a route planner or JR Shikoku before you travel."
+     },
+     "from": "2027-03-01",
+     "to": null,
+     "url": "https://www.jr-shikoku.co.jp/info/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ひろめ市場 月〜土10:00〜23:00、日9:00〜23:00",
+       "en": "Hirome Market Mon–Sat 10:00–23:00, Sun 9:00–23:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "ひろめ市場は公式サイト、明神丸は Visit Kochi と公式サイトのお知らせで確かめました（2026年11月）。",
+     "en": "Hirome Market from its website; Myojinmaru from Visit Kochi and the shop’s notices (November 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kochi-1.jpg",
+    "kochi-2.jpg"
+   ]
+  }
+ ]
+}

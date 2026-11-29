@@ -1,0 +1,192 @@
+{
+ "castle": [
+  {
+   "file": "castle-w1.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "title": "Uwajima Castle Keep Tower 20170611.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "castle-w2.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "title": "Uwajima Castle, honmaru-2.jpg",
+   "size": [
+    1600,
+    1064
+   ]
+  },
+  {
+   "file": "castle-w3.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "title": "Uwajima Castle, honmaru ishigaki-2.jpg",
+   "size": [
+    1600,
+    1064
+   ]
+  },
+  {
+   "file": "castle-w4.jpg",
+   "author": "PekePON (talk)",
+   "license": "CC BY-SA 3.0",
+   "title": "Uwajima Castle and cherry blossom.jpg",
+   "size": [
+    1600,
+    1189
+   ]
+  },
+  {
+   "file": "castle-w5.jpg",
+   "author": "Reggaeman",
+   "license": "CC BY-SA 3.0",
+   "title": "Uwajima Castle 09.JPG",
+   "size": [
+    1600,
+    1063
+   ]
+  },
+  {
+   "file": "castle-w6.jpg",
+   "author": "Saigen Jiro",
+   "license": "CC0",
+   "title": "Uwajima Castle, Noboritachimon-1.jpg",
+   "size": [
+    1600,
+    1064
+   ]
+  }
+ ],
+ "tensha": [
+  {
+   "file": "tensha-w1.jpg",
+   "author": "As6673",
+   "license": "Public domain",
+   "title": "Tenshaen.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "tensha-w2.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Shiratamafuji 20160902.jpg",
+   "size": [
+    1280,
+    697
+   ]
+  },
+  {
+   "file": "tensha-w3.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Tensyaen20210406 04.jpg",
+   "size": [
+    1280,
+    852
+   ]
+  },
+  {
+   "file": "tensha-w4.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Tenshaen 20160902.jpg",
+   "size": [
+    1280,
+    936
+   ]
+  },
+  {
+   "file": "tensha-w5.jpg",
+   "author": "Jim O'Neil",
+   "license": "CC BY 2.0",
+   "title": "Tenshaen Garden, Uwajima - Dec 1, 2010.jpg",
+   "size": [
+    960,
+    720
+   ]
+  }
+ ],
+ "kadoya": [
+  {
+   "file": "kadoya-w1.jpg",
+   "author": "Snap55",
+   "license": "CC BY 3.0",
+   "title": "Taimeshi at Nanyo.JPG",
+   "size": [
+    960,
+    720
+   ]
+  }
+ ],
+ "iwamotoji": [
+  {
+   "file": "iwamotoji-w1.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Iwamotozi02.jpg",
+   "size": [
+    1600,
+    1192
+   ]
+  },
+  {
+   "file": "iwamotoji-w2.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Iwamotozi 01.jpg",
+   "size": [
+    1280,
+    773
+   ]
+  },
+  {
+   "file": "iwamotoji-w3.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Iwamotoji20210406 1.jpg",
+   "size": [
+    1280,
+    989
+   ]
+  },
+  {
+   "file": "iwamotoji-w4.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Iwamotoji 20221122 2.jpg",
+   "size": [
+    1600,
+    686
+   ]
+  },
+  {
+   "file": "iwamotoji-w5.jpg",
+   "author": "Dokudami",
+   "license": "CC BY-SA 4.0",
+   "title": "Iwamotpji20210406 2.jpg",
+   "size": [
+    1280,
+    959
+   ]
+  }
+ ],
+ "river": [
+  {
+   "file": "river-w1.jpg",
+   "author": "r18 INO (PACHIMO)",
+   "license": "CC BY 3.0",
+   "title": "三種の橋 - panoramio.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  }
+ ]
+}
