@@ -1,0 +1,1485 @@
+{
+ "id": "iwakuni",
+ "_note": "岩国・錦帯橋の1日（広島から。iwakuni/ のページ専用。形は eizan-line.json と同じ）。広島9:08（土日祝9:00）→岩国→バス→錦帯橋10:20→お昼11:00→吉香公園12:00→ロープウエーと岩国城13:00→シロヘビの館→橋を戻って温泉15:00→夕暮れと夜の錦帯橋→バス19:11→岩国19:46→広島20:37。夕方は宮島口で降りて大鳥居の夕暮れも選べる（どちらか一方）。写真は岩国が Wikimedia Commons（一覧は scripts/iwakuni_web_photos.json）、宮島の夕暮れだけオーナーの写真。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_iwakuni_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "広島 → 岩国",
+    "en": "Hiroshima → Iwakuni"
+   },
+   "title": {
+    "ja": "JRとバスで錦帯橋へ",
+    "en": "JR and the bus to the bridge"
+   }
+  },
+  {
+   "first": 2,
+   "last": 3,
+   "area": {
+    "ja": "錦帯橋の町側",
+    "en": "The town side of the bridge"
+   },
+   "title": {
+    "ja": "河原から見上げて、たもとでお昼",
+    "en": "Look up from the riverbed, lunch by the bridge"
+   }
+  },
+  {
+   "first": 4,
+   "last": 6,
+   "area": {
+    "ja": "錦帯橋の山側",
+    "en": "The hill side of the bridge"
+   },
+   "title": {
+    "ja": "橋を渡って、吉香公園と岩国城",
+    "en": "Across the bridge: Kikko Park and the castle"
+   }
+  },
+  {
+   "first": 7,
+   "last": 9,
+   "area": {
+    "ja": "夕方",
+    "en": "Evening"
+   },
+   "title": {
+    "ja": "夜の錦帯橋か、宮島の夕暮れ",
+    "en": "The bridge at night, or Miyajima at dusk"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 7
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ（夕方は夜の錦帯橋）。広島→岩国と、帰りは自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "9": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 7,
+    "rule": {
+     "any": [
+      7
+     ],
+     "andAny": [
+      8
+     ]
+    },
+    "text": {
+     "ja": "夕方は、夜の錦帯橋か宮島の夕暮れか、どちらか一方を選んでください。両方は回れません。",
+     "en": "For the evening, choose either the bridge at night or Miyajima at dusk; there is no time for both."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "any": [
+      8
+     ],
+     "andAny": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "夕方は、夜の錦帯橋か宮島の夕暮れか、どちらか一方を選んでください。両方は回れません。",
+     "en": "For the evening, choose either the bridge at night or Miyajima at dusk; there is no time for both."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "any": [
+      8
+     ],
+     "none": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "宮島に寄る日は、帰りは宮島口から。フェリー18:10か18:25で宮島口へ、18:32（土日祝18:31）か18:47（18:46）のJRで広島19:01・19:15ごろ。",
+     "en": "On a Miyajima evening, go home from Miyajimaguchi: ferry at 18:10 or 18:25, then JR at 18:32 (weekends 18:31) or 18:47 (18:46), reaching Hiroshima around 19:01 or 19:15."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "none": [
+      7,
+      8
+     ]
+    },
+    "text": {
+     "ja": "夕方を待たずに帰るなら、錦帯橋15:57のバスで岩国駅16:12、16:22のJRで広島17:13ごろ。",
+     "en": "Not staying for the evening? Take the 15:57 bus from Kintaikyo (Iwakuni Station 16:12) and the 16:22 train, reaching Hiroshima around 17:13."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "any": [
+      5
+     ],
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "お昼を外すときは、錦帯橋のあとすぐ橋を渡って、ロープウエーを先に（9:00から15分おき）。",
+     "en": "Skipping lunch? Cross the bridge right away and ride the ropeway first (every 15 minutes from 9:00)."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/iwakuni/",
+ "sources": [
+  {
+   "what": "広島→岩国 平日 9時",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6&to=%E5%B2%A9%E5%9B%BD&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:08→9:57（岩国行き、乗り換えなし、IC 770円）。9:00発は大野浦で乗り換えて9:57",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島→岩国 土曜 9時",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6&to=%E5%B2%A9%E5%9B%BD&y=2026&m=12&d=05&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:00→9:49（岩国行き）、9:24→10:08（快速シティライナー）、9:30→10:19",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島→錦帯橋 平日 9時（バスつき）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6&to=%E9%8C%A6%E5%B8%AF%E6%A9%8B&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:08→岩国9:57、いわくにバス10:05発→錦帯橋。バス300円。いわくにバスは「最新情報は準備中」の注記つき",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島→新岩国 平日 9時",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6&to=%E6%96%B0%E5%B2%A9%E5%9B%BD&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "こだま937号 9:07→9:21（1,640円）、こだま941号 10:10→10:24",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→宮島口 平日 15時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%AE%AE%E5%B3%B6%E5%8F%A3&y=2026&m=12&d=03&hh=15&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:40→16:02、15:55→16:17、16:09→16:31（IC 330円）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→宮島口 平日・土曜 16時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%AE%AE%E5%B3%B6%E5%8F%A3&y=2026&m=12&d=05&hh=16&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:22→16:44（平日も土曜も）、16:56→17:18。平日は16:38→17:00も",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→広島 平日・土曜 16時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=03&hh=16&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:22→17:13（土曜 17:12）、16:38→17:29（平日）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→広島 平日 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=03&hh=18&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:40→19:33、18:56→19:47",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→広島 土曜 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=05&hh=18&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:40→19:33。次の普通は19:46",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→広島 平日・土曜 夜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=05&hh=19&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "19:46→20:37（平日20:38）、20:14→21:03",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国→広島 最終のころ",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E5%9B%BD&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=03&hh=22&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "21:33→22:22、22:09→22:59、23:05→0:01（平日・土曜とも）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "いわくにバス 公式 GTFS-JP データ（市内路線・高速バス）",
+   "url": "https://gtfs-st.busit.jp/api/IwakuniBus",
+   "saw": "岩国駅（西口1番のりば）→錦帯橋：9:50→10:05、10:00→10:15、10:20→10:35、10:35→10:55、10:45→11:00（約15分、日中10〜20分おき）。錦帯橋→岩国駅：15:39→15:55、15:57→16:12、16:15→16:30、17:39、17:58、18:17→18:32、18:42→18:57、19:11→19:26、19:38→19:51、20:07→20:20、20:42→20:55、最終21:17→21:30。運賃 岩国駅〜錦帯橋300円、新岩国駅〜錦帯橋350円。市内路線の時刻は毎日同じ（運行日の区分が1つ）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "いわくにバス 公式サイト",
+   "url": "https://www.iwakuni-bus.com/",
+   "saw": "時刻表・運賃は公式サイト（Notion のページ）。岩国〜広島高速バスは2026年10月24日改正",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "錦帯橋 公式（岩国市）概要・入橋",
+   "url": "https://kintaikyo.iwakuni-city.net/summary.html",
+   "saw": "入橋券（往復のみ）大人500円・小学生250円。セット券（入橋券・ロープウエー往復・岩国城）大人1,550円（通常1,750円）・小学生700円、所要1時間30分〜2時間。料金所8:00〜17:00（観光シーズン18:00、夏期19:00）。24時間入橋可、22:00から消灯、人がいない時間は夜間料金箱。橋上での飲食はご遠慮ください。増水・台風の日は入橋禁止のことあり。1673年架橋、1950年キジア台風で流失、1953年再建、2004年3月平成の架け替え完成。4月29日 錦帯橋まつり",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "錦帯橋（岩国市観光振興課）",
+   "url": "https://kankou.iwakuni-city.net/kintaikyo.html",
+   "saw": "長さ約193m・幅約5m。春は桜、夏は鵜飼いや花火、秋は城山の紅葉、冬は雪化粧",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "錦帯橋周辺観光施設の料金改定",
+   "url": "https://kankou.iwakuni-city.net/%e8%a6%b3%e5%85%89%e6%96%bd%e8%a8%ad%e5%88%a9%e7%94%a8%e6%96%99%e3%81%ae%e6%94%b9%e5%ae%9a.html",
+   "saw": "錦帯橋・岩国城・ロープウエーの料金を2026年9月1日から改定",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国城ロープウエー",
+   "url": "https://kankou.iwakuni-city.net/ropeway.html",
+   "saw": "山麓駅（吉香公園前）→山頂駅 約3分。9:00〜17:00、毎時0・15・30・45分発。往復 大人900円・小学生400円、片道 大人500円・小学生250円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国城",
+   "url": "https://kankou.iwakuni-city.net/iwakunijyo.html",
+   "saw": "1608年 吉川広家が築城、1615年の一国一城令で取り壊し、1962年 天守を再建。錦帯橋の模型・武具の展示、天守は展望台（宮島まで見える）。9:00〜16:45（入館16:30まで）、大人350円・小学生200円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ロープウエー運休日・岩国城休館日（R8.11.5更新）",
+   "url": "https://kankou.iwakuni-city.net/%e5%b2%a9%e5%9b%bd%e5%9f%8e%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a8%e3%83%bc%e9%81%8b%e4%bc%91%e6%97%a5%e5%8f%8a%e3%81%b3%e5%b2%a9%e5%9b%bd%e5%9f%8e%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4.html",
+   "saw": "2026年12/23・12/31は14:00から。2027年1/12〜2/19は終日（12か月検査・工事）、3/16は14:00から、4/22・5/27・6/30・7/15・8/31・9/30・10/28・11/30は終日、12/23・12/31は14:00から",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "錦帯橋フルカラーライトアップの再開",
+   "url": "https://kankou.iwakuni-city.net/%e9%8c%a6%e5%b8%af%e6%a9%8b%e3%83%95%e3%83%ab%e3%82%ab%e3%83%a9%e3%83%bc%e3%83%a9%e3%82%a4%e3%83%88%e3%82%a2%e3%83%83%e3%83%97%e3%81%ae%e5%86%8d%e9%96%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6.html",
+   "saw": "台風の影響で中断していたライトアップを2026年11月6日から再開",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "錦帯橋ライトアップ（山口県観光サイト）",
+   "url": "https://yamaguchi-tourism.jp/event/detail_17430.html",
+   "saw": "毎年3月下旬〜5月末、8月上旬〜1月下旬。日没〜22:00。季節や曜日で色が変わる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国寿司の店（岩国市観光振興課）",
+   "url": "https://kankou.iwakuni-city.net/iwakuni-sushimap.html",
+   "saw": "錦帯橋周辺で岩国寿司を出す店16軒（岩国国際観光ホテル 錦帯橋ダイニング桜、平清、むさし、佐々木屋小次郎商店 など）。詳しくは各店へ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国国際観光ホテル お食事",
+   "url": "https://www.iwakunikankohotel.co.jp/cuisine/",
+   "saw": "錦帯橋ダイニング桜：ランチ11:00〜14:30（L.O.13:30）、ディナー17:00〜21:30（L.O.20:30）、水曜定休。岩国寿司（3〜5段の押し寿司、別名 殿様寿司）と大平",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国国際観光ホテル 温泉（錦帯橋温泉 いつつばしの里）",
+   "url": "https://www.iwakunikankohotel.co.jp/onsen/",
+   "saw": "日帰り入浴：日〜木曜は22:00まで（最終受付21:00）、金・土・祝日・祝前日は17:00まで（最終受付16:00）。大人1,700円・子ども800円（タオル・バスタオル付）、ホテルのレストランで1人2,000円以上の食事で特別価格 大人900円。入湯税150円別。露天風呂・サウナあり。タトゥーについての記載はなし（よくある質問にもなし）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "吉川史料館 利用案内",
+   "url": "https://www.kikkawa7.or.jp/usage/",
+   "saw": "9:00〜17:00（最終入館16:30）。大人700円・大学高校生500円・小中学生300円。休館：水曜（祝日なら翌日）、年末〜1月1日、展示替え（年4回）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "吉川史料館（山口県観光サイト）",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_11245.html",
+   "saw": "吉川家に伝来した歴史資料・美術工芸品 約7,000点を収蔵、年4回の展示替え。国宝の太刀「狐ヶ崎」など",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩国白蛇保存会 施設所在地",
+   "url": "https://www.shirohebi.com/location.html",
+   "saw": "シロヘビの館（吉香公園内、ロープウエー駅前）9:00〜17:00、年中無休、大人200円・小中学生100円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "岩國白蛇神社（岩国市観光振興課）",
+   "url": "https://kankou.iwakuni-city.net/%e5%b2%a9%e5%9c%8b%e7%99%bd%e8%9b%87%e7%a5%9e%e7%a4%be.html",
+   "saw": "白蛇は天然記念物。吉香公園のロープウエー乗り場前に岩国シロヘビの館",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR西日本宮島フェリー 時刻表（通常ダイヤ）",
+   "url": "https://jr-miyajimaferry.co.jp/timetable",
+   "saw": "宮島口発 8:10〜17:55は15分ごと。宮島発 18:10・18:25・18:45 など。約10分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR西日本宮島フェリー 運賃",
+   "url": "https://jr-miyajimaferry.co.jp/fare",
+   "saw": "大人片道200円。入島時に宮島訪問税100円が別",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "宮島観光協会 よくある質問",
+   "url": "https://www.miyajima.or.jp/faq.html",
+   "saw": "大鳥居のライトアップは日没後30分〜23時",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "嚴島神社 拝観時間",
+   "url": "https://www.itsukushimajinja.jp/jp/admission.html",
+   "saw": "12月は6:30〜17:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "宮島口→広島（宮島のマップで確認）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%AE%E5%B3%B6%E5%8F%A3&to=%E5%BA%83%E5%B3%B6&y=2026&m=12&d=03&hh=18&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:32→19:01、18:47→19:15（土曜 18:31→19:01、18:46→19:14）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（広島）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3512.html",
+   "saw": "12/1 17:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り（広島）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3506.html",
+   "saw": "6/1 19:17、6/21ごろ19:2x",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "広島駅からJRで岩国へ、バスで錦帯橋",
+    "en": "Hiroshima → Iwakuni by JR, then the bus to the bridge"
+   },
+   "kind": {
+    "ja": "駅・バス（JR 770円＋バス300円）",
+    "en": "Train and bus (JR ¥770 + bus ¥300)"
+   },
+   "blurb": {
+    "ja": "広島からJR山陽本線で西へ50分。宮島口を過ぎて川を渡ると山口県の岩国です。駅からバスで15分、錦川（にしきがわ）のほとりへ。",
+    "en": "Fifty minutes west of Hiroshima on the JR Sanyo Line, past Miyajimaguchi and over the river into Yamaguchi Prefecture. From Iwakuni Station a 15-minute bus takes you to the Nishiki River."
+   },
+   "lat": 34.17185,
+   "lng": 132.22491,
+   "text": {
+    "ja": "広島駅からJRで岩国へ、バスで錦帯橋\n\n9時ごろに出ます。平日は広島9:08発の岩国行き（岩国9:57着）、土日祝は9:00発（9:49着）。岩国駅西口1番のりばから10:00か10:20のバスで、錦帯橋に10:15〜10:35ごろ。\n\n・広島駅からJR山陽本線の岩国行きで、岩国まで約50分、770円（ICカード）。\n・岩国駅の西口1番のりばから、いわくにバスの錦帯橋方面（室の木・錦帯橋行き、新岩国駅行きなど）で約15分、300円。日中は10〜20分おきです。「錦帯橋」で降りると、橋の町側のたもとです。\n・いわくにバスで交通系ICカードが使えるかは、公式サイトで確かめられませんでした（要確認）。小銭か千円札を用意しておくと安心です。\n・新幹線なら、広島から新岩国までこだまで14分（1,640円、9時台は9:07発）。新岩国駅から錦帯橋へはバスで約13分、350円。\n・広島バスセンターから錦帯橋へ直通の高速バス（いわくにバス）もあります。時刻はいわくにバスの公式サイトで（2026年10月24日改正）。\n\nおすすめ出発時間：広島9:08（土日祝9:00）→岩国駅のバス10:00ごろ",
+    "en": "Hiroshima → Iwakuni by JR, then the bus to the bridge\n\nLeave around 9. Weekdays: the 9:08 from Hiroshima for Iwakuni (arr. 9:57). Weekends and holidays: the 9:00 (arr. 9:49). From stop 1 at the west exit, take the 10:00 or 10:20 bus, reaching Kintaikyo around 10:15–10:35.\n\n• JR Sanyo Line trains for Iwakuni take about 50 minutes from Hiroshima, ¥770 with an IC card.\n• From stop 1 at the west exit of Iwakuni Station, take an Iwakuni Bus towards Kintaikyo (for Muronoki/Kintaikyo, Shin-Iwakuni Station and others): about 15 minutes, ¥300, every 10–20 minutes in the daytime. Get off at “Kintaikyo”, at the town end of the bridge.\n• We could not confirm on the official site whether Iwakuni Bus takes IC cards (please check). Have coins or ¥1,000 notes ready.\n• By Shinkansen: the Kodama takes 14 minutes from Hiroshima to Shin-Iwakuni (¥1,640; at 9:07 in the 9 o’clock hour), then a bus to Kintaikyo in about 13 minutes, ¥350.\n• There is also a direct express bus from Hiroshima Bus Center to Kintaikyo (Iwakuni Bus); see its website for times (revised 24 Oct 2026).\n\nRecommended departure time: Hiroshima 9:08 (weekends 9:00) → bus about 10:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR岩国駅 西口",
+      "en": "JR Iwakuni Station, west exit"
+     },
+     "lat": 34.17185,
+     "lng": 132.22491,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%B2%A9%E5%9B%BD%E9%A7%85%20%E8%A5%BF%E5%8F%A3%20%E3%83%90%E3%82%B9%E3%81%AE%E3%82%8A%E3%81%B0"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "いわくにバス（時刻表・運賃）",
+      "en": "Iwakuni Bus (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iwakuni-bus.com/",
+      "en": "https://www.iwakuni-bus.com/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "広島→岩国 約50分 770円（ICカード可）",
+       "en": "Hiroshima → Iwakuni about 50 min, ¥770 (IC cards OK)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "岩国駅 西口1番→錦帯橋 約15分 300円（ICカードは要確認）",
+       "en": "Iwakuni Stn west exit stop 1 → Kintaikyo about 15 min, ¥300 (IC cards: please check)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車の時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤ、バスの時刻と運賃はいわくにバスの公式の時刻データ（2026年11月30日に取得）で確かめました。JRは2027年3月ごろにダイヤ改正があるはずです。",
+     "en": "Train times from a route planner for 3 and 5 December 2026; bus times and fares from Iwakuni Bus’s official timetable data (downloaded 30 Nov 2026). JR usually revises its timetable around March."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "eki-w1.jpg",
+     "credit": {
+      "author": "Tokyo-Good",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni-Station-West-Building2020.jpg"
+     }
+    },
+    {
+     "file": "eki-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Station_Sign_%28Gantoku_Line%29_2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "kintaikyo",
+   "name": {
+    "ja": "錦帯橋（きんたいきょう）を、まず河原から",
+    "en": "Kintaikyo Bridge, first from the riverbed"
+   },
+   "kind": {
+    "ja": "木の橋（往復500円）",
+    "en": "Wooden bridge (¥500 return)"
+   },
+   "blurb": {
+    "ja": "5つのアーチが連なる木の橋。渡る前に河原へ下りて、アーチの裏の木組みを下から見上げます。",
+    "en": "Five wooden arches in a row. Before you cross, go down to the riverbed and look up at the timberwork under the arches."
+   },
+   "lat": 34.16764,
+   "lng": 132.17832,
+   "text": {
+    "ja": "錦帯橋（きんたいきょう）を、まず河原から\n\nバスを降りたら、まず河原へ。アーチの下から見上げて、橋の全体を見ます。渡るのはお昼のあと。\n\n・長さ約193m、幅約5m。1673年に岩国藩主の吉川広嘉（きっかわひろよし）が架け、1950年の台風で流されたあと、1953年に木の橋として再建。いまの橋は2004年に架け替えが終わったものです（岩国市）。\n・バス停のある町側から河原へ下りると、アーチの真下に立てます。木を組み上げた裏側と、石を積んだ橋脚がよく見えます。\n・入橋料は往復だけで、大人500円・小学生250円（2026年9月1日から）。料金所は8:00〜17:00（観光シーズンは18:00、夏は19:00まで）。橋は24時間渡れて、料金所に人がいない時間は夜間料金箱へ。\n・ロープウエーと岩国城にも行く日は、橋・ロープウエー往復・岩国城のセット券（大人1,550円、別々だと1,750円）。途中からセット券に替えることはできません。\n・橋の上での飲食は禁止。階段の段差があり、雨や雪の日はすべりやすくなります。増水や台風の日は渡れないことがあります。\n・春は桜、夏は鵜飼い、秋は城山の紅葉。4月29日は錦帯橋まつり（岩国市）。\n\nおすすめ訪問時間：10:20〜11:00",
+    "en": "Kintaikyo Bridge, first from the riverbed\n\nOff the bus, head straight down to the riverbed and look up from under the arches. You cross after lunch.\n\n• About 193 m long and 5 m wide. Lord Kikkawa Hiroyoshi built it in 1673; after a typhoon swept it away in 1950 it was rebuilt in wood in 1953, and the present bridge was completed in 2004 after a full renewal (Iwakuni City).\n• From the town side, where the bus stops, walk down to the riverbed and stand right under the arches to see the timber framework and the stone piers.\n• Tickets are return only: ¥500 adults, ¥250 elementary pupils (from 1 Sep 2026). The booth is open 8:00–17:00 (to 18:00 in the tourist season, 19:00 in summer). The bridge is open 24 hours; when the booth is unstaffed, put the fare in the night box.\n• If you will also ride the ropeway and visit the castle, buy the set ticket (bridge, ropeway return, castle: ¥1,550 for adults instead of ¥1,750). You cannot upgrade to it later.\n• No eating or drinking on the bridge. There are steps, and it gets slippery in rain or snow. It may close when the river is high or in a typhoon.\n• Cherry blossom in spring, cormorant fishing in summer, the castle hill in autumn colour. The Kintaikyo Festival is on 29 April (Iwakuni City).\n\nRecommended visit time: 10:20–11:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "錦帯橋",
+      "en": "Kintaikyo Bridge"
+     },
+     "lat": 34.16764,
+     "lng": 132.17832,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%AF%E6%A9%8B"
+    },
+    {
+     "label": {
+      "ja": "錦帯橋バス停（町側）",
+      "en": "Kintaikyo bus stop (town side)"
+     },
+     "lat": 34.16758,
+     "lng": 132.17972,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%AF%E6%A9%8B%20%E3%83%90%E3%82%B9%E5%81%9C%20%E3%81%84%E3%82%8F%E3%81%8F%E3%81%AB%E3%83%90%E3%82%B9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "錦帯橋（岩国市）",
+      "en": "Kintaikyo Bridge (Iwakuni City)"
+     },
+     "url": {
+      "ja": "https://kintaikyo.iwakuni-city.net/summary.html",
+      "en": "https://kintaikyo.iwakuni-city.net/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "往復 大人500円・小学生250円／セット券（橋・ロープウエー・岩国城）大人1,550円",
+       "en": "Return ¥500 adults, ¥250 children / set ticket (bridge, ropeway, castle) ¥1,550 adults"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "料金所 8:00〜17:00（観光シーズン18:00、夏19:00）。橋は24時間、照明は22:00まで",
+       "en": "Booth 8:00–17:00 (season 18:00, summer 19:00). Bridge open 24 h, lit until 22:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "料金・時間・歴史は岩国市の錦帯橋の公式サイトと観光振興課のページで確かめました。",
+     "en": "Fees, hours and history from Iwakuni City’s official Kintaikyo pages."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kintaikyo-w1.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kintaikyo_20170125.jpg"
+     }
+    },
+    {
+     "file": "kintaikyo-w2.jpg",
+     "credit": {
+      "author": "Urashimataro",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Arch.jpg"
+     }
+    },
+    {
+     "file": "kintaikyo-w3.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20100724_Iwakuni_5235.jpg"
+     }
+    },
+    {
+     "file": "kintaikyo-w4.jpg",
+     "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Kintai_Bridge_Crossing_03.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "lunch",
+   "name": {
+    "ja": "たもとでお昼：岩国寿司（いわくにずし）",
+    "en": "Lunch by the bridge: Iwakuni-zushi"
+   },
+   "kind": {
+    "ja": "お昼（錦帯橋ダイニング桜 11:00〜）",
+    "en": "Lunch (Kintaikyo Dining Sakura, from 11:00)"
+   },
+   "blurb": {
+    "ja": "酢飯と具を何段にも重ねて、大きな木の型で押す岩国の押し寿司。別名「殿様寿司」。町側のたもとで、開店の11時に。",
+    "en": "Iwakuni’s pressed sushi, rice and toppings layered several times over in a big wooden frame, also called “lord’s sushi”. Eat on the town side of the bridge when it opens at 11."
+   },
+   "caution": {
+    "ja": "水曜休み。L.O.13:30",
+    "en": "Closed Wednesdays. Last order 13:30"
+   },
+   "lat": 34.16829,
+   "lng": 132.17989,
+   "text": {
+    "ja": "たもとでお昼：岩国寿司（いわくにずし）\n\n開店の11:00に入って、昼どきの前に食べ終えます。食べたら、料金所でセット券（橋・ロープウエー・岩国城）を。\n\n・岩国寿司は、3段から5段も重ねて押した華やかな押し寿司です（岩国国際観光ホテル）。\n・おすすめは、橋の町側のたもとにある岩国国際観光ホテルの「錦帯橋ダイニング桜」。昼は11:00〜14:30（L.O.13:30）、夜は17:00〜21:30（L.O.20:30）、水曜定休。岩国寿司と、具だくさんの汁物「大平（おおひら）」などの郷土料理があります。\n・ここで1人2,000円以上食べると、同じホテルの日帰り温泉が特別料金（大人900円、ふだん1,700円）になります（公式）。夕方に温泉に入る日は、お昼のときに受付で使い方を聞いておくと安心です。\n・ほかにも、錦帯橋のまわりには岩国寿司を出す店が16軒あります（岩国市観光振興課の一覧。時間と休みは各店に要確認）。\n・橋の上では食べられません。\n\nおすすめ訪問時間：11:00〜11:50",
+    "en": "Lunch by the bridge: Iwakuni-zushi\n\nGo in at 11:00 when it opens and finish before the lunch rush, then buy the set ticket (bridge, ropeway, castle) at the booth.\n\n• Iwakuni-zushi is a showy pressed sushi built up in three to five layers (Iwakuni Kokusai Kanko Hotel).\n• We recommend Kintaikyo Dining Sakura in the Iwakuni Kokusai Kanko Hotel, right at the town end of the bridge: lunch 11:00–14:30 (last order 13:30), dinner 17:00–21:30 (last order 20:30), closed Wednesdays. Try Iwakuni-zushi and ohira, a hearty local soup.\n• Spend ¥2,000 or more per person here and the hotel’s day spa costs ¥900 instead of ¥1,700 (official). If you plan to bathe in the late afternoon, ask at lunch how to use the discount.\n• Iwakuni City lists 16 places around the bridge serving Iwakuni-zushi (hours vary; please check with each).\n• No eating on the bridge.\n\nRecommended visit time: 11:00–11:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "岩国国際観光ホテル（錦帯橋ダイニング桜）",
+      "en": "Iwakuni Kokusai Kanko Hotel (Kintaikyo Dining Sakura)"
+     },
+     "lat": 34.16829,
+     "lng": 132.17989,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E5%9B%BD%E9%9A%9B%E8%A6%B3%E5%85%89%E3%83%9B%E3%83%86%E3%83%AB"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "岩国国際観光ホテル お食事",
+      "en": "Iwakuni Kokusai Kanko Hotel: dining (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iwakunikankohotel.co.jp/cuisine/",
+      "en": "https://www.iwakunikankohotel.co.jp/cuisine/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "岩国寿司を出す店の一覧（岩国市）",
+      "en": "Iwakuni-zushi restaurants (Iwakuni City, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou.iwakuni-city.net/iwakuni-sushimap.html",
+      "en": "https://kankou.iwakuni-city.net/iwakuni-sushimap.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "水曜はお昼の店が休み",
+      "en": "The lunch restaurant is closed on Wednesdays"
+     },
+     "text": {
+      "ja": "錦帯橋ダイニング桜は水曜定休です。水曜は、岩国市観光振興課の「岩国寿司」の一覧（錦帯橋のまわりの16軒）から。時間と休みは店ごとに違うので、電話か店頭で確かめてください（要確認）。吉川史料館も水曜は休みです。",
+      "en": "Kintaikyo Dining Sakura is closed on Wednesdays. On a Wednesday, pick another place from Iwakuni City’s list of 16 Iwakuni-zushi restaurants around the bridge; hours vary, so check by phone or at the door. The Kikkawa Museum is also closed on Wednesdays."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://kankou.iwakuni-city.net/iwakuni-sushimap.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "錦帯橋ダイニング桜 昼11:00〜14:30（L.O.13:30）、夜17:00〜21:30（L.O.20:30）",
+       "en": "Kintaikyo Dining Sakura lunch 11:00–14:30 (LO 13:30), dinner 17:00–21:30 (LO 20:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜",
+       "en": "Wednesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の時間と温泉の特別料金はホテルの公式サイト、岩国寿司の店の一覧は岩国市観光振興課のページで確かめました。写真は錦帯橋の町側の入口と、たもとの通り（Wikimedia Commons）。",
+     "en": "Hours and the spa discount from the hotel’s website; the list of restaurants from Iwakuni City. Photos show the town-side entrance of the bridge and the street by it (Wikimedia Commons)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "lunch-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:East_entrance_of_Kintaikyo_Bridge.jpg"
+     }
+    },
+    {
+     "file": "lunch-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Daimyokoji_Street_near_Kintaikyo_Bridge_3.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "kikko",
+   "name": {
+    "ja": "橋を渡って、吉香公園（きっこうこうえん）と吉川史料館",
+    "en": "Across the bridge: Kikko Park and the Kikkawa Museum"
+   },
+   "kind": {
+    "ja": "公園・史料館（史料館700円）",
+    "en": "Park and museum (museum ¥700)"
+   },
+   "blurb": {
+    "ja": "橋の向こうは、岩国藩主の吉川（きっかわ）家の屋敷があった場所。お堀に映る錦雲閣（きんうんかく）、武家屋敷の門、吉川家の宝を見せる史料館。",
+    "en": "Over the bridge lies the old estate of the Kikkawa lords: Kin’unkaku reflected in the moat, samurai-house gates, and a museum of the family’s treasures."
+   },
+   "caution": {
+    "ja": "吉川史料館は水曜休み（祝日なら翌日）",
+    "en": "Kikkawa Museum closed Wednesdays (day after if a holiday)"
+   },
+   "lat": 34.16987,
+   "lng": 132.17559,
+   "text": {
+    "ja": "橋を渡って、吉香公園（きっこうこうえん）と吉川史料館\n\n錦帯橋を山側へ渡って（往復券の「行き」）、吉香公園へ。お堀と錦雲閣を見て、吉川史料館へ。\n\n・錦帯橋を山側へ渡って、まっすぐ5分ほどで吉香公園。お堀のまわりに錦雲閣、香川家の長屋門、旧目加田家住宅などがあります。\n・吉川史料館は、800年続く吉川家に伝わる約7,000点（国宝の太刀「狐ヶ崎（きつねがさき）」など）を、年4回の展示替えで順に見せる史料館です。9:00〜17:00（最終入館16:30）、大人700円・大学高校生500円・小中学生300円。水曜休み（祝日なら翌日）、年末〜1月1日と展示替え（年4回）も休みです。\n・秋は、公園の奥の紅葉谷公園（もみじだにこうえん）の紅葉もおすすめです（岩国市）。\n・公園の奥にロープウエーの山麓駅と、シロヘビの館があります。\n\nおすすめ訪問時間：12:00〜12:50",
+    "en": "Across the bridge: Kikko Park and the Kikkawa Museum\n\nCross to the hill side (the outward half of your ticket) and walk to Kikko Park: the moat and Kin’unkaku, then the Kikkawa Museum.\n\n• Cross to the hill side and walk straight on for about 5 minutes to Kikko Park. Around the moat are Kin’unkaku, the Nagaya gate of the Kagawa family and the Mekata samurai house.\n• The Kikkawa Historical Museum holds some 7,000 items handed down over 800 years in the Kikkawa family, including the National Treasure sword Kitsunegasaki, shown in turn through four exhibitions a year: 9:00–17:00 (last entry 16:30), ¥700 adults, ¥500 high school and university students, ¥300 children. Closed Wednesdays (the next day if a holiday), from the end of the year to 1 January, and for exhibit changes four times a year.\n• In autumn, Momijidani Park at the back of the park is a good place for the leaves (Iwakuni City).\n• The ropeway’s lower station and the White Snake Museum are at the far end of the park.\n\nRecommended visit time: 12:00–12:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "吉香公園",
+      "en": "Kikko Park"
+     },
+     "lat": 34.16987,
+     "lng": 132.17559,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E9%A6%99%E5%85%AC%E5%9C%92%20%E5%B2%A9%E5%9B%BD"
+    },
+    {
+     "label": {
+      "ja": "吉川史料館",
+      "en": "Kikkawa Historical Museum"
+     },
+     "lat": 34.17045,
+     "lng": 132.17771,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E5%B7%9D%E5%8F%B2%E6%96%99%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "吉川史料館 利用案内",
+      "en": "Kikkawa Historical Museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kikkawa7.or.jp/usage/",
+      "en": "https://www.kikkawa7.or.jp/usage/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "1月12日〜2月19日はロープウエーと岩国城が休み",
+      "en": "Ropeway and castle closed 12 Jan – 19 Feb"
+     },
+     "text": {
+      "ja": "岩国城ロープウエーと岩国城（天守）は、12か月検査・工事のため2027年1月12日（火）〜2月19日（金）は終日休みです（岩国市）。この期間は、橋と吉香公園、吉川史料館、シロヘビの館をゆっくり回ってください。",
+      "en": "The Iwakuni Castle Ropeway and the castle keep are closed all day from Tuesday 12 January to Friday 19 February 2027 for the annual inspection and works (Iwakuni City). On those days, take your time on the bridge, in Kikko Park, at the Kikkawa Museum and the White Snake Museum."
+     },
+     "from": "2026-12-24",
+     "to": "2027-02-19",
+     "url": "https://kankou.iwakuni-city.net/%e5%b2%a9%e5%9b%bd%e5%9f%8e%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a8%e3%83%bc%e9%81%8b%e4%bc%91%e6%97%a5%e5%8f%8a%e3%81%b3%e5%b2%a9%e5%9b%bd%e5%9f%8e%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "吉川史料館 9:00〜17:00（入館16:30まで）",
+       "en": "Kikkawa Museum 9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "吉川史料館 水曜（祝日なら翌日）、年末〜1月1日、展示替え",
+       "en": "Kikkawa Museum: Wednesdays (next day if a holiday), end of year to 1 Jan, exhibit changes"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "吉川史料館 大人700円",
+       "en": "Kikkawa Museum ¥700 adults"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "吉川史料館の時間・料金・休みは史料館の公式サイト、収蔵品は山口県観光サイトで確かめました。",
+     "en": "Kikkawa Museum hours, fees and closing days from its official website; the collection from the Yamaguchi tourism site."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kikko-w1.jpg",
+     "credit": {
+      "author": "Yu-ki-na",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kin-un-kaku.JPG"
+     }
+    },
+    {
+     "file": "kikko-w2.jpg",
+     "credit": {
+      "author": "EclipsedL",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:240518_Kikko_Park.jpg"
+     }
+    },
+    {
+     "file": "kikko-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Moat_of_Iwakuni_Castle_and_Kinunkaku_Hall_in_Kikko_Shrine.jpg"
+     }
+    },
+    {
+     "file": "kikko-w4.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagayamon_Gate_of_Kagawa_Family_in_Kikko_Park.jpg"
+     }
+    },
+    {
+     "file": "kikko-w5.jpg",
+     "credit": {
+      "author": "Umako",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Kikkawa_Historical_Museum.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "castle",
+   "name": {
+    "ja": "ロープウエーで岩国城（いわくにじょう）へ",
+    "en": "Up to Iwakuni Castle by ropeway"
+   },
+   "kind": {
+    "ja": "ロープウエー・城（往復900円＋天守350円）",
+    "en": "Ropeway and castle (¥900 return + ¥350)"
+   },
+   "blurb": {
+    "ja": "3分のロープウエーで、標高約200mの城山へ。天守の上から、川をまたぐ錦帯橋と城下町、晴れた日は瀬戸内海の島々と宮島まで。",
+    "en": "A 3-minute ropeway up the 200 m castle hill. From the top of the keep: the bridge across the river, the old town, and on a clear day the Inland Sea islands as far as Miyajima."
+   },
+   "caution": {
+    "ja": "ロープウエーは15分おき・最終17:00、天守の入館は16:30まで",
+    "en": "Ropeway every 15 min, last 17:00; keep last entry 16:30"
+   },
+   "lat": 34.17525,
+   "lng": 132.17427,
+   "text": {
+    "ja": "ロープウエーで岩国城（いわくにじょう）へ\n\n13:00の便で上がって、天守の上から錦帯橋を見下ろします。14:00か14:15の便で下ります。\n\n・ロープウエーは吉香公園の奥の山麓駅から。9:00〜17:00、毎時0・15・30・45分発、約3分。往復 大人900円・小学生400円、片道 大人500円（2026年9月1日から）。\n・岩国城は、1608年に吉川広家が築いた山城。一国一城令で7年後に取り壊され、いまの天守は1962年の再建です。中は錦帯橋の精密な模型や武具の展示、最上階が展望台です（岩国市）。\n・天守は9:00〜16:45（入館16:30まで）、大人350円・小学生200円。橋・ロープウエー・天守のセット券（大人1,550円）は錦帯橋の料金所で。\n・天守のそばには、築いたころの天守台の石垣が残っています。\n\nおすすめ訪問時間：13:00〜14:15",
+    "en": "Up to Iwakuni Castle by ropeway\n\nRide up at 13:00 and look down on the bridge from the top of the keep. Come down on the 14:00 or 14:15 car.\n\n• The ropeway leaves from the lower station at the back of Kikko Park: 9:00–17:00, departures at :00, :15, :30 and :45, about 3 minutes. Return ¥900 adults, ¥400 children; one way ¥500 adults (from 1 Sep 2026).\n• Kikkawa Hiroie built the hilltop castle in 1608; it was pulled down seven years later under the “one castle per province” order, and the present keep was rebuilt in 1962. Inside are a detailed model of the bridge and arms and armour; the top floor is a lookout (Iwakuni City).\n• The keep is open 9:00–16:45 (last entry 16:30): ¥350 adults, ¥200 children. The set ticket (bridge, ropeway, keep: ¥1,550) is sold at the bridge booth.\n• Near the keep, the stone base of the original keep survives.\n\nRecommended visit time: 13:00–14:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "岩国城ロープウエー 山麓駅",
+      "en": "Iwakuni Castle Ropeway, lower station"
+     },
+     "lat": 34.17125,
+     "lng": 132.17535,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E5%9F%8E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%83%BC%20%E5%B1%B1%E9%BA%93%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "岩国城",
+      "en": "Iwakuni Castle"
+     },
+     "lat": 34.17525,
+     "lng": 132.17427,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E5%9F%8E"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "岩国城ロープウエー（岩国市）",
+      "en": "Iwakuni Castle Ropeway (Iwakuni City, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou.iwakuni-city.net/ropeway.html",
+      "en": "https://kankou.iwakuni-city.net/ropeway.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "岩国城（岩国市）",
+      "en": "Iwakuni Castle (Iwakuni City, Japanese)"
+     },
+     "url": {
+      "ja": "https://kankou.iwakuni-city.net/iwakunijyo.html",
+      "en": "https://kankou.iwakuni-city.net/iwakunijyo.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "1月12日〜2月19日はロープウエーと岩国城が休み",
+      "en": "Ropeway and castle closed 12 Jan – 19 Feb"
+     },
+     "text": {
+      "ja": "岩国城ロープウエーと岩国城（天守）は、12か月検査・工事のため2027年1月12日（火）〜2月19日（金）は終日休みです（岩国市）。この期間は、橋と吉香公園、吉川史料館、シロヘビの館をゆっくり回ってください。",
+      "en": "The Iwakuni Castle Ropeway and the castle keep are closed all day from Tuesday 12 January to Friday 19 February 2027 for the annual inspection and works (Iwakuni City). On those days, take your time on the bridge, in Kikko Park, at the Kikkawa Museum and the White Snake Museum."
+     },
+     "from": "2026-12-24",
+     "to": "2027-02-19",
+     "url": "https://kankou.iwakuni-city.net/%e5%b2%a9%e5%9b%bd%e5%9f%8e%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a8%e3%83%bc%e9%81%8b%e4%bc%91%e6%97%a5%e5%8f%8a%e3%81%b3%e5%b2%a9%e5%9b%bd%e5%9f%8e%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4.html"
+    },
+    {
+     "head": {
+      "ja": "ロープウエーと岩国城の休み",
+      "en": "Ropeway and castle closing days"
+     },
+     "text": {
+      "ja": "12月23日と12月31日は14:00から運休・休館。2027年は3月16日が14:00から、4月22日・5月27日・6月30日・7月15日・8月31日・9月30日・10月28日・11月30日が終日休みです（岩国市、2026年11月5日更新）。",
+      "en": "Closed from 14:00 on 23 and 31 December. In 2027: from 14:00 on 16 March, and all day on 22 April, 27 May, 30 June, 15 July, 31 August, 30 September, 28 October and 30 November (Iwakuni City, updated 5 Nov 2026)."
+     },
+     "from": "2026-11-30",
+     "to": "2027-12-31",
+     "url": "https://kankou.iwakuni-city.net/%e5%b2%a9%e5%9b%bd%e5%9f%8e%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a8%e3%83%bc%e9%81%8b%e4%bc%91%e6%97%a5%e5%8f%8a%e3%81%b3%e5%b2%a9%e5%9b%bd%e5%9f%8e%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ab%e3%81%a4.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "ropeway",
+      "text": {
+       "ja": "9:00〜17:00 毎時0・15・30・45分発、往復 大人900円",
+       "en": "9:00–17:00, every :00/:15/:30/:45, ¥900 return"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "天守 9:00〜16:45（入館16:30まで）",
+       "en": "Keep 9:00–16:45 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "天守 大人350円・小学生200円",
+       "en": "Keep ¥350 adults, ¥200 children"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは岩国市観光振興課のページ（ロープウエー・岩国城・運休日、2026年11月5日更新）で確かめました。",
+     "en": "Hours, fees and closing days from Iwakuni City’s pages (ropeway, castle and closing days, updated 5 Nov 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Hideto KOBAYASHI from Machida, Tokyo",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hashi_%288685392450%29.jpg"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "Tzu-hsun Hsu",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Castle_Ropeway_01.jpg"
+     }
+    },
+    {
+     "file": "castle-w3.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Castle_ropeway_red_carrier.jpg"
+     }
+    },
+    {
+     "file": "castle-w4.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_Tenshu_of_Iwakuni_Castle_%28south%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "shirohebi",
+   "name": {
+    "ja": "岩国シロヘビの館",
+    "en": "Iwakuni White Snake Museum"
+   },
+   "kind": {
+    "ja": "資料館（200円）",
+    "en": "Museum (¥200)"
+   },
+   "blurb": {
+    "ja": "岩国で大切に守られてきた、真っ白なヘビ（天然記念物）。ロープウエーの山麓駅の前で、生きたシロヘビを見られます。",
+    "en": "Iwakuni’s pure-white snakes, a protected natural monument. Right by the ropeway station, you can see them alive."
+   },
+   "lat": 34.17103,
+   "lng": 132.17571,
+   "text": {
+    "ja": "岩国シロヘビの館\n\nロープウエーを降りたら、山麓駅の前。\n\n・白いヘビは、ねずみから米蔵を守ってきたとして大切にされ、いつのころからか弁財天と結びつけられて、岩国のあちこちに白蛇のお堂やほこらが作られました。いまは金運・商売繁盛の神様としてもお参りされています（岩国市）。\n・9:00〜17:00、年中無休。大人200円・小中学生100円（岩国白蛇保存会）。\n・館の中では、白いヘビの歴史や生き方を模型や映像で紹介しています。\n\nおすすめ訪問時間：14:15〜14:40",
+    "en": "Iwakuni White Snake Museum\n\nRight in front of the lower ropeway station.\n\n• White snakes were cherished for protecting rice stores from mice, came to be linked with the goddess Benzaiten, and small shrines to them stand all over Iwakuni; today people also pray to them for wealth and business luck (Iwakuni City).\n• 9:00–17:00, open every day. ¥200 adults, ¥100 children (Iwakuni White Snake Preservation Society).\n• Models and videos explain the snakes’ history and life.\n\nRecommended visit time: 14:15–14:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "岩国シロヘビの館",
+      "en": "Iwakuni White Snake Museum"
+     },
+     "lat": 34.17103,
+     "lng": 132.17571,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E3%82%B7%E3%83%AD%E3%83%98%E3%83%93%E3%81%AE%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "岩国白蛇保存会",
+      "en": "Iwakuni White Snake Preservation Society (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.shirohebi.com/location.html",
+      "en": "https://www.shirohebi.com/location.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00、年中無休",
+       "en": "9:00–17:00, open daily"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人200円・小中学生100円",
+       "en": "¥200 adults, ¥100 children"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と料金は岩国白蛇保存会の公式サイト、白蛇のいわれは岩国市観光振興課のページで確かめました。",
+     "en": "Hours and fees from the Iwakuni White Snake Preservation Society; background from Iwakuni City."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "shirohebi-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_White_Snake_Museum.jpg"
+     }
+    },
+    {
+     "file": "shirohebi-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:White_snake_in_Iwakuni_White_Snake_Museum_3.jpg"
+     }
+    },
+    {
+     "file": "shirohebi-w3.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20100724_White_Snake_Iwakuni_5288.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "yoru",
+   "name": {
+    "ja": "たもとの温泉と、夕暮れ・夜の錦帯橋",
+    "en": "A hot bath, then the bridge at dusk and lit up"
+   },
+   "kind": {
+    "ja": "温泉・夕方〜夜（照明は22:00まで）",
+    "en": "Hot spring, evening (lit until 22:00)"
+   },
+   "blurb": {
+    "ja": "日が傾くと木のアーチに影が落ち、日が沈むと明かりが入ります。待つあいだは、たもとの日帰り温泉で温まって。",
+    "en": "As the sun drops, shadows fall across the wooden arches; after sunset the lights come on. While you wait, warm up in the day spa by the bridge."
+   },
+   "caution": {
+    "ja": "温泉は金・土・祝日・祝前日は17:00まで（受付16:00）",
+    "en": "Spa: Fri, Sat, holidays and holiday eves until 17:00 (last entry 16:00)"
+   },
+   "lat": 34.1674,
+   "lng": 132.179,
+   "text": {
+    "ja": "たもとの温泉と、夕暮れ・夜の錦帯橋\n\n14:45ごろ錦帯橋を町側へ戻って（往復券の「帰り」）、温泉で温まります。金・土・祝日・祝前日は受付が16:00まで。日の入りの少し前に河原へ。12月は17:00ごろ日が沈み、明かりが入ります。晩ごはんをたもとで食べて、19:11のバスで岩国駅へ。夏は日の入りが19:20ごろなので、晩ごはんのあとに橋を見て、20:42のバス（岩国21:33発→広島22:22）で。\n\n・錦帯橋温泉「いつつばしの里」（岩国国際観光ホテル）：日帰り入浴は11:00から、日〜木曜は22:00まで（最終受付21:00）、金・土・祝日・祝前日は17:00まで（最終受付16:00）。大人1,700円・子ども800円（タオル・バスタオル付き）、ホテルのレストランで1人2,000円以上食べた人は大人900円。入湯税150円が別。露天風呂とサウナがあります。\n・タトゥーの決まりは、ホテルの公式サイトに書かれていません（要確認）。\n・日の入りは、12月はじめが17:00ごろ、6月は19:20ごろ（広島、国立天文台）。橋の照明は22:00まで。季節や曜日で色の変わるライトアップは、例年3月下旬〜5月末と8月上旬〜1月下旬です（山口県観光サイト）。\n・晩ごはんは、お昼と同じ錦帯橋ダイニング桜（17:00〜21:30、L.O.20:30、水曜休み）で。\n・錦帯橋から岩国駅へのバス（約15分）：18:17・18:42・19:11・19:38・20:07・20:42、最終21:17（いわくにバス）。\n\nおすすめ訪問時間：15:00〜19:10（12月）",
+    "en": "A hot bath, then the bridge at dusk and lit up\n\nCross back to the town side around 14:45 (the return half of your ticket) and soak in the spa; on Fridays, Saturdays, holidays and holiday eves the last entry is 16:00. Go down to the riverbed just before sunset: in December the sun sets around 17:00 and the lights come on. Have dinner by the bridge, then take the 19:11 bus to Iwakuni Station. In summer the sun sets around 19:20: look at the bridge after dinner and take the 20:42 bus (Iwakuni 21:33 → Hiroshima 22:22).\n\n• Kintaikyo Onsen “Itsutsubashi no Sato” (Iwakuni Kokusai Kanko Hotel): day bathing from 11:00, until 22:00 Sunday–Thursday (last entry 21:00) and until 17:00 on Fridays, Saturdays, holidays and holiday eves (last entry 16:00). ¥1,700 adults, ¥800 children, towels included; ¥900 for adults who spent ¥2,000 or more at the hotel restaurants. Bathing tax ¥150 extra. Open-air baths and saunas.\n• The hotel’s website says nothing about tattoos (please check).\n• Sunset is around 17:00 in early December and around 19:20 in June (Hiroshima, National Astronomical Observatory). The bridge is lit until 22:00. The colour light-up, which changes with the season and day, usually runs from late March to the end of May and from early August to late January (Yamaguchi tourism site).\n• For dinner, Kintaikyo Dining Sakura again (17:00–21:30, last order 20:30, closed Wednesdays).\n• Buses from Kintaikyo to Iwakuni Station (about 15 min): 18:17, 18:42, 19:11, 19:38, 20:07, 20:42, last 21:17 (Iwakuni Bus).\n\nRecommended visit time: 15:00–19:10 (December)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "岩国国際観光ホテル（錦帯橋温泉）",
+      "en": "Iwakuni Kokusai Kanko Hotel (Kintaikyo Onsen)"
+     },
+     "lat": 34.16829,
+     "lng": 132.17989,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A9%E5%9B%BD%E5%9B%BD%E9%9A%9B%E8%A6%B3%E5%85%89%E3%83%9B%E3%83%86%E3%83%AB"
+    },
+    {
+     "label": {
+      "ja": "錦帯橋",
+      "en": "Kintaikyo Bridge"
+     },
+     "lat": 34.16764,
+     "lng": 132.17832,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%AF%E6%A9%8B"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "錦帯橋温泉 いつつばしの里",
+      "en": "Kintaikyo Onsen (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iwakunikankohotel.co.jp/onsen/",
+      "en": "https://www.iwakunikankohotel.co.jp/onsen/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "錦帯橋ライトアップ（山口県観光サイト）",
+      "en": "Kintaikyo light-up (Yamaguchi tourism)"
+     },
+     "url": {
+      "ja": "https://yamaguchi-tourism.jp/event/detail_17430.html",
+      "en": "https://yamaguchi-tourism.jp/event/detail_17430.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "いわくにバス（時刻表・運賃）",
+      "en": "Iwakuni Bus (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iwakuni-bus.com/",
+      "en": "https://www.iwakuni-bus.com/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日帰り入浴 日〜木 11:00〜22:00（受付21:00まで）、金・土・祝・祝前日 11:00〜17:00（受付16:00まで）",
+       "en": "Day bathing Sun–Thu 11:00–22:00 (last 21:00); Fri, Sat, holidays, holiday eves 11:00–17:00 (last 16:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,700円（食事2,000円以上で900円）＋入湯税150円",
+       "en": "¥1,700 adults (¥900 with a ¥2,000 meal) + ¥150 tax"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "tattoo",
+      "text": {
+       "ja": "公式サイトに記載なし（要確認）",
+       "en": "Not stated on the official site (please check)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "light",
+      "text": {
+       "ja": "橋の照明は22:00まで。色の変わるライトアップは例年3月下旬〜5月末・8月上旬〜1月下旬",
+       "en": "Bridge lit until 22:00; colour light-up usually late Mar–May and early Aug–late Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "温泉はホテルの公式サイト、ライトアップは岩国市と山口県観光サイト、日の入りは国立天文台、バスはいわくにバスの公式の時刻データで確かめました。写真は Wikimedia Commons。",
+     "en": "Spa from the hotel’s website; light-up from Iwakuni City and the Yamaguchi tourism site; sunset from the National Astronomical Observatory; buses from Iwakuni Bus’s official data. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "yoru-w1.jpg",
+     "credit": {
+      "author": "Urashimataro",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni-Kintaikyo_Night.jpg"
+     }
+    },
+    {
+     "file": "yoru-w2.jpg",
+     "credit": {
+      "author": "M.poyn",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_festival_at_night.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "miyajima",
+   "name": {
+    "ja": "帰りに宮島口で降りて、夕暮れの大鳥居",
+    "en": "On the way back: the great torii at dusk on Miyajima"
+   },
+   "kind": {
+    "ja": "寄り道（JR 330円＋船200円）",
+    "en": "Detour (JR ¥330 + ferry ¥200)"
+   },
+   "blurb": {
+    "ja": "広島へ戻る電車の途中、宮島口で降りて船で10分。日が沈むころの大鳥居に寄ってから帰ります。",
+    "en": "Get off at Miyajimaguchi on the way back to Hiroshima and take the 10-minute ferry to see the great torii as the sun goes down."
+   },
+   "lat": 34.2962,
+   "lng": 132.3211,
+   "text": {
+    "ja": "帰りに宮島口で降りて、夕暮れの大鳥居\n\n温泉と夜の錦帯橋のかわりに。14:45ごろ橋を戻って、15:57のバスまでは河原をもう一度歩くか、たもとでひと休み。宮島に17:05ごろ着いて、日が沈んだあとの大鳥居を見ます。\n\n・錦帯橋15:57のバスで岩国駅16:12、16:22のJR（平日も土日も）で宮島口16:44（IC 330円）。宮島口駅からフェリー乗り場までは歩いて5分。\n・JR西日本宮島フェリーは、宮島口発17:55まで15分おき、約10分、200円。島に入るときに宮島訪問税100円が別にかかります。交通系ICカードで乗れます。\n・12月の日の入りは17:00ごろ。大鳥居のライトアップは日没30分後から23:00まで（宮島観光協会）。厳島神社の門は12月は17:00に閉まるので、夜は外から見ます。\n・帰りはフェリー（宮島発18:10・18:25・18:45など）で宮島口へ、宮島口18:32（土日祝18:31）か18:47（18:46）のJRで広島19:01・19:15ごろ。\n・宮島を1日かけて回るなら、宮島のマップへ。\n\nおすすめ訪問時間：17:05〜18:10（12月）",
+    "en": "On the way back: the great torii at dusk on Miyajima\n\nInstead of the spa and the bridge at night: cross back around 14:45, walk the riverbed again or rest by the bridge, and take the 15:57 bus to Iwakuni Station. You reach Miyajima around 17:05, just after sunset.\n\n• Take the 15:57 bus from Kintaikyo to Iwakuni Station (16:12) and the 16:22 JR train (every day) to Miyajimaguchi (16:44, IC ¥330). The ferry pier is 5 minutes’ walk.\n• JR Miyajima Ferry sails every 15 minutes from Miyajimaguchi until 17:55, about 10 minutes, ¥200, plus the ¥100 Miyajima visitor tax. IC cards are accepted.\n• Sunset in December is around 17:00; the torii is lit from 30 minutes after sunset until 23:00 (Miyajima Tourist Association). The shrine gate closes at 17:00 in December, so in the evening you look from outside.\n• Back by ferry (from Miyajima at 18:10, 18:25, 18:45 and others), then JR from Miyajimaguchi at 18:32 (weekends 18:31) or 18:47 (18:46), reaching Hiroshima around 19:01 or 19:15.\n• To spend a whole day on the island, see the Miyajima map.\n\nRecommended visit time: 17:05–18:10 (December)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宮島口桟橋（フェリー乗り場）",
+      "en": "Miyajimaguchi ferry pier"
+     },
+     "lat": 34.3111,
+     "lng": 132.30523,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%B3%B6%E5%8F%A3%20%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E3%81%AE%E3%82%8A%E3%81%B0%20%E6%97%85%E5%AE%A2%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB"
+    },
+    {
+     "label": {
+      "ja": "御笠浜（大鳥居の正面の浜）",
+      "en": "Mikasa-no-hama beach (facing the torii)"
+     },
+     "lat": 34.2962,
+     "lng": 132.3211,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E7%AC%A0%E6%B5%9C%20%E5%AE%AE%E5%B3%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "宮島の1日マップ",
+      "en": "Miyajima day map"
+     },
+     "url": {
+      "ja": "../miyajima/",
+      "en": "../miyajima/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR西日本宮島フェリー 時刻表",
+      "en": "JR Miyajima Ferry timetable"
+     },
+     "url": {
+      "ja": "https://jr-miyajimaferry.co.jp/timetable",
+      "en": "https://jr-miyajimaferry.co.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "宮島観光協会 潮見表",
+      "en": "Miyajima tide table (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.miyajima.or.jp/sio/sio01.html",
+      "en": "https://www.miyajima.or.jp/sio/sio01.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "岩国16:22→宮島口16:44 330円",
+       "en": "Iwakuni 16:22 → Miyajimaguchi 16:44, ¥330"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "ferry",
+      "text": {
+       "ja": "宮島口→宮島 約10分 200円＋宮島訪問税100円",
+       "en": "Miyajimaguchi → Miyajima about 10 min, ¥200 + ¥100 visitor tax"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "大鳥居のライトアップ 日没30分後〜23:00",
+       "en": "Torii lit 30 min after sunset – 23:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車は乗換案内（2026年12月3日・5日）、フェリーはJR西日本宮島フェリーの時刻表、ライトアップは宮島観光協会で確かめました。写真は2023年8月21日の夕方と2024年12月の宮島。",
+     "en": "Trains from a route planner (3 and 5 Dec 2026), ferries from JR Miyajima Ferry’s timetable, light-up from the Miyajima Tourist Association. Photos: Miyajima on the evening of 21 August 2023 and in December 2024."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "miyajima-1.jpg",
+    "miyajima-2.jpg",
+    "miyajima-3.jpg",
+    "miyajima-4.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "kaeri",
+   "name": {
+    "ja": "岩国駅から広島へ",
+    "en": "Iwakuni Station back to Hiroshima"
+   },
+   "kind": {
+    "ja": "駅（JR 770円）",
+    "en": "Station (JR ¥770)"
+   },
+   "blurb": {
+    "ja": "岩国駅からJRで約50分。最終は23:05発（広島0:01着）。",
+    "en": "About 50 minutes by JR from Iwakuni. The last train leaves at 23:05 (Hiroshima 0:01)."
+   },
+   "lat": 34.1722,
+   "lng": 132.2256,
+   "text": {
+    "ja": "岩国駅から広島へ\n\n19:11のバスで岩国駅19:26、19:46のJRで広島20:37ごろ。\n\n・岩国→広島のJR（約50分、770円）：18:40（広島19:33）、19:46（20:37）、20:14（21:03）、21:33（22:22）、22:09（22:59）、最終23:05（0:01）。平日は18:56（19:47）も。\n・夕暮れを待たずに帰るなら、錦帯橋15:57のバスで岩国駅16:12、16:22のJRで広島17:13ごろ。\n・宮島に寄った日は、宮島口から広島へ（宮島口18:32→広島19:01など）。\n\nおすすめ出発時間：岩国19:46 → 広島20:37",
+    "en": "Iwakuni Station back to Hiroshima\n\nThe 19:11 bus reaches Iwakuni Station at 19:26; the 19:46 train gets to Hiroshima around 20:37.\n\n• JR from Iwakuni to Hiroshima (about 50 min, ¥770): 18:40 (Hiroshima 19:33), 19:46 (20:37), 20:14 (21:03), 21:33 (22:22), 22:09 (22:59), last 23:05 (0:01). Weekdays also 18:56 (19:47).\n• Not waiting for dusk? Take the 15:57 bus from Kintaikyo (Iwakuni Station 16:12) and the 16:22 train, reaching Hiroshima around 17:13.\n• If you stopped at Miyajima, ride back from Miyajimaguchi (e.g. 18:32 → Hiroshima 19:01).\n\nRecommended departure time: Iwakuni 19:46 → Hiroshima 20:37"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR岩国駅",
+      "en": "JR Iwakuni Station"
+     },
+     "lat": 34.1722,
+     "lng": 132.2256,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%B2%A9%E5%9B%BD%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "いわくにバス（時刻表・運賃）",
+      "en": "Iwakuni Bus (timetables, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iwakuni-bus.com/",
+      "en": "https://www.iwakuni-bus.com/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "岩国→広島 770円、最終23:05",
+       "en": "Iwakuni → Hiroshima ¥770, last 23:05"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "錦帯橋→岩国駅 最終21:17",
+       "en": "Kintaikyo → Iwakuni Stn, last bus 21:17"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車は乗換案内（2026年12月3日・5日のダイヤ）、バスはいわくにバスの公式の時刻データで確かめました。",
+     "en": "Trains from a route planner (3 and 5 Dec 2026), buses from Iwakuni Bus’s official timetable data."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kaeri-w1.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iwakuni_Station.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

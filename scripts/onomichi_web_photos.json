@@ -1,0 +1,14 @@
+{
+ "_note": "尾道の1日（onomichi）で使う Wikimedia Commons の写真。ライセンスは Commons の API で確認（2026-11-30）。images/onomichi/<スポットのid>-w<番号>.jpg（長辺1600px・EXIFなし）",
+ "jodoji": [
+  {"file": "jodoji-w1.jpg", "title": "Onomichi Jodoji 05.JPG", "author": "Reggaeman", "license": "CC BY-SA 3.0"},
+  {"file": "jodoji-w2.jpg", "title": "浄土寺 - panoramio.jpg", "author": "たかはし くにお", "license": "CC BY 3.0"},
+  {"file": "jodoji-w3.jpg", "title": "Onomichi Jodoji 11.JPG", "author": "Reggaeman", "license": "CC BY-SA 3.0"}
+ ],
+ "saikokuji": [
+  {"file": "saikokuji-w1.jpg", "title": "西國寺 仁王門.jpg", "author": "Kirin7739", "license": "CC0"},
+  {"file": "saikokuji-w2.jpg", "title": "Saikokuji01s3200.jpg", "author": "663highland", "license": "CC BY 2.5"},
+  {"file": "saikokuji-w3.jpg", "title": "Saikokuji02s3872.jpg", "author": "663highland", "license": "CC BY 2.5"},
+  {"file": "saikokuji-w4.jpg", "title": "Saikokuji05s3200.jpg", "author": "663highland", "license": "CC BY 2.5"}
+ ]
+}

@@ -1,0 +1,1632 @@
+{
+ "id": "toyooka",
+ "course": "late",
+ "_note": "豊岡と出石の1日（豊岡に泊まって。toyooka/ のページ専用。形は eizan-line.json と同じ）。豊岡駅9:49（土日祝10:12）の全但バス→玄武洞公園→直通便11:08（土日祝11:40）→出石12:05（12:30）→皿そば→辰鼓楼→出石城跡→永楽館→出石15:33→豊岡駅16:08→カバンストリート→ふれあい公設市場で晩ごはん。コウノトリの郷・夜の城崎・夏の竹野浜は選んだときだけ。写真は豊岡駅・ふれあい公設市場・Hostel Act・竹野浜・城崎温泉がオーナーの写真、玄武洞・コウノトリの郷・出石・永楽館・カバンストリートは Wikimedia Commons（一覧は scripts/toyooka_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_toyooka_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "豊岡の朝",
+    "en": "Morning in Toyooka"
+   },
+   "title": {
+    "ja": "バスで玄武洞へ（またはコウノトリの郷へ）",
+    "en": "By bus to Genbudo (or the stork park)"
+   }
+  },
+  {
+   "first": 4,
+   "last": 7,
+   "area": {
+    "ja": "出石",
+    "en": "Izushi"
+   },
+   "title": {
+    "ja": "皿そばのお昼と、時計台の城下町",
+    "en": "Sara-soba lunch and the clock-tower town"
+   }
+  },
+  {
+   "first": 8,
+   "last": 9,
+   "area": {
+    "ja": "夕方と夜の豊岡",
+    "en": "Toyooka in the evening"
+   },
+   "title": {
+    "ja": "かばんの通りと、のれんの市場",
+    "en": "Bag street and the lantern-lit market"
+   }
+  },
+  {
+   "first": 10,
+   "last": 11,
+   "area": {
+    "ja": "足をのばすなら",
+    "en": "If you want more"
+   },
+   "title": {
+    "ja": "夜の城崎温泉、夏の竹野浜",
+    "en": "Kinosaki at night, Takeno beach in summer"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 9
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。豊岡駅は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "defaultPicks": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "any": [
+      3
+     ],
+     "andAny": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "朝はコウノトリの郷か玄武洞のどちらか1つです。両方を選ぶと時間が合いません。コウノトリの郷にするなら、玄武洞を外してください（帰りは11:20のバスで豊岡駅、土日祝は12:00の直通便、平日は12:50のバスで出石へ）。",
+     "en": "In the morning it’s either the stork park or Genbudo, not both. For the stork park, drop Genbudo (bus back 11:20, then the 12:00 direct bus to Izushi on weekends or the 12:50 bus on weekdays)."
+    }
+   },
+   {
+    "spot": 2,
+    "rule": {
+     "any": [
+      2
+     ],
+     "none": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "text": {
+     "ja": "出石へ行かない日は、玄武洞公園から城崎温泉駅へもバスで出られます（平日12:07、土日祝12:32発、330円）。豊岡駅へ戻るバスは平日13:11、毎日13:45。",
+     "en": "Not going to Izushi? Buses also run from Genbudo-koen on to Kinosaki Onsen Station (12:07 weekdays, 12:32 weekends, ¥330). Buses back to Toyooka Station: 13:11 weekdays, 13:45 daily."
+    }
+   },
+   {
+    "spot": 11,
+    "rule": {
+     "any": [
+      11
+     ],
+     "andAny": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "text": {
+     "ja": "竹野浜は出石と同じ日には回れません。竹野浜の日は、出石の4つ（皿そば・辰鼓楼・城跡・永楽館）を外してください。",
+     "en": "Takeno beach and Izushi don’t fit in one day. On a beach day, drop the four Izushi stops (soba, clock tower, castle ruins, Eirakukan)."
+    }
+   },
+   {
+    "spot": 8,
+    "rule": {
+     "any": [
+      10
+     ]
+    },
+    "text": {
+     "ja": "城崎へ行く日も、カバンストリートは閉まる17:30まで歩けます。そのあと市場の通りを抜けて豊岡駅へ（12分ほど）、18:40の電車に乗ります。",
+     "en": "Going on to Kinosaki: you can still browse Caban Street until it closes at 17:30, then walk through the market to the station (about 12 minutes) for the 18:40 train."
+    }
+   },
+   {
+    "spot": 7,
+    "rule": {
+     "any": [
+      7
+     ]
+    },
+    "text": {
+     "ja": "永楽館は木曜休み。木曜は家老屋敷（水曜休み）と町歩きをゆっくりどうぞ。",
+     "en": "Eirakukan is closed on Thursdays; on Thursdays take your time at Karo Yashiki (closed Wednesdays) and in the streets."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "any": [
+      10
+     ]
+    },
+    "text": {
+     "ja": "城崎へ行く日は、晩ごはんも城崎で。市場の通りへは、城崎21:33の最終で豊岡に戻ってから（21:47着、駅から歩いて6分）。",
+     "en": "On a Kinosaki evening, eat there too, and walk back through the market after the last train (Kinosaki 21:33, Toyooka 21:47, 6 minutes on foot)."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/toyooka/",
+ "sources": [
+  {
+   "what": "全但バス 一般路線バス（時刻表・運賃表の一覧）",
+   "url": "https://www.zentanbus.co.jp/local_bus/",
+   "saw": "時刻は2026年11月1日改正。運行記号：土×＝平日のみ、㊏㊐＝土日祝・お盆・年末年始のみ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス バスの乗り方",
+   "url": "https://www.zentanbus.co.jp/beginner/",
+   "saw": "ICOCAやSuicaなどの交通系ICカードは使えない。現金のみ。運賃箱は両替式でおつりは出ない。両替できるのは小銭と1000円札だけ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 日和山線（城崎→豊岡）・八鹿豊岡線（豊岡→城崎）時刻表",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-1_hiyoriyama-yokatoyooka_20261101.png",
+   "saw": "豊岡駅→玄武洞公園：平日9:49→10:04、土日祝10:12→10:27（1-A）、ほかに平日11:52→12:07、土日祝12:15・13:15・14:30発の直通便など。玄武洞公園→豊岡駅：平日11:08（直通便）・13:11、毎日13:45、土日祝9:50・10:30・11:40・14:35",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 城崎出石直通便 時刻表",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-1_kinosaki-izushi_20261101.png",
+   "saw": "城崎→出石：平日 玄武洞公園11:08→豊岡駅11:28→出石12:05。土日祝 玄武洞公園9:50・10:30・11:40→出石10:40・11:20・12:30。出石→城崎：平日14:30、土日祝11:50・12:50・14:05。運賃は降車時に現金、交通系ICカード不可。城崎温泉駅－出石800円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 豊岡出石線 時刻表",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-2_toyooka-izushi_20261101.png",
+   "saw": "出石→豊岡駅：13:38→14:13、15:33→16:08、16:05→16:30、17:30→18:00、17:38→18:13（毎日）。豊岡駅→出石：平日12:50→13:20、土日祝12:00→12:30（直通便）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 城崎出石線 運賃表（2025年10月1日）",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/f-01_kinosaki-izushi_20251001.png",
+   "saw": "玄武洞公園－豊岡駅370円、玄武洞公園－出石740円、出石－豊岡駅630円、玄武洞公園－城崎温泉駅330円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 団地バス線 時刻表（2025年4月1日改正）",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2025/03/t-7_danchibus_20250401.png",
+   "saw": "豊岡駅9:30→コウノトリの郷公園9:45（毎日）。コウノトリの郷公園11:20→豊岡駅11:35、12:50→13:05、14:00→14:15（毎日）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "全但バス 団地バス線 運賃表",
+   "url": "https://www.zentanbus.co.jp/wp-content/uploads/2025/02/f-07_danchibus_20250301.png",
+   "saw": "豊岡駅－コウノトリの郷公園290円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "玄武洞公園 公式サイト",
+   "url": "https://genbudo-park.jp/",
+   "saw": "9:00〜17:00（16:30以降は入園不可）。休園日12/29〜1/3（2026/12/29・30、2027/1/2・3は臨時開園）。大人500円・学生300円。ガイド（2洞を30分ほど）1名2,000円・要予約",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "玄武洞公園 休園日のお知らせ（令和8年度12月〜2月）",
+   "url": "https://genbudo-park.jp/information/%e4%bc%91%e5%9c%92%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%88%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a612%e6%9c%88%ef%bd%9e2%e6%9c%88%ef%bc%89/",
+   "saw": "休園日 12/31、1/1、1/13、1/20、1/27、2/3",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "玄武洞公園 キャッシュレスの取り扱い",
+   "url": "https://genbudo-park.jp/information/%e7%8e%84%e6%ad%a6%e6%b4%9e%e5%85%ac%e5%9c%92%e3%80%80%e3%82%ad%e3%83%a3%e3%83%83%e3%82%b7%e3%83%a5%e3%83%ac%e3%82%b9%e3%81%ae%e5%8f%96%e3%82%8a%e6%89%b1%e3%81%84%e9%96%8b%e5%a7%8b%e3%81%ab%e3%81%a4/",
+   "saw": "2026年3月7日から入園料はクレジットカード・電子マネー（iD・WAON・交通系・PiTaPa）が使える。ガイド料金は現金のみ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "但馬國出石観光協会 出石皿そば巡り",
+   "url": "https://www.izushi.co.jp/sobameguri/",
+   "saw": "巾着セット2,000円（税別）、永楽通宝3枚で3軒、1軒で1人前（3皿）。販売はいずしトラベルサービス（いずし観光センター内）。38店舗で使える。永楽館 9:30〜17:00（最終入館16:30）木曜休み。いずし観光センター 8:30〜17:00 年中無休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "但馬國出石観光協会 出石そば屋一覧",
+   "url": "https://www.izushi.co.jp/sobamap/",
+   "saw": "店ごとに時間と休みが違う（例：いずし堂本店 9:00〜17:00 年中無休、そば処出石城 10:00〜18:00 不定休、近又 10:00〜15:00 不定休）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "但馬國出石観光協会 出石家老屋敷",
+   "url": "https://www.izushi.co.jp/karouyasiki/",
+   "saw": "9:30〜17:00（最終入館16:30）、水曜・1/1・11/3・12/31休み。大人200円、高校・大学生120円、中学生以下無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "県民だより兵庫 2026年1月号（コウノトリの郷公園）",
+   "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2601.html",
+   "saw": "県立コウノトリの郷公園（豊岡市祥雲寺128）。人工繁殖を進め2005年に放鳥。2025年6月に全国の野外生息数が500羽を超えた",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Visit Kinosaki（豊岡の町なかの1日）",
+   "url": "https://visitkinosaki.com/trip-ideas/kinosaki-plus-1-a-day-in-downtown-toyooka/",
+   "saw": "カバンストリートの貸自転車でコウノトリの郷公園まで片道15分。まわりの田んぼで野生のコウノトリを見かける。居酒屋はカバンストリートと交わる通りに多い",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Visit Kinosaki（Toyooka Kaban Artisan Avenue）",
+   "url": "https://vnk.visitkinosaki.com/things-to-do/toyooka-kaban-artisan-avenue",
+   "saw": "11:00〜17:30、水曜休み",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "Hostel Act 公式サイト",
+   "url": "https://hostelact.com/room-facility/",
+   "saw": "ドミトリー（5人）1ベッド4,400円、和室の個室Aは1人5,900円から、個室Bは2人12,100円から（素泊まり・税込）。チェックイン15時から（22時以降は夜間受付で追加料金）。1階のもりめ食堂は2026年末まで臨時休業",
+   "checked": "2026-11-20"
+  },
+  {
+   "what": "京都→豊岡 平日 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%BA%AC%E9%83%BD&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:28 特急きのさき13号→福知山で特急こうのとり17号→豊岡19:56。18:28 特急きのさき15号→豊岡20:58。乗車券2,640円＋特別料金2,190円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "京都→豊岡 土曜 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%BA%AC%E9%83%BD&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=05&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ17:28→19:56、18:28→20:58。特別料金2,390円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "豊岡→城崎温泉 平日・土曜 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&to=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89&y=2026&m=12&d=03&hh=16&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:07→16:19、17:29→17:40（普通、200円）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "豊岡→城崎温泉 平日・土曜 夜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&to=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89&y=2026&m=12&d=03&hh=18&m1=0&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:40→18:52、19:03→19:14（普通、200円）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "城崎温泉→豊岡 平日・土曜 夜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=03&hh=20&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "19:42→19:55、21:33→21:47（最終）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "豊岡→竹野 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&to=%E7%AB%B9%E9%87%8E&y=2026&m=12&d=03&hh=10&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "10:56→11:19（普通、330円）。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "竹野→豊岡 平日・土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%AB%B9%E9%87%8E&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=03&hh=16&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:06→16:32、16:52→17:15（普通、330円）。土曜も同じ",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "station",
+   "name": {
+    "ja": "豊岡駅（とよおかえき）から出発",
+    "en": "Start at Toyooka Station"
+   },
+   "kind": {
+    "ja": "駅・バス乗り場",
+    "en": "Station and bus stop"
+   },
+   "blurb": {
+    "ja": "城崎温泉のひとつ手前、コウノトリとかばんの町。駅前から全但バスで、玄武洞と出石へ向かいます。",
+    "en": "The town of storks and bags, one stop before Kinosaki Onsen. Zentan buses from the station take you to Genbudo and Izushi."
+   },
+   "caution": {
+    "ja": "全但バスは現金だけ（ICカード不可）。小銭か千円札を用意して。",
+    "en": "Zentan buses take cash only (no IC cards). Have coins or ¥1,000 notes."
+   },
+   "lat": 35.54369,
+   "lng": 134.8139,
+   "text": {
+    "ja": "豊岡駅（とよおかえき）から出発\n\n平日は9:49、土日祝は10:12の全但バス（城崎温泉方面）で玄武洞公園へ（15分、370円）。ふれあい公設市場のHostel Actからなら、駅まで歩いて6分ほどです。\n\n・このマップは、豊岡に泊まった次の日の1日です。前の日に京都から来るなら、京都17:28の特急きのさき13号（福知山でこうのとり17号に乗り換え、豊岡19:56着）か、18:28のきのさき15号（乗り換えなし、20:58着）。乗車券2,640円と特急料金です。\n・全但バスは交通系ICカードが使えません。運賃は降りるときに現金で、おつりは出ないので、小銭と千円札を用意してください（車内で両替できるのは小銭と千円札だけ）。\n・今日のバス代は、豊岡駅→玄武洞公園370円、玄武洞公園→出石740円、出石→豊岡駅630円の合計1,740円です。\n・バスは平日と土日祝で時刻が違います。お盆と年末年始は土日祝の時刻です。\n\nおすすめ出発時間：豊岡駅9:49（土日祝10:12）",
+    "en": "Start at Toyooka Station\n\nTake the Zentan bus towards Kinosaki at 9:49 on weekdays or 10:12 on weekends and holidays to Genbudo-koen (15 min, ¥370). From Hostel Act in the Fureai market it is about a 6-minute walk to the station.\n\n• This map is for the day after a night in Toyooka. Coming from Kyoto the evening before: the 17:28 Kinosaki 13 limited express (change at Fukuchiyama to the Konotori 17, Toyooka 19:56) or the 18:28 Kinosaki 15 (direct, 20:58). ¥2,640 fare plus the limited-express charge.\n• Zentan buses do not take IC cards. Pay in cash as you get off; no change is given, so carry coins and ¥1,000 notes (only coins and ¥1,000 notes can be changed on board).\n• Today’s bus fares: Toyooka Sta. → Genbudo-koen ¥370, Genbudo-koen → Izushi ¥740, Izushi → Toyooka Sta. ¥630, ¥1,740 in all.\n• Weekday and weekend/holiday bus times differ. During Obon and the New Year holidays the weekend timetable runs.\n\nRecommended departure time: Toyooka Sta. 9:49 (weekends 10:12)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR豊岡駅",
+      "en": "JR Toyooka Station"
+     },
+     "lat": 35.54369,
+     "lng": 134.8139,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E8%B1%8A%E5%B2%A1%E9%A7%85%20%E5%85%B5%E5%BA%AB%E7%9C%8C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "全但バス 時刻表・運賃表",
+      "en": "Zentan Bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.zentanbus.co.jp/local_bus/",
+      "en": "https://www.zentanbus.co.jp/local_bus/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "乗換案内（京都→豊岡、12月3日）",
+      "en": "Route planner: Kyoto → Toyooka (3 Dec)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/search/result?from=%E4%BA%AC%E9%83%BD&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+      "en": "https://transit.yahoo.co.jp/search/result?from=%E4%BA%AC%E9%83%BD&to=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "雪の季節",
+      "en": "Snow season"
+     },
+     "text": {
+      "ja": "冬の豊岡は雪の日があります。バスが遅れることもあるので、乗り換えに余裕を。玄武洞と出石の石段は、すべりにくい靴で。",
+      "en": "Toyooka gets snow in winter. Buses can run late, so leave slack for connections, and wear shoes with grip for the steps at Genbudo and Izushi."
+     },
+     "from": "2026-12-01",
+     "to": "2027-02-28"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "豊岡駅→玄武洞公園 平日9:49、土日祝10:12（15分、370円・現金のみ）",
+       "en": "Toyooka Sta. → Genbudo-koen 9:49 weekdays, 10:12 weekends (15 min, ¥370, cash only)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "前の日：京都17:28→豊岡19:56（福知山で乗り換え）、18:28→20:58",
+       "en": "Night before: Kyoto 17:28 → Toyooka 19:56 (change at Fukuchiyama), 18:28 → 20:58"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "バスの時刻と運賃は全但バスの公式の時刻表（2026年11月1日改正）と運賃表、電車は乗換案内の2026年12月3日（木）・5日（土）のダイヤで確かめました。JRは2027年3月ごろにダイヤ改正があるはずです。写真は豊岡駅（雪の日と夜）。",
+     "en": "Bus times and fares from Zentan Bus’s official timetables (revised 1 Nov 2026) and fare tables; trains from a route planner for 3 and 5 December 2026. JR usually revises its timetable around March. Photos: Toyooka Station in snow and at night."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "station-1.jpg",
+    "station-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "genbudo",
+   "name": {
+    "ja": "玄武洞公園（げんぶどうこうえん）",
+    "en": "Genbudo Park"
+   },
+   "kind": {
+    "ja": "国の天然記念物（大人500円）",
+    "en": "Natural monument (¥500)"
+   },
+   "blurb": {
+    "ja": "溶岩が冷えて六角形の柱に割れた岩の崖。「玄武岩」という名前は、ここから付けられました。",
+    "en": "Cliffs of lava that cracked into hexagonal columns as it cooled. Basalt’s Japanese name, genbugan, comes from here."
+   },
+   "lat": 35.58798,
+   "lng": 134.80426,
+   "text": {
+    "ja": "玄武洞公園（げんぶどうこうえん）\n\n玄武洞公園のバス停の前が入口です。1時間あれば、洞をひととおり見て回れます。平日は11:08、土日祝は11:40の城崎出石直通便で出石へ。\n\n・約160万年前の噴火で流れた溶岩が、冷えるときに六角形の柱の形に割れてできた崖です。柱が縦にも横にも、曲がりながら並んでいます。\n・公園には玄武洞・青龍洞などいくつかの洞があり、すぐ近くまで歩いて行けます。おすすめは、柱の断面が蜂の巣のように見える場所を探すこと。下から見上げるより、少し離れて全体を見ると形がよく分かります。\n・ガイドと一緒に2つの洞を30分ほどで歩くこともできます（1名2,000円、事前に予約、ガイド料は現金のみ）。\n・入園料は大人500円、学生300円。2026年3月からクレジットカードと交通系ICなどの電子マネーも使えます。\n・円山川（まるやまがわ）の東岸にあります。川の向こうのJR玄武洞駅からは渡れないので、バスで来てください。\n\nおすすめ訪問時間：10:04〜11:08（土日祝10:27〜11:40）",
+    "en": "Genbudo Park\n\nThe entrance faces the Genbudo-koen bus stop. An hour is enough to see the caves. Then take the Kinosaki–Izushi direct bus at 11:08 on weekdays or 11:40 on weekends and holidays.\n\n• Lava from an eruption about 1.6 million years ago cracked into hexagonal columns as it cooled. The columns run upright, sideways and in curves.\n• The park has several caves, including Genbudo and Seiryudo, and you can walk right up to them. Look for spots where the column ends show as a honeycomb; stepping back to see a whole cliff shows the shapes best.\n• A guide can walk you round two caves in about 30 minutes (¥2,000 per guide, book ahead, guide fee cash only).\n• Admission ¥500 adults, ¥300 students. Since March 2026 credit cards and e-money including IC cards are accepted.\n• The park is on the east bank of the Maruyama River. You can’t cross from JR Genbudo Station on the other side, so come by bus.\n\nRecommended visit time: 10:04–11:08 (weekends 10:27–11:40)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "玄武洞公園",
+      "en": "Genbudo Park"
+     },
+     "lat": 35.58798,
+     "lng": 134.80426,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%8E%84%E6%AD%A6%E6%B4%9E%E5%85%AC%E5%9C%92%20%E8%B1%8A%E5%B2%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "玄武洞公園",
+      "en": "Genbudo Park (Japanese)"
+     },
+     "url": {
+      "ja": "https://genbudo-park.jp/",
+      "en": "https://genbudo-park.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "城崎出石直通便の時刻表",
+      "en": "Kinosaki–Izushi direct bus timetable"
+     },
+     "url": {
+      "ja": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-1_kinosaki-izushi_20261101.png",
+      "en": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-1_kinosaki-izushi_20261101.png"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬は休む日があります",
+      "en": "Closed on some winter days"
+     },
+     "text": {
+      "ja": "玄武洞公園は 12月31日・1月1日と、1月13日・20日・27日、2月3日（いずれも水曜）が休みです（公式サイトのお知らせ）。12月29・30日と1月2・3日は臨時に開きます。",
+      "en": "Genbudo Park is closed on 31 December, 1 January, and on Wednesdays 13, 20 and 27 January and 3 February (park notice). It opens specially on 29–30 December and 2–3 January."
+     },
+     "from": "2026-12-01",
+     "to": "2027-02-03",
+     "url": "https://genbudo-park.jp/information/%e4%bc%91%e5%9c%92%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%88%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a612%e6%9c%88%ef%bd%9e2%e6%9c%88%ef%bc%89/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（16:30以降は入れない）",
+       "en": "9:00–17:00 (no entry after 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12/29〜1/3（2026年度は12/31・1/1だけ休み）、冬の臨時休園あり",
+       "en": "29 Dec–3 Jan (this winter only 31 Dec and 1 Jan), plus some winter days"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人500円、学生300円（カード・電子マネー可）",
+       "en": "¥500 adults, ¥300 students (cards and e-money OK)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "玄武洞公園→出石 平日11:08、土日祝11:40（直通便、740円・現金のみ）",
+       "en": "Genbudo-koen → Izushi 11:08 weekdays, 11:40 weekends (direct bus, ¥740, cash only)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休園日・支払いは玄武洞公園の公式サイト、バスは全但バスの時刻表と運賃表で確かめました。写真は Wikimedia Commons。",
+     "en": "Hours, fees, closures and payment from Genbudo Park’s website; buses from Zentan Bus’s timetables and fare tables. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "genbudo-w1.jpg",
+     "credit": {
+      "author": "Hashi photo",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genbudo_Park_in_Toyooka_Hyogo.JPG"
+     }
+    },
+    {
+     "file": "genbudo-w2.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genbudo_%2815073012628%29.jpg"
+     }
+    },
+    {
+     "file": "genbudo-w3.jpg",
+     "credit": {
+      "author": "tomoha",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E6%AD%A6%E6%B4%9E_-_panoramio_%281%29.jpg"
+     }
+    },
+    {
+     "file": "genbudo-w4.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Genbudo_%2815072882930%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "kounotori",
+   "name": {
+    "ja": "コウノトリの郷公園（こうのとりのさとこうえん）",
+    "en": "Hyogo Park of the Oriental White Stork"
+   },
+   "kind": {
+    "ja": "公園（玄武洞のかわりの朝に）",
+    "en": "Park (instead of Genbudo)"
+   },
+   "blurb": {
+    "ja": "日本の空から一度いなくなったコウノトリを、ここで増やして空へ返しました。まわりの田んぼで、野生のコウノトリに会えることもあります。",
+    "en": "Storks that had vanished from Japan’s skies were bred here and set free again. You may see wild ones feeding in the rice fields around the park."
+   },
+   "caution": {
+    "ja": "開園時間・休みは要確認（文化館は月曜休館の案内）",
+    "en": "Hours and closing days unconfirmed (museum said to close Mondays)"
+   },
+   "lat": 35.55233,
+   "lng": 134.85448,
+   "text": {
+    "ja": "コウノトリの郷公園（こうのとりのさとこうえん）\n\n玄武洞のかわりに、朝はこちらへ。豊岡駅9:30の全但バス（団地バス線）でコウノトリの郷公園9:45着（290円）。帰りは11:20のバスで豊岡駅11:35着。土日祝は12:00の直通便で出石12:30着、平日は12:50のバスで出石13:20着です。\n\n・兵庫県立の公園です。人工繁殖で数を増やしたコウノトリを2005年に放鳥し、2025年6月には全国の野外のコウノトリが500羽を超えました（兵庫県の広報）。\n・公園の中で飼育しているコウノトリを見られます。となりの市立コウノトリ文化館では、野生に戻すまでの歩みをパネルや映像で紹介しています。\n・行き帰りのバスから、田んぼに立つ巣塔（すとう）や、えさを探す野生のコウノトリが見えることがあります。\n・自転車でも行けます。カバンストリートの貸自転車から片道15分ほど（Visit Kinosaki の案内）。\n・開園時間と休みは、公式サイトで確かめられませんでした（要確認。豊岡市の案内では文化館は月曜休館）。鳥の病気の対策で、見学の範囲が変わることもあるので、行く前に電話（0796-23-5666）で確かめると安心です。\n\nおすすめ訪問時間：9:45〜11:20（玄武洞のかわりに）",
+    "en": "Hyogo Park of the Oriental White Stork\n\nCome here in the morning instead of Genbudo. The 9:30 Zentan bus (Danchi line) from Toyooka Station reaches the park at 9:45 (¥290). Back on the 11:20 bus to Toyooka Station (11:35). On weekends and holidays the 12:00 direct bus reaches Izushi at 12:30; on weekdays the 12:50 bus arrives at 13:20.\n\n• A prefectural park. Storks bred here were released in 2005, and by June 2025 more than 500 were living wild across Japan (Hyogo Prefecture newsletter).\n• You can see storks kept in the park, and the city’s Stork Museum next door tells the story of the return to the wild with panels and film.\n• From the bus you may spot nesting towers in the paddies, or wild storks hunting for food.\n• You can also cycle: about 15 minutes each way from the bike rental on Caban Street (Visit Kinosaki).\n• Opening hours and closing days could not be confirmed on an official website (please check; a city leaflet gives the museum as closed on Mondays). Viewing areas can change during bird-disease precautions, so phone ahead (0796-23-5666).\n\nRecommended visit time: 9:45–11:20 (instead of Genbudo)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "兵庫県立コウノトリの郷公園",
+      "en": "Hyogo Park of the Oriental White Stork"
+     },
+     "lat": 35.55233,
+     "lng": 134.85448,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E3%82%B3%E3%82%A6%E3%83%8E%E3%83%88%E3%83%AA%E3%81%AE%E9%83%B7%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "県民だより兵庫（コウノトリの郷公園）",
+      "en": "Hyogo Prefecture newsletter (Japanese)"
+     },
+     "url": {
+      "ja": "https://web.pref.hyogo.lg.jp/kk03/dayori2601.html",
+      "en": "https://web.pref.hyogo.lg.jp/kk03/dayori2601.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "Visit Kinosaki（豊岡の町なかと自転車）",
+      "en": "Visit Kinosaki: a day in downtown Toyooka"
+     },
+     "url": {
+      "ja": "https://visitkinosaki.com/trip-ideas/kinosaki-plus-1-a-day-in-downtown-toyooka/",
+      "en": "https://visitkinosaki.com/trip-ideas/kinosaki-plus-1-a-day-in-downtown-toyooka/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "団地バス線の時刻表",
+      "en": "Danchi bus line timetable"
+     },
+     "url": {
+      "ja": "https://www.zentanbus.co.jp/wp-content/uploads/2025/03/t-7_danchibus_20250401.png",
+      "en": "https://www.zentanbus.co.jp/wp-content/uploads/2025/03/t-7_danchibus_20250401.png"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "豊岡駅9:30→9:45、帰り11:20→豊岡駅11:35（290円・現金のみ）",
+       "en": "Toyooka Sta. 9:30 → 9:45, back 11:20 → 11:35 (¥290, cash only)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "要確認",
+       "en": "Please check"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは全但バスの団地バス線の時刻表（2025年4月1日改正のものが掲載されていました）と運賃表、公園のことは兵庫県の広報誌、自転車の時間は Visit Kinosaki で確かめました。写真は Wikimedia Commons。",
+     "en": "Buses from Zentan Bus’s Danchi line timetable (the posted one is dated 1 April 2025) and fare table; park facts from the Hyogo Prefecture newsletter; cycling time from Visit Kinosaki. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30",
+    "verified": false
+   },
+   "photos": [
+    {
+     "file": "kounotori-w1.jpg",
+     "credit": {
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ciconia_boyciana_-Toyooka%2C_Hyogo_Prefecture%2C_Japan-8a.jpg"
+     }
+    },
+    {
+     "file": "kounotori-w2.jpg",
+     "credit": {
+      "author": "Samchan91",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyooka_City_Oriental_White_Stork.jpg"
+     }
+    },
+    {
+     "file": "kounotori-w3.jpg",
+     "credit": {
+      "author": "Hashi photo",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:White-Stork_Konotori_Toyooka.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "soba",
+   "name": {
+    "ja": "出石皿そば（いずしさらそば）のお昼",
+    "en": "Lunch: Izushi sara-soba"
+   },
+   "kind": {
+    "ja": "お昼（店ごとに休みが違う）",
+    "en": "Lunch (each shop has its own closing day)"
+   },
+   "blurb": {
+    "ja": "小さな白い皿に少しずつ盛ったそば。出石の町には、そば屋が40軒ほどあります。",
+    "en": "Soba served a little at a time on small white plates. Izushi has around forty soba shops."
+   },
+   "lat": 35.4615,
+   "lng": 134.873,
+   "text": {
+    "ja": "出石皿そば（いずしさらそば）のお昼\n\n出石のバス停（全但バス出石営業所）に、平日は12:05、土日祝は12:30に着きます。町のまん中の辰鼓楼まで歩いて5分。まずはお昼に。\n\n・出石焼の小皿に盛ったそばを、何皿も食べるのが出石皿そばです。薬味は玉子・とろろ・ねぎなど。\n・初めてなら「出石皿そば巡り」がおすすめです。巾着セット（2,000円・税別）に入った永楽通宝1枚で、1軒で1人前（3皿）。3軒で食べくらべができます。セットは辰鼓楼の近くの、いずし観光センターの中で売っています。\n・店ごとに時間と休みが違い、売り切れで早く閉まる店もあります。出石観光協会のそば屋一覧で、その日開いている店を見てから行くと安心です（たとえば、いずし堂本店は9:00〜17:00・年中無休）。\n・支払い方法は店ごとに違うので、現金も用意しておいてください。\n\nおすすめ訪問時間：12:10〜13:00（土日祝12:35〜13:25）",
+    "en": "Lunch: Izushi sara-soba\n\nThe bus reaches Izushi (Zentan Bus Izushi office) at 12:05 on weekdays and 12:30 on weekends and holidays. The Shinkoro clock tower in the centre is a 5-minute walk. Lunch first.\n\n• Izushi sara-soba is soba on small Izushi-ware plates, eaten plate after plate, with egg, grated yam and spring onion on the side.\n• First time? The Izushi Sara-soba Meguri set is the one to get: a silk pouch (¥2,000 + tax) holding three old coins, each good for one serving (3 plates) at a shop, so you can compare three. It is sold in the Izushi Tourist Center near the clock tower.\n• Hours and closing days differ, and some shops close early when they sell out. Check the tourist association’s soba shop list for who is open that day (for example, Izushido Honten is open 9:00–17:00 every day).\n• Payment varies by shop, so bring cash as well.\n\nRecommended visit time: 12:10–13:00 (weekends 12:35–13:25)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "いずし観光センター（皿そば巡りのセット）",
+      "en": "Izushi Tourist Center (soba set)"
+     },
+     "lat": 35.46191,
+     "lng": 134.87391,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%9A%E3%81%97%E8%A6%B3%E5%85%89%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E5%87%BA%E7%9F%B3"
+    },
+    {
+     "label": {
+      "ja": "全但バス 出石（バス停）",
+      "en": "Zentan Bus Izushi (bus stop)"
+     },
+     "lat": 35.46066,
+     "lng": 134.87184,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%A8%E4%BD%86%E3%83%90%E3%82%B9%20%E5%87%BA%E7%9F%B3%E5%96%B6%E6%A5%AD%E6%89%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "出石そば屋一覧（時間と休み）",
+      "en": "Izushi soba shop list (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/sobamap/",
+      "en": "https://www.izushi.co.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "出石皿そば巡り",
+      "en": "Izushi sara-soba meguri (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/sobameguri/",
+      "en": "https://www.izushi.co.jp/sobameguri/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "皿そば巡り 巾着セット2,000円（税別、3軒で1人前ずつ）",
+       "en": "Soba-meguri set ¥2,000 + tax (one serving at each of 3 shops)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "店ごとに違う（観光協会の一覧で確認）",
+       "en": "Varies by shop (see the association’s list)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "皿そば巡りのセットと、店ごとの時間と休みは但馬國出石観光協会の公式サイトで確かめました。写真は Wikimedia Commons。",
+     "en": "The soba set and each shop’s hours from the Izushi tourist association’s official site. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "soba-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi-soba02s2816.jpg"
+     }
+    },
+    {
+     "file": "soba-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi-soba01st3200.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "izushi",
+   "name": {
+    "ja": "辰鼓楼（しんころう）と出石の城下町",
+    "en": "Shinkoro clock tower and the castle town"
+   },
+   "kind": {
+    "ja": "町歩き",
+    "en": "Town walk"
+   },
+   "blurb": {
+    "ja": "「但馬の小京都」と呼ばれる城下町。まん中に、石垣の上の時計台・辰鼓楼が立っています。",
+    "en": "A castle town known as the “little Kyoto of Tajima”, with the Shinkoro clock tower on its stone base at the centre."
+   },
+   "lat": 35.46216,
+   "lng": 134.87434,
+   "text": {
+    "ja": "辰鼓楼（しんころう）と出石の城下町\n\nお昼のあと、辰鼓楼のまわりを歩きます。通りは碁盤の目で、どこからでも時計台が目印になります。\n\n・辰鼓楼は、町のまん中の石垣の上に立つ時計台です。石垣の下を水路が流れています。\n・出石家老屋敷は、江戸時代の上級武士の屋敷です。9:30〜17:00（最終入館16:30）、水曜休み、大人200円。\n・土壁の酒蔵や、格子の町家が並ぶ通りもあります。いずし観光センター（8:30〜17:00、年中無休）は、おみやげとトイレ休憩に。\n・町は小さいので、出石城跡と永楽館まで、ぜんぶ歩いて回れます。\n\nおすすめ訪問時間：13:00〜13:45（土日祝13:25〜14:05）",
+    "en": "Shinkoro clock tower and the castle town\n\nAfter lunch, walk around the clock tower. The streets form a grid, and the tower is always in sight.\n\n• Shinkoro is the clock tower on a stone base in the middle of town, with a channel of water running below the wall.\n• Izushi Karo Yashiki is the house of a senior samurai from the Edo period: 9:30–17:00 (last entry 16:30), closed Wednesdays, ¥200 adults.\n• Look out for the mud-walled sake brewery and streets of lattice-fronted townhouses. The Izushi Tourist Center (8:30–17:00, open daily) is good for souvenirs and a toilet break.\n• The town is small; you can walk everywhere, including the castle ruins and Eirakukan.\n\nRecommended visit time: 13:00–13:45 (weekends 13:25–14:05)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "辰鼓楼",
+      "en": "Shinkoro clock tower"
+     },
+     "lat": 35.46216,
+     "lng": 134.87434,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%B0%E9%BC%93%E6%A5%BC%20%E5%87%BA%E7%9F%B3"
+    },
+    {
+     "label": {
+      "ja": "出石家老屋敷",
+      "en": "Izushi Karo Yashiki"
+     },
+     "lat": 35.46184,
+     "lng": 134.87321,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E7%9F%B3%E5%AE%B6%E8%80%81%E5%B1%8B%E6%95%B7"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "但馬國出石観光協会",
+      "en": "Izushi tourist association"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/",
+      "en": "https://www.izushi.co.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "出石家老屋敷",
+      "en": "Izushi Karo Yashiki (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/karouyasiki/",
+      "en": "https://www.izushi.co.jp/karouyasiki/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "町歩きは無料。家老屋敷 大人200円",
+       "en": "Town walk free; Karo Yashiki ¥200"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "家老屋敷は水曜休み",
+       "en": "Karo Yashiki closed Wednesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "家老屋敷と観光センターの時間・料金は但馬國出石観光協会の公式サイトで確かめました。写真は Wikimedia Commons。",
+     "en": "Karo Yashiki and tourist centre details from the Izushi tourist association’s official site. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "izushi-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Toyooka01n4592.jpg"
+     }
+    },
+    {
+     "file": "izushi-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Toyooka02nt3200.jpg"
+     }
+    },
+    {
+     "file": "izushi-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Toyooka04n4592.jpg"
+     }
+    },
+    {
+     "file": "izushi-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Toyooka07st3200.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "castle",
+   "name": {
+    "ja": "出石城跡（いずしじょうあと）と有子山稲荷神社",
+    "en": "Izushi Castle ruins and Ariko-yama Inari Shrine"
+   },
+   "kind": {
+    "ja": "城跡・神社（無料）",
+    "en": "Castle ruins and shrine (free)"
+   },
+   "blurb": {
+    "ja": "石垣と白い隅櫓（すみやぐら）の城跡。その上へ、赤い鳥居が並ぶ石段が続きます。",
+    "en": "Stone walls and a white corner turret, with a stairway of red torii climbing above them."
+   },
+   "lat": 35.46042,
+   "lng": 134.87454,
+   "text": {
+    "ja": "出石城跡（いずしじょうあと）と有子山稲荷神社\n\n辰鼓楼から南へ歩いてすぐ。石段は上まで登ると息が切れるので、ゆっくり。\n\n・お堀にかかる橋を渡ると、石垣と隅櫓が見えてきます。城跡は公園になっていて、自由に歩けます。\n・石垣の上から、赤い鳥居の続く石段が有子山稲荷神社へ上がっています。上からは、出石の町の瓦屋根が見渡せます。\n・石段はぬれているとすべりやすいので、雨や雪の日は足もとに気をつけて。\n\nおすすめ訪問時間：13:45〜14:25（土日祝14:05〜14:40）",
+    "en": "Izushi Castle ruins and Ariko-yama Inari Shrine\n\nA short walk south of the clock tower. The steps are steep; take them slowly.\n\n• Cross the bridge over the moat and the walls and corner turret come into view. The ruins are a park you can wander freely.\n• From the top of the walls, a stairway lined with red torii climbs to Ariko-yama Inari Shrine. From the top you look out over Izushi’s tiled roofs.\n• The steps get slippery when wet; take care in rain or snow.\n\nRecommended visit time: 13:45–14:25 (weekends 14:05–14:40)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "出石城跡",
+      "en": "Izushi Castle ruins"
+     },
+     "lat": 35.46042,
+     "lng": 134.87454,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E7%9F%B3%E5%9F%8E%E8%B7%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "但馬國出石観光協会",
+      "en": "Izushi tourist association"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/",
+      "en": "https://www.izushi.co.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "写真は Wikimedia Commons。",
+     "en": "Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Castle_002.JPG"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Izushi_Castle_008.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "eirakukan",
+   "name": {
+    "ja": "出石永楽館（いずしえいらくかん）",
+    "en": "Izushi Eirakukan theatre"
+   },
+   "kind": {
+    "ja": "明治の芝居小屋（木曜休み）",
+    "en": "Meiji-era playhouse (closed Thursdays)"
+   },
+   "blurb": {
+    "ja": "明治に建てられた芝居小屋。畳の客席、花道、舞台の下の「奈落」まで見学できます。",
+    "en": "A playhouse built in the Meiji era. You can see the tatami seating, the runway stage and the trapdoor room under the stage."
+   },
+   "caution": {
+    "ja": "木曜休み",
+    "en": "Closed Thursdays"
+   },
+   "lat": 35.46191,
+   "lng": 134.87157,
+   "text": {
+    "ja": "出石永楽館（いずしえいらくかん）\n\n城跡から歩いて5分ほど。見学のあとは、出石のバス停からすぐです。15:33のバスで豊岡へ（豊岡駅16:08着、630円）。次は16:05発（16:30着）。\n\n・近畿地方に今も残る、ただ一つの大衆芝居小屋です（出石観光協会）。いまも公演が行われています。\n・公演のない日は、館内を見学できます。客席から見上げる天井の看板、舞台の裏、回り舞台を回す「奈落」まで入れます。\n・見学は9:30〜17:00（最終入館16:30）、木曜休み。入館料は公式サイトで確かめられませんでした（要確認）。\n・木曜で入れない日は、そのぶん家老屋敷や町歩きをゆっくりどうぞ。\n\nおすすめ訪問時間：14:30〜15:25 → バス15:33",
+    "en": "Izushi Eirakukan theatre\n\nAbout 5 minutes’ walk from the castle ruins, and right by the Izushi bus stop. Take the 15:33 bus to Toyooka (Toyooka Station 16:08, ¥630); the next is 16:05 (16:30).\n\n• The only surviving popular playhouse in the Kinki region (Izushi tourist association), and still used for performances.\n• When there is no show you can tour the inside: the painted signboards over the seats, backstage, and the pit below where the revolving stage was turned by hand.\n• Open for visits 9:30–17:00 (last entry 16:30), closed Thursdays. The admission fee could not be confirmed on an official site (please check).\n• On Thursdays, spend the time at Karo Yashiki and in the streets instead.\n\nRecommended visit time: 14:30–15:25 → bus 15:33"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "出石永楽館",
+      "en": "Izushi Eirakukan"
+     },
+     "lat": 35.46191,
+     "lng": 134.87157,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E7%9F%B3%E6%B0%B8%E6%A5%BD%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "出石皿そば巡り（永楽館などの時間）",
+      "en": "Izushi soba meguri page (hours of Eirakukan etc., Japanese)"
+     },
+     "url": {
+      "ja": "https://www.izushi.co.jp/sobameguri/",
+      "en": "https://www.izushi.co.jp/sobameguri/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "豊岡出石線の時刻表",
+      "en": "Toyooka–Izushi bus timetable"
+     },
+     "url": {
+      "ja": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-2_toyooka-izushi_20261101.png",
+      "en": "https://www.zentanbus.co.jp/wp-content/uploads/2026/10/t-2_toyooka-izushi_20261101.png"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:00（最終入館16:30）",
+       "en": "9:30–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "木曜",
+       "en": "Thursdays"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "要確認",
+       "en": "Please check"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "出石→豊岡駅 15:33→16:08、16:05→16:30、17:30→18:00（毎日、630円・現金のみ）",
+       "en": "Izushi → Toyooka Sta. 15:33→16:08, 16:05→16:30, 17:30→18:00 (daily, ¥630, cash only)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "見学の時間と休みは但馬國出石観光協会の公式サイト（皿そば巡りの特典の案内）、バスは全但バスの時刻表で確かめました。入館料は確かめられませんでした。写真は Wikimedia Commons。",
+     "en": "Visiting hours and closing day from the Izushi tourist association’s site; buses from Zentan Bus’s timetable. Admission fee unconfirmed. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "eirakukan-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:161029_Izushi_Eirakukan_Toyooka_Hyogo_pref_Japan03n.jpg"
+     }
+    },
+    {
+     "file": "eirakukan-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:201031_Izushi_Eirakukan_Toyooka_Hyogo_pref_Japan03s5.jpg"
+     }
+    },
+    {
+     "file": "eirakukan-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:201031_Izushi_Eirakukan_Toyooka_Hyogo_pref_Japan18s5.jpg"
+     }
+    },
+    {
+     "file": "eirakukan-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:201031_Izushi_Eirakukan_Toyooka_Hyogo_pref_Japan14s5.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "caban",
+   "name": {
+    "ja": "カバンストリート（宵田商店街）",
+    "en": "Caban Street (Yoida shopping street)"
+   },
+   "kind": {
+    "ja": "かばんの店が並ぶ通り",
+    "en": "Street of bag shops"
+   },
+   "blurb": {
+    "ja": "柳で編んだ行李（こうり）から始まった、かばんの町・豊岡。かばんの店や工房が並ぶ通りです。",
+    "en": "Toyooka has made bags since the days of willow baskets. This street is lined with bag shops and workshops."
+   },
+   "caution": {
+    "ja": "水曜は閉まる店が多い",
+    "en": "Many shops closed on Wednesdays"
+   },
+   "lat": 35.54262,
+   "lng": 134.82388,
+   "text": {
+    "ja": "カバンストリート（宵田商店街）\n\n豊岡駅に着いたら、駅前から東へのびるアーケードの通り（大開通り）を歩いて12分ほど。店は夕方に閉まるので、まっすぐこちらへ。\n\n・豊岡は、柳で編んだ行李から続く、日本有数のかばんの産地です。\n・Toyooka Kaban Artisan Avenue には、豊岡のかばんのブランドがいちばん多く並び、上の階はかばん職人を育てる学校です。11:00〜17:30、水曜休み。\n・通りには、かばんの形のお菓子を出すカフェや、自転車を貸す店もあります。\n・水曜は閉まっている店が多いので、その日はふれあい公設市場を先に。\n\nおすすめ訪問時間：16:20〜17:25",
+    "en": "Caban Street (Yoida shopping street)\n\nFrom Toyooka Station walk east along the covered Daikai street, about 12 minutes. The shops close in the early evening, so come straight here.\n\n• Toyooka is one of Japan’s main bag-making towns, a craft that grew out of willow baskets.\n• Toyooka Kaban Artisan Avenue has the widest choice of Toyooka-made bags, with a bag-making school upstairs. 11:00–17:30, closed Wednesdays.\n• You’ll also find cafés with bag-shaped sweets and a bike rental shop along the street.\n• Many shops are shut on Wednesdays, so on that day head to the Fureai market first.\n\nRecommended visit time: 16:20–17:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "Toyooka Kaban Artisan Avenue",
+      "en": "Toyooka Kaban Artisan Avenue"
+     },
+     "lat": 35.54281,
+     "lng": 134.82398,
+     "url": "https://www.google.com/maps/search/?api=1&query=Toyooka%20Kaban%20Artisan%20Avenue"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "Visit Kinosaki（Toyooka Kaban Artisan Avenue）",
+      "en": "Visit Kinosaki: Toyooka Kaban Artisan Avenue"
+     },
+     "url": {
+      "ja": "https://vnk.visitkinosaki.com/things-to-do/toyooka-kaban-artisan-avenue",
+      "en": "https://vnk.visitkinosaki.com/things-to-do/toyooka-kaban-artisan-avenue"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "Visit Kinosaki（豊岡の町なかの1日）",
+      "en": "Visit Kinosaki: a day in downtown Toyooka"
+     },
+     "url": {
+      "ja": "https://visitkinosaki.com/trip-ideas/kinosaki-plus-1-a-day-in-downtown-toyooka/",
+      "en": "https://visitkinosaki.com/trip-ideas/kinosaki-plus-1-a-day-in-downtown-toyooka/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "Artisan Avenue 11:00〜17:30",
+       "en": "Artisan Avenue 11:00–17:30"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "Artisan Avenue は水曜",
+       "en": "Artisan Avenue: Wednesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の時間と休みは豊岡の公式観光サイト Visit Kinosaki で確かめました。写真は Wikimedia Commons。",
+     "en": "Shop hours from Visit Kinosaki, the official Toyooka tourism site. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "caban-w1.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyooka_Caban_Street_ac.jpg"
+     }
+    },
+    {
+     "file": "caban-w2.jpg",
+     "credit": {
+      "author": "Hashi photo",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yoida-Street_Toyooka001.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "id": "market",
+   "name": {
+    "ja": "ふれあい公設市場と晩ごはん（Hostel Act）",
+    "en": "The Fureai market, dinner and Hostel Act"
+   },
+   "kind": {
+    "ja": "夜の市場・泊まるならここ",
+    "en": "Evening market, and where to stay"
+   },
+   "blurb": {
+    "ja": "のれんと提灯が並ぶ、木造アーケードの市場。泊まるなら、この中のゲストハウス Hostel Act がおすすめです。",
+    "en": "A wooden arcade market lined with shop curtains and lanterns. To stay the night, Hostel Act, a guesthouse inside it, is the one to choose."
+   },
+   "lat": 35.5436,
+   "lng": 134.81892,
+   "text": {
+    "ja": "ふれあい公設市場と晩ごはん（Hostel Act）\n\nカバンストリートから歩いて6分ほど。日が暮れて、市場の通りに明かりが入るころに。\n\n・ふれあい公設市場は、昭和のはじめにできた木造アーケードの市場です。細い通りを歩くと、昔の町にもどったような気分になります。\n・晩ごはんは、駅からカバンストリートのあたりへ。カバンストリートと交わる通りに居酒屋が多く、夜遅くまで開いています（Visit Kinosaki）。\n・Hostel Act は市場の中ほど、豊岡駅から歩いて6分。2階が客室で、5人の相部屋（ドミトリー）と畳の個室が2部屋、1階に共用のリビングとキッチン、シャワー。ドミトリーは1ベッド4,400円、個室Aは1人5,900円から、個室Bは2人12,100円から（素泊まり・税込）。\n・チェックインは15時から。22時以降は夜間受付で追加料金がかかります。\n・1階の「もりめ食堂」は2026年末まで臨時休業中です。\n・豊岡は城崎温泉まで電車で約12分、天橋立まで京都丹後鉄道で1時間15〜25分。何泊かして、毎日ちがう場所へ出かける拠点にちょうどいい町です（丹後・但馬のページ）。\n\nおすすめ訪問時間：17:30〜21:30",
+    "en": "The Fureai market, dinner and Hostel Act\n\nAbout 6 minutes’ walk from Caban Street. Come as the lights come on along the market lane.\n\n• The Fureai public market is a wooden arcade from the early Showa era. Walking its narrow lane feels like stepping back in time.\n• For dinner, head between the station and Caban Street. Izakaya cluster on the street that crosses Caban Street, and many stay open late (Visit Kinosaki).\n• Hostel Act sits halfway along the market, 6 minutes’ walk from Toyooka Station. Rooms are upstairs: a five-bed dorm and two tatami private rooms, with a shared living room, kitchen and showers downstairs. Dorm ¥4,400 per bed; private room A from ¥5,900 for one; room B from ¥12,100 for two (room only, tax included).\n• Check-in from 15:00; arriving after 22:00 costs extra.\n• Morime Shokudo on the ground floor is closed until the end of 2026.\n• Toyooka is about 12 minutes by train from Kinosaki Onsen and 1 h 15–25 min from Amanohashidate on the Kyoto Tango Railway: a good base for a few nights, going somewhere different each day (see the Tango & Tajima page).\n\nRecommended visit time: 17:30–21:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ふれあい公設市場",
+      "en": "Fureai public market"
+     },
+     "lat": 35.5436,
+     "lng": 134.81892,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E5%85%AC%E8%A8%AD%E5%B8%82%E5%A0%B4%20%E8%B1%8A%E5%B2%A1"
+    },
+    {
+     "label": {
+      "ja": "Hostel Act",
+      "en": "Hostel Act"
+     },
+     "lat": 35.5436,
+     "lng": 134.81892,
+     "url": "https://www.google.com/maps/search/?api=1&query=Hostel%20Act%20%E8%B1%8A%E5%B2%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "Hostel Act（部屋と料金）",
+      "en": "Hostel Act: rooms and rates"
+     },
+     "url": {
+      "ja": "https://hostelact.com/room-facility/",
+      "en": "https://hostelact.com/room-facility/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "Hostel Act（予約）",
+      "en": "Hostel Act: booking"
+     },
+     "url": {
+      "ja": "https://hostelact.com/booking/",
+      "en": "https://hostelact.com/booking/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "丹後・但馬のページ（泊まって回る）",
+      "en": "Tango & Tajima page (staying a few nights)"
+     },
+     "url": {
+      "ja": "../tango-tajima/",
+      "en": "../tango-tajima/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "Hostel Act ドミトリー1ベッド4,400円、個室A 1人5,900円から（素泊まり）",
+       "en": "Hostel Act dorm ¥4,400 per bed; private room A from ¥5,900 (room only)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "Hostel Act チェックイン15:00〜（22時以降は追加料金）",
+       "en": "Hostel Act check-in from 15:00 (extra after 22:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "もりめ食堂は2026年末まで休業",
+       "en": "Morime Shokudo closed until end of 2026"
+      },
+      "until": "2026-12-31",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "Hostel Act の料金・チェックイン・食堂の休業は公式サイトで2026年11月20日に、居酒屋のことは Visit Kinosaki で確かめました。写真は市場の通り、Hostel Act の看板と入口、畳の個室。",
+     "en": "Hostel Act rates, check-in and the café closure from its website (20 Nov 2026); izakaya from Visit Kinosaki. Photos: the market lane, Hostel Act’s sign and entrance, and a tatami room."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "market-1.jpg",
+    "market-2.jpg",
+    "market-3.jpg",
+    "market-4.jpg",
+    "market-5.jpg",
+    "market-6.jpg",
+    "market-7.jpg"
+   ]
+  },
+  {
+   "no": 10,
+   "id": "kinosaki",
+   "name": {
+    "ja": "夜の城崎温泉で外湯（足をのばすなら）",
+    "en": "Evening baths in Kinosaki Onsen (optional)"
+   },
+   "kind": {
+    "ja": "温泉街（外湯 800円・タトゥー可）",
+    "en": "Hot-spring town (¥800 a bath, tattoos OK)"
+   },
+   "blurb": {
+    "ja": "電車で12分。柳並木に明かりが入った夜の温泉街で、外湯をひとつ、ふたつ。",
+    "en": "Twelve minutes by train. Soak in a public bath or two as the willow-lined streets light up."
+   },
+   "caution": {
+    "ja": "城崎→豊岡の最終は21:33",
+    "en": "Last train Kinosaki → Toyooka 21:33"
+   },
+   "lat": 35.62618,
+   "lng": 134.80954,
+   "text": {
+    "ja": "夜の城崎温泉で外湯（足をのばすなら）\n\nカバンストリートのあと、ふれあい公設市場の通りを抜けて駅へ。豊岡駅18:40の電車で城崎温泉18:52着（200円）。17:10ごろにカバンストリートを出れば、17:29の電車（17:40着）にも乗れます。外湯に入って晩ごはんも城崎で。帰りは城崎温泉21:33の最終で豊岡21:47着（その前は19:42発）。\n\n・外湯は1か所800円。2か所入るなら、1日券「ゆめぱ」（1,500円）が得です。\n・タトゥーがあっても、どの外湯にも入れます（城崎の公式観光サイト Visit Kinosaki の案内）。\n・外湯は曜日ごとに休みます：月曜＝地蔵湯、火曜＝鴻の湯、水曜＝一の湯・まんだら湯、木曜＝御所の湯・柳湯。\n・城崎から豊岡への電車は21:33が最終です。乗り遅れないように。\n・昼の城崎は、京都から日帰りの「城崎温泉」のマップで詳しく案内しています。\n\nおすすめ訪問時間：18:52〜21:33（選んだとき）",
+    "en": "Evening baths in Kinosaki Onsen (optional)\n\nAfter Caban Street, wander through the Fureai market to the station and take the 18:40 train from Toyooka to Kinosaki Onsen (18:52, ¥200). Leave Caban Street by about 17:10 and you can catch the 17:29 instead (17:40). Bathe and have dinner there. The last train back leaves Kinosaki at 21:33 (Toyooka 21:47); the one before is 19:42.\n\n• A bath costs ¥800; if you’ll try two, the Yumepa day pass (¥1,500) is cheaper.\n• Tattoos are fine at every public bath (Visit Kinosaki, the official tourism site).\n• Each bath closes one day a week: Mon Jizo-yu, Tue Kou-no-yu, Wed Ichi-no-yu and Mandara-yu, Thu Gosho-no-yu and Yanagi-yu.\n• The 21:33 is the last train from Kinosaki to Toyooka. Don’t miss it.\n• For Kinosaki by day, see the Kinosaki Onsen day-trip map.\n\nRecommended visit time: 18:52–21:33 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR城崎温泉駅",
+      "en": "JR Kinosaki Onsen Station"
+     },
+     "lat": 35.62375,
+     "lng": 134.81342,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "一の湯",
+      "en": "Ichi-no-yu"
+     },
+     "lat": 35.62618,
+     "lng": 134.80954,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89%20%E4%B8%80%E3%81%AE%E6%B9%AF"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "城崎温泉のマップ（京都から日帰り）",
+      "en": "Kinosaki Onsen route map"
+     },
+     "url": {
+      "ja": "../kinosaki/",
+      "en": "../kinosaki/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "城崎温泉観光協会（外湯）",
+      "en": "Kinosaki Onsen tourist association (baths)"
+     },
+     "url": {
+      "ja": "https://kinosaki-spa.gr.jp/",
+      "en": "https://kinosaki-spa.gr.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "Visit Kinosaki（タトゥーの案内。英語）",
+      "en": "Visit Kinosaki: tattoos at the baths"
+     },
+     "url": {
+      "ja": "https://visitkinosaki.com/about-kinosaki/the-7-mystic-onsen/",
+      "en": "https://visitkinosaki.com/about-kinosaki/the-7-mystic-onsen/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "豊岡18:40→城崎温泉18:52、帰り城崎温泉21:33（最終）→豊岡21:47（200円）",
+       "en": "Toyooka 18:40 → Kinosaki Onsen 18:52; back 21:33 (last) → 21:47 (¥200)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "外湯1か所800円、1日券「ゆめぱ」1,500円",
+       "en": "¥800 per bath; Yumepa day pass ¥1,500"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車は乗換案内の2026年12月3日・5日のダイヤ、外湯の料金・休み・タトゥーは城崎温泉のマップで確かめた内容（城崎温泉観光協会と Visit Kinosaki）です。写真は城崎温泉の夜と一の湯。",
+     "en": "Trains from a route planner (3 and 5 Dec 2026); bath fees, closing days and the tattoo policy as checked for the Kinosaki map (Kinosaki tourist association and Visit Kinosaki). Photos: Kinosaki at night and Ichi-no-yu."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "kinosaki-1.jpg",
+    "kinosaki-2.jpg",
+    "kinosaki-3.jpg",
+    "kinosaki-4.jpg"
+   ]
+  },
+  {
+   "no": 11,
+   "id": "takeno",
+   "name": {
+    "ja": "竹野浜（たけのはま。夏に）",
+    "en": "Takeno beach (in summer)"
+   },
+   "kind": {
+    "ja": "海水浴場（出石のかわりに）",
+    "en": "Beach (instead of Izushi)"
+   },
+   "blurb": {
+    "ja": "透明な海と白い砂浜。夏の日は、出石のかわりに、ここで泳ぐ1日もおすすめです。",
+    "en": "Clear water and white sand. On a summer day, swapping Izushi for a swim here is a fine choice."
+   },
+   "caution": {
+    "ja": "海水浴は夏だけ（期間は要確認）",
+    "en": "Swimming in summer only (dates unconfirmed)"
+   },
+   "lat": 35.66011,
+   "lng": 134.7651,
+   "text": {
+    "ja": "竹野浜（たけのはま。夏に）\n\n出石のかわりに。豊岡駅10:56の電車で竹野11:19着（330円）、駅から浜まで歩いて20分ほど。帰りは竹野16:06（豊岡16:32着）か16:52（17:15着）。\n\n・日本の渚百選にも選ばれた浜です。浜の東に猫崎（ねこざき）半島の山が突き出し、港には漁船が並びます。\n・海水浴場が開くのは夏だけです。期間はその年の発表で確かめてください（要確認）。ほかの季節は、波の音を聞きながら静かに散歩できます。\n・竹野は城崎温泉のひとつ先の駅です。帰りに城崎で降りて、外湯に寄ることもできます。\n・玄武洞のバス（平日9:49発）と同じ日に回るなら、玄武洞公園から城崎温泉駅へバスで出て（平日12:07、土日祝12:32発）、城崎から電車で竹野へ。\n\nおすすめ訪問時間：11:19〜16:06（夏、出石のかわりに）",
+    "en": "Takeno beach (in summer)\n\nInstead of Izushi. The 10:56 train from Toyooka reaches Takeno at 11:19 (¥330); the beach is about 20 minutes’ walk from the station. Back at 16:06 (Toyooka 16:32) or 16:52 (17:15).\n\n• One of Japan’s “100 best beaches”. The hills of the Nekozaki peninsula jut out to the east, and fishing boats line the harbour.\n• The beach is open for swimming in summer only; check that year’s dates (unconfirmed). Out of season it is a quiet walk with the sound of the waves.\n• Takeno is one stop past Kinosaki Onsen, so you can stop off for a bath on the way back.\n• To combine with Genbudo (bus 9:49 on weekdays), take the bus on from Genbudo-koen to Kinosaki Onsen Station (12:07 weekdays, 12:32 weekends) and the train from there.\n\nRecommended visit time: 11:19–16:06 (summer, instead of Izushi)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "竹野浜",
+      "en": "Takeno beach"
+     },
+     "lat": 35.66011,
+     "lng": 134.7651,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E9%87%8E%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4"
+    },
+    {
+     "label": {
+      "ja": "JR竹野駅",
+      "en": "JR Takeno Station"
+     },
+     "lat": 35.64996,
+     "lng": 134.75638,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E7%AB%B9%E9%87%8E%E9%A7%85%20%E8%B1%8A%E5%B2%A1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "乗換案内（豊岡→竹野、12月3日）",
+      "en": "Route planner: Toyooka → Takeno (3 Dec)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/search/result?from=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&to=%E7%AB%B9%E9%87%8E&y=2026&m=12&d=03&hh=10&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+      "en": "https://transit.yahoo.co.jp/search/result?from=%E8%B1%8A%E5%B2%A1%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29&to=%E7%AB%B9%E9%87%8E&y=2026&m=12&d=03&hh=10&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "豊岡10:56→竹野11:19、帰り16:06→豊岡16:32、16:52→17:15（330円）",
+       "en": "Toyooka 10:56 → Takeno 11:19; back 16:06 → 16:32, 16:52 → 17:15 (¥330)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "海水浴は夏だけ（期間は要確認）",
+       "en": "Swimming in summer only (dates unconfirmed)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車は乗換案内の2026年12月3日・5日のダイヤで確かめました。夏のダイヤは違うことがあります。写真は2024年6月の竹野浜。",
+     "en": "Trains from a route planner (3 and 5 Dec 2026); summer timetables may differ. Photos: Takeno beach, June 2024."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "takeno-1.jpg",
+    "takeno-2.jpg",
+    "takeno-3.jpg",
+    "takeno-4.jpg",
+    "takeno-5.jpg",
+    "takeno-6.jpg"
+   ]
+  }
+ ]
+}
