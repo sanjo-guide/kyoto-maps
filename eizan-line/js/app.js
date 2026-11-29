@@ -62,7 +62,7 @@
   function anyPicked(list) { return (list || []).some(function (n) { return picks[n]; }); }
   function ruleOk(r) {
     if (!r || r.always) return true;
-    if (!anyPicked(r.any)) return false;
+    if (r.any && !anyPicked(r.any)) return false;   // any がない条件（none だけの一言など）は、ほかの条件だけで決める
     if (r.andAny && !anyPicked(r.andAny)) return false;
     if (r.none && anyPicked(r.none)) return false;
     return true;

@@ -90,7 +90,7 @@
   function anyPicked(list) { return (list || []).some(function (n) { return picks[n]; }); }
   function ruleOk(r) {
     if (!r || r.always) return true;
-    if (!anyPicked(r.any)) return false;
+    if (r.any && !anyPicked(r.any)) return false;   // any がない条件（none だけの一言など）は、ほかの条件だけで決める
     if (r.andAny && !anyPicked(r.andAny)) return false;
     if (r.none && anyPicked(r.none)) return false;
     return true;
@@ -879,7 +879,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=2')
+  fetch('../data/routes/' + course.file + '?v=3')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

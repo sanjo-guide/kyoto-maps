@@ -667,7 +667,7 @@ for C in (LATE, EARLY):
         h("kaeri", {"any": ns("niji"), "none": ns("takeya")},
           "虹の松原から帰る日は東唐津駅から。平日17:35発（博多18:52着）・18:02発（19:21着）、土日祝17:51発（19:10着）・18:25発（19:44着）。",
           "Coming from the pine grove, take the train from Higashi-Karatsu: weekdays 17:35 (Hakata 18:52) or 18:02 (19:21); weekends 17:51 (19:10) or 18:25 (19:44)."),
-        h("karae", {"none": ns("takeya")},
+        h("karae", {"any": ns("karae"), "none": ns("takeya")},
           "竹屋に行かない日（水・木曜など）は、KARAE TABLEで軽く食べて、福岡の屋台へ向かうのもおすすめです。",
           "Not going to Takeya (e.g. on Wednesdays and Thursdays)? Have something light at KARAE TABLE and save room for the yatai in Fukuoka."),
     ]
