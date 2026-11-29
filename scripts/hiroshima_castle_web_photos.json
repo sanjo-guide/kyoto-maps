@@ -1,0 +1,202 @@
+{
+ "shukkeien": [
+  {
+   "file": "shukkeien-w1.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "title": "Shukkei-en, Hiroshima, Japan, 20240817 1249 4271.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "shukkeien-w2.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Seifukan Teahouse and Kokokyo Bridge in Shukkei Garden 5.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "shukkeien-w3.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Takueichi Pond and Kokokyo Bridge in Shukkei Garden 1.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "shukkeien-w4.jpg",
+   "author": "KimonBerlin",
+   "license": "CC BY-SA 2.0",
+   "title": "Shukkeien (4167268429).jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "shukkeien-w5.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "title": "Shukkei-en, Hiroshima, Japan, 20240817 1231 4248.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  }
+ ],
+ "hpam": [
+  {
+   "file": "hpam-w1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Hiroshima Prefectural Art Museum from Shukkei Garden.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "hpam-w2.jpg",
+   "author": "Wpcpey",
+   "license": "CC BY-SA 4.0",
+   "title": "Hiroshima Prefectural Art Museum Void 2014.jpg",
+   "size": [
+    1600,
+    1063
+   ]
+  },
+  {
+   "file": "hpam-w3.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Hiroshima Prefectural Art Museum 20170311.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "castle": [
+  {
+   "file": "castle-w1.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "title": "Hiroshima Castle, Japan, 20240817 1508 4300.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "castle-w2.jpg",
+   "author": "DXR",
+   "license": "CC BY-SA 4.0",
+   "title": "Hiroshima Castle, West view 20190417 1.jpg",
+   "size": [
+    1600,
+    986
+   ]
+  },
+  {
+   "file": "castle-w3.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "title": "Main Gate of Hiroshima Castle, 20240817 1510 4303.jpg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "castle-w4.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "title": "Hiroshima-jo Castle Main gate hdsr S5 04.jpg",
+   "size": [
+    1600,
+    1201
+   ]
+  },
+  {
+   "file": "castle-w5.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "title": "Hiroshima-jo Castle Keep tower hdsr S5 05.jpg",
+   "size": [
+    1600,
+    1201
+   ]
+  },
+  {
+   "file": "castle-w6.jpg",
+   "author": "Madhav Sharma",
+   "license": "CC BY-SA 4.0",
+   "title": "Temple inside Hiroshima Castle.jpg",
+   "size": [
+    1600,
+    884
+   ]
+  }
+ ],
+ "hma": [
+  {
+   "file": "hma-w1.jpg",
+   "author": "Oilstreet",
+   "license": "CC BY 2.5",
+   "title": "Hiroshima Museum of Art03-r.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "hma-w2.jpg",
+   "author": "Oilstreet",
+   "license": "CC BY 2.5",
+   "title": "Hiroshima Museum of Art01-r.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "hma-w3.jpg",
+   "author": "Wpcpey",
+   "license": "CC BY-SA 4.0",
+   "title": "Hiroshima Museum of Art Cafe outside view 2014.JPG",
+   "size": [
+    1600,
+    1063
+   ]
+  }
+ ],
+ "okomura": [
+  {
+   "file": "okomura-w1.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "title": "Signboard of Okonomimura Building.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "okomura-w2.jpg",
+   "author": "Taisyo",
+   "license": "CC BY 3.0",
+   "title": "お好み村2.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ]
+}

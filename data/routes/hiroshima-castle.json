@@ -1,0 +1,980 @@
+{
+ "id": "hiroshima-castle",
+ "course": "late",
+ "_note": "広島 広島城と縮景園（hiroshima-castle/ のページ専用。形は eizan-line.json と同じ。コースは1つ）。広島駅9:00→縮景園→県立美術館→広島城と三の丸→ひろしま美術館→紙屋町・本通・八丁堀→お好み村。写真は広島駅と本通がオーナーの写真、ほかは Wikimedia Commons（一覧は scripts/hiroshima_castle_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_hiroshima_castle_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "縮景園",
+    "en": "Shukkeien"
+   },
+   "title": {
+    "ja": "駅から歩いて、朝の庭と美術館",
+    "en": "Walk from the station to the morning garden and the museum"
+   }
+  },
+  {
+   "first": 4,
+   "last": 5,
+   "area": {
+    "ja": "広島城",
+    "en": "The castle"
+   },
+   "title": {
+    "ja": "お堀の天守と、丸い屋根の美術館",
+    "en": "The keep over the moat and the domed museum"
+   }
+  },
+  {
+   "first": 6,
+   "last": 7,
+   "area": {
+    "ja": "八丁堀",
+    "en": "Hatchobori"
+   },
+   "title": {
+    "ja": "本通を歩いて、お好み焼きの晩ごはん",
+    "en": "Hondori, then okonomiyaki for dinner"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 7
+ },
+ "photoBase": "../images/hiroshima-castle/",
+ "sources": [
+  {
+   "what": "広島駅→縮景園前（路面電車）平日 9時",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6%E9%A7%85%E3%80%94%E5%BA%83%E5%B3%B6%E9%9B%BB%E9%89%84%E3%80%95&to=%E7%B8%AE%E6%99%AF%E5%9C%92%E5%89%8D&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:02・9:04発→9:17着（八丁堀で白島線に乗り換え）、240円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島駅→原爆ドーム前（路面電車）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%BA%83%E5%B3%B6%E9%A7%85%E3%80%94%E5%BA%83%E5%B3%B6%E9%9B%BB%E9%89%84%E3%80%95&to=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "広島駅9:02→八丁堀9:09（7分）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島電鉄 交通系ICカードの使い方（2026年7月1日から）",
+   "url": "https://www.hiroden.co.jp/topics/2026/pdf/0604-mobirydays/20260701-use.pdf",
+   "saw": "乗るときと降りるときに MOBIRY DAYS の読み取り機にタッチ。乗換制度は交通系ICカードでも使える（乗換指定電停で乗り換えると通しの運賃）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "縮景園 開園時間・入園料",
+   "url": "https://shukkeien.jp/guide/",
+   "saw": "3/16〜9/15 9:00〜18:00（入園17:30まで）、9/16〜3/15 9:00〜17:00（入園16:30まで）。休み12/29〜12/31。一般350円、大学生150円、高校生以下・65歳以上無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "縮景園 トップ",
+   "url": "https://shukkeien.jp/",
+   "saw": "広島藩主浅野長晟が元和6年から別邸の庭園として築成、作庭は家老の上田宗箇。入口の左に泉水亭（土産・軽食）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島県立美術館 開館時間・観覧料",
+   "url": "https://www.hpam.jp/museum/utilization/index.html",
+   "saw": "9:00〜17:00（入場16:30まで）、2026年9月24日〜2027年3月31日の金曜は19:00まで。休み：月曜（祝日・振替休日・一部の特別展の期間は開館）、年末年始12/25〜1/1、展示替期間。所蔵作品展 一般510円・大学生310円・高校生以下と65歳以上無料。縮景園との共通券 一般660円・大学生350円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島県立美術館 トップ",
+   "url": "https://www.hpam.jp/museum/",
+   "saw": "ダリの「ヴィーナスの夢」など1920〜30年代の美術、広島ゆかりの作品、約5,200点。ロビーや休憩室から縮景園が見える",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島城天守の閉城（広島市）",
+   "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1026883/1026891/1044406.html",
+   "saw": "2026年9月30日更新。天守は令和8年3月22日で閉城。外観は鑑賞でき、解体の予定はない。広島城三の丸歴史館は令和9年6月1日に1階、10月1日に2階が開館予定",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島城 公式",
+   "url": "https://www.rijo-castle.jp/",
+   "saw": "二の丸復元建物は4〜9月9:00〜17:30、10〜3月9:00〜16:30（入館は閉館30分前まで）、入館無料。休館12月8日（火）、12月29日〜31日。二の丸・三の丸エリアは引き続き利用できる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "広島城三の丸（Dive! Hiroshima）",
+   "url": "https://dive-hiroshima.com/explore/4455/",
+   "saw": "2025年3月29日開業。飲食・体験・土産の5店舗。営業時間は店舗によって異なる、不定休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ひろしま美術館 ご利用案内",
+   "url": "https://www.hiroshima-museum.jp/guide/index.html",
+   "saw": "9:00〜17:00（入館16:30まで）。休み：月曜（祝日は翌平日、特別展会期中は開館）、年末年始（2026年12月29日〜2027年1月2日）、展示替え期間。特別展「“カフェ”に集う芸術家」（〜2027年1月11日）一般2,200円・高大生1,000円・小中学生500円、コレクション展示も見られる",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ひろしま美術館 お知らせ",
+   "url": "https://www.hiroshima-museum.jp/",
+   "saw": "2027年1月30日〜3月28日は特別展「マリメッコ展」",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "お好み村",
+   "url": "http://okonomimura.jp/",
+   "saw": "2階〜4階にお好み焼きの店（2階8軒・3階8軒・4階9軒）。時間は店ごと",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "駅前ひろば",
+   "url": "https://ekimae-hiroba.jp/",
+   "saw": "広島駅前、朝10時〜夜23時、年中無休",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "start",
+   "name": {
+    "ja": "広島駅（歩いて縮景園へ）",
+    "en": "Hiroshima Station (walk to Shukkeien)"
+   },
+   "kind": {
+    "ja": "駅（縮景園まで歩いて20分）",
+    "en": "Station (20 min walk to Shukkeien)"
+   },
+   "blurb": {
+    "ja": "駅から京橋川を渡って、縮景園まで歩いて20分ほど。路面電車なら八丁堀で乗り換えて15分ほど、240円。",
+    "en": "From the station, cross the Kyobashi River and walk about 20 minutes to Shukkeien, or take the streetcar with one change at Hatchobori (about 15 minutes, ¥240)."
+   },
+   "lat": 34.39783,
+   "lng": 132.47558,
+   "text": {
+    "ja": "広島駅（歩いて縮景園へ）\n\n9時ごろに広島駅を出て、歩いて縮景園へ（20分）。開園は9:00。月曜は美術館が2つとも休みなので、縮景園と広島城だけにして、午後は平和記念公園のマップへ。\n\n・縮景園までは1.2kmほど、歩いて20分。\n・路面電車なら、駅ビル2階の電停から2号線か6号線で八丁堀へ（7分）、白島線に乗り換えて「縮景園前」まで。乗り換えても運賃は1回分の240円です（乗換の制度。交通系ICカードでも使えます）。\n・ICカードは、乗るときと降りるときの2回、読み取り機にタッチします。路面電車は広島電鉄なので、JRのきっぷやジャパンレールパスでは乗れません。\n・八丁堀のあたりのホテルからなら、縮景園まで歩いて10分ほどです。\n\nおすすめ出発時間：9:00ごろ",
+    "en": "Hiroshima Station (walk to Shukkeien)\n\nLeave Hiroshima Station around 9 and walk to Shukkeien (20 minutes); it opens at 9:00. Both art museums close on Mondays, so on a Monday do just the garden and the castle, then the Peace Park map in the afternoon.\n\n• Shukkeien is about 1.2 km away, a 20-minute walk.\n• By streetcar, take line 2 or 6 from the 2F stop to Hatchobori (7 minutes) and change to the Hakushima line for Shukkeien-mae. You pay one ¥240 fare even with the change (transfer rule; works with IC cards).\n• Tap your IC card on the reader both when you get on and when you get off. The streetcars are Hiroden, not JR, so JR tickets and the Japan Rail Pass are not valid.\n• From a hotel around Hatchobori, Shukkeien is about 10 minutes on foot.\n\nRecommended departure time: Around 9:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "広島駅（南口）",
+      "en": "Hiroshima Station (south exit)"
+     },
+     "lat": 34.39783,
+     "lng": 132.47558,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E9%A7%85%20%E5%8D%97%E5%8F%A3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "広島電鉄",
+      "en": "Hiroden (Hiroshima Electric Railway)"
+     },
+     "url": {
+      "ja": "https://www.hiroden.co.jp/",
+      "en": "https://www.hiroden.co.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "路面電車 広島駅→縮景園前 約15分（八丁堀で乗り換え）240円",
+       "en": "Streetcar Hiroshima Sta. → Shukkeien-mae about 15 min (change at Hatchobori), ¥240"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日のダイヤ、乗換の制度は広島電鉄のお知らせで確かめました。写真は2023年8月と2026年2月。",
+     "en": "Times from a route planner for 3 December 2026; the transfer rule from Hiroden’s notice. Photos from August 2023 and February 2026."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "start-1.jpg",
+    "start-2.jpg",
+    "start-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "shukkeien",
+   "name": {
+    "ja": "縮景園（しゅっけいえん）",
+    "en": "Shukkeien Garden"
+   },
+   "kind": {
+    "ja": "大名庭園（一般350円）",
+    "en": "Feudal lord’s garden (¥350)"
+   },
+   "blurb": {
+    "ja": "1620年から、広島藩主・浅野長晟（ながあきら）の別邸の庭として作られた庭園。池にかかる石の太鼓橋・跨虹橋（ここうきょう）のまわりを、ぐるりと歩きます。",
+    "en": "Laid out from 1620 as the villa garden of Asano Nagaakira, lord of Hiroshima. Stroll right round the pond and its arched stone bridge, the Kokokyo."
+   },
+   "lat": 34.40034,
+   "lng": 132.46745,
+   "text": {
+    "ja": "縮景園（しゅっけいえん）\n\n朝の庭は人が少なめ。池をひと回り。\n\n・作庭は、茶人としても知られた家老の上田宗箇（そうこ）。池（濯纓池 たくえいち）のまわりの道を一周して、40分〜1時間ほど。\n・9:00〜17:00（9月16日〜3月15日、入園16:30まで）、9:00〜18:00（3月16日〜9月15日、入園17:30まで）。休み：12月29〜31日。\n・一般350円、大学生150円、高校生以下と65歳以上は無料。隣の県立美術館の所蔵作品展との共通券は660円（WEBチケットもあります）。\n・入口の左の泉水亭（せんすいてい）は、おみやげと軽食の休憩所です。\n\nおすすめ訪問時間：9:20〜10:30",
+    "en": "Shukkeien Garden\n\nThe garden is quiet in the morning; walk round the pond.\n\n• Designed by the senior retainer Ueda Soko, also known as a tea master. A loop of the pond (Takuei-chi) takes 40 minutes to an hour.\n• 9:00–17:00 from 16 September to 15 March (last entry 16:30); 9:00–18:00 from 16 March to 15 September (last entry 17:30). Closed 29–31 December.\n• ¥350 adults, ¥150 university students; free for high school and under and for 65 and over. A combined ticket with the Prefectural Art Museum’s collection galleries is ¥660 (also sold online).\n• Sensuitei, on the left inside the gate, sells souvenirs and light snacks.\n\nRecommended visit time: 9:20–10:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "縮景園",
+      "en": "Shukkeien"
+     },
+     "lat": 34.40034,
+     "lng": 132.46745,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%B8%AE%E6%99%AF%E5%9C%92"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "縮景園 開園時間・入園料",
+      "en": "Shukkeien hours and admission (Japanese)"
+     },
+     "url": {
+      "ja": "https://shukkeien.jp/guide/",
+      "en": "https://shukkeien.jp/guide/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "縮景園は12月29〜31日、県立美術館は12月25日〜1月1日、ひろしま美術館は12月29日〜1月2日、広島城の二の丸は12月29〜31日が休みです。",
+      "en": "Shukkeien closes 29–31 December, the Prefectural Art Museum 25 December – 1 January, the Hiroshima Museum of Art 29 December – 2 January, and the castle’s Ninomaru 29–31 December."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-02"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（9/16〜3/15）、9:00〜18:00（3/16〜9/15）",
+       "en": "9:00–17:00 (16 Sep–15 Mar), 9:00–18:00 (16 Mar–15 Sep)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般350円（県立美術館との共通券660円）",
+       "en": "¥350 (¥660 with the Prefectural Art Museum)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29〜31日",
+       "en": "29–31 December"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は縮景園の公式サイトで確かめました。写真は Wikimedia Commons（4枚目は11月の紅葉）。",
+     "en": "Hours and fees from the garden’s website. Photos from Wikimedia Commons (the fourth in November colour)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "shukkeien-w1.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shukkei-en%2C_Hiroshima%2C_Japan%2C_20240817_1249_4271.jpg"
+     }
+    },
+    {
+     "file": "shukkeien-w2.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Seifukan_Teahouse_and_Kokokyo_Bridge_in_Shukkei_Garden_5.jpg"
+     }
+    },
+    {
+     "file": "shukkeien-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takueichi_Pond_and_Kokokyo_Bridge_in_Shukkei_Garden_1.jpg"
+     }
+    },
+    {
+     "file": "shukkeien-w4.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shukkeien_%284167268429%29.jpg"
+     }
+    },
+    {
+     "file": "shukkeien-w5.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shukkei-en%2C_Hiroshima%2C_Japan%2C_20240817_1231_4248.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "hpam",
+   "name": {
+    "ja": "広島県立美術館",
+    "en": "Hiroshima Prefectural Art Museum"
+   },
+   "kind": {
+    "ja": "美術館（所蔵作品展 一般510円）",
+    "en": "Art museum (collection ¥510)"
+   },
+   "blurb": {
+    "ja": "縮景園の隣。ダリの「ヴィーナスの夢」をはじめ、1920〜30年代の美術や広島ゆかりの作品。ロビーから縮景園の緑が見えます。",
+    "en": "Next to Shukkeien. Dalí’s “Dream of Venus”, art of the 1920s and 30s and works connected with Hiroshima; the lobby looks out on the garden."
+   },
+   "caution": {
+    "ja": "月曜休み（祝日は開館）",
+    "en": "Closed Mondays (open on public holidays)"
+   },
+   "lat": 34.39997,
+   "lng": 132.46612,
+   "text": {
+    "ja": "広島県立美術館\n\n縮景園の出口から、そのまま隣へ。共通券なら660円。\n\n・所蔵作品展（2階）は一般510円、大学生310円、高校生以下と65歳以上は無料。縮景園との共通券は660円。特別展は展覧会ごとに料金が違い、特別展の券で所蔵作品展も見られます。\n・9:00〜17:00（入場16:30まで）。2026年9月24日〜2027年3月31日の金曜は19:00まで。\n・休み：月曜（祝日・振替休日、一部の特別展の期間は開館）、年末年始（12月25日〜1月1日）、展示替えの期間。\n\nおすすめ訪問時間：10:30〜11:30",
+    "en": "Hiroshima Prefectural Art Museum\n\nStraight next door from the garden; ¥660 with the combined ticket.\n\n• The collection galleries (2F) cost ¥510 for adults, ¥310 for university students, free for high school and under and for 65 and over; ¥660 combined with Shukkeien. Special exhibitions are priced separately and include the collection.\n• 9:00–17:00 (last entry 16:30); until 19:00 on Fridays from 24 September 2026 to 31 March 2027.\n• Closed Mondays (open on public holidays and during some special exhibitions), 25 December – 1 January and between exhibitions.\n\nRecommended visit time: 10:30–11:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "広島県立美術館",
+      "en": "Hiroshima Prefectural Art Museum"
+     },
+     "lat": 34.39997,
+     "lng": 132.46612,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "広島県立美術館 開館時間・観覧料",
+      "en": "Prefectural Art Museum hours and fees (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hpam.jp/museum/utilization/index.html",
+      "en": "https://www.hpam.jp/museum/utilization/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "月曜は美術館が2つとも休み",
+      "en": "Both art museums close on Mondays"
+     },
+     "text": {
+      "ja": "広島県立美術館とひろしま美術館は、月曜が休みです（祝日は開館。ひろしま美術館は翌平日が休み）。月曜は縮景園と広島城だけにして、午後は平和記念公園のマップへ。",
+      "en": "The Prefectural Art Museum and the Hiroshima Museum of Art both close on Mondays (open on public holidays; the Hiroshima Museum of Art then closes the next weekday). On Mondays do Shukkeien and the castle, then switch to the Peace Park map for the afternoon."
+     },
+     "from": null,
+     "to": null
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（入場16:30まで）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "所蔵作品展 一般510円",
+       "en": "Collection ¥510"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日は開館）、12月25日〜1月1日",
+       "en": "Mondays (open on holidays), 25 Dec – 1 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは美術館の公式サイトで確かめました。写真は Wikimedia Commons。",
+     "en": "Hours, fees and closing days from the museum’s website. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hpam-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Prefectural_Art_Museum_from_Shukkei_Garden.jpg"
+     }
+    },
+    {
+     "file": "hpam-w2.jpg",
+     "credit": {
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Prefectural_Art_Museum_Void_2014.jpg"
+     }
+    },
+    {
+     "file": "hpam-w3.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Prefectural_Art_Museum_20170311.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "castle",
+   "name": {
+    "ja": "広島城（天守の外観・二の丸・護国神社）",
+    "en": "Hiroshima Castle (keep, Ninomaru, Gokoku Shrine)"
+   },
+   "kind": {
+    "ja": "城跡（二の丸は無料）",
+    "en": "Castle site (Ninomaru free)"
+   },
+   "blurb": {
+    "ja": "毛利輝元が築き、原爆で倒れ、1958年に再建された天守。中は2026年3月に閉館しましたが、お堀に映る天守と、復元された二の丸の門と櫓は今も見られます。",
+    "en": "Built by Mori Terumoto, felled by the atomic bomb and rebuilt in 1958. The keep closed inside in March 2026, but you can still see it over the moat, along with the rebuilt Ninomaru gate and turrets."
+   },
+   "caution": {
+    "ja": "天守の中は2026年3月22日で閉館。外から見る",
+    "en": "The keep’s interior closed on 22 March 2026; view it from outside"
+   },
+   "lat": 34.401,
+   "lng": 132.4594,
+   "text": {
+    "ja": "広島城（天守の外観・二の丸・護国神社）\n\n美術館から西へ歩いて12分ほど。表御門から二の丸、本丸の護国神社と天守へ。お昼は三の丸で。\n\n・天守の中は2026年3月22日で閉館しました（広島市）。外観は見られ、解体の予定はありません。天守の資料は、2027年6月1日に開く「広島城三の丸歴史館」へ引き継がれます（2階の展示は10月1日から）。\n・お堀に面した二の丸の復元建物（表御門と櫓）は入館無料。9:00〜16:30（10〜3月）、9:00〜17:30（4〜9月）、入館は閉館30分前まで。休み：12月29〜31日（2026年は12月8日も）。\n・本丸に広島護国神社があり、その奥に天守が立っています。\n・お昼は、お堀の南の「広島城三の丸」で。2025年3月にできた飲食やおみやげの店が並びます（店ごとに時間が違い、不定休）。\n\nおすすめ訪問時間：11:45〜13:45（お昼を含む）",
+    "en": "Hiroshima Castle (keep, Ninomaru, Gokoku Shrine)\n\nAbout 12 minutes’ walk west. Through the main gate into Ninomaru, then the shrine and the keep in the inner bailey. Lunch at Sannomaru.\n\n• The keep closed inside on 22 March 2026 (Hiroshima City). You can still see it, and there are no plans to demolish it. Its collection moves to the Hiroshima Castle Sannomaru History Museum, opening on 1 June 2027 (upper-floor galleries from 1 October).\n• The rebuilt Ninomaru gate and turrets on the moat are free: 9:00–16:30 (October–March), 9:00–17:30 (April–September), last entry 30 minutes before. Closed 29–31 December (and on 8 December in 2026).\n• Hiroshima Gokoku Shrine stands in the inner bailey, with the keep beyond it.\n• For lunch, try Hiroshima Castle Sannomaru, south of the moat: restaurants and souvenir shops that opened in March 2025 (hours vary by shop; irregular closing days).\n\nRecommended visit time: 11:45–13:45 (including lunch)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "広島城 二の丸（表御門）",
+      "en": "Hiroshima Castle Ninomaru (main gate)"
+     },
+     "lat": 34.4001,
+     "lng": 132.4594,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E5%9F%8E%20%E8%A1%A8%E5%BE%A1%E9%96%80"
+    },
+    {
+     "label": {
+      "ja": "広島城 天守",
+      "en": "Hiroshima Castle keep"
+     },
+     "lat": 34.40215,
+     "lng": 132.45954,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E5%9F%8E%20%E5%A4%A9%E5%AE%88%E9%96%A3"
+    },
+    {
+     "label": {
+      "ja": "広島城三の丸",
+      "en": "Hiroshima Castle Sannomaru"
+     },
+     "lat": 34.39924,
+     "lng": 132.46013,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E5%9F%8E%E4%B8%89%E3%81%AE%E4%B8%B8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "広島城（公式）",
+      "en": "Hiroshima Castle (official)"
+     },
+     "url": {
+      "ja": "https://www.rijo-castle.jp/",
+      "en": "https://www.rijo-castle.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "天守の閉城について（広島市）",
+      "en": "About the keep’s closure (Hiroshima City)"
+     },
+     "url": {
+      "ja": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1026883/1026891/1044406.html",
+      "en": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1026883/1026891/1044406.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "広島城三の丸（Dive! Hiroshima）",
+      "en": "Hiroshima Castle Sannomaru (Dive! Hiroshima)"
+     },
+     "url": {
+      "ja": "https://dive-hiroshima.com/explore/4455/",
+      "en": "https://dive-hiroshima.com/explore/4455/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月8日は二の丸が休館",
+      "en": "Ninomaru closed on 8 December"
+     },
+     "text": {
+      "ja": "広島城の二の丸の復元建物は、2026年12月8日（火）は休館です（公式サイト）。お堀と天守の外観は見られます。",
+      "en": "The castle’s restored Ninomaru buildings are closed on Tuesday 8 December 2026 (official website). You can still see the moat and the keep from outside."
+     },
+     "from": "2026-11-30",
+     "to": "2026-12-08",
+     "url": "https://www.rijo-castle.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "二の丸 9:00〜16:30（10〜3月）、9:00〜17:30（4〜9月）",
+       "en": "Ninomaru 9:00–16:30 (Oct–Mar), 9:00–17:30 (Apr–Sep)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "二の丸 無料（天守の中は閉館）",
+       "en": "Ninomaru free (keep interior closed)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "二の丸 12月29〜31日",
+       "en": "Ninomaru 29–31 December"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "天守の閉城は広島市、二の丸の時間は広島城の公式サイト、三の丸は広島県の観光公式サイトで確かめました。写真は Wikimedia Commons。",
+     "en": "The keep’s closure from Hiroshima City, Ninomaru hours from the castle’s website, Sannomaru from the prefecture’s tourism site. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Castle%2C_Japan%2C_20240817_1508_4300.jpg"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Castle%2C_West_view_20190417_1.jpg"
+     }
+    },
+    {
+     "file": "castle-w3.jpg",
+     "credit": {
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Main_Gate_of_Hiroshima_Castle%2C_20240817_1510_4303.jpg"
+     }
+    },
+    {
+     "file": "castle-w4.jpg",
+     "credit": {
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima-jo_Castle_Main_gate_hdsr_S5_04.jpg"
+     }
+    },
+    {
+     "file": "castle-w5.jpg",
+     "credit": {
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima-jo_Castle_Keep_tower_hdsr_S5_05.jpg"
+     }
+    },
+    {
+     "file": "castle-w6.jpg",
+     "credit": {
+      "author": "Madhav Sharma",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_inside_Hiroshima_Castle.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "hma",
+   "name": {
+    "ja": "ひろしま美術館",
+    "en": "Hiroshima Museum of Art"
+   },
+   "kind": {
+    "ja": "美術館（料金は展覧会で変わる）",
+    "en": "Art museum (price varies by exhibition)"
+   },
+   "blurb": {
+    "ja": "中央公園の木々に囲まれた、丸い屋根の美術館。フランス近代の絵画のコレクションで知られています。",
+    "en": "A round, domed museum among the trees of Central Park, known for its collection of modern French painting."
+   },
+   "caution": {
+    "ja": "月曜休み（祝日なら翌平日。特別展の会期中は開館）",
+    "en": "Closed Mondays (next weekday after a holiday; open during special exhibitions)"
+   },
+   "lat": 34.39862,
+   "lng": 132.45811,
+   "text": {
+    "ja": "ひろしま美術館\n\n三の丸から歩いて4分。\n\n・9:00〜17:00（入館16:30まで）。休み：月曜（祝日なら翌平日、特別展の会期中は開館）、年末年始（2026年12月29日〜2027年1月2日）、展示替えの期間。\n・入館料は展覧会で変わります。2027年1月11日までは特別展「“カフェ”に集う芸術家 印象派からゴッホ、ロートレック、ピカソまで」で一般2,200円（コレクション展示も見られます）。1月30日〜3月28日は「マリメッコ展」。\n・広島城の三の丸から歩いて4分ほど。\n\nおすすめ訪問時間：14:00〜15:15",
+    "en": "Hiroshima Museum of Art\n\nFour minutes’ walk from Sannomaru.\n\n• 9:00–17:00 (last entry 16:30). Closed Mondays (the next weekday after a holiday; open during special exhibitions), 29 December 2026 – 2 January 2027 and between exhibitions.\n• Admission depends on the exhibition. Until 11 January 2027 the special exhibition “Artists Gathered at the Café: from the Impressionists to Van Gogh, Lautrec and Picasso” costs ¥2,200 for adults and includes the collection. From 30 January to 28 March 2027 there is a Marimekko exhibition.\n• About 4 minutes’ walk from the castle’s Sannomaru.\n\nRecommended visit time: 14:00–15:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひろしま美術館",
+      "en": "Hiroshima Museum of Art"
+     },
+     "lat": 34.39862,
+     "lng": 132.45811,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひろしま美術館 ご利用案内",
+      "en": "Hiroshima Museum of Art: visiting (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hiroshima-museum.jp/guide/index.html",
+      "en": "https://www.hiroshima-museum.jp/guide/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "月曜は美術館が2つとも休み",
+      "en": "Both art museums close on Mondays"
+     },
+     "text": {
+      "ja": "広島県立美術館とひろしま美術館は、月曜が休みです（祝日は開館。ひろしま美術館は翌平日が休み）。月曜は縮景園と広島城だけにして、午後は平和記念公園のマップへ。",
+      "en": "The Prefectural Art Museum and the Hiroshima Museum of Art both close on Mondays (open on public holidays; the Hiroshima Museum of Art then closes the next weekday). On Mondays do Shukkeien and the castle, then switch to the Peace Park map for the afternoon."
+     },
+     "from": null,
+     "to": null
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（入館16:30まで）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "一般2,200円（特別展、〜2027年1月11日）",
+       "en": "¥2,200 (special exhibition until 11 Jan 2027)"
+      },
+      "until": "2027-01-11",
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "展覧会ごとに違う（公式サイトで）",
+       "en": "Varies by exhibition (see website)"
+      },
+      "until": null,
+      "from": "2027-01-12"
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら翌平日）",
+       "en": "Mondays (next weekday after a holiday)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは美術館の公式サイトで確かめました。写真は Wikimedia Commons。",
+     "en": "Hours, fees and closing days from the museum’s website. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hma-w1.jpg",
+     "credit": {
+      "author": "Oilstreet",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Museum_of_Art03-r.jpg"
+     }
+    },
+    {
+     "file": "hma-w2.jpg",
+     "credit": {
+      "author": "Oilstreet",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Museum_of_Art01-r.jpg"
+     }
+    },
+    {
+     "file": "hma-w3.jpg",
+     "credit": {
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Museum_of_Art_Cafe_outside_view_2014.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "town",
+   "name": {
+    "ja": "紙屋町・本通・八丁堀",
+    "en": "Kamiyacho, Hondori and Hatchobori"
+   },
+   "kind": {
+    "ja": "街の中心（買い物）",
+    "en": "City centre (shopping)"
+   },
+   "blurb": {
+    "ja": "路面電車が行き交う紙屋町から、屋根つきの本通を抜けて八丁堀へ。おみやげ、カープのグッズ、デパート。",
+    "en": "From Kamiyacho, where the streetcars cross, through the covered Hondori arcade to Hatchobori: souvenirs, Carp baseball goods and department stores."
+   },
+   "lat": 34.3935,
+   "lng": 132.4615,
+   "text": {
+    "ja": "紙屋町・本通・八丁堀\n\n紙屋町から本通を東へ。カフェでひと休みしながら八丁堀まで。\n\n・ひろしま美術館から南へ歩くと紙屋町。そこから東へ本通を抜けて八丁堀まで、ゆっくり歩いて1時間ほど。\n・本通は屋根つきで、雨の日でも歩けます。もみじ饅頭などのおみやげの店とカフェ。\n・原爆ドームは、紙屋町から西へ歩いて5分ほど。平和記念公園は別のマップにあります。\n\nおすすめ訪問時間：15:30〜17:30",
+    "en": "Kamiyacho, Hondori and Hatchobori\n\nFrom Kamiyacho east along Hondori, with a café stop, to Hatchobori.\n\n• Walk south from the Hiroshima Museum of Art to Kamiyacho, then east through Hondori to Hatchobori: about an hour at an easy pace.\n• Hondori is covered, so it works in the rain, with souvenir shops (momiji-manju and more) and cafés.\n• The Atomic Bomb Dome is about 5 minutes west of Kamiyacho; the Peace Park has its own map.\n\nRecommended visit time: 15:30–17:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "本通商店街",
+      "en": "Hondori shopping arcade"
+     },
+     "lat": 34.39284,
+     "lng": 132.45866,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E5%B3%B6%E6%9C%AC%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97"
+    },
+    {
+     "label": {
+      "ja": "八丁堀 電停",
+      "en": "Hatchobori streetcar stop"
+     },
+     "lat": 34.3943,
+     "lng": 132.4637,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E4%B8%81%E5%A0%80%20%E9%9B%BB%E5%81%9C%20%E5%BA%83%E5%B3%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "広島 平和記念公園と原爆ドーム（別のマップ）",
+      "en": "Hiroshima Peace Park map"
+     },
+     "url": {
+      "ja": "../hiroshima-peace/",
+      "en": "../hiroshima-peace/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "店ごとに違う",
+       "en": "Varies by shop"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "写真は2023年8月と2026年2月。",
+     "en": "Photos from August 2023 and February 2026."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "town-1.jpg",
+    "town-2.jpg",
+    "town-3.jpg"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "okomura",
+   "name": {
+    "ja": "晩ごはん：お好み村",
+    "en": "Dinner: Okonomimura"
+   },
+   "kind": {
+    "ja": "お好み焼きの店が集まるビル",
+    "en": "A building full of okonomiyaki stalls"
+   },
+   "blurb": {
+    "ja": "八丁堀の近く、2〜4階にお好み焼きの店が20軒あまり並ぶビル。空いている鉄板の前に座って、焼くところを見ながら。",
+    "en": "Near Hatchobori, a building with more than twenty okonomiyaki stalls on its 2nd to 4th floors. Take a seat at whichever griddle is free and watch them cook."
+   },
+   "caution": {
+    "ja": "時間・休みは店ごとに違う",
+    "en": "Hours and closing days vary by stall"
+   },
+   "lat": 34.3913,
+   "lng": 132.46188,
+   "text": {
+    "ja": "晩ごはん：お好み村\n\n八丁堀から歩いて7分。帰りは八丁堀から路面電車で広島駅へ（7分）。\n\n・八丁堀の電停から歩いて7分ほど。2階に8軒、3階に8軒、4階に9軒。\n・時間と休みは店ごとに違うので、お好み村のサイトの各店のページで確かめてください。\n・駅に戻ってから食べるなら、広島駅前の「駅前ひろば」（10時〜23時、年中無休）。\n・帰りは八丁堀から路面電車で広島駅まで7分ほど、240円。\n\nおすすめ訪問時間：17:30〜19:00",
+    "en": "Dinner: Okonomimura\n\nSeven minutes from Hatchobori. Afterwards, the streetcar from Hatchobori to Hiroshima Station takes 7 minutes.\n\n• About 7 minutes’ walk from Hatchobori stop: 8 stalls on 2F, 8 on 3F and 9 on 4F.\n• Each stall keeps its own hours and closing days; check the stall pages on the Okonomimura website.\n• To eat back at the station instead, Ekimae Hiroba by Hiroshima Station is open 10:00–23:00 every day.\n• Back to the station: streetcar from Hatchobori, about 7 minutes, ¥240.\n\nRecommended visit time: 17:30–19:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "お好み村",
+      "en": "Okonomimura"
+     },
+     "lat": 34.3913,
+     "lng": 132.46188,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E5%A5%BD%E3%81%BF%E6%9D%91%20%E5%BA%83%E5%B3%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "お好み村（フロアと各店）",
+      "en": "Okonomimura (floors and stalls)"
+     },
+     "url": {
+      "ja": "http://okonomimura.jp/",
+      "en": "http://okonomimura.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "広島電鉄",
+      "en": "Hiroden (Hiroshima Electric Railway)"
+     },
+     "url": {
+      "ja": "https://www.hiroden.co.jp/",
+      "en": "https://www.hiroden.co.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "店ごとに違う",
+       "en": "Varies by stall"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の数はお好み村の公式サイトのフロアマップで確かめました。写真は Wikimedia Commons。",
+     "en": "Stall numbers from Okonomimura’s floor map. Photos from Wikimedia Commons."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "okomura-w1.jpg",
+     "credit": {
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Signboard_of_Okonomimura_Building.jpg"
+     }
+    },
+    {
+     "file": "okomura-w2.jpg",
+     "credit": {
+      "author": "Taisyo",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%A5%BD%E3%81%BF%E6%9D%912.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
