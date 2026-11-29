@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>JRのパスで、もっと遠くへ｜Toshi&#x27;s Maps</title>
+<meta name="title-ja" content="JRのパスで、もっと遠くへ｜Toshi&#x27;s Maps">
+<meta name="title-en" content="Rail passes: go further for less | Toshi&#x27;s Maps">
+<meta name="description" content="外国からの旅行者向けのJRのパスで、京都・大阪から城崎温泉・天橋立・広島への日帰りまで。どのパスでどのマップへ行けるか、きっぷとの差額つき。Regional JR passes for visitors: which pass reaches which map, with what you save.">
+<meta name="theme-color" content="#F2F0EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root {
+    --paper: #F2F0EA; --card: #FFFFFF; --ink: #1B1F1D; --muted: #535D57; --rule: #DAD6CD;
+    --route: #AE3A22; --guide: #24406B; --gold: #B8913A;
+    --shadow: 0 1px 2px rgba(27,31,29,.06), 0 6px 18px rgba(27,31,29,.08);
+    --f: 'Zen Kaku Gothic New', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', system-ui, sans-serif;
+    --f-display: 'Marcellus', 'Optima', 'Palatino', serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #131518; --card: #1B1E22; --ink: #ECE9E2; --muted: #A7ADB4; --rule: #2E3238;
+      --route: #E2896F; --guide: #8FB0DD; --gold: #D9B562;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.28);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  html { scroll-padding-top: calc(64px + env(safe-area-inset-top, 0px)); }
+  body { background: var(--paper); color: var(--ink); font-family: var(--f); font-size: 16px; line-height: 1.75; -webkit-text-size-adjust: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left, 0px)) 0 max(16px, env(safe-area-inset-right, 0px)); }
+  .bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); padding-top: env(safe-area-inset-top, 0px); }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
+  .brand { display: flex; align-items: baseline; gap: 8px; text-decoration: none; white-space: nowrap; }
+  .brand b { font-size: 16px; letter-spacing: .04em; }
+  .brand span { font-family: var(--f-display); font-size: 13px; letter-spacing: .22em; color: var(--muted); }
+  .lang { display: flex; border: 1px solid var(--ink); background: var(--card); flex: none; }
+  .lang button { font: 500 13px/1 var(--f); padding: 10px 13px; border: 0; background: transparent; color: var(--ink); cursor: pointer; min-height: 38px; }
+  .lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .back { display: inline-block; margin: 16px 0 0; font-size: 14px; color: var(--muted); text-decoration: none; }
+  .hero { padding: 14px 0 4px; }
+  .eyebrow { font-family: var(--f-display); font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+  .hero h1 { font-size: clamp(26px, 6.4vw, 40px); line-height: 1.35; letter-spacing: .04em; margin: 0 0 14px; }
+  .hero .lead { color: var(--muted); margin: 0; max-width: 42em; }
+
+  .pick { margin: 24px 0 0; padding: 14px; background: var(--card); border: 1px solid var(--rule); box-shadow: var(--shadow); }
+  .pick h2 { margin: 0 0 10px; font-size: 15px; }
+  .pick nav { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pick a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 12px; font-size: 14px; font-weight: 500; line-height: 1.3; text-decoration: none; background: var(--paper); border: 1px solid var(--ink); }
+  .pick a:hover { background: var(--ink); color: var(--paper); }
+
+  .group { padding: 34px 0 0; }
+  .group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; border-top: 1px solid var(--ink); padding-top: 12px; margin-bottom: 4px; }
+  .group-head h2 { font-size: 20px; letter-spacing: .03em; margin: 0; }
+  .group-head .en { font-family: var(--f-display); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--guide); }
+  .group-note { color: var(--muted); font-size: 14px; margin: 0 0 4px; }
+
+  .pass { margin: 16px 0 0; padding: 16px; background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--guide); box-shadow: var(--shadow); }
+  .pass .who { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; color: var(--guide); }
+  .pass h3 { margin: 2px 0 0; font-size: 21px; line-height: 1.4; letter-spacing: .02em; }
+  .pass .alt { margin: 0; font-family: var(--f-display); font-size: 14px; letter-spacing: .04em; color: var(--muted); line-height: 1.5; }
+  .prices { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+  .pr { display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 10px; border: 1.5px solid var(--ink); background: var(--paper); }
+  .pr i { font-style: normal; font-size: 13px; }
+  .pr b { font-size: 18px; font-variant-numeric: tabular-nums; }
+  .price-note { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+  .best { margin: 10px 0 0; font-size: 15.5px; }
+  .pass h4 { margin: 20px 0 8px; font-size: 14.5px; letter-spacing: .03em; border-left: 3px solid var(--gold); padding-left: 8px; line-height: 1.5; }
+
+  .maps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  @media (min-width: 640px) { .maps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .maps { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .maps a { display: flex; flex-direction: column; height: 100%; text-decoration: none; background: var(--paper); border: 1px solid var(--rule); }
+  .maps img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--rule); }
+  .maps b { display: block; padding: 6px 8px 0; font-size: 13.5px; line-height: 1.4; }
+  .maps small { display: block; padding: 3px 8px 8px; font-size: 12px; line-height: 1.45; color: var(--muted); }
+  .maps b:last-child { padding-bottom: 8px; }
+  .maps a:hover b { text-decoration: underline; }
+
+  .plan { margin: 4px 0 0; }
+  .days { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .days li { display: grid; grid-template-columns: 3.6em minmax(0, 1fr) auto; gap: 2px 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; line-height: 1.55; }
+  .days li > b { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+  .days .y { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 500; }
+  .days .to { font-size: 13px; font-weight: 700; color: var(--route); text-decoration: none; white-space: nowrap; }
+  .save { display: grid; grid-template-columns: 1fr 1fr; margin: 12px 0 0; border: 1.5px solid var(--ink); }
+  .save p { margin: 0; padding: 8px 10px; font-size: 13px; line-height: 1.4; display: flex; flex-direction: column; gap: 2px; }
+  .save p b { font-size: 19px; font-variant-numeric: tabular-nums; }
+  .save p + p { border-left: 1px solid var(--rule); }
+  .save .diff { grid-column: 1 / -1; display: block; text-align: center; border-left: 0 !important; background: var(--ink); color: var(--paper); font-size: 17px; font-weight: 700; padding: 9px 10px; }
+  .fine { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
+  .pts { margin: 0; padding-left: 1.2em; font-size: 14.5px; }
+  .pts li { margin: 5px 0; }
+  .src { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: var(--muted); overflow-wrap: anywhere; }
+  .src a { color: var(--muted); }
+
+  .tips { margin: 40px 0 0; padding: 16px; background: color-mix(in srgb, var(--gold) 10%, var(--card)); border: 1px solid var(--rule); }
+  .tips h2 { margin: 0 0 8px; font-size: 18px; }
+  .tips ul { margin: 0; padding-left: 1.2em; font-size: 14.5px; }
+  .tips li { margin: 6px 0; }
+  .credits { margin: 10px 0 0; font-size: 12px; }
+  .credits summary { cursor: pointer; padding: 6px 0; }
+  .credits p { margin: 4px 0; }
+  .credits ul { margin: 4px 0 0; padding-left: 1.2em; line-height: 1.6; }
+  .credits a { color: var(--muted); }
+  .foot { margin: 40px 0 0; padding: 22px 0 calc(48px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+  .foot p { margin: 0 0 6px; }
+</style>
+<meta name="robots" content="noimageindex">
+<script src="../assets/protect.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="../"><b>Toshi's</b><span>MAPS</span></a>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="ja" lang="ja">日本語</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="../" data-ja="← マップ一覧" data-en="← All maps">← マップ一覧</a>
+  <section class="hero">
+    <p class="eyebrow">Rail Passes</p>
+    <h1 data-ja="JRのパスで、もっと遠くへ" data-en="Rail passes: go further for less">JRのパスで、もっと遠くへ</h1>
+    <p class="lead" data-ja="外国からの旅行者向けに、地域ごとのJRのパスがあります。全国用のJRパスよりずっと安く、京都・大阪に泊まったまま、城崎温泉や天橋立、広島への日帰りまで行けます。このサイトのマップと組み合わせた使い方の例と、きっぷを1回ずつ買ったときとの差をまとめました。" data-en="JR sells regional rail passes to visitors from abroad. They cost far less than the nationwide Japan Rail Pass, and from a hotel in Kyoto or Osaka they get you to Kinosaki Onsen, Amanohashidate, even Hiroshima and back in a day. Below: which pass reaches which map on this site, an example plan for each, and what you save against buying every ticket.">外国からの旅行者向けに、地域ごとのJRのパスがあります。全国用のJRパスよりずっと安く、京都・大阪に泊まったまま、城崎温泉や天橋立、広島への日帰りまで行けます。このサイトのマップと組み合わせた使い方の例と、きっぷを1回ずつ買ったときとの差をまとめました。</p>
+  </section>
+  <div class="pick">
+    <h2 data-ja="行きたい場所から選ぶ" data-en="Pick by where you want to go">行きたい場所から選ぶ</h2>
+    <nav aria-label="行き先 / Destinations"><a href="#kansai-hiroshima"><span data-ja="広島・宮島（日帰りも）" data-en="Hiroshima &amp; Miyajima, even as a day trip">広島・宮島（日帰りも）</span></a><a href="#kansai-wide"><span data-ja="城崎温泉・天橋立・舞鶴" data-en="Kinosaki, Amanohashidate, Maizuru">城崎温泉・天橋立・舞鶴</span></a><a href="#kansai-area"><span data-ja="姫路・奈良・神戸・近江八幡" data-en="Himeji, Nara, Kobe, Omi-Hachiman">姫路・奈良・神戸・近江八幡</span></a><a href="#kansai-sanin"><span data-ja="松江・出雲" data-en="Matsue &amp; Izumo">松江・出雲</span></a><a href="#kansai-hokuriku"><span data-ja="金沢・富山" data-en="Kanazawa &amp; Toyama">金沢・富山</span></a><a href="#takayama-hokuriku"><span data-ja="白川郷・高山" data-en="Shirakawa-go &amp; Takayama">白川郷・高山</span></a><a href="#g-long"><span data-ja="広島から九州・四国へ1週間" data-en="A week to Kyushu or Shikoku">広島から九州・四国へ1週間</span></a><a href="#g-tokyo"><span data-ja="東京から（函館・金沢・白馬）" data-en="From Tokyo: Hakodate, Kanazawa, Hakuba">東京から（函館・金沢・白馬）</span></a><a href="#g-hokkaido"><span data-ja="北海道" data-en="Hokkaido">北海道</span></a><a href="#g-kyushu"><span data-ja="九州（福岡から）" data-en="Kyushu, from Fukuoka">九州（福岡から）</span></a><a href="#g-shikoku"><span data-ja="四国（松山から）" data-en="Shikoku, from Matsuyama">四国（松山から）</span></a></nav>
+  </div>
+  <section class="group" id="g-kansai">
+<div class="group-head"><h2 data-ja="京都・大阪に泊まって回る" data-en="Based in Kyoto or Osaka">京都・大阪に泊まって回る</h2><span class="en">From Kyoto &amp; Osaka</span></div>
+<p class="group-note" data-ja="京都・大阪のホテルから日帰りで行けるパス。京都から新大阪までは新幹線ではなくJR京都線の新快速（約25分）で行き、新大阪から新幹線に乗ります。" data-en="Passes for day trips from a hotel in Kyoto or Osaka. From Kyoto, ride the JR Kyoto Line Special Rapid to Shin-Osaka (about 25 min) and board the Shinkansen there.">京都・大阪のホテルから日帰りで行けるパス。京都から新大阪までは新幹線ではなくJR京都線の新快速（約25分）で行き、新大阪から新幹線に乗ります。</p>
+<section class="pass" id="kansai-hiroshima">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="関西&amp;広島エリアパス" data-en="Kansai-Hiroshima Area Pass">関西&広島エリアパス</span></h3>
+<p class="alt" data-ja="Kansai-Hiroshima Area Pass" data-en="関西&amp;広島エリアパス">Kansai-Hiroshima Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥17,000</b></span></p>
+<p class="best" data-ja="広島へ1回往復するだけで、パスの値段を超えます（京都〜広島の往復 ¥23,880）。残りの日で、城崎温泉・天橋立・舞鶴・姫路にも。" data-en="One round trip to Hiroshima already costs more than the pass (Kyoto–Hiroshima and back: ¥23,880). Spend the other days on Kinosaki, Amanohashidate, Maizuru or Himeji.">広島へ1回往復するだけで、パスの値段を超えます（京都〜広島の往復 ¥23,880）。残りの日で、城崎温泉・天橋立・舞鶴・姫路にも。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hiroshima/"><img src="../thumbs/passes/hiroshima-torii-2.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="広島・宮島・尾道のおすすめと日帰り旅" data-en="Hiroshima, Miyajima, Onomichi &amp; day trips">広島・宮島・尾道のおすすめと日帰り旅</b><small data-ja="市内の路面電車は別料金" data-en="City streetcars cost extra">市内の路面電車は別料金</small></a></li>
+<li><a href="../hiroshima/#g-miyajima"><img src="../thumbs/passes/hiroshima-torii-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="宮島（広島から日帰り）" data-en="Miyajima, a day trip from Hiroshima">宮島（広島から日帰り）</b><small data-ja="JRの船もパスで（訪問税100円は別）" data-en="The JR ferry is covered (not the ¥100 visitor tax)">JRの船もパスで（訪問税100円は別）</small></a></li>
+<li><a href="../hiroshima/#g-onomichi"><img src="../thumbs/passes/hiroshima-senkoji-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="尾道（広島から日帰り）" data-en="Onomichi, a day trip from Hiroshima">尾道（広島から日帰り）</b></a></li>
+<li><a href="../okayama/"><img src="../thumbs/passes/okayama-bikan-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="岡山と倉敷（1泊2日・広島への途中に）" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima">岡山と倉敷（1泊2日・広島への途中に）</b><small data-ja="広島への途中に寄る・泊まる" data-en="A stop or a night on the way to Hiroshima">広島への途中に寄る・泊まる</small></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+<li><a href="../tango-tajima/#g-maizuru"><img src="../thumbs/passes/tango-tajima-yoshiwara-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="舞鶴（豊岡から日帰り）" data-en="Maizuru, a day trip from Toyooka">舞鶴（豊岡から日帰り）</b></a></li>
+<li><a href="../himeji/"><img src="../thumbs/passes/himeji-himejijo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="姫路・明石・須磨（梅田〜難波から1日）" data-en="Himeji, Akashi &amp; Suma in one day from Osaka">姫路・明石・須磨（梅田〜難波から1日）</b></a></li>
+<li><a href="../nara/"><img src="../thumbs/passes/nara-todaiji-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="奈良（京都・大阪から日帰り）" data-en="Nara, a day trip from Kyoto or Osaka">奈良（京都・大阪から日帰り）</b><small data-ja="マップは近鉄。パスならJR奈良線で奈良駅へ" data-en="The map uses Kintetsu; with a pass, ride the JR Nara Line">マップは近鉄。パスならJR奈良線で奈良駅へ</small></a></li>
+<li><a href="../nanki/"><img src="../thumbs/passes/nanki-seigantoji-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="南紀（白浜・那智勝浦・熊野・串本）のおすすめ" data-en="Nanki: Shirahama, Nachikatsuura, Kumano &amp; Kushimoto">南紀（白浜・那智勝浦・熊野・串本）のおすすめ</b><small data-ja="白浜へ特急くろしお" data-en="Kuroshio express to Shirahama">白浜へ特急くろしお</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="5日間の例：京都に泊まって、毎日ちがう方向へ" data-en="5 days from a Kyoto hotel, a different way each day">5日間の例：京都に泊まって、毎日ちがう方向へ</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="広島と宮島へ日帰り" data-en="Hiroshima and Miyajima in a day">広島と宮島へ日帰り</span> <a class="to" href="../hiroshima/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥25,120</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="城崎温泉で外湯めぐり" data-en="Kinosaki Onsen and its seven bathhouses">城崎温泉で外湯めぐり</span> <a class="to" href="../kinosaki/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,740</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="天橋立・伊根" data-en="Amanohashidate and Ine">天橋立・伊根</span> <a class="to" href="../amanohashidate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,000</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="姫路城" data-en="Himeji Castle">姫路城</span> <a class="to" href="../himeji/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥4,420</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="奈良" data-en="Nara">奈良</span> <a class="to" href="../nara/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,440</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥51,720</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥17,000</b></p><p class="diff"><span data-ja="¥34,720 安くなります" data-en="You save ¥34,720">¥34,720 安くなります</span></p></div><p class="fine" data-ja="伊根へのバス・船、宮島の訪問税は数えていません。" data-en="Not counted: buses and boats to Ine, and the Miyajima visitor tax.">伊根へのバス・船、宮島の訪問税は数えていません。</p></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="広島へ日帰りするなら（2026年12月の平日の時刻）：京都6:33の新快速で新大阪へ、7:11ののぞみ101号で広島8:36着。帰りは広島21:03ののぞみ108号で新大阪22:28、京都23:09着。大阪からなら新大阪6:00のみずほ601号で広島7:25着。" data-en="Hiroshima as a day trip (weekday times, Dec 2026): Kyoto 6:33 Special Rapid to Shin-Osaka, Nozomi 101 at 7:11, Hiroshima 8:36. Back on Nozomi 108 at 21:03, Shin-Osaka 22:28, Kyoto 23:09. From Osaka, Mizuho 601 leaves Shin-Osaka at 6:00 and reaches Hiroshima at 7:25.">広島へ日帰りするなら（2026年12月の平日の時刻）：京都6:33の新快速で新大阪へ、7:11ののぞみ101号で広島8:36着。帰りは広島21:03ののぞみ108号で新大阪22:28、京都23:09着。大阪からなら新大阪6:00のみずほ601号で広島7:25着。</span></li><li><span data-ja="新幹線は新大阪〜広島。のぞみ・みずほにも乗れます。広島〜博多は入りません。" data-en="Shinkansen between Shin-Osaka and Hiroshima, Nozomi and Mizuho included. Hiroshima–Hakata is not.">新幹線は新大阪〜広島。のぞみ・みずほにも乗れます。広島〜博多は入りません。</span></li><li><span data-ja="宮島へのJRの船にも乗れます（島に入るときの訪問税100円は別）。" data-en="The JR ferry to Miyajima is covered (the ¥100 visitor tax is not).">宮島へのJRの船にも乗れます（島に入るときの訪問税100円は別）。</span></li><li><span data-ja="天橋立へ行く京都丹後鉄道も、公式の路線図ではパスの範囲に入っています。" data-en="The Kyoto Tango Railway to Amanohashidate is inside the pass area on the official route map.">天橋立へ行く京都丹後鉄道も、公式の路線図ではパスの範囲に入っています。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hiroshima/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="kansai-wide">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="関西ワイドエリアパス" data-en="Kansai WIDE Area Pass">関西ワイドエリアパス</span></h3>
+<p class="alt" data-ja="Kansai WIDE Area Pass" data-en="関西ワイドエリアパス">Kansai WIDE Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥12,000</b></span></p>
+<p class="best" data-ja="広島まで行かないなら、こちら。城崎温泉・天橋立・舞鶴のほか、白浜、岡山、瀬戸大橋を渡って高松まで。" data-en="If Hiroshima isn&#x27;t on your list, take this one. Kinosaki, Amanohashidate and Maizuru, plus Shirahama, Okayama, and across the Seto Ohashi Bridge to Takamatsu.">広島まで行かないなら、こちら。城崎温泉・天橋立・舞鶴のほか、白浜、岡山、瀬戸大橋を渡って高松まで。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+<li><a href="../tango-tajima/#g-maizuru"><img src="../thumbs/passes/tango-tajima-yoshiwara-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="舞鶴（豊岡から日帰り）" data-en="Maizuru, a day trip from Toyooka">舞鶴（豊岡から日帰り）</b></a></li>
+<li><a href="../tango-tajima/"><img src="../thumbs/passes/tango-tajima-takeno-4.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="丹後・但馬のおすすめ（泊まって回る）" data-en="Tango &amp; Tajima: stay and explore">丹後・但馬のおすすめ（泊まって回る）</b></a></li>
+<li><a href="../himeji/"><img src="../thumbs/passes/himeji-himejijo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="姫路・明石・須磨（梅田〜難波から1日）" data-en="Himeji, Akashi &amp; Suma in one day from Osaka">姫路・明石・須磨（梅田〜難波から1日）</b></a></li>
+<li><a href="../okayama/"><img src="../thumbs/passes/okayama-bikan-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="岡山と倉敷（1泊2日・広島への途中に）" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima">岡山と倉敷（1泊2日・広島への途中に）</b><small data-ja="広島への途中に寄る・泊まる" data-en="A stop or a night on the way to Hiroshima">広島への途中に寄る・泊まる</small></a></li>
+<li><a href="../nanki/"><img src="../thumbs/passes/nanki-seigantoji-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="南紀（白浜・那智勝浦・熊野・串本）のおすすめ" data-en="Nanki: Shirahama, Nachikatsuura, Kumano &amp; Kushimoto">南紀（白浜・那智勝浦・熊野・串本）のおすすめ</b><small data-ja="白浜へ特急くろしお" data-en="Kuroshio express to Shirahama">白浜へ特急くろしお</small></a></li>
+<li><a href="../shikoku/#g-takamatsu"><img src="../thumbs/passes/shikoku-ritsurin-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="高松（松山から）" data-en="Takamatsu, from Matsuyama">高松（松山から）</b><small data-ja="岡山から快速マリンライナー" data-en="Marine Liner from Okayama">岡山から快速マリンライナー</small></a></li>
+<li><a href="../nara/"><img src="../thumbs/passes/nara-todaiji-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="奈良（京都・大阪から日帰り）" data-en="Nara, a day trip from Kyoto or Osaka">奈良（京都・大阪から日帰り）</b><small data-ja="マップは近鉄。パスならJR奈良線で奈良駅へ" data-en="The map uses Kintetsu; with a pass, ride the JR Nara Line">マップは近鉄。パスならJR奈良線で奈良駅へ</small></a></li>
+<li><a href="../kohoku/"><img src="../thumbs/passes/kohoku-sakura-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="海津大崎の桜と長浜（京都から日帰り）" data-en="Kaizu-Osaki cherries &amp; Nagahama, a day trip from Kyoto">海津大崎の桜と長浜（京都から日帰り）</b><small data-ja="春のマップ。湖西線でマキノへ" data-en="A spring map: Kosei Line to Makino">春のマップ。湖西線でマキノへ</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="5日間の例：日本海側へ3日、近くへ2日" data-en="5 days: three on the Sea of Japan side, two close by">5日間の例：日本海側へ3日、近くへ2日</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="城崎温泉" data-en="Kinosaki Onsen">城崎温泉</span> <a class="to" href="../kinosaki/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,740</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="天橋立・伊根" data-en="Amanohashidate and Ine">天橋立・伊根</span> <a class="to" href="../amanohashidate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,000</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="舞鶴の赤れんがと吉原入江" data-en="Maizuru: red-brick warehouses and Yoshiwara inlet">舞鶴の赤れんがと吉原入江</span> <a class="to" href="../tango-tajima/#g-maizuru"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥8,740</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="姫路城" data-en="Himeji Castle">姫路城</span> <a class="to" href="../himeji/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥4,420</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="帰りの日：京都から関西空港へ（はるか）" data-en="Last day: Kyoto to Kansai Airport on the Haruka">帰りの日：京都から関西空港へ（はるか）</span></span><span class="y">¥3,590</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥37,490</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥12,000</b></p><p class="diff"><span data-ja="¥25,490 安くなります" data-en="You save ¥25,490">¥25,490 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="新幹線は新大阪〜岡山だけ（のぞみ・みずほもOK）。" data-en="Shinkansen only between Shin-Osaka and Okayama (Nozomi and Mizuho OK).">新幹線は新大阪〜岡山だけ（のぞみ・みずほもOK）。</span></li><li><span data-ja="高松へは岡山から快速マリンライナー（JR四国の区間も入ります）。" data-en="To Takamatsu, the Marine Liner from Okayama (the JR Shikoku part is included).">高松へは岡山から快速マリンライナー（JR四国の区間も入ります）。</span></li><li><span data-ja="京都丹後鉄道（天橋立）も、公式の路線図ではパスの範囲です。" data-en="The Kyoto Tango Railway (Amanohashidate) is inside the area on the official route map.">京都丹後鉄道（天橋立）も、公式の路線図ではパスの範囲です。</span></li><li><span data-ja="指定席は何回でも無料（7回目からは駅の窓口で取ります）。" data-en="Reserved seats are free and unlimited (from the 7th booking, at a station ticket office).">指定席は何回でも無料（7回目からは駅の窓口で取ります）。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_wide/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="kansai-area">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="WEST QR 関西エリアパス" data-en="WEST QR Kansai Area Pass">WEST QR 関西エリアパス</span></h3>
+<p class="alt" data-ja="WEST QR Kansai Area Pass" data-en="WEST QR 関西エリアパス">WEST QR Kansai Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="1日間" data-en="1 day">1日間</i><b>¥2,700</b></span><span class="pr"><i data-ja="2日間" data-en="2 days">2日間</i><b>¥4,700</b></span><span class="pr"><i data-ja="3日間" data-en="3 days">3日間</i><b>¥5,500</b></span><span class="pr"><i data-ja="4日間" data-en="4 days">4日間</i><b>¥6,700</b></span></p>
+<p class="best" data-ja="近くを回る日のための安いパス。1日券でも、京都〜姫路の往復（¥4,420）で元が取れます。関西空港からのはるかにも乗れます。" data-en="A cheap pass for days close to base. Even the 1-day pass pays for itself on a Kyoto–Himeji round trip (¥4,420). It also covers the Haruka from Kansai Airport.">近くを回る日のための安いパス。1日券でも、京都〜姫路の往復（¥4,420）で元が取れます。関西空港からのはるかにも乗れます。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../himeji/"><img src="../thumbs/passes/himeji-himejijo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="姫路・明石・須磨（梅田〜難波から1日）" data-en="Himeji, Akashi &amp; Suma in one day from Osaka">姫路・明石・須磨（梅田〜難波から1日）</b></a></li>
+<li><a href="../kobe/"><img src="../thumbs/passes/kobe-meriken-2.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="神戸（梅田〜難波から1日）" data-en="Kobe in one day, from Osaka">神戸（梅田〜難波から1日）</b><small data-ja="マップは阪急。パスならJRで三ノ宮へ" data-en="The map uses Hankyu; with a pass, take JR to Sannomiya">マップは阪急。パスならJRで三ノ宮へ</small></a></li>
+<li><a href="../nara/"><img src="../thumbs/passes/nara-todaiji-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="奈良（京都・大阪から日帰り）" data-en="Nara, a day trip from Kyoto or Osaka">奈良（京都・大阪から日帰り）</b><small data-ja="マップは近鉄。パスならJR奈良線で奈良駅へ" data-en="The map uses Kintetsu; with a pass, ride the JR Nara Line">マップは近鉄。パスならJR奈良線で奈良駅へ</small></a></li>
+<li><a href="../uji/"><img src="../thumbs/passes/uji-byodoin-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="宇治と伏見" data-en="Uji &amp; Fushimi">宇治と伏見</b><small data-ja="マップは京阪。パスならJR奈良線で宇治駅へ" data-en="The map uses Keihan; with a pass, take the JR Nara Line to Uji">マップは京阪。パスならJR奈良線で宇治駅へ</small></a></li>
+<li><a href="../omihachiman/"><img src="../thumbs/passes/omihachiman-03-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="近江八幡（京都から日帰り）" data-en="Omihachiman, a day trip from Kyoto">近江八幡（京都から日帰り）</b></a></li>
+</ul>
+<div class="plan"><h4 data-ja="3日間の例" data-en="3-day example">3日間の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="関西空港から京都へ（はるか）" data-en="Kansai Airport to Kyoto on the Haruka">関西空港から京都へ（はるか）</span></span><span class="y">¥3,590</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="姫路城" data-en="Himeji Castle">姫路城</span> <a class="to" href="../himeji/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥4,420</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="近江八幡" data-en="Omi-Hachiman">近江八幡</span> <a class="to" href="../omihachiman/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,360</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥9,370</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥5,500</b></p><p class="diff"><span data-ja="¥3,870 安くなります" data-en="You save ¥3,870">¥3,870 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="スマホに出すQRのきっぷです。海外の旅行会社や旅行予約サイトで買います（日本の駅では買えません）。紙の関西エリアパスは2026年9月30日で販売が終わりました。" data-en="A QR ticket on your phone, sold by travel agencies abroad and online booking sites (not at stations in Japan). The paper Kansai Area Pass stopped selling on 30 Sep 2026.">スマホに出すQRのきっぷです。海外の旅行会社や旅行予約サイトで買います（日本の駅では買えません）。紙の関西エリアパスは2026年9月30日で販売が終わりました。</span></li><li><span data-ja="新幹線と、はるか以外の特急には乗れません。はるかは自由席なら何回でも、指定席は2回まで。" data-en="No Shinkansen, and no limited expresses except the Haruka: non-reserved as often as you like, reserved seats twice.">新幹線と、はるか以外の特急には乗れません。はるかは自由席なら何回でも、指定席は2回まで。</span></li><li><span data-ja="関西空港から京都へ1回乗るだけなら、外国の人向けのはるかの片道きっぷ（¥2,700）もあります。" data-en="If you only need one Haruka ride from the airport, there is also a one-way Haruka ticket for visitors (¥2,700).">関西空港から京都へ1回乗るだけなら、外国の人向けのはるかの片道きっぷ（¥2,700）もあります。</span></li><li><span data-ja="湖西線（マキノ・永原）が入るかは、公式の路線図で確かめられませんでした（要確認）。" data-en="Whether the Kosei Line (Makino, Nagahara) is included is not clear from the official map (check before you go).">湖西線（マキノ・永原）が入るかは、公式の路線図で確かめられませんでした（要確認）。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/global/en/ticket/westqr/kansaiarea/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="kansai-sanin">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="関西&amp;山陰エリアパス" data-en="Kansai-San&#x27;in Area Pass">関西&山陰エリアパス</span></h3>
+<p class="alt" data-ja="Kansai-San&#x27;in Area Pass" data-en="関西&amp;山陰エリアパス">Kansai-San'in Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥18,000</b></span></p>
+<p class="best" data-ja="松江・出雲へ。京都〜松江の往復だけで¥28,040なので、それだけで1万円以上安くなります。城崎温泉・天橋立にも。" data-en="For Matsue and Izumo. A Kyoto–Matsue round trip alone is ¥28,040, so the pass saves over ¥10,000 on that trip. Kinosaki and Amanohashidate too.">松江・出雲へ。京都〜松江の往復だけで¥28,040なので、それだけで1万円以上安くなります。城崎温泉・天橋立にも。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../matsue/"><img src="../thumbs/passes/matsue-matsuejo-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="松江・出雲・足立美術館のおすすめ" data-en="Matsue, Izumo &amp; the Adachi Museum">松江・出雲・足立美術館のおすすめ</b><small data-ja="出雲大社への一畑電車は別料金" data-en="The Ichibata line to Izumo Taisha costs extra">出雲大社への一畑電車は別料金</small></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+<li><a href="../tango-tajima/"><img src="../thumbs/passes/tango-tajima-takeno-4.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="丹後・但馬のおすすめ（泊まって回る）" data-en="Tango &amp; Tajima: stay and explore">丹後・但馬のおすすめ（泊まって回る）</b></a></li>
+<li><a href="../okayama/"><img src="../thumbs/passes/okayama-bikan-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="岡山と倉敷（1泊2日・広島への途中に）" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima">岡山と倉敷（1泊2日・広島への途中に）</b><small data-ja="広島への途中に寄る・泊まる" data-en="A stop or a night on the way to Hiroshima">広島への途中に寄る・泊まる</small></a></li>
+<li><a href="../himeji/"><img src="../thumbs/passes/himeji-himejijo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="姫路・明石・須磨（梅田〜難波から1日）" data-en="Himeji, Akashi &amp; Suma in one day from Osaka">姫路・明石・須磨（梅田〜難波から1日）</b></a></li>
+</ul>
+<div class="plan"><h4 data-ja="7日間のうち5日の例" data-en="5 of the 7 days">7日間のうち5日の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="京都から松江へ（岡山で特急やくもに乗り換え）" data-en="Kyoto to Matsue (change at Okayama to the Yakumo)">京都から松江へ（岡山で特急やくもに乗り換え）</span> <a class="to" href="../matsue/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥14,020</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="足立美術館（安来駅までJR）" data-en="Adachi Museum of Art (JR to Yasugi)">足立美術館（安来駅までJR）</span> <a class="to" href="../matsue/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">—</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="松江から京都へ" data-en="Matsue back to Kyoto">松江から京都へ</span></span><span class="y">¥14,020</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="城崎温泉" data-en="Kinosaki Onsen">城崎温泉</span> <a class="to" href="../kinosaki/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,740</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="天橋立・伊根" data-en="Amanohashidate and Ine">天橋立・伊根</span> <a class="to" href="../amanohashidate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,000</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥48,780</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥18,000</b></p><p class="diff"><span data-ja="¥30,780 安くなります" data-en="You save ¥30,780">¥30,780 安くなります</span></p></div><p class="fine" data-ja="松江〜安来の運賃は数えていません。" data-en="The Matsue–Yasugi fare is not counted.">松江〜安来の運賃は数えていません。</p></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="新幹線は新大阪〜岡山。岡山から特急やくもで松江へ。" data-en="Shinkansen between Shin-Osaka and Okayama, then the Yakumo express to Matsue.">新幹線は新大阪〜岡山。岡山から特急やくもで松江へ。</span></li><li><span data-ja="出雲大社へ行く一畑電車は別料金です。" data-en="The Ichibata line to Izumo Taisha costs extra.">出雲大社へ行く一畑電車は別料金です。</span></li><li><span data-ja="白浜（和歌山より先）と高松は入りません。" data-en="Shirahama (beyond Wakayama) and Takamatsu are not included.">白浜（和歌山より先）と高松は入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_sanin/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="kansai-hokuriku">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="関西&amp;北陸エリアパス" data-en="Kansai-Hokuriku Area Pass">関西&北陸エリアパス</span></h3>
+<p class="alt" data-ja="Kansai-Hokuriku Area Pass" data-en="関西&amp;北陸エリアパス">Kansai-Hokuriku Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥19,000</b></span></p>
+<p class="best" data-ja="金沢へ。京都〜金沢の往復（¥15,440）に、富山・加賀温泉・福井への新幹線も入ります。城崎温泉・天橋立・白浜にも。" data-en="For Kanazawa. Besides Kyoto–Kanazawa and back (¥15,440), it covers the Shinkansen to Toyama, Kaga Onsen and Fukui, plus Kinosaki, Amanohashidate and Shirahama.">金沢へ。京都〜金沢の往復（¥15,440）に、富山・加賀温泉・福井への新幹線も入ります。城崎温泉・天橋立・白浜にも。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kanazawa/"><img src="../thumbs/passes/kanazawa-hq-kz-01-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="金沢のおすすめと日帰り旅" data-en="Kanazawa &amp; day trips">金沢のおすすめと日帰り旅</b></a></li>
+<li><a href="../kanazawa/#g-toyama"><img src="../thumbs/passes/kanazawa-toyama-2.jpg" alt="" width="640" height="359" loading="lazy" decoding="async"><b data-ja="富山市（金沢から日帰り）" data-en="Toyama City, a day trip from Kanazawa">富山市（金沢から日帰り）</b></a></li>
+<li><a href="../kanazawa/#g-kaga"><img src="../thumbs/passes/kanazawa-hq-dt-01-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="加賀温泉郷（金沢から日帰り）" data-en="Kaga Onsen, a day trip from Kanazawa">加賀温泉郷（金沢から日帰り）</b></a></li>
+<li><a href="../kanazawa/#g-fukui"><img src="../thumbs/passes/kanazawa-hq-dt-06-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="福井（金沢から日帰り）" data-en="Fukui, a day trip from Kanazawa">福井（金沢から日帰り）</b><small data-ja="東尋坊・永平寺へのバスや電車は別" data-en="Buses and trains to Tojinbo or Eiheiji cost extra">東尋坊・永平寺へのバスや電車は別</small></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+<li><a href="../nanki/"><img src="../thumbs/passes/nanki-seigantoji-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="南紀（白浜・那智勝浦・熊野・串本）のおすすめ" data-en="Nanki: Shirahama, Nachikatsuura, Kumano &amp; Kushimoto">南紀（白浜・那智勝浦・熊野・串本）のおすすめ</b><small data-ja="白浜へ特急くろしお" data-en="Kuroshio express to Shirahama">白浜へ特急くろしお</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="7日間のうち5日の例" data-en="5 of the 7 days">7日間のうち5日の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="京都から金沢へ（敦賀で新幹線に乗り換え）" data-en="Kyoto to Kanazawa (change to the Shinkansen at Tsuruga)">京都から金沢へ（敦賀で新幹線に乗り換え）</span> <a class="to" href="../kanazawa/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥7,720</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="富山へ日帰り" data-en="Toyama for the day">富山へ日帰り</span> <a class="to" href="../kanazawa/#g-toyama"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥6,780</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="金沢から京都へ" data-en="Kanazawa back to Kyoto">金沢から京都へ</span></span><span class="y">¥7,720</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="城崎温泉" data-en="Kinosaki Onsen">城崎温泉</span> <a class="to" href="../kinosaki/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,740</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="天橋立・伊根" data-en="Amanohashidate and Ine">天橋立・伊根</span> <a class="to" href="../amanohashidate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,000</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥42,960</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥19,000</b></p><p class="diff"><span data-ja="¥23,960 安くなります" data-en="You save ¥23,960">¥23,960 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="北陸新幹線は敦賀〜上越妙高。京都からはサンダーバードで敦賀へ。" data-en="Hokuriku Shinkansen between Tsuruga and Joetsumyoko; from Kyoto, the Thunderbird to Tsuruga.">北陸新幹線は敦賀〜上越妙高。京都からはサンダーバードで敦賀へ。</span></li><li><span data-ja="五箇山・白川郷へのバス、宇奈月温泉・黒部峡谷のトロッコ、立山（室堂）は入りません。" data-en="Not included: buses to Gokayama and Shirakawa-go, the Unazuki and Kurobe Gorge railways, and Tateyama (Murodo).">五箇山・白川郷へのバス、宇奈月温泉・黒部峡谷のトロッコ、立山（室堂）は入りません。</span></li><li><span data-ja="IRいしかわ鉄道・あいの風とやま鉄道は通り抜けるときだけ（途中の駅で降りると別料金）。" data-en="IR Ishikawa and Ainokaze Toyama are covered only when passing through (getting off midway costs extra).">IRいしかわ鉄道・あいの風とやま鉄道は通り抜けるときだけ（途中の駅で降りると別料金）。</span></li><li><span data-ja="金沢に着いてから近くだけを回るなら、北陸エリアパス（4日間¥7,000、自由席だけ）もあります。" data-en="Already in Kanazawa and staying nearby? The Hokuriku Area Pass is 4 days for ¥7,000 (non-reserved seats only).">金沢に着いてから近くだけを回るなら、北陸エリアパス（4日間¥7,000、自由席だけ）もあります。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/kansai_hokuriku/" target="_blank" rel="noopener">JR西日本 / JR West</a> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/hokuriku/" target="_blank" rel="noopener">北陸エリアパス / Hokuriku Area Pass</a></p>
+</section>
+<section class="pass" id="takayama-hokuriku">
+<p class="who" data-ja="JR東海・JR西日本" data-en="JR Central &amp; JR West">JR東海・JR西日本</p>
+<h3><span data-ja="高山・北陸エリア周遊きっぷ" data-en="Takayama-Hokuriku Area Tourist Pass">高山・北陸エリア周遊きっぷ</span></h3>
+<p class="alt" data-ja="Takayama-Hokuriku Area Tourist Pass" data-en="高山・北陸エリア周遊きっぷ">Takayama-Hokuriku Area Tourist Pass</p>
+<p class="prices"><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥19,800</b></span></p>
+<p class="best" data-ja="京都から金沢へ、白川郷を通って高山、富山から京都へ戻るひと回りに。白川郷・五箇山へのバスも入ります。" data-en="For a loop: Kyoto to Kanazawa, through Shirakawa-go to Takayama, then Toyama and back to Kyoto. The Shirakawa-go and Gokayama buses are included.">京都から金沢へ、白川郷を通って高山、富山から京都へ戻るひと回りに。白川郷・五箇山へのバスも入ります。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kanazawa/"><img src="../thumbs/passes/kanazawa-hq-kz-01-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="金沢のおすすめと日帰り旅" data-en="Kanazawa &amp; day trips">金沢のおすすめと日帰り旅</b></a></li>
+<li><a href="../kanazawa/#g-gassho"><img src="../thumbs/passes/kanazawa-p2-ainokura-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="五箇山・白川郷（金沢から日帰り）" data-en="Gokayama &amp; Shirakawa-go, a day trip from Kanazawa">五箇山・白川郷（金沢から日帰り）</b><small data-ja="バスもパスで（ほとんど予約制）" data-en="The buses are covered (most need booking)">バスもパスで（ほとんど予約制）</small></a></li>
+<li><a href="../kanazawa/#g-toyama"><img src="../thumbs/passes/kanazawa-toyama-2.jpg" alt="" width="640" height="359" loading="lazy" decoding="async"><b data-ja="富山市（金沢から日帰り）" data-en="Toyama City, a day trip from Kanazawa">富山市（金沢から日帰り）</b></a></li>
+<li><a href="../kanazawa/#g-kaga"><img src="../thumbs/passes/kanazawa-hq-dt-01-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="加賀温泉郷（金沢から日帰り）" data-en="Kaga Onsen, a day trip from Kanazawa">加賀温泉郷（金沢から日帰り）</b></a></li>
+<li><a href="../kanazawa/#g-fukui"><img src="../thumbs/passes/kanazawa-hq-dt-06-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="福井（金沢から日帰り）" data-en="Fukui, a day trip from Kanazawa">福井（金沢から日帰り）</b><small data-ja="東尋坊・永平寺へのバスや電車は別" data-en="Buses and trains to Tojinbo or Eiheiji cost extra">東尋坊・永平寺へのバスや電車は別</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="5日間でひと回り" data-en="The 5-day loop">5日間でひと回り</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="京都から金沢へ" data-en="Kyoto to Kanazawa">京都から金沢へ</span> <a class="to" href="../kanazawa/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥7,720</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="金沢の町" data-en="Kanazawa">金沢の町</span> <a class="to" href="../kanazawa/#city-h"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">—</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="金沢から白川郷を通って高山へ（バス）" data-en="Kanazawa to Takayama via Shirakawa-go (bus)">金沢から白川郷を通って高山へ（バス）</span> <a class="to" href="../kanazawa/#g-gassho"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥4,400</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="高山から富山へ（特急ひだ）" data-en="Takayama to Toyama (Hida express)">高山から富山へ（特急ひだ）</span> <a class="to" href="../kanazawa/#g-toyama"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥3,420</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="富山から京都へ" data-en="Toyama back to Kyoto">富山から京都へ</span></span><span class="y">¥8,820</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥24,360</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥19,800</b></p><p class="diff"><span data-ja="¥4,560 安くなります" data-en="You save ¥4,560">¥4,560 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="白川郷・五箇山のバスは、ほとんどが予約制です。" data-en="Most Shirakawa-go and Gokayama buses need a reservation.">白川郷・五箇山のバスは、ほとんどが予約制です。</span></li><li><span data-ja="名古屋〜京都は入りません（名古屋から始めると、京都までは別に払います）。" data-en="Nagoya–Kyoto is not included (start from Nagoya and you pay to Kyoto separately).">名古屋〜京都は入りません（名古屋から始めると、京都までは別に払います）。</span></li><li><span data-ja="無料の指定席は6回まで。2026年12月25日〜2027年1月5日は特急ひだが全車指定席です。" data-en="Up to 6 free seat reservations. From 25 Dec 2026 to 5 Jan 2027 every Hida train is all-reserved.">無料の指定席は6回まで。2026年12月25日〜2027年1月5日は特急ひだが全車指定席です。</span></li><li><span data-ja="宇奈月温泉へ行く富山地方鉄道は入りません。" data-en="The Toyama Chiho Railway to Unazuki Onsen is not included.">宇奈月温泉へ行く富山地方鉄道は入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://touristpass.jp/en/takayama_hokuriku/" target="_blank" rel="noopener">JR東海・JR西日本 / Tourist Pass</a></p>
+</section>
+  </section>
+  <section class="group" id="g-long">
+<div class="group-head"><h2 data-ja="広島・九州・四国まで、1週間かけて" data-en="A week out to Hiroshima, Kyushu or Shikoku">広島・九州・四国まで、1週間かけて</h2><span class="en">One week, further west</span></div>
+<p class="group-note" data-ja="7日間のパス。関西から西へ進んで、そのまま福岡や四国から帰る旅にも。" data-en="7-day passes. Head west from Kansai and fly home from Fukuoka or Shikoku if you like.">7日間のパス。関西から西へ進んで、そのまま福岡や四国から帰る旅にも。</p>
+<section class="pass" id="sanyo-sanin">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="山陽&amp;山陰エリアパス" data-en="Sanyo-San&#x27;in Area Pass">山陽&山陰エリアパス</span></h3>
+<p class="alt" data-ja="Sanyo-San&#x27;in Area Pass" data-en="山陽&amp;山陰エリアパス">Sanyo-San'in Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥23,000</b></span></p>
+<p class="best" data-ja="関西から広島・宮島、松江・出雲、博多まで。京都〜博多は片道だけで¥16,780。広島と松江の両方に行くなら、これ。" data-en="From Kansai to Hiroshima and Miyajima, Matsue and Izumo, all the way to Hakata. Kyoto–Hakata alone is ¥16,780 one way. The one to get if you want both Hiroshima and Matsue.">関西から広島・宮島、松江・出雲、博多まで。京都〜博多は片道だけで¥16,780。広島と松江の両方に行くなら、これ。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hiroshima/"><img src="../thumbs/passes/hiroshima-torii-2.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="広島・宮島・尾道のおすすめと日帰り旅" data-en="Hiroshima, Miyajima, Onomichi &amp; day trips">広島・宮島・尾道のおすすめと日帰り旅</b><small data-ja="市内の路面電車は別料金" data-en="City streetcars cost extra">市内の路面電車は別料金</small></a></li>
+<li><a href="../matsue/"><img src="../thumbs/passes/matsue-matsuejo-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="松江・出雲・足立美術館のおすすめ" data-en="Matsue, Izumo &amp; the Adachi Museum">松江・出雲・足立美術館のおすすめ</b><small data-ja="出雲大社への一畑電車は別料金" data-en="The Ichibata line to Izumo Taisha costs extra">出雲大社への一畑電車は別料金</small></a></li>
+<li><a href="../fukuoka/"><img src="../thumbs/passes/fukuoka-nakasu-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="福岡・唐津のおすすめと日帰り旅" data-en="Fukuoka, Karatsu &amp; day trips">福岡・唐津のおすすめと日帰り旅</b></a></li>
+<li><a href="../okayama/"><img src="../thumbs/passes/okayama-bikan-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="岡山と倉敷（1泊2日・広島への途中に）" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima">岡山と倉敷（1泊2日・広島への途中に）</b><small data-ja="広島への途中に寄る・泊まる" data-en="A stop or a night on the way to Hiroshima">広島への途中に寄る・泊まる</small></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="新幹線は新大阪〜博多（のぞみ・みずほもOK）。九州新幹線（熊本など）は入りません。" data-en="Shinkansen from Shin-Osaka to Hakata (Nozomi and Mizuho OK). Not the Kyushu Shinkansen (Kumamoto etc.).">新幹線は新大阪〜博多（のぞみ・みずほもOK）。九州新幹線（熊本など）は入りません。</span></li><li><span data-ja="白浜と高松は入りません。" data-en="Shirahama and Takamatsu are not included.">白浜と高松は入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/sanyo_sanin/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="setouchi">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="瀬戸内エリアパス" data-en="Setouchi Area Pass">瀬戸内エリアパス</span></h3>
+<p class="alt" data-ja="Setouchi Area Pass" data-en="瀬戸内エリアパス">Setouchi Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥22,000</b></span></p>
+<p class="best" data-ja="広島・博多に、四国の松山・高松も足すなら。" data-en="Hiroshima and Hakata, plus Matsuyama and Takamatsu in Shikoku.">広島・博多に、四国の松山・高松も足すなら。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hiroshima/"><img src="../thumbs/passes/hiroshima-torii-2.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="広島・宮島・尾道のおすすめと日帰り旅" data-en="Hiroshima, Miyajima, Onomichi &amp; day trips">広島・宮島・尾道のおすすめと日帰り旅</b><small data-ja="市内の路面電車は別料金" data-en="City streetcars cost extra">市内の路面電車は別料金</small></a></li>
+<li><a href="../okayama/"><img src="../thumbs/passes/okayama-bikan-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="岡山と倉敷（1泊2日・広島への途中に）" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima">岡山と倉敷（1泊2日・広島への途中に）</b><small data-ja="広島への途中に寄る・泊まる" data-en="A stop or a night on the way to Hiroshima">広島への途中に寄る・泊まる</small></a></li>
+<li><a href="../shikoku/"><img src="../thumbs/passes/shikoku-mcastle-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="四国（松山・道後と高知・高松）のおすすめ" data-en="Shikoku: Matsuyama, Dogo, Kochi &amp; Takamatsu">四国（松山・道後と高知・高松）のおすすめ</b><small data-ja="道後温泉への路面電車は対象外" data-en="The tram to Dogo Onsen is not covered">道後温泉への路面電車は対象外</small></a></li>
+<li><a href="../shikoku/#g-takamatsu"><img src="../thumbs/passes/shikoku-ritsurin-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="高松（松山から）" data-en="Takamatsu, from Matsuyama">高松（松山から）</b><small data-ja="岡山から快速マリンライナー" data-en="Marine Liner from Okayama">岡山から快速マリンライナー</small></a></li>
+<li><a href="../fukuoka/"><img src="../thumbs/passes/fukuoka-nakasu-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="福岡・唐津のおすすめと日帰り旅" data-en="Fukuoka, Karatsu &amp; day trips">福岡・唐津のおすすめと日帰り旅</b></a></li>
+<li><a href="../himeji/"><img src="../thumbs/passes/himeji-himejijo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="姫路・明石・須磨（梅田〜難波から1日）" data-en="Himeji, Akashi &amp; Suma in one day from Osaka">姫路・明石・須磨（梅田〜難波から1日）</b></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="四国は松山・高松まで（高知は入りません）。" data-en="In Shikoku it reaches Matsuyama and Takamatsu, not Kochi.">四国は松山・高松まで（高知は入りません）。</span></li><li><span data-ja="城崎温泉・天橋立・松江は入りません。" data-en="Kinosaki, Amanohashidate and Matsue are not included.">城崎温泉・天橋立・松江は入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/other/setouchi/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="ssnk">
+<p class="who" data-ja="JR西日本・JR九州" data-en="JR West &amp; JR Kyushu">JR西日本・JR九州</p>
+<h3><span data-ja="山陽・山陰・北部九州パス" data-en="Sanyo-San&#x27;in Northern Kyushu Pass">山陽・山陰・北部九州パス</span></h3>
+<p class="alt" data-ja="Sanyo-San&#x27;in Northern Kyushu Pass" data-en="山陽・山陰・北部九州パス">Sanyo-San'in Northern Kyushu Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥26,000</b></span></p>
+<p class="best" data-ja="山陽・山陰に、九州の熊本まで足すなら。" data-en="Sanyo and San&#x27;in, plus northern Kyushu down to Kumamoto.">山陽・山陰に、九州の熊本まで足すなら。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hiroshima/"><img src="../thumbs/passes/hiroshima-torii-2.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="広島・宮島・尾道のおすすめと日帰り旅" data-en="Hiroshima, Miyajima, Onomichi &amp; day trips">広島・宮島・尾道のおすすめと日帰り旅</b><small data-ja="市内の路面電車は別料金" data-en="City streetcars cost extra">市内の路面電車は別料金</small></a></li>
+<li><a href="../matsue/"><img src="../thumbs/passes/matsue-matsuejo-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="松江・出雲・足立美術館のおすすめ" data-en="Matsue, Izumo &amp; the Adachi Museum">松江・出雲・足立美術館のおすすめ</b><small data-ja="出雲大社への一畑電車は別料金" data-en="The Ichibata line to Izumo Taisha costs extra">出雲大社への一畑電車は別料金</small></a></li>
+<li><a href="../kumamoto/"><img src="../thumbs/passes/kumamoto-jo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="熊本（福岡から日帰り）" data-en="Kumamoto, a day trip from Fukuoka">熊本（福岡から日帰り）</b><small data-ja="熊本城への市電は別料金" data-en="The streetcar to the castle costs extra">熊本城への市電は別料金</small></a></li>
+<li><a href="../aso/"><img src="../thumbs/passes/aso-kusasenri-w1.jpg" alt="" width="640" height="480" loading="lazy" decoding="async"><b data-ja="阿蘇（草千里と南阿蘇）" data-en="Aso: Kusasenri &amp; Minami-Aso">阿蘇（草千里と南阿蘇）</b><small data-ja="阿蘇の中のバスは別料金" data-en="Buses around Aso cost extra">阿蘇の中のバスは別料金</small></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+<li><a href="../amanohashidate/"><img src="../thumbs/passes/amanohashidate-kasamatsu-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="天橋立・伊根（京都から日帰り）" data-en="Amanohashidate &amp; Ine, a day trip from Kyoto">天橋立・伊根（京都から日帰り）</b><small data-ja="伊根へのバス・観光船は別料金" data-en="Buses and boats to Ine cost extra">伊根へのバス・観光船は別料金</small></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="新幹線は新大阪〜博多〜熊本（のぞみ・みずほもOK）。" data-en="Shinkansen from Shin-Osaka through Hakata to Kumamoto (Nozomi and Mizuho OK).">新幹線は新大阪〜博多〜熊本（のぞみ・みずほもOK）。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/other/ssnk/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="all-area">
+<p class="who" data-ja="JR西日本" data-en="JR West">JR西日本</p>
+<h3><span data-ja="JR西日本 全エリアパス" data-en="JR-WEST All Area Pass">JR西日本 全エリアパス</span></h3>
+<p class="alt" data-ja="JR-WEST All Area Pass" data-en="JR西日本 全エリアパス">JR-WEST All Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥26,000</b></span></p>
+<p class="best" data-ja="JR西日本のほぼ全部。金沢・白浜・松江・広島・博多を1週間で。" data-en="Almost all of JR West: Kanazawa, Shirahama, Matsue, Hiroshima and Hakata in one week.">JR西日本のほぼ全部。金沢・白浜・松江・広島・博多を1週間で。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kanazawa/"><img src="../thumbs/passes/kanazawa-hq-kz-01-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="金沢のおすすめと日帰り旅" data-en="Kanazawa &amp; day trips">金沢のおすすめと日帰り旅</b></a></li>
+<li><a href="../nanki/"><img src="../thumbs/passes/nanki-seigantoji-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="南紀（白浜・那智勝浦・熊野・串本）のおすすめ" data-en="Nanki: Shirahama, Nachikatsuura, Kumano &amp; Kushimoto">南紀（白浜・那智勝浦・熊野・串本）のおすすめ</b><small data-ja="白浜へ特急くろしお" data-en="Kuroshio express to Shirahama">白浜へ特急くろしお</small></a></li>
+<li><a href="../matsue/"><img src="../thumbs/passes/matsue-matsuejo-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="松江・出雲・足立美術館のおすすめ" data-en="Matsue, Izumo &amp; the Adachi Museum">松江・出雲・足立美術館のおすすめ</b><small data-ja="出雲大社への一畑電車は別料金" data-en="The Ichibata line to Izumo Taisha costs extra">出雲大社への一畑電車は別料金</small></a></li>
+<li><a href="../hiroshima/"><img src="../thumbs/passes/hiroshima-torii-2.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="広島・宮島・尾道のおすすめと日帰り旅" data-en="Hiroshima, Miyajima, Onomichi &amp; day trips">広島・宮島・尾道のおすすめと日帰り旅</b><small data-ja="市内の路面電車は別料金" data-en="City streetcars cost extra">市内の路面電車は別料金</small></a></li>
+<li><a href="../fukuoka/"><img src="../thumbs/passes/fukuoka-nakasu-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="福岡・唐津のおすすめと日帰り旅" data-en="Fukuoka, Karatsu &amp; day trips">福岡・唐津のおすすめと日帰り旅</b></a></li>
+<li><a href="../kinosaki/"><img src="../thumbs/passes/kinosaki-river-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="城崎温泉・竹田城跡（京都から日帰り）" data-en="Kinosaki Onsen &amp; Takeda Castle, a day trip from Kyoto">城崎温泉・竹田城跡（京都から日帰り）</b><small data-ja="竹田城跡への播但線もパスで" data-en="The Bantan Line to Takeda is covered too">竹田城跡への播但線もパスで</small></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="高松（JR四国）は入りません。" data-en="Takamatsu (JR Shikoku) is not included.">高松（JR四国）は入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/jrwest-rail-pass/all/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+  </section>
+  <section class="group" id="g-tokyo">
+<div class="group-head"><h2 data-ja="東京とつなぐ" data-en="Linking with Tokyo">東京とつなぐ</h2><span class="en">From Tokyo</span></div>
+<p class="group-note" data-ja="JR東日本のパスと、JR東日本と一緒に出しているパス。東京から函館・札幌へ、または北陸を通って京都へ。" data-en="JR East&#x27;s pass and the passes it shares with other JR companies: Tokyo to Hakodate and Sapporo, or through Hokuriku to Kyoto.">JR東日本のパスと、JR東日本と一緒に出しているパス。東京から函館・札幌へ、または北陸を通って京都へ。</p>
+<section class="pass" id="east-south-hokkaido">
+<p class="who" data-ja="JR東日本・JR北海道" data-en="JR East &amp; JR Hokkaido">JR東日本・JR北海道</p>
+<h3><span data-ja="JR東日本・南北海道レールパス" data-en="JR East-South Hokkaido Rail Pass">JR東日本・南北海道レールパス</span></h3>
+<p class="alt" data-ja="JR East-South Hokkaido Rail Pass" data-en="JR東日本・南北海道レールパス">JR East-South Hokkaido Rail Pass</p>
+<p class="prices"><span class="pr"><i data-ja="6日間" data-en="6 days">6日間</i><b>¥40,000</b></span></p>
+<p class="best" data-ja="東京から新幹線で函館、特急で札幌へ。小樽・登別にも。帰りは札幌から飛行機、という人に。" data-en="Tokyo to Hakodate by Shinkansen, then the express to Sapporo, with Otaru and Noboribetsu on the way. Good if you fly home from Sapporo.">東京から新幹線で函館、特急で札幌へ。小樽・登別にも。帰りは札幌から飛行機、という人に。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hakodate/"><img src="../thumbs/passes/hakodate-ropeway-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="函館で1日" data-en="One day in Hakodate">函館で1日</b><small data-ja="市電は別料金" data-en="Streetcars cost extra">市電は別料金</small></a></li>
+<li><a href="../otaru/"><img src="../thumbs/passes/otaru-asakusa-w1.jpg" alt="" width="640" height="423" loading="lazy" decoding="async"><b data-ja="小樽（札幌から日帰り）" data-en="Otaru, a day trip from Sapporo">小樽（札幌から日帰り）</b></a></li>
+<li><a href="../sapporo-onsen/"><img src="../thumbs/passes/sapporo-onsen-jigoku-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="札幌から日帰り 温泉めぐり" data-en="Hot-spring day trips from Sapporo">札幌から日帰り 温泉めぐり</b><small data-ja="登別駅から温泉街のバスは別。定山渓はバスだけ" data-en="The bus up to Noboribetsu Onsen costs extra; Jozankei is bus-only">登別駅から温泉街のバスは別。定山渓はバスだけ</small></a></li>
+<li><a href="../zenibako/"><img src="../thumbs/passes/zenibako-asari-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="銭函と朝里（札幌から日帰り）" data-en="Zenibako &amp; Asari, a day trip from Sapporo">銭函と朝里（札幌から日帰り）</b></a></li>
+</ul>
+<div class="plan"><h4 data-ja="6日間のうち5日の例" data-en="5 of the 6 days">6日間のうち5日の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="東京から函館へ" data-en="Tokyo to Hakodate">東京から函館へ</span> <a class="to" href="../hakodate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥24,530</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="函館から札幌へ" data-en="Hakodate to Sapporo">函館から札幌へ</span></span><span class="y">¥9,770</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="登別温泉" data-en="Noboribetsu Onsen">登別温泉</span> <a class="to" href="../sapporo-onsen/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥9,780</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="小樽" data-en="Otaru">小樽</span> <a class="to" href="../otaru/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,600</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="銭函と朝里" data-en="Zenibako and Asari">銭函と朝里</span> <a class="to" href="../zenibako/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥940</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥46,620</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥40,000</b></p><p class="diff"><span data-ja="¥6,620 安くなります" data-en="You save ¥6,620">¥6,620 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="旭川・美瑛・富良野は範囲の外です。" data-en="Asahikawa, Biei and Furano are outside the area.">旭川・美瑛・富良野は範囲の外です。</span></li><li><span data-ja="はやぶさは全席指定。座席を取ってから乗ります（無料）。" data-en="The Hayabusa is all-reserved: get a (free) seat ticket before boarding.">はやぶさは全席指定。座席を取ってから乗ります（無料）。</span></li><li><span data-ja="登別駅から温泉街へのバスと、函館の市電は別料金です。" data-en="The bus up to Noboribetsu Onsen and Hakodate&#x27;s streetcars cost extra.">登別駅から温泉街へのバスと、函館の市電は別料金です。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jreast.co.jp/en/multi/pass/easthokkaido.html" target="_blank" rel="noopener">JR東日本 / JR East</a></p>
+</section>
+<section class="pass" id="arch">
+<p class="who" data-ja="JR東日本・JR西日本" data-en="JR East &amp; JR West">JR東日本・JR西日本</p>
+<h3><span data-ja="北陸アーチパス" data-en="Hokuriku Arch Pass">北陸アーチパス</span></h3>
+<p class="alt" data-ja="Hokuriku Arch Pass" data-en="北陸アーチパス">Hokuriku Arch Pass</p>
+<p class="prices"><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥35,000</b></span></p>
+<p class="best" data-ja="東京から北陸新幹線で金沢へ、そのまま京都・大阪へ抜ける旅に。大糸線で白馬にも寄れます。" data-en="Tokyo to Kanazawa on the Hokuriku Shinkansen, then on to Kyoto and Osaka. You can stop at Hakuba on the Oito Line.">東京から北陸新幹線で金沢へ、そのまま京都・大阪へ抜ける旅に。大糸線で白馬にも寄れます。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kanazawa/"><img src="../thumbs/passes/kanazawa-hq-kz-01-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="金沢のおすすめと日帰り旅" data-en="Kanazawa &amp; day trips">金沢のおすすめと日帰り旅</b></a></li>
+<li><a href="../kanazawa/#g-toyama"><img src="../thumbs/passes/kanazawa-toyama-2.jpg" alt="" width="640" height="359" loading="lazy" decoding="async"><b data-ja="富山市（金沢から日帰り）" data-en="Toyama City, a day trip from Kanazawa">富山市（金沢から日帰り）</b></a></li>
+<li><a href="../hakuba/"><img src="../thumbs/passes/hakuba-happo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="白馬（八方尾根・岩岳）のおすすめ" data-en="Hakuba: Happo-one &amp; Iwatake">白馬（八方尾根・岩岳）のおすすめ</b><small data-ja="夏のマップ。松本から大糸線で" data-en="A summer map: Oito Line from Matsumoto">夏のマップ。松本から大糸線で</small></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="東京〜金沢（¥14,600）と金沢〜京都（¥7,720）を通り抜けるだけなら、きっぷの方が安くすみます（合わせて¥22,320）。富山や白馬への寄り道、関西での日帰りを重ねる人向けです。" data-en="If you only ride Tokyo–Kanazawa (¥14,600) and Kanazawa–Kyoto (¥7,720), tickets are cheaper (¥22,320 together). It pays off when you add side trips to Toyama or Hakuba, or day trips around Kansai.">東京〜金沢（¥14,600）と金沢〜京都（¥7,720）を通り抜けるだけなら、きっぷの方が安くすみます（合わせて¥22,320）。富山や白馬への寄り道、関西での日帰りを重ねる人向けです。</span></li><li><span data-ja="東海道新幹線（東京〜名古屋〜京都）は入りません。" data-en="The Tokaido Shinkansen (Tokyo–Nagoya–Kyoto) is not included.">東海道新幹線（東京〜名古屋〜京都）は入りません。</span></li><li><span data-ja="長野から白馬へのバスは入りません（松本から大糸線で）。" data-en="The Nagano–Hakuba bus is not included (take the Oito Line from Matsumoto).">長野から白馬へのバスは入りません（松本から大糸線で）。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/other/hokuriku-arch-pass/" target="_blank" rel="noopener">JR西日本 / JR West</a></p>
+</section>
+<section class="pass" id="east-pass">
+<p class="who" data-ja="JR東日本" data-en="JR East">JR東日本</p>
+<h3><span data-ja="JR EAST PASS" data-en="JR EAST PASS">JR EAST PASS</span></h3>
+<p class="alt" data-ja="JR東日本のパス" data-en="JR East&#x27;s own pass">JR東日本のパス</p>
+<p class="prices"><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥35,000</b></span><span class="pr"><i data-ja="10日間" data-en="10 days">10日間</i><b>¥50,000</b></span></p>
+<p class="best" data-ja="東京から長野・白馬や東北へ。このサイトのマップで行けるのは、いまは白馬だけです。" data-en="Tokyo out to Nagano, Hakuba or Tohoku. Of the maps on this site, only Hakuba is on its network for now.">東京から長野・白馬や東北へ。このサイトのマップで行けるのは、いまは白馬だけです。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hakuba/"><img src="../thumbs/passes/hakuba-happo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="白馬（八方尾根・岩岳）のおすすめ" data-en="Hakuba: Happo-one &amp; Iwatake">白馬（八方尾根・岩岳）のおすすめ</b><small data-ja="夏のマップ。松本から大糸線で" data-en="A summer map: Oito Line from Matsumoto">夏のマップ。松本から大糸線で</small></a></li>
+</ul>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="外国のパスポートなら、短期滞在でなくても買えます。" data-en="Any non-Japanese passport holder can buy it, not only short-term visitors.">外国のパスポートなら、短期滞在でなくても買えます。</span></li><li><span data-ja="長野から白馬へのバスは入りません。松本から大糸線で白馬へ。" data-en="The Nagano–Hakuba bus is not included; take the Oito Line from Matsumoto.">長野から白馬へのバスは入りません。松本から大糸線で白馬へ。</span></li><li><span data-ja="北陸新幹線は上越妙高まで（金沢は入りません）。北海道新幹線も入りません。" data-en="The Hokuriku Shinkansen only to Joetsumyoko (not Kanazawa), and no Hokkaido Shinkansen.">北陸新幹線は上越妙高まで（金沢は入りません）。北海道新幹線も入りません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jreast.co.jp/en/multi/pass/eastpass.html" target="_blank" rel="noopener">JR東日本 / JR East</a></p>
+</section>
+  </section>
+  <section class="group" id="g-hokkaido">
+<div class="group-head"><h2 data-ja="北海道で" data-en="In Hokkaido">北海道で</h2><span class="en">Hokkaido</span></div>
+<section class="pass" id="hokkaido-rail">
+<p class="who" data-ja="JR北海道" data-en="JR Hokkaido">JR北海道</p>
+<h3><span data-ja="北海道レールパス" data-en="Hokkaido Rail Pass">北海道レールパス</span></h3>
+<p class="alt" data-ja="Hokkaido Rail Pass" data-en="北海道レールパス">Hokkaido Rail Pass</p>
+<p class="prices"><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥22,000</b></span><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥28,000</b></span><span class="pr"><i data-ja="10日間" data-en="10 days">10日間</i><b>¥37,000</b></span></p>
+<p class="price-note" data-ja="先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。" data-en="Price when bought in advance; ¥1,000 more at a station in Hokkaido.">先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。</p>
+<p class="best" data-ja="札幌から函館、旭川・美瑛まで、北海道のJRほぼ全部。余市にも。" data-en="Nearly all of JR Hokkaido: from Sapporo to Hakodate, Asahikawa and Biei, and Yoichi too.">札幌から函館、旭川・美瑛まで、北海道のJRほぼ全部。余市にも。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../hakodate/"><img src="../thumbs/passes/hakodate-ropeway-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="函館で1日" data-en="One day in Hakodate">函館で1日</b><small data-ja="市電は別料金" data-en="Streetcars cost extra">市電は別料金</small></a></li>
+<li><a href="../otaru/"><img src="../thumbs/passes/otaru-asakusa-w1.jpg" alt="" width="640" height="423" loading="lazy" decoding="async"><b data-ja="小樽（札幌から日帰り）" data-en="Otaru, a day trip from Sapporo">小樽（札幌から日帰り）</b></a></li>
+<li><a href="../yoichi/"><img src="../thumbs/passes/yoichi-nikka-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="余市（札幌から日帰り）" data-en="Yoichi, a day trip from Sapporo">余市（札幌から日帰り）</b></a></li>
+<li><a href="../zenibako/"><img src="../thumbs/passes/zenibako-asari-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="銭函と朝里（札幌から日帰り）" data-en="Zenibako &amp; Asari, a day trip from Sapporo">銭函と朝里（札幌から日帰り）</b></a></li>
+<li><a href="../sapporo-onsen/"><img src="../thumbs/passes/sapporo-onsen-jigoku-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="札幌から日帰り 温泉めぐり" data-en="Hot-spring day trips from Sapporo">札幌から日帰り 温泉めぐり</b><small data-ja="登別駅から温泉街のバスは別。定山渓はバスだけ" data-en="The bus up to Noboribetsu Onsen costs extra; Jozankei is bus-only">登別駅から温泉街のバスは別。定山渓はバスだけ</small></a></li>
+<li><a href="../asahikawa/"><img src="../thumbs/passes/asahikawa-zoo-w2.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="旭山動物園と旭川の町" data-en="Asahiyama Zoo &amp; Asahikawa">旭山動物園と旭川の町</b></a></li>
+<li><a href="../biei/"><img src="../thumbs/passes/biei-pond-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="美瑛・青い池と富良野（旭川から日帰り）" data-en="Biei, the Blue Pond &amp; Furano">美瑛・青い池と富良野（旭川から日帰り）</b><small data-ja="青い池へのバスは別料金" data-en="The bus to the Blue Pond costs extra">青い池へのバスは別料金</small></a></li>
+<li><a href="../daisetsuzan/"><img src="../thumbs/passes/daisetsuzan-sugatami-w1.jpg" alt="" width="640" height="467" loading="lazy" decoding="async"><b data-ja="大雪山の日帰り：旭岳と層雲峡" data-en="Daisetsuzan: Asahidake &amp; Sounkyo">大雪山の日帰り：旭岳と層雲峡</b><small data-ja="旭岳・層雲峡へのバスは別料金" data-en="Buses to Asahidake and Sounkyo cost extra">旭岳・層雲峡へのバスは別料金</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="5日間の例：札幌から函館と旭川へ" data-en="5 days: Sapporo to Hakodate and Asahikawa">5日間の例：札幌から函館と旭川へ</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="札幌から函館へ" data-en="Sapporo to Hakodate">札幌から函館へ</span> <a class="to" href="../hakodate/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥9,770</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="函館から札幌へ" data-en="Hakodate back to Sapporo">函館から札幌へ</span></span><span class="y">¥9,770</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="札幌から旭川へ" data-en="Sapporo to Asahikawa">札幌から旭川へ</span> <a class="to" href="../asahikawa/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥5,440</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="美瑛へ往復" data-en="Biei and back">美瑛へ往復</span> <a class="to" href="../biei/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,360</span></li><li><b data-ja="5日目" data-en="Day 5">5日目</b><span class="what"><span data-ja="旭川から札幌へ" data-en="Asahikawa back to Sapporo">旭川から札幌へ</span></span><span class="y">¥5,440</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥31,780</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥22,000</b></p><p class="diff"><span data-ja="¥9,780 安くなります" data-en="You save ¥9,780">¥9,780 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="2026年3月14日から、JR北海道の特急は全車指定席。乗る前に座席を取ります（無料）。" data-en="Since 14 Mar 2026 every JR Hokkaido limited express is all-reserved: book a (free) seat before you ride.">2026年3月14日から、JR北海道の特急は全車指定席。乗る前に座席を取ります（無料）。</span></li><li><span data-ja="外国のパスポートなら、日本に住んでいても買えます（2025年4月から）。" data-en="Any non-Japanese passport holder can buy it, even if living in Japan (since Apr 2025).">外国のパスポートなら、日本に住んでいても買えます（2025年4月から）。</span></li><li><span data-ja="バス（登別温泉・定山渓・青い池・旭岳・層雲峡）と、市電・地下鉄は入りません。" data-en="Buses (to Noboribetsu Onsen, Jozankei, the Blue Pond, Asahidake, Sounkyo), streetcars and the subway are not included.">バス（登別温泉・定山渓・青い池・旭岳・層雲峡）と、市電・地下鉄は入りません。</span></li><li><span data-ja="大雪の日は運休や本数が減ることがあります。冬は帰りの列車に余裕を。" data-en="Heavy snow can cancel or thin out trains. In winter, leave slack before your last train.">大雪の日は運休や本数が減ることがあります。冬は帰りの列車に余裕を。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" target="_blank" rel="noopener">JR北海道 / JR Hokkaido</a></p>
+</section>
+<section class="pass" id="sapporo-furano">
+<p class="who" data-ja="JR北海道" data-en="JR Hokkaido">JR北海道</p>
+<h3><span data-ja="札幌・富良野エリアパス" data-en="Sapporo-Furano Area Pass">札幌・富良野エリアパス</span></h3>
+<p class="alt" data-ja="Sapporo-Furano Area Pass" data-en="札幌・富良野エリアパス">Sapporo-Furano Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="4日間" data-en="4 days">4日間</i><b>¥11,000</b></span></p>
+<p class="price-note" data-ja="先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。" data-en="Price when bought in advance; ¥1,000 more at a station in Hokkaido.">先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。</p>
+<p class="best" data-ja="札幌を中心に、小樽と、旭川・美瑛・富良野まで。" data-en="Sapporo, Otaru, and out to Asahikawa, Biei and Furano.">札幌を中心に、小樽と、旭川・美瑛・富良野まで。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../otaru/"><img src="../thumbs/passes/otaru-asakusa-w1.jpg" alt="" width="640" height="423" loading="lazy" decoding="async"><b data-ja="小樽（札幌から日帰り）" data-en="Otaru, a day trip from Sapporo">小樽（札幌から日帰り）</b></a></li>
+<li><a href="../zenibako/"><img src="../thumbs/passes/zenibako-asari-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="銭函と朝里（札幌から日帰り）" data-en="Zenibako &amp; Asari, a day trip from Sapporo">銭函と朝里（札幌から日帰り）</b></a></li>
+<li><a href="../asahikawa/"><img src="../thumbs/passes/asahikawa-zoo-w2.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="旭山動物園と旭川の町" data-en="Asahiyama Zoo &amp; Asahikawa">旭山動物園と旭川の町</b></a></li>
+<li><a href="../biei/"><img src="../thumbs/passes/biei-pond-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="美瑛・青い池と富良野（旭川から日帰り）" data-en="Biei, the Blue Pond &amp; Furano">美瑛・青い池と富良野（旭川から日帰り）</b><small data-ja="青い池へのバスは別料金" data-en="The bus to the Blue Pond costs extra">青い池へのバスは別料金</small></a></li>
+<li><a href="../daisetsuzan/"><img src="../thumbs/passes/daisetsuzan-sugatami-w1.jpg" alt="" width="640" height="467" loading="lazy" decoding="async"><b data-ja="大雪山の日帰り：旭岳と層雲峡" data-en="Daisetsuzan: Asahidake &amp; Sounkyo">大雪山の日帰り：旭岳と層雲峡</b><small data-ja="旭岳・層雲峡へのバスは別料金" data-en="Buses to Asahidake and Sounkyo cost extra">旭岳・層雲峡へのバスは別料金</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="4日間の例" data-en="4-day example">4日間の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="新千歳空港から札幌へ、午後は小樽" data-en="New Chitose Airport to Sapporo, Otaru in the afternoon">新千歳空港から札幌へ、午後は小樽</span> <a class="to" href="../otaru/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥2,830</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="札幌から旭川へ" data-en="Sapporo to Asahikawa">札幌から旭川へ</span> <a class="to" href="../asahikawa/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥5,440</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="美瑛へ往復" data-en="Biei and back">美瑛へ往復</span> <a class="to" href="../biei/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,360</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="旭川から札幌へ" data-en="Asahikawa back to Sapporo">旭川から札幌へ</span></span><span class="y">¥5,440</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥15,070</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥11,000</b></p><p class="diff"><span data-ja="¥4,070 安くなります" data-en="You save ¥4,070">¥4,070 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="余市は、小樽から先が別料金です。旭川から先の上川（層雲峡）も範囲の外。" data-en="Yoichi: pay extra beyond Otaru. Kamikawa (for Sounkyo) is also beyond Asahikawa, outside the area.">余市は、小樽から先が別料金です。旭川から先の上川（層雲峡）も範囲の外。</span></li><li><span data-ja="どのバスにも乗れません。" data-en="No buses at all.">どのバスにも乗れません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" target="_blank" rel="noopener">JR北海道 / JR Hokkaido</a></p>
+</section>
+<section class="pass" id="sapporo-noboribetsu">
+<p class="who" data-ja="JR北海道" data-en="JR Hokkaido">JR北海道</p>
+<h3><span data-ja="札幌・登別エリアパス" data-en="Sapporo-Noboribetsu Area Pass">札幌・登別エリアパス</span></h3>
+<p class="alt" data-ja="Sapporo-Noboribetsu Area Pass" data-en="札幌・登別エリアパス">Sapporo-Noboribetsu Area Pass</p>
+<p class="prices"><span class="pr"><i data-ja="4日間" data-en="4 days">4日間</i><b>¥10,000</b></span></p>
+<p class="price-note" data-ja="先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。" data-en="Price when bought in advance; ¥1,000 more at a station in Hokkaido.">先に買った場合の値段。北海道の駅で買うと¥1,000高くなります。</p>
+<p class="best" data-ja="札幌・小樽と、登別温泉へ。" data-en="Sapporo, Otaru and Noboribetsu Onsen.">札幌・小樽と、登別温泉へ。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../otaru/"><img src="../thumbs/passes/otaru-asakusa-w1.jpg" alt="" width="640" height="423" loading="lazy" decoding="async"><b data-ja="小樽（札幌から日帰り）" data-en="Otaru, a day trip from Sapporo">小樽（札幌から日帰り）</b></a></li>
+<li><a href="../zenibako/"><img src="../thumbs/passes/zenibako-asari-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="銭函と朝里（札幌から日帰り）" data-en="Zenibako &amp; Asari, a day trip from Sapporo">銭函と朝里（札幌から日帰り）</b></a></li>
+<li><a href="../sapporo-onsen/"><img src="../thumbs/passes/sapporo-onsen-jigoku-w1.jpg" alt="" width="640" height="427" loading="lazy" decoding="async"><b data-ja="札幌から日帰り 温泉めぐり" data-en="Hot-spring day trips from Sapporo">札幌から日帰り 温泉めぐり</b><small data-ja="登別駅から温泉街のバスは別。定山渓はバスだけ" data-en="The bus up to Noboribetsu Onsen costs extra; Jozankei is bus-only">登別駅から温泉街のバスは別。定山渓はバスだけ</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="4日間の例" data-en="4-day example">4日間の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="新千歳空港から札幌へ" data-en="New Chitose Airport to Sapporo">新千歳空港から札幌へ</span></span><span class="y">¥1,230</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="登別温泉" data-en="Noboribetsu Onsen">登別温泉</span> <a class="to" href="../sapporo-onsen/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥9,780</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="小樽" data-en="Otaru">小樽</span> <a class="to" href="../otaru/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥1,600</span></li><li><b data-ja="4日目" data-en="Day 4">4日目</b><span class="what"><span data-ja="銭函と朝里、そのあと空港へ" data-en="Zenibako and Asari, then to the airport">銭函と朝里、そのあと空港へ</span> <a class="to" href="../zenibako/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥2,170</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥14,780</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥10,000</b></p><p class="diff"><span data-ja="¥4,780 安くなります" data-en="You save ¥4,780">¥4,780 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="登別駅から温泉街へは道南バス（別料金）。" data-en="From Noboribetsu Station to the onsen town is a Donan Bus (extra).">登別駅から温泉街へは道南バス（別料金）。</span></li><li><span data-ja="定山渓はバスでしか行けないので、このパスは使えません。" data-en="Jozankei is bus-only, so this pass doesn&#x27;t help there.">定山渓はバスでしか行けないので、このパスは使えません。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" target="_blank" rel="noopener">JR北海道 / JR Hokkaido</a></p>
+</section>
+  </section>
+  <section class="group" id="g-kyushu">
+<div class="group-head"><h2 data-ja="九州で" data-en="In Kyushu">九州で</h2><span class="en">Kyushu</span></div>
+<p class="group-note" data-ja="関西から九州まで来るなら、上の「山陽・山陰・北部九州パス」も。" data-en="Coming all the way from Kansai? See the Sanyo-San&#x27;in Northern Kyushu Pass above.">関西から九州まで来るなら、上の「山陽・山陰・北部九州パス」も。</p>
+<section class="pass" id="kyushu-north">
+<p class="who" data-ja="JR九州" data-en="JR Kyushu">JR九州</p>
+<h3><span data-ja="JR九州レールパス（北部九州）" data-en="JR Kyushu Rail Pass (Northern Kyushu)">JR九州レールパス（北部九州）</span></h3>
+<p class="alt" data-ja="JR Kyushu Rail Pass, Northern Kyushu" data-en="JR九州レールパス 北部九州">JR Kyushu Rail Pass, Northern Kyushu</p>
+<p class="prices"><span class="pr"><i data-ja="3日間" data-en="3 days">3日間</i><b>¥15,000</b></span><span class="pr"><i data-ja="5日間" data-en="5 days">5日間</i><b>¥17,000</b></span></p>
+<p class="price-note" data-ja="駅・旅行会社での値段。JR九州の公式サイトで先に買うと¥1,000安くなります。" data-en="Station / travel agency price. ¥1,000 less if booked in advance on JR Kyushu&#x27;s official site.">駅・旅行会社での値段。JR九州の公式サイトで先に買うと¥1,000安くなります。</p>
+<p class="best" data-ja="博多から熊本へ新幹線で往復するだけで、ほぼ元が取れます。阿蘇・門司港にも。" data-en="A Shinkansen round trip from Hakata to Kumamoto almost covers it on its own. Aso and Mojiko too.">博多から熊本へ新幹線で往復するだけで、ほぼ元が取れます。阿蘇・門司港にも。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../kumamoto/"><img src="../thumbs/passes/kumamoto-jo-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="熊本（福岡から日帰り）" data-en="Kumamoto, a day trip from Fukuoka">熊本（福岡から日帰り）</b><small data-ja="熊本城への市電は別料金" data-en="The streetcar to the castle costs extra">熊本城への市電は別料金</small></a></li>
+<li><a href="../aso/"><img src="../thumbs/passes/aso-kusasenri-w1.jpg" alt="" width="640" height="480" loading="lazy" decoding="async"><b data-ja="阿蘇（草千里と南阿蘇）" data-en="Aso: Kusasenri &amp; Minami-Aso">阿蘇（草千里と南阿蘇）</b><small data-ja="阿蘇の中のバスは別料金" data-en="Buses around Aso cost extra">阿蘇の中のバスは別料金</small></a></li>
+<li><a href="../mojiko/"><img src="../thumbs/passes/mojiko-mekari-1.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"><b data-ja="門司港と下関（福岡から日帰り）" data-en="Mojiko &amp; Shimonoseki, a day trip from Fukuoka">門司港と下関（福岡から日帰り）</b><small data-ja="マップは小倉まで新幹線。パスなら特急ソニックか快速で" data-en="The map takes the Shinkansen to Kokura; with the pass, take the Sonic or a rapid train">マップは小倉まで新幹線。パスなら特急ソニックか快速で</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="3日間の例（公式サイトで先に買った場合）" data-en="3 days (booked in advance online)">3日間の例（公式サイトで先に買った場合）</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="熊本城と熊本の町" data-en="Kumamoto Castle and the city">熊本城と熊本の町</span> <a class="to" href="../kumamoto/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥11,680</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="門司港と下関" data-en="Mojiko and Shimonoseki">門司港と下関</span> <a class="to" href="../mojiko/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥3,460</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="阿蘇（熊本から豊肥本線）" data-en="Aso (Hohi Line from Kumamoto)">阿蘇（熊本から豊肥本線）</span> <a class="to" href="../aso/"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥14,280</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥29,420</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥14,000</b></p><p class="diff"><span data-ja="¥15,420 安くなります" data-en="You save ¥15,420">¥15,420 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="博多〜小倉の新幹線は入りません（特急ソニックか快速で）。" data-en="The Hakata–Kokura Shinkansen is not included (take the Sonic express or a rapid train).">博多〜小倉の新幹線は入りません（特急ソニックか快速で）。</span></li><li><span data-ja="唐津・糸島へは地下鉄（姪浜まで）が別料金。太宰府・柳川へ行く西鉄、阿蘇の中のバスも入りません。" data-en="To Karatsu or Itoshima the subway to Meinohama costs extra. Nishitetsu (Dazaifu, Yanagawa) and the buses around Aso are not included.">唐津・糸島へは地下鉄（姪浜まで）が別料金。太宰府・柳川へ行く西鉄、阿蘇の中のバスも入りません。</span></li><li><span data-ja="阿蘇の日の運賃は、熊本〜阿蘇の普通列車の分だけ数えています（特急に乗ると、きっぷならもっと高くなります）。" data-en="For the Aso day we only counted the local-train fare from Kumamoto (an express costs more on normal tickets).">阿蘇の日の運賃は、熊本〜阿蘇の普通列車の分だけ数えています（特急に乗ると、きっぷならもっと高くなります）。</span></li><li><span data-ja="無料の指定席は6回まで。" data-en="Up to 6 free seat reservations.">無料の指定席は6回まで。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jrkyushu.co.jp/english/railpass/railpass.html" target="_blank" rel="noopener">JR九州 / JR Kyushu</a></p>
+</section>
+  </section>
+  <section class="group" id="g-shikoku">
+<div class="group-head"><h2 data-ja="四国で" data-en="In Shikoku">四国で</h2><span class="en">Shikoku</span></div>
+<p class="group-note" data-ja="関西・岡山から松山・高松へ行くなら、上の「瀬戸内エリアパス」も。" data-en="Coming from Kansai or Okayama to Matsuyama or Takamatsu? See the Setouchi Area Pass above.">関西・岡山から松山・高松へ行くなら、上の「瀬戸内エリアパス」も。</p>
+<section class="pass" id="all-shikoku">
+<p class="who" data-ja="JR四国と四国の鉄道" data-en="JR Shikoku and Shikoku&#x27;s railways">JR四国と四国の鉄道</p>
+<h3><span data-ja="ALL SHIKOKU Rail Pass" data-en="ALL SHIKOKU Rail Pass">ALL SHIKOKU Rail Pass</span></h3>
+<p class="alt" data-ja="オール四国レールパス" data-en="All-Shikoku rail pass">オール四国レールパス</p>
+<p class="prices"><span class="pr"><i data-ja="3日間" data-en="3 days">3日間</i><b>¥15,000</b></span><span class="pr"><i data-ja="7日間" data-en="7 days">7日間</i><b>¥23,000</b></span></p>
+<p class="price-note" data-ja="2026年12月1日からの値段で、指定席も無料になります（11月30日までに買ったものは3日間¥12,000、指定席は有料）。" data-en="Prices from 1 Dec 2026, now with free reserved seats (passes bought by 30 Nov: 3 days ¥12,000, reserved seats extra).">2026年12月1日からの値段で、指定席も無料になります（11月30日までに買ったものは3日間¥12,000、指定席は有料）。</p>
+<p class="best" data-ja="松山から高知・久礼・いの町、高松まで、四国の電車に乗り放題。" data-en="Unlimited trains around Shikoku: Matsuyama to Kochi, Kure, Ino and Takamatsu.">松山から高知・久礼・いの町、高松まで、四国の電車に乗り放題。</p>
+<h4 data-ja="このパスで行けるマップ" data-en="Maps this pass gets you to">このパスで行けるマップ</h4>
+<ul class="maps">
+<li><a href="../shikoku/"><img src="../thumbs/passes/shikoku-mcastle-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="四国（松山・道後と高知・高松）のおすすめ" data-en="Shikoku: Matsuyama, Dogo, Kochi &amp; Takamatsu">四国（松山・道後と高知・高松）のおすすめ</b><small data-ja="道後温泉への路面電車は対象外" data-en="The tram to Dogo Onsen is not covered">道後温泉への路面電車は対象外</small></a></li>
+<li><a href="../shikoku/#g-kochi"><img src="../thumbs/passes/shikoku-hirome-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="高知市（松山から）" data-en="Kochi, from Matsuyama">高知市（松山から）</b><small data-ja="JRの特急で。高速バスは対象外" data-en="By JR express (highway buses not covered)">JRの特急で。高速バスは対象外</small></a></li>
+<li><a href="../shikoku/#g-kure"><img src="../thumbs/passes/shikoku-kure-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="中土佐町 久礼（松山から）" data-en="Kure, Nakatosa, from Matsuyama">中土佐町 久礼（松山から）</b></a></li>
+<li><a href="../shikoku/#g-ino"><img src="../thumbs/passes/shikoku-ino-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="いの町（松山から）" data-en="Ino, from Matsuyama">いの町（松山から）</b></a></li>
+<li><a href="../shikoku/#g-takamatsu"><img src="../thumbs/passes/shikoku-ritsurin-1.jpg" alt="" width="640" height="424" loading="lazy" decoding="async"><b data-ja="高松（松山から）" data-en="Takamatsu, from Matsuyama">高松（松山から）</b><small data-ja="岡山から快速マリンライナー" data-en="Marine Liner from Okayama">岡山から快速マリンライナー</small></a></li>
+</ul>
+<div class="plan"><h4 data-ja="3日間の例" data-en="3-day example">3日間の例</h4><ol class="days"><li><b data-ja="1日目" data-en="Day 1">1日目</b><span class="what"><span data-ja="松山から高知へ（特急）" data-en="Matsuyama to Kochi by express">松山から高知へ（特急）</span> <a class="to" href="../shikoku/#g-kochi"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥10,950</span></li><li><b data-ja="2日目" data-en="Day 2">2日目</b><span class="what"><span data-ja="久礼の市場と、いの町" data-en="Kure market and Ino">久礼の市場と、いの町</span> <a class="to" href="../shikoku/#g-kure"><span data-ja="マップ →" data-en="Map →">マップ →</span></a></span><span class="y">¥3,140</span></li><li><b data-ja="3日目" data-en="Day 3">3日目</b><span class="what"><span data-ja="高知から松山へ" data-en="Kochi back to Matsuyama">高知から松山へ</span></span><span class="y">¥10,950</span></li></ol><div class="save"><p><span data-ja="きっぷを1回ずつ買うと" data-en="Buying each ticket">きっぷを1回ずつ買うと</span><b>¥25,040</b></p><p><span data-ja="パスなら" data-en="With the pass">パスなら</span><b>¥15,000</b></p><p class="diff"><span data-ja="¥10,040 安くなります" data-en="You save ¥10,040">¥10,040 安くなります</span></p></div></div>
+<h4 data-ja="知っておくこと" data-en="Good to know">知っておくこと</h4>
+<ul class="pts"><li><span data-ja="高知へ行くだけなら、高速バス（約2時間40分・¥4,000、パスの対象外）の方が速くて安いです。JRは多度津で乗り換えて約4時間15分。" data-en="If Kochi is the only goal, the highway bus (about 2 h 40 min, ¥4,000, not covered) is faster and cheaper. By JR it takes about 4 h 15 min with a change at Tadotsu.">高知へ行くだけなら、高速バス（約2時間40分・¥4,000、パスの対象外）の方が速くて安いです。JRは多度津で乗り換えて約4時間15分。</span></li><li><span data-ja="道後温泉へ行く伊予鉄の路面電車は、2026年3月7日からパスの対象外です。" data-en="Since 7 Mar 2026 the Iyotetsu tram to Dogo Onsen is no longer covered.">道後温泉へ行く伊予鉄の路面電車は、2026年3月7日からパスの対象外です。</span></li><li><span data-ja="仁淀ブルーへのバスは別料金です。" data-en="Buses to the Niyodo Blue spots cost extra.">仁淀ブルーへのバスは別料金です。</span></li></ul>
+<p class="src"><span data-ja="料金・乗れる範囲の出典（2026年11月29日に確認）：" data-en="Prices and coverage (checked 29 Nov 2026):">料金・乗れる範囲の出典（2026年11月29日に確認）：</span> <a href="https://www.jr-shikoku.co.jp/global/en/news/pdf/20261029_all-shikoku-rail-pass.pdf" target="_blank" rel="noopener">JR四国 / JR Shikoku</a></p>
+</section>
+  </section>
+  <section class="tips" id="tips">
+    <h2 data-ja="どのパスにも共通のこと" data-en="True for every pass">どのパスにも共通のこと</h2>
+    <ul><li><span data-ja="ほとんどのパスは、外国のパスポートで「短期滞在」として入国した人だけが買えます（日本のパスポートの人は使えません）。北海道のパスとJR EAST PASSは、日本に住む外国の人も買えます。" data-en="Most passes are only for people who entered Japan on a non-Japanese passport as a Temporary Visitor (Japanese passport holders can&#x27;t use them). The Hokkaido passes and the JR EAST PASS are also open to foreign residents.">ほとんどのパスは、外国のパスポートで「短期滞在」として入国した人だけが買えます（日本のパスポートの人は使えません）。北海道のパスとJR EAST PASSは、日本に住む外国の人も買えます。</span></li><li><span data-ja="日にちは続けて使います（0時〜24時）。JR西日本のパスは、受け取ったあとは始まりの日を変えられません。" data-en="Days run back to back, midnight to midnight. With JR West passes the start date can&#x27;t be changed once issued.">日にちは続けて使います（0時〜24時）。JR西日本のパスは、受け取ったあとは始まりの日を変えられません。</span></li><li><span data-ja="京都〜新大阪の東海道新幹線は、地域のパスでは乗れません（JR東海の区間です）。京都からはJR京都線の新快速で新大阪へ。" data-en="No regional pass covers the Tokaido Shinkansen between Kyoto and Shin-Osaka (it belongs to JR Central). From Kyoto, take the JR Kyoto Line Special Rapid to Shin-Osaka.">京都〜新大阪の東海道新幹線は、地域のパスでは乗れません（JR東海の区間です）。京都からはJR京都線の新快速で新大阪へ。</span></li><li><span data-ja="私鉄・地下鉄・市バス（京阪・阪急・近鉄・南海・京都市バスなど）には乗れません。このサイトのマップは京阪や阪急で書いたものもあるので、パスで行くときの乗り方をカードの下に書きました。" data-en="Private railways, subways and city buses (Keihan, Hankyu, Kintetsu, Nankai, Kyoto City Bus…) are not covered. Some maps on this site use Keihan or Hankyu, so each card notes how to get there by JR.">私鉄・地下鉄・市バス（京阪・阪急・近鉄・南海・京都市バスなど）には乗れません。このサイトのマップは京阪や阪急で書いたものもあるので、パスで行くときの乗り方をカードの下に書きました。</span></li><li><span data-ja="買い方：多くはJRの公式の予約サイト（JR-WEST ONLINE TRAIN RESERVATION など）で、使う日の1か月前から予約できます。受け取りは駅の券売機（ICチップつきのパスポート）か窓口で。" data-en="Buying: most can be booked on JR&#x27;s official booking sites (JR-WEST ONLINE TRAIN RESERVATION and others) from one month ahead, then picked up at a station machine (passport with an IC chip) or ticket office.">買い方：多くはJRの公式の予約サイト（JR-WEST ONLINE TRAIN RESERVATION など）で、使う日の1か月前から予約できます。受け取りは駅の券売機（ICチップつきのパスポート）か窓口で。</span></li><li><span data-ja="全国用のジャパン・レール・パスは7日間¥50,000（公式サイトで買う場合）。のぞみ・みずほには別の料金（京都・新大阪〜広島 ¥4,170）がいります。東京〜京都の往復も入れて広く回る人向けで、京都・大阪を拠点にするなら、地域のパスの方がずっと安くすみます。" data-en="The nationwide Japan Rail Pass is ¥50,000 for 7 days (official site). Nozomi and Mizuho need an extra ticket (Kyoto or Shin-Osaka to Hiroshima: ¥4,170). It suits a wide loop including Tokyo–Kyoto and back; based in Kyoto or Osaka, a regional pass is far cheaper.">全国用のジャパン・レール・パスは7日間¥50,000（公式サイトで買う場合）。のぞみ・みずほには別の料金（京都・新大阪〜広島 ¥4,170）がいります。東京〜京都の往復も入れて広く回る人向けで、京都・大阪を拠点にするなら、地域のパスの方がずっと安くすみます。</span></li><li><span data-ja="きっぷとの比べ方：2026年12月の平日（通常期）、おとな、特急・新幹線は指定席の金額を、乗換案内（ジョルダン）で調べました。春休み・夏休み・年末年始などは少し高くなります。" data-en="How we compared: adult fares on a weekday in Dec 2026 (regular season), reserved seats on expresses and Shinkansen, from the Jorudan route planner. Peak seasons cost a little more.">きっぷとの比べ方：2026年12月の平日（通常期）、おとな、特急・新幹線は指定席の金額を、乗換案内（ジョルダン）で調べました。春休み・夏休み・年末年始などは少し高くなります。</span></li></ul>
+    <p class="src"><span data-ja="出典（2026年11月29日に確認）：" data-en="Source (checked 29 Nov 2026):">出典（2026年11月29日に確認）：</span> <a href="https://japanrailpass.net/en/purchase/price/" target="_blank" rel="noopener">ジャパン・レール・パス / Japan Rail Pass</a></p>
+  </section>
+  <footer class="foot">
+    <p data-ja="料金・乗れる範囲は2026年11月29日に各社の公式サイトで確かめました。変わることがあるので、買う前に公式サイトを見てください。" data-en="Prices and coverage checked on each company&#x27;s official site on 29 Nov 2026. They can change, so check the official page before you buy.">料金・乗れる範囲は2026年11月29日に各社の公式サイトで確かめました。変わることがあるので、買う前に公式サイトを見てください。</p>
+    <p><a href="../" data-ja="← マップ一覧へ" data-en="← Back to all maps">← マップ一覧へ</a></p>
+    <details class="credits"><summary data-ja="このページの写真のクレジット" data-en="Photo credits for this page">このページの写真のクレジット</summary><p data-ja="次の写真は Wikimedia Commons から、ライセンスに従って縮小して使っています。" data-en="These photos are from Wikimedia Commons, resized, used under their licenses.">次の写真は Wikimedia Commons から、ライセンスに従って縮小して使っています。</p><ul>
+        <li><span data-ja="岡山と倉敷（1泊2日・広島への途中に）／倉敷川と白壁の町並み" data-en="Okayama &amp; Kurashiki: overnight or on the way to Hiroshima / Kurashiki canal and the white-walled quarter">岡山と倉敷（1泊2日・広島への途中に）／倉敷川と白壁の町並み</span> — <a href="https://commons.wikimedia.org/wiki/File:Kurashiki_Bikan_historical_quarter_20190324.jpg" target="_blank" rel="noopener">Suicasmo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="阿蘇（草千里と南阿蘇）／草千里ヶ浜" data-en="Aso: Kusasenri &amp; Minami-Aso">阿蘇（草千里と南阿蘇）／草千里ヶ浜</span> — <a href="https://commons.wikimedia.org/wiki/File:%E8%8D%89%E5%8D%83%E9%87%8C%E3%83%B6%E6%B5%9C_-_panoramio.jpg" target="_blank" rel="noopener">vault006</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></li>
+        <li><span data-ja="函館で1日／函館山ロープウェイと夜景" data-en="One day in Hakodate / Mt. Hakodate Ropeway and the night view">函館で1日／函館山ロープウェイと夜景</span> — <a href="https://commons.wikimedia.org/wiki/File:2017-04-28_View_from_Mount_Hakodate_at_night.jpg" target="_blank" rel="noopener">Perry Li</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+        <li><span data-ja="小樽（札幌から日帰り）／浅草橋から見る運河" data-en="Otaru, a day trip from Sapporo / The canal from Asakusa Bridge">小樽（札幌から日帰り）／浅草橋から見る運河</span> — <a href="https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg" target="_blank" rel="noopener">Tan Wei Liang Byorn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="札幌から日帰り 温泉めぐり／地獄谷" data-en="Hot-spring day trips from Sapporo / Jigokudani">札幌から日帰り 温泉めぐり／地獄谷</span> — <a href="https://commons.wikimedia.org/wiki/File:Hell_Valley_%28Jigokudani%29_-_22567574857.jpg" target="_blank" rel="noopener">Kentaro Ohno</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li><span data-ja="銭函と朝里（札幌から日帰り）／朝里駅と、海べりの線路" data-en="Zenibako &amp; Asari, a day trip from Sapporo / Asari Station and the line by the sea">銭函と朝里（札幌から日帰り）／朝里駅と、海べりの線路</span> — <a href="https://commons.wikimedia.org/wiki/File:JR_733-3000_%E5%87%BD%E9%A4%A8%E6%9C%AC%E7%B7%9A_%E6%9C%9D%E9%87%8C%E9%A7%85_%2820251030%29.jpg" target="_blank" rel="noopener">Takeshi Aida</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="余市（札幌から日帰り）／ニッカウヰスキー 北海道 余市蒸溜所" data-en="Yoichi, a day trip from Sapporo / Nikka Whisky Yoichi Distillery">余市（札幌から日帰り）／ニッカウヰスキー 北海道 余市蒸溜所</span> — <a href="https://commons.wikimedia.org/wiki/File:Nikka_Whisky_Yoichi_Distillery._Drying_tower._Kiln_tower._A.jpg" target="_blank" rel="noopener">さかおり</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="旭山動物園と旭川の町" data-en="Asahiyama Zoo &amp; Asahikawa">旭山動物園と旭川の町</span> — <a href="https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92%E3%81%AE%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3.jpg" target="_blank" rel="noopener">なよろ</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="美瑛・青い池と富良野（旭川から日帰り）／白金 青い池" data-en="Biei, the Blue Pond &amp; Furano / Shirogane Blue Pond">美瑛・青い池と富良野（旭川から日帰り）／白金 青い池</span> — <a href="https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg" target="_blank" rel="noopener">MaedaAkihiko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><span data-ja="大雪山の日帰り：旭岳と層雲峡／姿見の池" data-en="Daisetsuzan: Asahidake &amp; Sounkyo / Sugatami Pond">大雪山の日帰り：旭岳と層雲峡／姿見の池</span> — <a href="https://commons.wikimedia.org/wiki/File:Asahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6036.jpg" target="_blank" rel="noopener">lumoplank</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a></li>
+      </ul></details>
+  </footer>
+</main>
+<script src="../assets/passes.js?v=1"></script>
+</body>
+</html>

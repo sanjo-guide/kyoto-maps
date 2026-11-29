@@ -165,6 +165,13 @@
   .credits ul { margin: 4px 0 0; padding-left: 1.2em; line-height: 1.6; }
   .credits a { color: var(--muted); }
 
+  /* JRのパスのページ（passes/）への入口 */
+  .pass-link { margin: 20px 0 0; }
+  .pass-link a { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; text-decoration: none; background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--guide); box-shadow: var(--shadow); }
+  .pass-link b { font-size: 16px; line-height: 1.45; }
+  .pass-link b::after { content: " →"; color: var(--guide); }
+  .pass-link span { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+  .pass-links a { border-color: color-mix(in srgb, var(--guide) 45%, var(--rule)); }
   .foot { margin: 48px 0 0; padding: 22px 0 calc(84px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
   .foot p { margin: 0 0 6px; }
   @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
@@ -189,6 +196,8 @@
     <h1 data-ja="京都と、日本各地のおすすめマップ" data-en="My favorite places in Kyoto, and around Japan">京都と、日本各地のおすすめマップ</h1>
     <p class="lead" data-ja="実際に歩いて「ここはいい！」と感じた場所を中心に選びました。1日ルートのマップは、ホテルを出る時間から帰りの電車まで、実際に回れる時間割つき。混む場所には朝いちばんに行くコースもあります。現金のみ・タトゥー・最終バスなど、行ってから困ることは先に書いてあります。" data-en="Built around places I walked myself and loved. The one-day routes are timed from leaving your hotel to the train back, and the crowded places have an early-morning course. Things that catch visitors out (cash only, tattoo rules, the last bus) are written up front.">実際に歩いて「ここはいい！」と感じた場所を中心に選びました。1日ルートのマップは、ホテルを出る時間から帰りの電車まで、実際に回れる時間割つき。混む場所には朝いちばんに行くコースもあります。現金のみ・タトゥー・最終バスなど、行ってから困ることは先に書いてあります。</p>
   </section>
+
+  <p class="pass-link"><a href="passes/"><b data-ja="JRのパスで、もっと遠くへ" data-en="Rail passes: go further for less">JRのパスで、もっと遠くへ</b><span data-ja="外国からの旅行者向けのパスなら、城崎温泉・天橋立や広島への日帰りもぐっと安く。どのパスでどのマップへ行けるかをまとめました。" data-en="With a regional JR pass for visitors, day trips to Kinosaki, Amanohashidate or even Hiroshima cost far less. See which pass gets you to which map.">外国からの旅行者向けのパスなら、城崎温泉・天橋立や広島への日帰りもぐっと安く。どのパスでどのマップへ行けるかをまとめました。</span></a></p>
 
   <div class="tabs" role="tablist" aria-label="マップの種類 / Map type">
     <button type="button" role="tab" id="tab-year" aria-controls="panel-year" aria-selected="true" data-tab="year"><span data-ja="いつでも行ける" data-en="Any time of year">いつでも行ける</span><b>80</b></button>
@@ -383,6 +392,7 @@
       </li>
     </ul>
     <p class="seas-links"><span data-ja="この地域の季節限定マップ" data-en="Seasonal maps here">この地域の季節限定マップ</span><a href="osaka-sakura/" data-ja="造幣局の桜" data-en="Osaka Mint cherry blossoms">造幣局の桜</a></p>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-area" data-ja="WEST QR 関西エリアパス" data-en="WEST QR Kansai Area Pass">WEST QR 関西エリアパス</a><a href="passes/#kansai-hiroshima" data-ja="関西&amp;広島エリアパス" data-en="Kansai-Hiroshima Area Pass">関西&amp;広島エリアパス</a></p>
   </section>
   <section class="group region" id="r-shiga" aria-labelledby="h-shiga">
     <div class="group-head">
@@ -415,6 +425,7 @@
       </li>
     </ul>
     <p class="seas-links"><span data-ja="この地域の季節限定マップ" data-en="Seasonal maps here">この地域の季節限定マップ</span><a href="kohoku/" data-ja="海津大崎の桜と長浜" data-en="Kaizu-Osaki &amp; Nagahama">海津大崎の桜と長浜</a><a href="miidera/" data-ja="三井寺の夜桜" data-en="Miidera by night">三井寺の夜桜</a><a href="higashiomi/" data-ja="湖東の紅葉" data-en="Higashiomi maples">湖東の紅葉</a></p>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-area" data-ja="WEST QR 関西エリアパス" data-en="WEST QR Kansai Area Pass">WEST QR 関西エリアパス</a><a href="passes/#kansai-wide" data-ja="関西ワイドエリアパス" data-en="Kansai WIDE Area Pass">関西ワイドエリアパス</a></p>
   </section>
   <section class="group region" id="r-tango" aria-labelledby="h-tango">
     <div class="group-head">
@@ -514,6 +525,7 @@
       </li>
       <!-- /guide-cards:tango-tajima -->
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-wide" data-ja="関西ワイドエリアパス" data-en="Kansai WIDE Area Pass">関西ワイドエリアパス</a><a href="passes/#kansai-hiroshima" data-ja="関西&amp;広島エリアパス" data-en="Kansai-Hiroshima Area Pass">関西&amp;広島エリアパス</a></p>
   </section>
   <section class="group region" id="r-wakayama" aria-labelledby="h-wakayama">
     <div class="group-head">
@@ -602,6 +614,7 @@
       </li>
       <!-- /guide-cards:nanki -->
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-wide" data-ja="関西ワイドエリアパス" data-en="Kansai WIDE Area Pass">関西ワイドエリアパス</a></p>
   </section>
   <section class="group region" id="r-hokkaido" aria-labelledby="h-hokkaido">
     <div class="group-head">
@@ -710,6 +723,7 @@
         </a>
       </li>
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#hokkaido-rail" data-ja="北海道レールパス" data-en="Hokkaido Rail Pass">北海道レールパス</a><a href="passes/#sapporo-furano" data-ja="札幌・富良野エリアパス" data-en="Sapporo-Furano Area Pass">札幌・富良野エリアパス</a><a href="passes/#sapporo-noboribetsu" data-ja="札幌・登別エリアパス" data-en="Sapporo-Noboribetsu Area Pass">札幌・登別エリアパス</a><a href="passes/#east-south-hokkaido" data-ja="JR東日本・南北海道レールパス" data-en="JR East-South Hokkaido Rail Pass">JR東日本・南北海道レールパス</a></p>
   </section>
   <section class="group region" id="r-hokuriku" aria-labelledby="h-hokuriku">
     <div class="group-head">
@@ -832,6 +846,7 @@
       <!-- /guide-cards:kanazawa -->
     </ul>
     <p class="seas-links"><span data-ja="この地域の季節限定マップ" data-en="Seasonal maps here">この地域の季節限定マップ</span><a href="hakuba/" data-ja="白馬（夏）" data-en="Hakuba (summer)">白馬（夏）</a></p>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-hokuriku" data-ja="関西&amp;北陸エリアパス" data-en="Kansai-Hokuriku Area Pass">関西&amp;北陸エリアパス</a><a href="passes/#takayama-hokuriku" data-ja="高山・北陸エリア周遊きっぷ" data-en="Takayama-Hokuriku Area Tourist Pass">高山・北陸エリア周遊きっぷ</a><a href="passes/#arch" data-ja="北陸アーチパス" data-en="Hokuriku Arch Pass">北陸アーチパス</a></p>
   </section>
   <section class="group region" id="r-chugoku" aria-labelledby="h-chugoku">
     <div class="group-head">
@@ -988,6 +1003,7 @@
       </li>
       <!-- /guide-cards:matsue -->
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kansai-hiroshima" data-ja="関西&amp;広島エリアパス" data-en="Kansai-Hiroshima Area Pass">関西&amp;広島エリアパス</a><a href="passes/#kansai-sanin" data-ja="関西&amp;山陰エリアパス" data-en="Kansai-San&#x27;in Area Pass">関西&amp;山陰エリアパス</a><a href="passes/#sanyo-sanin" data-ja="山陽&amp;山陰エリアパス" data-en="Sanyo-San&#x27;in Area Pass">山陽&amp;山陰エリアパス</a></p>
   </section>
   <section class="group region" id="r-shikoku" aria-labelledby="h-shikoku">
     <div class="group-head">
@@ -1087,6 +1103,7 @@
       </li>
       <!-- /guide-cards:shikoku -->
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#all-shikoku" data-ja="ALL SHIKOKU Rail Pass" data-en="ALL SHIKOKU Rail Pass">ALL SHIKOKU Rail Pass</a><a href="passes/#setouchi" data-ja="瀬戸内エリアパス" data-en="Setouchi Area Pass">瀬戸内エリアパス</a></p>
   </section>
   <section class="group region" id="r-kyushu" aria-labelledby="h-kyushu">
     <div class="group-head">
@@ -1197,6 +1214,7 @@
       </li>
       <!-- /guide-cards:fukuoka -->
     </ul>
+    <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#kyushu-north" data-ja="JR九州レールパス（北部九州）" data-en="JR Kyushu Rail Pass (Northern)">JR九州レールパス（北部九州）</a><a href="passes/#ssnk" data-ja="山陽・山陰・北部九州パス" data-en="Sanyo-San&#x27;in Northern Kyushu Pass">山陽・山陰・北部九州パス</a></p>
   </section>
   </div>
 
