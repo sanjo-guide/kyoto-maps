@@ -1,0 +1,1134 @@
+{
+ "id": "himi",
+ "course": "early",
+ "_note": "氷見（金沢から日帰り。himi/ のページ専用。形は eizan-line.json と同じ）。「6時台に出発（朝の雨晴）」。金沢6:02→雨晴7:08→8:33→氷見8:41→魚市場食堂で朝ごはん→ひみ番屋街→総湯→まんがロード→氷見12:46→金沢14:17。写真は Wikimedia Commons（一覧は scripts/himi_web_photos.json）と、金沢駅だけオーナーの写真。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_himi_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 1,
+   "area": {
+    "ja": "金沢 → 高岡",
+    "en": "Kanazawa → Takaoka"
+   },
+   "title": {
+    "ja": "在来線で高岡へ、氷見線に乗り換え",
+    "en": "Local train to Takaoka, then the Himi Line"
+   }
+  },
+  {
+   "first": 2,
+   "last": 2,
+   "area": {
+    "ja": "雨晴",
+    "en": "Amaharashi"
+   },
+   "title": {
+    "ja": "海の向こうに立山連峰",
+    "en": "The Tateyama range across the sea"
+   }
+  },
+  {
+   "first": 3,
+   "last": 6,
+   "area": {
+    "ja": "氷見",
+    "en": "Himi"
+   },
+   "title": {
+    "ja": "魚市場の食堂、まんがの町、温泉",
+    "en": "The market cafeteria, the manga town and a hot bath"
+   }
+  },
+  {
+   "first": 7,
+   "last": 7,
+   "area": {
+    "ja": "氷見 → 金沢",
+    "en": "Himi → Kanazawa"
+   },
+   "title": {
+    "ja": "氷見線と在来線で金沢へ",
+    "en": "Back to Kanazawa by train"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 7
+ },
+ "photoBase": "../images/himi/",
+ "sources": [
+  {
+   "what": "金沢→雨晴 9時ごろ（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%87%91%E6%B2%A2&to=%E9%9B%A8%E6%99%B4&y=2026&m=12&d=03&hh=08&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "IRいしかわ鉄道 金沢8:50→高岡9:29、JR氷見線 9:43→雨晴10:02。IC 1,110円。土曜（12/5）も同じ。次の氷見線は高岡11:16発",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢→雨晴 早朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%87%91%E6%B2%A2&to=%E9%9B%A8%E6%99%B4&y=2026&m=12&d=03&hh=07&m1=4&m2=0&type=4&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "金沢6:02→高岡6:41、6:48→雨晴7:08。金沢5:14→高岡5:52、5:56→雨晴6:16。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "雨晴→氷見 昼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%9B%A8%E6%99%B4&to=%E6%B0%B7%E8%A6%8B&y=2026&m=12&d=03&hh=10&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "11:36→11:44、12:30→12:38、14:07→14:16。190円。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "雨晴→氷見 朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%9B%A8%E6%99%B4&to=%E6%B0%B7%E8%A6%8B&y=2026&m=12&d=03&hh=08&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "8:02→8:10、8:33→8:41、9:04→9:12。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見→金沢 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B0%B7%E8%A6%8B&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:46→14:17（高岡で乗り換え）、14:23→15:44。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見→金沢 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B0%B7%E8%A6%8B&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=16&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:12→高岡17:42、18:02→金沢18:42（1,200円）。18:50→高岡19:21、平日は19:44のあいの風ライナー（指定席300円）で金沢20:14、土曜は新幹線経由で20:48",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見→金沢 夜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B0%B7%E8%A6%8B&to=%E9%87%91%E6%B2%A2&y=2026&m=12&d=03&hh=19&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "19:35→20:50、20:17→21:31、21:29→22:44（実用上の最終）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見市街地周遊バス（ひみ番屋街線、加越能バス）",
+   "url": "https://www.kaetsunou.co.jp/regular/himi-banyagai",
+   "saw": "1回100円。氷見駅前→ひみ番屋街：平日7:24・8:50・9:25・12:40・14:20・16:05（約12分）、土曜は10:23・11:48・17:15も、日祝8:50〜16:05。ひみ番屋街→氷見駅前：平日8:02・10:05・10:40・11:33・15:40・16:50、土曜10:05・11:33・12:05・13:55・15:40・16:50、日祝10:05〜16:50。比美町・氷見漁港前にも止まる",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "道の駅 雨晴（公式）",
+   "url": "https://michinoeki-amaharashi.jp/",
+   "saw": "9:00〜17:00（季節により最長19:00）、定休日なし。トイレ・1階情報コーナー・2階3階の展望デッキは24時間開放",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "道の駅 雨晴 アクセス・近隣観光（公式）",
+   "url": "https://michinoeki-amaharashi.jp/tourism",
+   "saw": "JR氷見線雨晴駅から徒歩約5分。義経岩：義経が雨の晴れるのを待った岩、地名の由来。女岩：天候に恵まれれば富山湾越しに立山連峰",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "魚市場食堂（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/gourmet/304.html",
+   "saw": "平日6:30〜15:00、土日6:30〜15:30。1月1日〜3日休み、臨時休業あり。昼の予算1,800〜2,500円。氷見市比美町435",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひみ番屋街（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/gourmet/banyagai.html",
+   "saw": "鮮魚・物販・フードコート8:30〜18:00、飲食11:00〜18:00、回転寿司10:00〜20:00。1月1日休み。無料の足湯、立山連峰を望む展望台。氷見駅から徒歩約25分。クレジットカードは一部の店で使えない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見温泉郷 総湯（ひみ番屋街公式）",
+   "url": "https://himi-banya.jp/onsen/",
+   "saw": "10:00〜23:00（最終入館22:00）、土・日・祝は朝風呂7:00〜。大人950円、小人500円。タオル200円、バスタオル貸し300円。年中無休（臨時休業あり）。総湯内ほっこり食堂11:00〜21:00（LO20:00）。タトゥーについての記載なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日帰り入浴（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/stay/451.html",
+   "saw": "氷見温泉郷 総湯：大人950円。平日10:00〜23:00（最終受付22:00）、土日祝7:00〜23:00",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "氷見市潮風ギャラリー（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/tourism-guide/shiokaze.html",
+   "saw": "藤子不二雄Ⓐの作品の展示。大人200円（高校生以下無料）、10:00〜17:00（最終入館16:30）、12/29〜1/3休み、加越能バス「氷見中央」すぐ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "忍者ハットリくんカラクリ時計（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/tourism-guide/276.html",
+   "saw": "湊川の橋。朝9時〜夜7時（夏は夜9時）、毎正時（土日祝は30分ごと）。故障で一部のキャラクターが出ない（2026年11月20日更新）。比美町バス停から徒歩2分、氷見駅から徒歩約15分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "まんがロード（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/tourism-guide/294.html",
+   "saw": "比美町から中央町の商店街。藤子Ⓐのキャラクターのモニュメント、富山湾の魚を擬人化した「氷見のサカナ紳士録」8種16体（両側600m）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "金沢⇔ひみ番屋街 直通バス（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/news/direct-bus.html",
+   "saw": "2026年9月5日〜12月27日の土日祝。金沢駅西広場9:30→ひみ番屋街10:40、ひみ番屋街16:00→金沢駅17:10。大人片道1,000円。予約（発車オ〜ライネット、JapanBusOnline、電話0766-72-2179）、空席があれば予約なしでも可。キャッシュレス決済が原則（現金も可）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひみ寒ぶり（氷見市観光協会）",
+   "url": "https://www.kitokitohimi.com/site/news/himikanburi.html",
+   "saw": "2026年11月20日から出荷開始。今シーズンの期間は2026年11月20日〜2027年2月20日（予定）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "城端線・氷見線のICOCA（JR西日本の発表、2025年12月12日）",
+   "url": "https://www.westjr.co.jp/press/article/items/251212_00_press_icoca_hokurikuarea.pdf",
+   "saw": "2026年3月14日から城端線・氷見線でICOCA（全国相互利用のICカードも）。PDFの本文はこの環境で読めず、報道（Impress Watch）と乗換案内のIC運賃で確認",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の出・日の入り（富山）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s1712.html",
+   "saw": "日の出 12/1 6:44、12/15 6:56、12/31 7:03。日の入り 16:35〜16:45",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "kanazawa",
+   "name": {
+    "ja": "金沢駅（出発）",
+    "en": "Kanazawa Station (start)"
+   },
+   "kind": {
+    "ja": "駅（高岡で氷見線に乗り換え）",
+    "en": "Station (change at Takaoka for the Himi Line)"
+   },
+   "blurb": {
+    "ja": "在来線で高岡へ、そこからJR氷見線で海沿いの雨晴まで。乗り換え1回で1時間あまり。",
+    "en": "A local train to Takaoka, then the JR Himi Line to Amaharashi on the coast: one change, a little over an hour."
+   },
+   "lat": 36.57807,
+   "lng": 136.647904,
+   "text": {
+    "ja": "金沢駅（出発）\n\n立山がいちばん見えやすい朝の雨晴へ。金沢6:02発の普通で高岡6:41着、6:48発の氷見線で雨晴7:08着。冬に日の出を見たいなら5:14発（雨晴6:16着）。\n\n・金沢から高岡まではIRいしかわ鉄道・あいの風とやま鉄道の普通（富山行き・泊行きなど、乗り換えなし）で約40分。高岡でJR氷見線に乗り換えます。\n・金沢→雨晴は1,110円（ICカード）。氷見線は2026年3月14日からICOCAなどの交通系ICカードが使えるようになりました（JR西日本の発表）。\n・氷見線はだいたい1時間に1本。乗り遅れると次まで1時間以上あくことがあるので、時刻は先に見ておきます。\n・写真は金沢駅の鼓門（つづみもん）。2024年9月と2026年3月。\n\nおすすめ出発時間：金沢6:02",
+    "en": "Kanazawa Station (start)\n\nReach Amaharashi in the morning, when Tateyama is most often visible. The 6:02 local train reaches Takaoka at 6:41; the 6:48 Himi Line train arrives at Amaharashi at 7:08. For the winter sunrise itself, take the 5:14 (Amaharashi 6:16).\n\n• From Kanazawa, a local IR Ishikawa / Ainokaze Toyama train (bound for Toyama, Tomari etc., no change) takes about 40 minutes to Takaoka. Change there for the JR Himi Line.\n• Kanazawa → Amaharashi is ¥1,110 by IC card. Since 14 March 2026, ICOCA and other IC cards work on the Himi Line too (JR West).\n• The Himi Line runs roughly once an hour, so check the times before you go: miss one and the next can be over an hour later.\n• Photos: the Tsuzumi-mon gate of Kanazawa Station, September 2024 and March 2026.\n\nRecommended departure time: Kanazawa 6:02"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "金沢駅",
+      "en": "Kanazawa Station"
+     },
+     "lat": 36.57807,
+     "lng": 136.647904,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（電車の時刻）",
+      "en": "Route planner (train times, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/",
+      "en": "https://transit.yahoo.co.jp/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "土日祝は金沢⇔番屋街の直通バス（12月27日まで）",
+      "en": "Weekend direct bus Kanazawa ⇔ Banya-gai (until 27 Dec)"
+     },
+     "text": {
+      "ja": "2026年12月27日までの土日祝は、金沢駅西広場9:30発→ひみ番屋街10:40着、帰りは番屋街16:00発→金沢17:10着の直通バスがあります（大人片道1,000円、予約制。空席があれば予約なしでも可）。行きに使うなら、番屋街→魚市場食堂→まんがロード→雨晴の順に回って、氷見線と在来線で帰ります。",
+      "en": "Until 27 December 2026, on weekends and holidays a direct bus runs from Kanazawa Station West Plaza at 9:30 to Himi Banya-gai (10:40), and back at 16:00 (Kanazawa 17:10). ¥1,000 one way, booking required (seats can be taken without a booking if free). If you use it in the morning, do the day in reverse: Banya-gai, the market cafeteria, Manga Road, then Amaharashi, and take the train back."
+     },
+     "from": "2026-11-29",
+     "to": "2026-12-27",
+     "url": "https://www.kitokitohimi.com/site/news/direct-bus.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "金沢8:50→高岡9:29、氷見線9:43→雨晴10:02",
+       "en": "Kanazawa 8:50 → Takaoka 9:29; Himi Line 9:43 → Amaharashi 10:02"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "金沢→雨晴 1,110円（ICカード）",
+       "en": "Kanazawa → Amaharashi ¥1,110 (IC card)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で、2026年12月3日（木）と5日（土）のダイヤを確かめました（同じ時刻）。2027年3月ごろのダイヤ改正のあとは確かめ直してください。",
+     "en": "Times and fares from a route planner for 3 and 5 December 2026 (the same on both days). Check again after the timetable change around March 2027."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kanazawa-1.jpg",
+    "kanazawa-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "amaharashi",
+   "name": {
+    "ja": "雨晴海岸（あまはらしかいがん）と女岩",
+    "en": "Amaharashi Coast and Meiwa rock"
+   },
+   "kind": {
+    "ja": "海岸（富山湾越しに立山連峰）",
+    "en": "Coast with the Tateyama range across the bay"
+   },
+   "blurb": {
+    "ja": "海に浮かぶ小さな岩の島「女岩（めいわ）」の向こうに、3,000m級の立山連峰。晴れた日だけの景色です。",
+    "en": "Beyond the little rock island of Meiwa, the 3,000-metre Tateyama range rises across the bay. A view for clear days only."
+   },
+   "lat": 36.81471,
+   "lng": 137.04179,
+   "text": {
+    "ja": "雨晴海岸（あまはらしかいがん）と女岩\n\n12月の日の出は6時44分〜7時03分（富山）。朝の光の女岩と立山を。道の駅は9時からですが、展望デッキとトイレは24時間開いています。8:33の電車で氷見へ。\n\n晴れた日は、海の向こうに立山連峰が見えます。空気の澄んだ冬の朝が、いちばん見えやすいと言われています。雲がかかって見えない日も多いので、天気予報で晴れの日を選んで。\n\n・雨晴駅から海側へ歩いて5分で道の駅雨晴（9:00〜17:00、季節によって19:00まで、休みなし）。2階のカフェと2・3階の展望デッキから女岩と立山が見えます。トイレと展望デッキは24時間開いています。\n・道の駅のすぐそばの義経岩（よしつねいわ）は、源義経がにわか雨の晴れるのを待ったという岩で、「雨晴」の名前の由来（道の駅雨晴の案内）。\n・氷見線は海のすぐ横を走ります。女岩と電車を一緒に撮る人が多い場所です。\n・冬の海風は冷たいので、手袋と帽子を。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：7:08〜8:25",
+    "en": "Amaharashi Coast and Meiwa rock\n\nDecember sunrise is 6:44–7:03 (Toyama). See Meiwa rock and Tateyama in the morning light. The Michi-no-Eki opens at 9:00, but its decks and toilets are open 24 hours. Take the 8:33 train to Himi.\n\nOn a clear day you can see the Tateyama mountains across the sea. Crisp winter mornings are said to give the best chance. Clouds often hide them, so pick a sunny day from the forecast.\n\n• Five minutes’ walk seaward from Amaharashi Station is Michi-no-Eki Amaharashi (9:00–17:00, until 19:00 in some seasons, open daily). The 2nd-floor café and the 2nd/3rd-floor decks look out at Meiwa rock and Tateyama. Toilets and decks are open 24 hours.\n• Right by the Michi-no-Eki, Yoshitsune-iwa is the rock where the warrior Minamoto no Yoshitsune is said to have waited for a shower to pass, which gave the place its name, “rain clears” (Michi-no-Eki Amaharashi).\n• The Himi Line runs right beside the sea here; many people photograph the train with the rock.\n• The sea wind is cold in winter: bring gloves and a hat.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 7:08–8:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "道の駅 雨晴",
+      "en": "Michi-no-Eki Amaharashi"
+     },
+     "lat": 36.81471,
+     "lng": 137.04179,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E9%9B%A8%E6%99%B4"
+    },
+    {
+     "label": {
+      "ja": "義経岩",
+      "en": "Yoshitsune-iwa rock"
+     },
+     "lat": 36.814975,
+     "lng": 137.042283,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%BE%A9%E7%B5%8C%E5%B2%A9%20%E9%AB%98%E5%B2%A1"
+    },
+    {
+     "label": {
+      "ja": "JR雨晴駅",
+      "en": "JR Amaharashi Station"
+     },
+     "lat": 36.816549,
+     "lng": 137.037395,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%A8%E6%99%B4%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "道の駅 雨晴",
+      "en": "Michi-no-Eki Amaharashi (Japanese)"
+     },
+     "url": {
+      "ja": "https://michinoeki-amaharashi.jp/",
+      "en": "https://michinoeki-amaharashi.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "近くの見どころ（義経岩・女岩）",
+      "en": "Nearby sights (Japanese)"
+     },
+     "url": {
+      "ja": "https://michinoeki-amaharashi.jp/tourism",
+      "en": "https://michinoeki-amaharashi.jp/tourism"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（電車の時刻）",
+      "en": "Route planner (train times, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/",
+      "en": "https://transit.yahoo.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "道の駅 9:00〜17:00（季節で19:00まで）。展望デッキ・トイレは24時間",
+       "en": "Michi-no-Eki 9:00–17:00 (to 19:00 in some seasons). Decks and toilets 24 hours"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "雨晴→氷見 11:36・12:30・14:07発（8分、190円）",
+       "en": "Amaharashi → Himi 11:36, 12:30, 14:07 (8 min, ¥190)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "道の駅の時間と義経岩・女岩の説明は道の駅雨晴の公式サイト、電車は乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Michi-no-Eki hours and the stories of the rocks from its website; trains from a route planner (3 and 5 Dec 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "amaharashi-w1.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E5%A5%B3%E5%B2%A9%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2835.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w2.jpg",
+     "credit": {
+      "author": "Niiryoku2910",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kiha_40_at_Amaharashi_coast.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w3.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%E3%81%8B%E3%82%89%E3%81%AE%E5%A5%B3%E5%B2%A9%E3%81%A8%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B020210227-IMG_1760.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w4.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E3%81%AE%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B820240210-P1038476.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w5.jpg",
+     "credit": {
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amaharashi_Coast_20190429.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w6.jpg",
+     "credit": {
+      "author": "foooomio",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amaharashi_Sta._%2814894484149%29.jpg"
+     }
+    },
+    {
+     "file": "amaharashi-w7.jpg",
+     "credit": {
+      "author": "SONIC BLOOMING",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amaharashi_Station_2021.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "gyoko",
+   "name": {
+    "ja": "氷見漁港 魚市場食堂",
+    "en": "Himi fish market cafeteria"
+   },
+   "kind": {
+    "ja": "食堂（氷見漁港の魚市場）",
+    "en": "Cafeteria at the Himi harbour fish market"
+   },
+   "blurb": {
+    "ja": "氷見はブリで有名。漁港の魚市場の中の食堂で、その日の魚の海鮮丼や定食を。",
+    "en": "Himi is famous for yellowtail. Eat a seafood bowl or set meal of the day’s fish in the cafeteria inside the harbour fish market."
+   },
+   "caution": {
+    "ja": "平日は15:00、土日は15:30まで。1月1〜3日休み",
+    "en": "Until 15:00 on weekdays, 15:30 at weekends. Closed 1–3 Jan"
+   },
+   "lat": 36.858501,
+   "lng": 136.990903,
+   "text": {
+    "ja": "氷見漁港 魚市場食堂\n\n氷見駅8:41着、歩いて15分。朝6時半から開いているので、朝ごはんに。並ばずに入れることが多い時間です。\n\n氷見はブリで有名で、本当においしいです。海鮮好きなら、食べてほしいです。しっかり海鮮を食べたいときにぴったりです。\n\n・平日6:30〜15:00、土日6:30〜15:30。1月1〜3日休み、臨時休業あり。昼の予算は1,800〜2,500円くらい（氷見市観光協会）。\n・朝6時半から開いているので、朝ごはんにも。昼どきは並ぶことがあります。\n・氷見駅から歩いて15分ほど。市街地周遊バスの「氷見漁港前」からも近いです。\n・支払い方法は要確認。\n・写真はすべて Wikimedia Commons（1枚目はブリ丼）。\n\nおすすめ訪問時間：9:00〜9:50",
+    "en": "Himi fish market cafeteria\n\nArrive in Himi at 8:41 and walk 15 minutes. It opens at 6:30, so have breakfast here, usually without a queue.\n\nHimi is famous for its yellowtail, and it’s absolutely delicious. If you like seafood, this is a strong recommendation, and a great place for a solid seafood meal.\n\n• Weekdays 6:30–15:00, weekends 6:30–15:30. Closed 1–3 January and occasionally at other times. Lunch is about ¥1,800–2,500 (Himi tourism association).\n• It opens at 6:30, so it works for breakfast too. There can be a queue at lunchtime.\n• About 15 minutes’ walk from Himi Station; also near the Himi-gyoko-mae stop of the town loop bus.\n• Payment methods: please check.\n• All photos from Wikimedia Commons (photo 1: a yellowtail bowl).\n\nRecommended visit time: 9:00–9:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "氷見漁港 魚市場食堂",
+      "en": "Himi fish market cafeteria"
+     },
+     "lat": 36.858501,
+     "lng": 136.990903,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B7%E8%A6%8B%E6%BC%81%E6%B8%AF%20%E9%AD%9A%E5%B8%82%E5%A0%B4%E9%A3%9F%E5%A0%82"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "魚市場食堂（氷見市観光協会）",
+      "en": "Fish market cafeteria (Himi tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/gourmet/304.html",
+      "en": "https://www.kitokitohimi.com/site/gourmet/304.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "ひみ寒ぶり",
+      "en": "Himi kan-buri yellowtail (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/news/himikanburi.html",
+      "en": "https://www.kitokitohimi.com/site/news/himikanburi.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬は「ひみ寒ぶり」の季節（2月20日まで）",
+      "en": "Winter is kan-buri season (until 20 Feb)"
+     },
+     "text": {
+      "ja": "氷見の魚市場で競られた8kg以上のブリが「ひみ寒ぶり」として出荷される期間は、2026年11月20日〜2027年2月20日（予定、氷見市観光協会）。この時期は店も宿も混みます。",
+      "en": "Yellowtail of 8 kg or more auctioned at Himi’s market is sold as “Himi kan-buri” from 20 November 2026 to 20 February 2027 (planned, Himi tourism association). Restaurants and inns are busy in this season."
+     },
+     "from": "2026-11-20",
+     "to": "2027-02-20",
+     "url": "https://www.kitokitohimi.com/site/news/himikanburi.html"
+    },
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "魚市場食堂は1月1〜3日、ひみ番屋街は1月1日、潮風ギャラリーは12月29日〜1月3日が休み。総湯は年中無休です（臨時休業あり）。",
+      "en": "The market cafeteria closes 1–3 January, Banya-gai on 1 January and the Shiokaze Gallery 29 December–3 January. The Soyu bath is open every day (except occasional maintenance)."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-03",
+     "url": "https://www.kitokitohimi.com/site/gourmet/304.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "平日6:30〜15:00、土日6:30〜15:30",
+       "en": "Weekdays 6:30–15:00, weekends 6:30–15:30"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1〜3日（臨時休業あり）",
+       "en": "1–3 Jan (and occasional closures)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休み・予算は氷見市観光協会の案内で確かめました（店の公式サイトは見つかりませんでした）。",
+     "en": "Hours, closing days and prices from the Himi tourism association (no official site for the cafeteria was found)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "gyoko-w1.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%83%96%E3%83%AA%E4%B8%BC%EF%BC%88%E6%B0%B7%E8%A6%8B%E6%BC%81%E6%B8%AF%E9%AD%9A%E5%B8%82%E5%A0%B4%E9%A3%9F%E5%A0%82%EF%BC%8920260221-P1080148.jpg"
+     }
+    },
+    {
+     "file": "gyoko-w2.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%B7%E8%A6%8B%E6%BC%81%E6%B8%AF%E9%AD%9A%E5%B8%82%E5%A0%B4%E9%A3%9F%E5%A0%8220230802-P1029378.jpg"
+     }
+    },
+    {
+     "file": "gyoko-w3.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%B7%E8%A6%8B%E6%BC%81%E6%B8%AF%E9%AD%9A%E5%B8%82%E5%A0%B420260221-IMG_5477.jpg"
+     }
+    },
+    {
+     "file": "gyoko-w4.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%B7%E8%A6%8B%E6%BC%81%E6%B8%AF%EF%BC%88%E5%AF%8C%E5%B1%B1%E7%9C%8C%E6%B0%B7%E8%A6%8B%E5%B8%82%EF%BC%8920260221-IMG_5483.jpg"
+     }
+    },
+    {
+     "file": "gyoko-w5.jpg",
+     "credit": {
+      "author": "Jura Tone",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_port.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "banya",
+   "name": {
+    "ja": "ひみ番屋街（道の駅 氷見）",
+    "en": "Himi Banya-gai (roadside station)"
+   },
+   "kind": {
+    "ja": "魚市場の場外市場・おみやげ・食事",
+    "en": "Fish market stalls, souvenirs and food"
+   },
+   "blurb": {
+    "ja": "漁港の場外市場。鮮魚、干物、回転寿司、無料の足湯、立山が見える展望台が一か所に。",
+    "en": "The harbour’s outer market: fresh fish, dried fish, conveyor-belt sushi, a free foot bath and a lookout towards Tateyama, all in one place."
+   },
+   "lat": 36.86405,
+   "lng": 136.98706,
+   "text": {
+    "ja": "ひみ番屋街（道の駅 氷見）\n\n魚市場から歩いて10分ほど。物販は8:30から。展望台から、朝の立山をもう一度。\n\n・鮮魚・おみやげ・フードコートは8:30〜18:00、食事処は11:00〜18:00、回転寿司は10:00〜20:00。休みは1月1日（氷見市観光協会）。クレジットカードは使えない店もあります。\n・無料の足湯と、富山湾越しの立山連峰を見る展望台があります。\n・氷見駅から歩いて約25分。市街地周遊バス（1回100円）なら駅から12分。番屋街から駅へのバスの最終は16:50発です。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：10:00〜10:30",
+    "en": "Himi Banya-gai (roadside station)\n\nAbout 10 minutes’ walk from the market. Shops open at 8:30. Another look at Tateyama from the lookout.\n\n• Fish, souvenirs and the food court 8:30–18:00, restaurants 11:00–18:00, conveyor-belt sushi 10:00–20:00. Closed 1 January (Himi tourism association). Some shops don’t take credit cards.\n• There’s a free foot bath and a lookout towards the Tateyama range across the bay.\n• About 25 minutes’ walk from Himi Station, or 12 minutes on the town loop bus (¥100 a ride). The last bus from here to the station is at 16:50.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 10:00–10:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひみ番屋街",
+      "en": "Himi Banya-gai"
+     },
+     "lat": 36.86405,
+     "lng": 136.98706,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひみ番屋街",
+      "en": "Himi Banya-gai (Japanese)"
+     },
+     "url": {
+      "ja": "https://himi-banya.jp/",
+      "en": "https://himi-banya.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "ひみ番屋街（氷見市観光協会）",
+      "en": "Himi Banya-gai (Himi tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/gourmet/banyagai.html",
+      "en": "https://www.kitokitohimi.com/site/gourmet/banyagai.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "氷見市街地周遊バス（ひみ番屋街線）",
+      "en": "Himi town loop bus (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kaetsunou.co.jp/regular/himi-banyagai",
+      "en": "https://www.kaetsunou.co.jp/regular/himi-banyagai"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "魚市場食堂は1月1〜3日、ひみ番屋街は1月1日、潮風ギャラリーは12月29日〜1月3日が休み。総湯は年中無休です（臨時休業あり）。",
+      "en": "The market cafeteria closes 1–3 January, Banya-gai on 1 January and the Shiokaze Gallery 29 December–3 January. The Soyu bath is open every day (except occasional maintenance)."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-03",
+     "url": "https://www.kitokitohimi.com/site/gourmet/304.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "物販・フードコート8:30〜18:00、食事処11:00〜18:00、回転寿司10:00〜20:00",
+       "en": "Shops/food court 8:30–18:00, restaurants 11:00–18:00, sushi 10:00–20:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1日",
+       "en": "1 Jan"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "番屋街→氷見駅前（100円）：平日8:02・10:05・10:40・11:33・15:40・16:50発",
+       "en": "Banya-gai → Himi Station (¥100): weekdays 8:02, 10:05, 10:40, 11:33, 15:40, 16:50"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間は氷見市観光協会、バスは加越能バスの公式時刻表で確かめました。",
+     "en": "Hours from the Himi tourism association; buses from Kaetsuno Bus’s timetable."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "banya-w1.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%97%EF%BC%88%E9%81%93%E3%81%AE%E9%A7%85%E6%B0%B7%E8%A6%8B%EF%BC%8920260221-IMG_5518.jpg"
+     }
+    },
+    {
+     "file": "banya-w2.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%9720240211-P1038829.jpg"
+     }
+    },
+    {
+     "file": "banya-w3.jpg",
+     "credit": {
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_Himi_ac.jpg"
+     }
+    },
+    {
+     "file": "banya-w4.jpg",
+     "credit": {
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B2%E3%81%BF%E7%95%AA%E5%B1%8B%E8%A1%97%EF%BC%88%E9%81%93%E3%81%AE%E9%A7%85%E6%B0%B7%E8%A6%8B%EF%BC%8920260221-IMG_5506.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "soyu",
+   "name": {
+    "ja": "氷見温泉郷 総湯（そうゆ）",
+    "en": "Himi Onsenkyo Soyu (hot spring bath)"
+   },
+   "kind": {
+    "ja": "日帰り温泉（番屋街の敷地内）",
+    "en": "Day-use hot spring (on the Banya-gai site)"
+   },
+   "blurb": {
+    "ja": "番屋街の敷地の中にある日帰り温泉。露天風呂とサウナ。歩いたあとに体を温めて帰れます。",
+    "en": "A day-use hot spring on the Banya-gai site, with an outdoor bath and sauna: a warm soak before heading home."
+   },
+   "caution": {
+    "ja": "タトゥーの決まりは公式サイトに書かれていません（要確認）",
+    "en": "Tattoo policy not stated on the official site (please check)"
+   },
+   "lat": 36.8644,
+   "lng": 136.9868,
+   "text": {
+    "ja": "氷見温泉郷 総湯（そうゆ）\n\n平日は10:00、土日祝は7:00から。朝の海風で冷えた体を温めます。\n\n日帰りでも気軽に立ち寄れる温泉で、日帰り旅の途中に寄るのにぴったりです。\n\n・10:00〜23:00（最終入館22:00）。土・日・祝は朝風呂で7:00から。年中無休（設備の点検で休むことあり）。\n・大人950円、小学生以下500円。タオル200円、バスタオルは貸し出し300円。露天風呂とサウナがあります（ひみ番屋街の公式サイト）。\n・タトゥーについては公式サイトに書かれていません。入る前に受付で確かめてください（0766-74-2611）。番屋街には無料の足湯もあります。\n・中の「ほっこり食堂」は11:00〜21:00（ラストオーダー20:00）。食事だけでも入れます。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：10:30〜11:45",
+    "en": "Himi Onsenkyo Soyu (hot spring bath)\n\nOpens at 10:00 on weekdays and 7:00 at weekends. Warm up after the cold sea wind.\n\nIt’s an easy hot spring stop for day visitors and fits a day trip very well.\n\n• 10:00–23:00 (last entry 22:00); from 7:00 on Saturdays, Sundays and holidays. Open every day (occasional maintenance closures).\n• Adults ¥950, children ¥500. Towel ¥200, bath towel rental ¥300. Outdoor bath and sauna (Himi Banya-gai website).\n• The website says nothing about tattoos, so ask at reception before you go in (0766-74-2611). Banya-gai also has a free foot bath.\n• The Hokkori Shokudo restaurant inside is open 11:00–21:00 (last order 20:00), also for meals only.\n• Photo from Wikimedia Commons.\n\nRecommended visit time: 10:30–11:45"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "氷見温泉郷 総湯",
+      "en": "Himi Onsenkyo Soyu"
+     },
+     "lat": 36.8644,
+     "lng": 136.9868,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B7%E8%A6%8B%E6%B8%A9%E6%B3%89%E9%83%B7%20%E7%B7%8F%E6%B9%AF"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "氷見温泉郷 総湯（ひみ番屋街）",
+      "en": "Soyu (Himi Banya-gai, Japanese)"
+     },
+     "url": {
+      "ja": "https://himi-banya.jp/onsen/",
+      "en": "https://himi-banya.jp/onsen/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜23:00（最終入館22:00）。土日祝は7:00から",
+       "en": "10:00–23:00 (last entry 22:00); from 7:00 at weekends and holidays"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人950円、小学生以下500円。タオル200円",
+       "en": "Adults ¥950, children ¥500. Towel ¥200"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "年中無休（臨時休業あり）",
+       "en": "Open daily (occasional closures)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金はひみ番屋街の公式サイトで確かめました。タトゥーの決まりは公式サイトに見当たらず、要確認です。",
+     "en": "Hours and prices from the Himi Banya-gai website. No tattoo policy was found there, so please check."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "soyu-w1.jpg",
+     "credit": {
+      "author": "Yasu",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_Onsenkyo_Soyu.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "machi",
+   "name": {
+    "ja": "まんがロードと潮風ギャラリー（藤子不二雄Ⓐの町）",
+    "en": "Manga Road and the Shiokaze Gallery"
+   },
+   "kind": {
+    "ja": "商店街・ギャラリー",
+    "en": "Shopping street and gallery"
+   },
+   "blurb": {
+    "ja": "氷見は『忍者ハットリくん』の藤子不二雄Ⓐの出身地。商店街のあちこちにキャラクターがいます。",
+    "en": "Himi is the hometown of Fujiko Fujio Ⓐ, creator of Ninja Hattori-kun, and his characters pop up all along the shopping street."
+   },
+   "lat": 36.8581,
+   "lng": 136.9875,
+   "text": {
+    "ja": "まんがロードと潮風ギャラリー（藤子不二雄Ⓐの町）\n\n番屋街から歩いて15分。12:00のカラクリ時計に合わせて橋へ。潮風ギャラリーも見て、駅へ歩いて15分。\n\n・比美町（ひみまち）から中央町までの商店街が「まんがロード」。藤子不二雄Ⓐのキャラクターの像や、富山湾の魚をキャラクターにした「氷見のサカナ紳士録」が両側600mに並びます（近づくと反応する像も）。\n・湊川（みなとがわ）にかかる橋の「忍者ハットリくんカラクリ時計」は朝9時から夜7時まで、毎正時（土日祝は30分ごと）に動きます。2026年11月現在、故障で一部のキャラクターが出ていません。\n・氷見市潮風ギャラリーは藤子不二雄Ⓐの作品の展示。10:00〜17:00（入館16:30まで）、大人200円（高校生以下無料）、12月29日〜1月3日休み。\n・魚市場食堂から歩いて5分ほど。ひみ番屋街までは歩いて15分ほど、市街地周遊バスなら「比美町」から8分。\n・写真はすべて Wikimedia Commons。\n\nおすすめ訪問時間：11:55〜12:25",
+    "en": "Manga Road and the Shiokaze Gallery\n\nFifteen minutes’ walk from Banya-gai. Be at the bridge for the 12:00 clock show, see the gallery, then walk 15 minutes to the station.\n\n• The shopping street from Himi-machi to Chuo-machi is “Manga Road”: statues of Fujiko Fujio Ⓐ’s characters and “Himi’s Fish Gentlemen”, Toyama Bay fish turned into characters, line both sides for 600 m (some react as you walk past).\n• The Ninja Hattori-kun clock on the bridge over the Minato River performs on the hour from 9:00 to 19:00 (every 30 minutes at weekends and holidays). As of November 2026 some characters don’t appear because of a fault.\n• The Himi City Shiokaze Gallery shows Fujiko Fujio Ⓐ’s work: 10:00–17:00 (last entry 16:30), ¥200 (free for high-school age and under), closed 29 December–3 January.\n• About 5 minutes’ walk from the market cafeteria, 15 minutes’ walk to Banya-gai, or 8 minutes on the town loop bus from Himi-machi.\n• All photos from Wikimedia Commons.\n\nRecommended visit time: 11:55–12:25"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "氷見市潮風ギャラリー",
+      "en": "Shiokaze Gallery"
+     },
+     "lat": 36.859151,
+     "lng": 136.98733,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B7%E8%A6%8B%E5%B8%82%E6%BD%AE%E9%A2%A8%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC"
+    },
+    {
+     "label": {
+      "ja": "忍者ハットリくんカラクリ時計",
+      "en": "Ninja Hattori-kun clock"
+     },
+     "lat": 36.8575,
+     "lng": 136.988,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%8D%E8%80%85%E3%83%8F%E3%83%83%E3%83%88%E3%83%AA%E3%81%8F%E3%82%93%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E6%99%82%E8%A8%88%20%E6%B0%B7%E8%A6%8B"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "まんがロード（氷見市観光協会）",
+      "en": "Manga Road (Himi tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/tourism-guide/294.html",
+      "en": "https://www.kitokitohimi.com/site/tourism-guide/294.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "潮風ギャラリー",
+      "en": "Shiokaze Gallery (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/tourism-guide/shiokaze.html",
+      "en": "https://www.kitokitohimi.com/site/tourism-guide/shiokaze.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "ハットリくんカラクリ時計",
+      "en": "Hattori-kun clock (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kitokitohimi.com/site/tourism-guide/276.html",
+      "en": "https://www.kitokitohimi.com/site/tourism-guide/276.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "潮風ギャラリー 10:00〜17:00（入館16:30まで）。カラクリ時計 9:00〜19:00の毎正時",
+       "en": "Gallery 10:00–17:00 (last entry 16:30). Clock on the hour 9:00–19:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "潮風ギャラリー 大人200円（高校生以下無料）",
+       "en": "Gallery ¥200 (free for high-school age and under)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "潮風ギャラリー 12月29日〜1月3日",
+       "en": "Gallery 29 Dec–3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は氷見市観光協会の案内で確かめました。",
+     "en": "Hours and fees from the Himi tourism association."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "machi-w1.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_20190302173534_%2848315513076%29.jpg"
+     }
+    },
+    {
+     "file": "machi-w2.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_20190302173459_%2848315514061%29.jpg"
+     }
+    },
+    {
+     "file": "machi-w3.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_20190302173718_%2848315511246%29.jpg"
+     }
+    },
+    {
+     "file": "machi-w4.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_20190302174101_%2848315628022%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "kaeri",
+   "name": {
+    "ja": "氷見駅から金沢へ",
+    "en": "Back to Kanazawa from Himi Station"
+   },
+   "kind": {
+    "ja": "駅（高岡で乗り換え）",
+    "en": "Station (change at Takaoka)"
+   },
+   "blurb": {
+    "ja": "氷見線の始発駅。ハットリくんの絵の列車が走っていることも。高岡で乗り換えて金沢まで1時間半ほど。",
+    "en": "The end of the Himi Line, where trains painted with Hattori-kun sometimes run. About an hour and a half to Kanazawa with a change at Takaoka."
+   },
+   "lat": 36.849403,
+   "lng": 136.990797,
+   "text": {
+    "ja": "氷見駅から金沢へ\n\n氷見12:46発で金沢14:17着（高岡で乗り換え）。午後は金沢の街なかへ。\n\n・氷見→金沢：17:12発→18:42着（1,200円）。夜まで氷見にいるなら19:35発→20:50着、20:17発→21:31着、21:29発→22:44着。平日は18:50発で高岡からあいの風ライナー（指定席300円）に乗ると金沢20:14着。\n・番屋街から駅へは、市街地周遊バス16:50発（駅17:02着）が最終。そのあとは歩いて25分ほどかタクシー。\n・土日祝は12月27日まで、番屋街16:00発の金沢駅行き直通バス（予約制、1,000円）もあります。\n・写真は Wikimedia Commons。\n\nおすすめ出発時間：氷見12:46 → 金沢14:17",
+    "en": "Back to Kanazawa from Himi Station\n\nThe 12:46 from Himi reaches Kanazawa at 14:17 (change at Takaoka). Spend the afternoon in Kanazawa.\n\n• Himi → Kanazawa: 17:12 → 18:42 (¥1,200). Staying for the evening: 19:35 → 20:50, 20:17 → 21:31, 21:29 → 22:44. On weekdays the 18:50 connects at Takaoka with the Ainokaze Liner (reserved seat ¥300), arriving 20:14.\n• The last town loop bus from Banya-gai to the station leaves at 16:50 (station 17:02). After that, walk about 25 minutes or take a taxi.\n• On weekends and holidays until 27 December there’s also a direct bus from Banya-gai to Kanazawa Station at 16:00 (booking required, ¥1,000).\n• Photos from Wikimedia Commons.\n\nRecommended departure time: Himi 12:46 → Kanazawa 14:17"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR氷見駅",
+      "en": "JR Himi Station"
+     },
+     "lat": 36.849403,
+     "lng": 136.990797,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B7%E8%A6%8B%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "乗換案内（電車の時刻）",
+      "en": "Route planner (train times, Japanese)"
+     },
+     "url": {
+      "ja": "https://transit.yahoo.co.jp/",
+      "en": "https://transit.yahoo.co.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "氷見市街地周遊バス（ひみ番屋街線）",
+      "en": "Himi town loop bus (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kaetsunou.co.jp/regular/himi-banyagai",
+      "en": "https://www.kaetsunou.co.jp/regular/himi-banyagai"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "土日祝は金沢⇔番屋街の直通バス（12月27日まで）",
+      "en": "Weekend direct bus Kanazawa ⇔ Banya-gai (until 27 Dec)"
+     },
+     "text": {
+      "ja": "2026年12月27日までの土日祝は、金沢駅西広場9:30発→ひみ番屋街10:40着、帰りは番屋街16:00発→金沢17:10着の直通バスがあります（大人片道1,000円、予約制。空席があれば予約なしでも可）。行きに使うなら、番屋街→魚市場食堂→まんがロード→雨晴の順に回って、氷見線と在来線で帰ります。",
+      "en": "Until 27 December 2026, on weekends and holidays a direct bus runs from Kanazawa Station West Plaza at 9:30 to Himi Banya-gai (10:40), and back at 16:00 (Kanazawa 17:10). ¥1,000 one way, booking required (seats can be taken without a booking if free). If you use it in the morning, do the day in reverse: Banya-gai, the market cafeteria, Manga Road, then Amaharashi, and take the train back."
+     },
+     "from": "2026-11-29",
+     "to": "2026-12-27",
+     "url": "https://www.kitokitohimi.com/site/news/direct-bus.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "氷見17:12→金沢18:42、19:35→20:50、20:17→21:31、21:29→22:44",
+       "en": "Himi 17:12 → Kanazawa 18:42; 19:35 → 20:50; 20:17 → 21:31; 21:29 → 22:44"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "氷見→金沢 1,200円",
+       "en": "Himi → Kanazawa ¥1,200"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（同じ時刻。あいの風ライナーは平日だけ）。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (the same, except the weekday-only Ainokaze Liner)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "kaeri-w1.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himi_20190302175931_%2848315623397%29.jpg"
+     }
+    },
+    {
+     "file": "kaeri-w2.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JRW_Himi-STA.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
