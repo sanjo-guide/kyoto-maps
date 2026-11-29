@@ -1,7 +1,7 @@
 /* Page texts in Japanese and English.
-   Toshi 個人のマップ。金沢市内の1日（金沢駅のまわりのホテルから）。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ、2024-09〜2026-06）。
-   コースは3つ（一覧の上のボタン）：east＝ひがし茶屋街と兼六園（data/routes/kanazawa-city.json）、early＝早朝の兼六園から（kanazawa-city-early.json）、
-   west＝長町と美術館（kanazawa-city-west.json）。intro はどのコースにも共通の項目で、コースで変わる項目は introFor[コース] が app.js で上書きされる。
+   Toshi 個人のマップ。金沢 ひがし茶屋街と兼六園（金沢駅のまわりのホテルから）。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ、2024-09〜2026-06）。
+   コースは2つ（一覧の上のボタン）：east＝9時半に出発（data/routes/kanazawa-city.json）、early＝早朝の兼六園から（kanazawa-city-early.json）。
+   2026-11-29 に3つ目のコース（長町と美術館）は別のマップ kanazawa-west/ に分けた。intro はどのコースにも共通の項目で、コースで変わる項目は introFor[コース] が app.js で上書きされる。
    写真は [スポットの id, 写真の番号]。時刻・料金は2026年11月29日に確認（出典は data/routes/kanazawa-city.json の sources）。
    「使い方」の2つ目の文は金沢のページのオーナーの文（予定を詰め込みすぎないこと）。直すときはこのファイルを直接直してよい */
 window.KANAZAWA_CITY_I18N = {
@@ -68,9 +68,9 @@ window.KANAZAWA_CITY_I18N = {
     "seasonHead": "季節営業の可能性",
     "hintHead": "あなたのルートでは",
     "swMode": "回り方",
-    "docTitle": "金沢市内の1日 Kanazawa City MAP",
-    "titleMain": "金沢市内の1日",
-    "titleSub": "A day in Kanazawa, from the station",
+    "docTitle": "金沢 ひがし茶屋街と兼六園 Kanazawa MAP",
+    "titleMain": "金沢 ひがし茶屋街と兼六園",
+    "titleSub": "Kanazawa: teahouses & Kenrokuen",
     "listNote": "番号は回る順番です。点線は順番を示す線で、実際の道ではありません。近いところは歩くのがいちばん楽しいです。",
     "credit": "写真・文章：Toshi<br>地図：OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "checked": "{d}に公式サイトやVISIT KANAZAWA、乗換案内で確認しました。変わることがあるので、行く前に公式サイトも見てください。",
@@ -78,7 +78,6 @@ window.KANAZAWA_CITY_I18N = {
     "courseAria": "コース",
     "courseEast": "9時半に出発\nひがし茶屋街と兼六園",
     "courseEarly": "朝6時台に出発\n早朝の兼六園から",
-    "courseWest": "9時半に出発\n長町と美術館",
     "intro": {
       "favLabel": "いちばんのおすすめ",
       "whoHead": "先に知っておくこと",
@@ -92,7 +91,7 @@ window.KANAZAWA_CITY_I18N = {
       "how": [
         {
           "title": "コースを選ぶ",
-          "text": "一覧の上のボタンで「ひがし茶屋街と兼六園」「早朝の兼六園から」「長町と美術館」を選べます。時間割と番号が変わります。2日あるなら、1日目と2日目にひとつずつがおすすめです。"
+          "text": "一覧の上のボタンで「9時半に出発」と「朝6時台に出発（早朝の兼六園から）」を選べます。時間割と番号が変わります。金沢の西側（長町・21世紀美術館・にし茶屋街）は、別のマップ「金沢 長町と美術館」にあります。"
         },
         {
           "title": "詰め込みすぎない",
@@ -108,7 +107,7 @@ window.KANAZAWA_CITY_I18N = {
         }
       ],
       "cta": "地図を見る",
-      "dealsLead": "バスは中心部なら1回220円。兼六園は320円、金沢城公園・茶屋街・尾山神社は無料で歩けます。",
+      "dealsLead": "バスは中心部なら1回220円。兼六園は320円、金沢城公園・茶屋街・尾山神社は無料で歩けます。石川県立図書館も無料です。",
       "deals": [
         {
           "name": "城下まち金沢周遊バス",
@@ -133,30 +132,6 @@ window.KANAZAWA_CITY_I18N = {
           "price": "320円",
           "text": "公園は無料。中は9:00〜16:30（入館16:00まで）。",
           "url": "https://visitkanazawa.jp/en/attractions/detail_10060.html"
-        },
-        {
-          "name": "金沢21世紀美術館",
-          "price": "1,200円",
-          "text": "「今日から明日へ」（2027年4月18日まで）。無料の展示・無料のゾーンもあります。",
-          "url": "https://www.kanazawa21.jp/data_list.php?g=7&d=1"
-        },
-        {
-          "name": "鈴木大拙館",
-          "price": "310円",
-          "text": "高校生以下無料。月曜休み。",
-          "url": "https://www.kanazawa-museum.jp/daisetz/access.html"
-        },
-        {
-          "name": "妙立寺（忍者寺）",
-          "price": "1,300円",
-          "text": "2026年12月1日から。小学生1,000円。電話予約・現金のみ。",
-          "url": "http://www.myouryuji.or.jp/67.html"
-        },
-        {
-          "name": "武家屋敷跡 野村家",
-          "price": "550円",
-          "text": "2027年4月1日から750円。",
-          "url": "https://www.nomurake.com/letter/2026/10/07/718/"
         }
       ],
       "footer1": "Toshiが作った、オリジナルマップです。写真はすべて自分で撮ったものです。"
@@ -165,7 +140,7 @@ window.KANAZAWA_CITY_I18N = {
       "east": {
         "kicker": "金沢駅から（9時半ごろに出発）",
         "h1": "格子の茶屋街、雪吊りの松、夕暮れに明かりの入る神門。",
-        "lead": "近江町市場で早めのお昼に海鮮丼。浅野川沿いの主計町を抜けて、ひがし茶屋街ではお茶屋「志摩」の茶室で抹茶を。午後は兼六園と金沢城を歩き、日が暮れるころ、尾山神社のステンドグラスの神門に明かりが入ります。晩ごはんは金沢駅の魚がし食堂で。2日あるなら、2日目は「長町と美術館」のコースへ。",
+        "lead": "近江町市場で早めのお昼に海鮮丼。浅野川沿いの主計町を抜けて、ひがし茶屋街ではお茶屋「志摩」の茶室で抹茶を。午後は兼六園と金沢城を歩き、日が暮れるころ、尾山神社のステンドグラスの神門に明かりが入ります。晩ごはんは金沢駅の魚がし食堂で。2日あるなら、2日目は別のマップ「金沢 長町と美術館」へ。",
         "favName": "志摩の茶室で抹茶",
         "favText": "江戸時代のお茶屋の中で、庭を見ながら抹茶と和菓子。",
         "favPhoto": [
@@ -361,96 +336,6 @@ window.KANAZAWA_CITY_I18N = {
             ]
           }
         ]
-      },
-      "west": {
-        "kicker": "金沢駅から（9時半ごろに出発）",
-        "h1": "土塀の路地、ガラスの美術館、水の上に浮かぶような白い館。",
-        "lead": "長町の武家屋敷の路地を歩き、野村家の庭を縁側から。21世紀美術館では丸いガラスの建物をぐるりと歩き、緑の小径を抜けて鈴木大拙館で静かな水の庭を眺めます。犀川を渡ったら、仕掛けだらけの妙立寺（忍者寺）と、人の少ないにし茶屋街。夜は魚がし食堂の中央市場店へ。",
-        "favName": "鈴木大拙館の水鏡の庭",
-        "favText": "座って、ただ水を眺める場所。",
-        "favPhoto": [
-          "suzuki",
-          0
-        ],
-        "who": [
-          "妙立寺は電話予約（076-241-0888）。案内は日本語だけ・現金のみ・小学生未満は入れません",
-          "21世紀美術館（展覧会）と鈴木大拙館は月曜休み。美術館のプールの地下は当日9:00から予約",
-          "鈴木大拙館の展示室は撮影できません",
-          "魚がし食堂の中央市場店は現金かPayPay。夜は17:00から",
-          "ふつうの路線バスではSuicaが使えません（現金かクレジットカードのタッチ決済）"
-        ],
-        "day": [
-          {
-            "time": "9:30",
-            "area": "金沢駅",
-            "title": "バスで香林坊へ",
-            "text": "10分ほど、220円。",
-            "photo": [
-              "eki",
-              0
-            ]
-          },
-          {
-            "time": "9:50",
-            "area": "長町",
-            "title": "武家屋敷の路地と野村家",
-            "text": "野村家は8:30から。",
-            "photo": [
-              "nagamachi",
-              0
-            ]
-          },
-          {
-            "time": "11:15",
-            "area": "21世紀美術館",
-            "title": "丸いガラスの美術館",
-            "text": "お昼は柿木畠の通りで。",
-            "photo": [
-              "museum21",
-              0
-            ]
-          },
-          {
-            "time": "13:40",
-            "area": "鈴木大拙館",
-            "title": "水鏡の庭",
-            "text": "緑の小径を抜けて。",
-            "photo": [
-              "suzuki",
-              0
-            ]
-          },
-          {
-            "time": "15:00",
-            "area": "妙立寺",
-            "title": "仕掛けだらけのお寺",
-            "text": "予約した回に。約40分。",
-            "photo": [
-              "myoryuji",
-              0
-            ]
-          },
-          {
-            "time": "15:50",
-            "area": "にし茶屋街",
-            "title": "諸江屋でひと休み",
-            "text": "犀川大橋から夕暮れの川。",
-            "photo": [
-              "nishi",
-              0
-            ]
-          },
-          {
-            "time": "17:30",
-            "area": "中央市場",
-            "title": "魚がし食堂 中央市場店",
-            "text": "待たずに入れることが多い店。",
-            "photo": [
-              "uogashi",
-              3
-            ]
-          }
-        ]
       }
     }
   },
@@ -517,9 +402,9 @@ window.KANAZAWA_CITY_I18N = {
     "seasonHead": "Possibly seasonal",
     "hintHead": "On your route",
     "swMode": "How to go",
-    "docTitle": "Kanazawa City MAP: a day from the station",
-    "titleMain": "A day in Kanazawa",
-    "titleSub": "金沢市内の1日",
+    "docTitle": "Kanazawa MAP: teahouses & Kenrokuen",
+    "titleMain": "Kanazawa: teahouses & Kenrokuen",
+    "titleSub": "金沢 ひがし茶屋街と兼六園",
     "listNote": "Numbers show the order. The dotted line shows the order, not the actual path. Short hops are best on foot.",
     "credit": "Photos &amp; text: Toshi<br>Map: OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "checked": "Checked on official websites, VISIT KANAZAWA and a route planner on {d}. Details can change, so please check before you go.",
@@ -527,7 +412,6 @@ window.KANAZAWA_CITY_I18N = {
     "courseAria": "Course",
     "courseEast": "Leave around 9:30\nTeahouses & Kenrokuen",
     "courseEarly": "Leave before 7\nKenrokuen at dawn",
-    "courseWest": "Leave around 9:30\nNagamachi & museums",
     "intro": {
       "favLabel": "Don’t miss",
       "whoHead": "Know before you go",
@@ -541,7 +425,7 @@ window.KANAZAWA_CITY_I18N = {
       "how": [
         {
           "title": "Choose a course",
-          "text": "Use the buttons above the list: Teahouses & Kenrokuen, Kenrokuen at dawn, or Nagamachi & museums. The timetable and numbers change. With two days, do one course each day."
+          "text": "Use the buttons above the list: leave around 9:30, or leave before 7 for Kenrokuen at dawn. The timetable and numbers change. The west side (Nagamachi, the 21st Century Museum, Nishi Chaya) has its own map: Kanazawa: Nagamachi & museums."
         },
         {
           "title": "Don’t overpack the day",
@@ -557,7 +441,7 @@ window.KANAZAWA_CITY_I18N = {
         }
       ],
       "cta": "Open the map",
-      "dealsLead": "Buses in the centre are ¥220 a ride. Kenrokuen is ¥320; the castle park, the teahouse streets and Oyama Shrine are free.",
+      "dealsLead": "Buses in the centre are ¥220 a ride. Kenrokuen is ¥320; the castle park, the teahouse streets, Oyama Shrine and the prefectural library are free.",
       "deals": [
         {
           "name": "Kanazawa Loop Bus",
@@ -582,30 +466,6 @@ window.KANAZAWA_CITY_I18N = {
           "price": "¥320",
           "text": "The park is free. Inside 9:00–16:30 (last entry 16:00).",
           "url": "https://visitkanazawa.jp/en/attractions/detail_10060.html"
-        },
-        {
-          "name": "21st Century Museum",
-          "price": "¥1,200",
-          "text": "Current exhibition, until 18 April 2027. Some exhibitions and areas are free.",
-          "url": "https://www.kanazawa21.jp/en/"
-        },
-        {
-          "name": "D.T. Suzuki Museum",
-          "price": "¥310",
-          "text": "Free for high-school age and under. Closed Mondays.",
-          "url": "https://www.kanazawa-museum.jp/daisetz/english/index.html"
-        },
-        {
-          "name": "Myoryuji (Ninja Temple)",
-          "price": "¥1,300",
-          "text": "From 1 Dec 2026; children ¥1,000. Phone booking, cash only.",
-          "url": "http://www.myouryuji.or.jp/en.html"
-        },
-        {
-          "name": "Nomura samurai house",
-          "price": "¥550",
-          "text": "¥750 from 1 April 2027.",
-          "url": "https://www.nomurake.com/"
         }
       ],
       "footer1": "An original map made by Toshi, with his own photos."
@@ -614,7 +474,7 @@ window.KANAZAWA_CITY_I18N = {
       "east": {
         "kicker": "From Kanazawa Station (leave around 9:30)",
         "h1": "Latticed teahouses, pines roped against the snow, a shrine gate lit at dusk.",
-        "lead": "An early seafood-bowl lunch at Omicho Market. Along the Asano River through Kazuemachi to Higashi Chaya, where you have matcha in the tea room of the old teahouse Shima. In the afternoon walk Kenrokuen and the castle park; as the sun sets, the stained-glass gate of Oyama Shrine lights up. Dinner at Uogashi Shokudo in the station. With a second day, do the Nagamachi & museums course.",
+        "lead": "An early seafood-bowl lunch at Omicho Market. Along the Asano River through Kazuemachi to Higashi Chaya, where you have matcha in the tea room of the old teahouse Shima. In the afternoon walk Kenrokuen and the castle park; as the sun sets, the stained-glass gate of Oyama Shrine lights up. Dinner at Uogashi Shokudo in the station. With a second day, use the Kanazawa: Nagamachi & museums map.",
         "favName": "Matcha at Shima",
         "favText": "Matcha and a sweet, looking out on the garden of an Edo-period teahouse.",
         "favPhoto": [
@@ -807,96 +667,6 @@ window.KANAZAWA_CITY_I18N = {
             "photo": [
               "syuraku",
               2
-            ]
-          }
-        ]
-      },
-      "west": {
-        "kicker": "From Kanazawa Station (leave around 9:30)",
-        "h1": "Earthen-walled lanes, a round glass museum, a white pavilion that seems to float.",
-        "lead": "Walk the samurai lanes of Nagamachi and look at the Nomura family’s garden from the veranda. At the 21st Century Museum, circle the round glass building; then follow the Green Path to the D.T. Suzuki Museum and its still water garden. Across the Sai River: Myoryuji, the temple full of tricks known as the Ninja Temple, and the quiet Nishi Chaya district. Dinner at Uogashi Shokudo’s Central Market branch.",
-        "favName": "The Water Mirror Garden",
-        "favText": "D.T. Suzuki Museum: a place to sit and simply look at the water.",
-        "favPhoto": [
-          "suzuki",
-          0
-        ],
-        "who": [
-          "Myoryuji needs a phone booking (076-241-0888). Japanese-only tour, cash only, no children below primary-school age",
-          "The 21st Century Museum’s exhibitions and the D.T. Suzuki Museum close on Mondays. The Pool underground is booked from 9:00 on the day",
-          "No photos in the D.T. Suzuki Museum’s exhibition rooms",
-          "Uogashi Shokudo’s Central Market branch takes cash or PayPay only; dinner from 17:00",
-          "Ordinary route buses don’t take Suica (cash or a contactless credit card)"
-        ],
-        "day": [
-          {
-            "time": "9:30",
-            "area": "Kanazawa Sta.",
-            "title": "Bus to Korinbo",
-            "text": "About 10 minutes, ¥220.",
-            "photo": [
-              "eki",
-              0
-            ]
-          },
-          {
-            "time": "9:50",
-            "area": "Nagamachi",
-            "title": "Samurai lanes and the Nomura house",
-            "text": "The house opens at 8:30.",
-            "photo": [
-              "nagamachi",
-              0
-            ]
-          },
-          {
-            "time": "11:15",
-            "area": "21st Century Museum",
-            "title": "The round glass museum",
-            "text": "Lunch on the Kakinokibatake lanes.",
-            "photo": [
-              "museum21",
-              0
-            ]
-          },
-          {
-            "time": "13:40",
-            "area": "D.T. Suzuki Museum",
-            "title": "The Water Mirror Garden",
-            "text": "Along the Green Path.",
-            "photo": [
-              "suzuki",
-              0
-            ]
-          },
-          {
-            "time": "15:00",
-            "area": "Myoryuji",
-            "title": "A temple full of tricks",
-            "text": "Your booked tour, about 40 minutes.",
-            "photo": [
-              "myoryuji",
-              0
-            ]
-          },
-          {
-            "time": "15:50",
-            "area": "Nishi Chaya",
-            "title": "A break at Moroe-ya",
-            "text": "Then the river at dusk from Saigawa-ohashi.",
-            "photo": [
-              "nishi",
-              0
-            ]
-          },
-          {
-            "time": "17:30",
-            "area": "Central market",
-            "title": "Uogashi Shokudo, Central Market branch",
-            "text": "You rarely have to wait here.",
-            "photo": [
-              "uogashi",
-              3
             ]
           }
         ]

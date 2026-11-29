@@ -17,7 +17,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='kaga-onsen', i18n='KAGA_ONSEN_I18N', count=7, data_v=1, bump=101,
+    id='kaga-onsen', i18n='KAGA_ONSEN_I18N', count=7, data_v=2, bump=101,
     head='加賀温泉郷の1日（金沢から。山中温泉と山代温泉／那谷寺まで）',
     title='加賀温泉郷の1日｜山中温泉・山代温泉・那谷寺（金沢から電車とバスで） Kaga Onsen MAP',
     desc='金沢駅のまわりのホテルから日帰りで加賀温泉郷へ。山中温泉の鶴仙渓をこおろぎ橋からあやとりはしまで歩き、ゆげ街道でコロッケ、総湯の菊の湯。午後は山代温泉の古総湯と湯の曲輪。キャン・バスで那谷寺まで回るコースも。電車とバスの時刻、払い方、お風呂の時間と料金つき。A day trip from Kanazawa to the Kaga hot springs: the Kakusenkei gorge walk and the Kiku-no-yu bath in Yamanaka, the rebuilt Meiji bathhouse in Yamashiro, and a course that adds Natadera Temple by CANBUS. Train and bus times, payment and bath fees.',

@@ -1,5 +1,5 @@
-/* 金沢市内の1日（金沢駅から。ひがし茶屋街と兼六園／早朝の兼六園／長町と美術館） — map, list, spot detail, intro and language switch.
-   Data: ../data/routes/kanazawa-city.json・kanazawa-city-early.json・kanazawa-city-west.json（コースで読み分ける。写真は ../images/kanazawa-city/）. Texts: js/i18n.js
+/* 金沢 ひがし茶屋街と兼六園（金沢駅から。9時半に出発／早朝の兼六園から） — map, list, spot detail, intro and language switch.
+   Data: ../data/routes/kanazawa-city.json と kanazawa-city-early.json（コースで読み分ける。写真は ../images/kanazawa-city/）. Texts: js/i18n.js
    eizan-line/js/app.js の複製。違いは scripts/sync_kanazawa_city.py と scripts/sync_higashiyama.py の説明を参照
    （テンプレートを更新したら python3 scripts/sync_kanazawa_city.py で写し直す） */
 (function () {
@@ -31,11 +31,13 @@
   // 「選んで回る」: mode は 'all'（全部回る）か 'pick'（選んで回る）。picks は選んだ場所の番号
   var KEY_MODE = 'kyoto-maps-kanazawa-city-mode', KEY_PICKS = 'kyoto-maps-kanazawa-city-picks';
   var mode = 'all', picks = {}, routeLine = null;
-  // コース: east（ひがし茶屋街と兼六園）・early（早朝の兼六園から）・west（長町と美術館）。
+  // コース: east（ひがし茶屋街と兼六園）・early（早朝の兼六園から）。west（長町と美術館）は別のマップ ../kanazawa-west/ に分けた。
   // コースごとにデータファイルが別で、スポットの番号も変わる。一覧の上のボタン（data-course）で切り替える。?course=early でも開ける
   var KEY_COURSE = 'kyoto-maps-kanazawa-city-course';
-  var COURSE_FILES = { east: 'kanazawa-city.json', early: 'kanazawa-city-early.json', west: 'kanazawa-city-west.json' };
-  var course = { id: (location.search.match(/[?&]course=(east|early|west)/) || [])[1] || load(KEY_COURSE) };
+  // 前に配った ?course=west のリンクは、別のマップになった「長町と美術館」へ
+  if (/[?&]course=west(&|$)/.test(location.search)) location.replace('../kanazawa-west/' + location.hash);
+  var COURSE_FILES = { east: 'kanazawa-city.json', early: 'kanazawa-city-early.json' };
+  var course = { id: (location.search.match(/[?&]course=(east|early)/) || [])[1] || load(KEY_COURSE) };
   if (!COURSE_FILES.hasOwnProperty(course.id)) course.id = 'east';
   course.file = COURSE_FILES[course.id];
   // 「行った」印・回り方・選んだ場所はコースごとに別に保存する（番号がコースで変わるため）
@@ -880,7 +882,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=1')
+  fetch('../data/routes/' + course.file + '?v=2')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

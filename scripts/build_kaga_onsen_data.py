@@ -293,7 +293,7 @@ S = dict(
         gmaps=[gm("加賀温泉駅", "Kaga-Onsen Station", 36.32039, 136.3505, "加賀温泉駅"),
                gm("魚がし食堂 Rinto店（金沢駅）", "Uogashi Shokudo Rinto (Kanazawa Station)", 36.57827, 136.64776, "魚がし食堂 Rinto店 金沢")],
         links=[link("official", "魚がし食堂（天とてん 店舗情報）", "Uogashi Shokudo (operator’s shop list, Japanese)", U["uogashi"]),
-               link("info", "金沢市内の1日マップ", "A day in Kanazawa map", U["kanazawa_city"])],
+               link("info", "金沢 ひがし茶屋街と兼六園のマップ", "Kanazawa: teahouses & Kenrokuen map", U["kanazawa_city"])],
         rows=[row("train", "加賀温泉→金沢 IR 880円、新幹線 自由席2,640円", "Kaga-Onsen → Kanazawa: IR ¥880; Shinkansen ¥2,640 non-reserved"),
               row("hours", "魚がし食堂 Rinto店 平日16:30〜21:00、土日祝10:45〜21:00", "Uogashi Rinto: weekdays 16:30–21:00; weekends/holidays 10:45–21:00")],
         tip=T("電車は乗換案内（2026年12月3日・5日）、魚がし食堂は運営の天とてんの公式サイトで確かめました。",

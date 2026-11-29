@@ -1,7 +1,7 @@
 {
  "id": "kanazawa-city",
  "course": "east",
- "_note": "金沢市内の1日（金沢駅のまわりのホテルから。kanazawa-city/ のページ専用。形は eizan-line.json と同じ）。「9時半に出発：ひがし茶屋街と兼六園」。金沢駅→近江町市場（早めのお昼）→主計町→ひがし茶屋街（志摩）→兼六園→金沢城公園→尾山神社→魚がし食堂 Rinto店。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_city_data.py で作る（直接直さない）。",
+ "_note": "金沢 ひがし茶屋街と兼六園（金沢駅のまわりのホテルから。kanazawa-city/ のページ専用。形は eizan-line.json と同じ）。「9時半に出発：ひがし茶屋街と兼六園」。金沢駅→近江町市場（早めのお昼）→主計町→ひがし茶屋街（志摩）→兼六園→金沢城公園→尾山神社→魚がし食堂 Rinto店。写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kanazawa_city_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -383,6 +383,17 @@
      "url": {
       "ja": "https://www.hokutetsu.co.jp/touch/",
       "en": "https://www.hokutetsu.co.jp/touch/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金沢 長町と美術館のマップ",
+      "en": "Kanazawa: Nagamachi & museums map"
+     },
+     "url": {
+      "ja": "../kanazawa-west/",
+      "en": "../kanazawa-west/"
      }
     }
    ],

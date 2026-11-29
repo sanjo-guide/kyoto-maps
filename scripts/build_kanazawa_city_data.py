@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""金沢市内の1日（金沢駅のまわりのホテルから）のデータを書き出す。コースごとに1ファイル。
+"""金沢 ひがし茶屋街と兼六園（金沢駅のまわりのホテルから）のデータを書き出す。コースごとに1ファイル。
 
 使い方: python3 scripts/build_kanazawa_city_data.py   （そのあと python3 scripts/sync_kanazawa_city.py）
 - data/routes/kanazawa-city.json        … east ＝9時半ごろ出発。近江町市場→主計町→ひがし茶屋街→兼六園→金沢城公園→尾山神社→魚がし食堂（Rinto店）
 - data/routes/kanazawa-city-early.json  … early＝朝6時台のバスで兼六園の早朝開園へ→金沢城公園→近江町市場で朝ごはん→ひがし茶屋街→（休む）→県立図書館→酒楽
-- data/routes/kanazawa-city-west.json   … west ＝9時半ごろ出発。長町→21世紀美術館→鈴木大拙館→妙立寺→にし茶屋街→魚がし食堂（中央市場店）
-  「選んで回る」はなし（どのコースも全部回る）。金沢は2日あるとゆっくり回れる（金沢のページのオーナーの文）ので、east と west で2日分
+  「選んで回る」はなし（どのコースも全部回る）
+- 2026-11-29 オーナーの希望（金沢市内は1日では回りきれないので、京都のように別々のマップに）で、最初の3コースのうち west（長町と美術館）を
+  別のマップ kanazawa-west に分けた。その WEST の時間割もこのファイルにあり、scripts/build_kanazawa_west_data.py がこのファイルを読み込んで書き出す
+  （スポットの文章・出典はこのファイルの S と SOURCES を2つのマップで共通に使う）
 - 起点は金沢駅のまわりのホテル。地域の1日ルートの決まり（2026-11-29 regions_brief）
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
 - スポットの文章は「名前 → コースごとの時間割（pre）→ 共通の説明（body）→ おすすめの時間」の順に組み立てる
@@ -608,8 +610,9 @@ EARLY = dict(
     ),
 )
 
+# 西（長町と美術館）は別のマップ kanazawa-west（scripts/build_kanazawa_west_data.py がこの WEST を使って書き出す）
 WEST = dict(
-    file="kanazawa-city-west.json", course="west",
+    file="kanazawa-west.json", course="west",
     order=["eki", "nagamachi", "museum21", "suzuki", "myoryuji", "nishi", "uogashi"],
     sections=[("eki", "nagamachi", T("金沢駅 → 長町", "Kanazawa Station → Nagamachi"), T("武家屋敷の路地", "The samurai lanes")),
               ("museum21", "suzuki", T("広坂・本多町", "Hirosaka and Hondamachi"), T("美術館と、水の庭の記念館", "The museum and the water-garden pavilion")),
@@ -646,7 +649,7 @@ WEST = dict(
 )
 
 
-def spot(C, no, sid):
+def spot(C, no, sid, img=IMG):
     b, o = S[sid], C["spots"][sid]
     name = o.get("name", b["name"])
     kind = o.get("kind", b["kind"])
@@ -668,7 +671,7 @@ def spot(C, no, sid):
     assert out["photos"], sid
     for p in out["photos"]:
         f = p if isinstance(p, str) else p["file"]
-        assert os.path.exists(f"{IMG}/{f}"), f
+        assert os.path.exists(f"{img}/{f}"), f
     return out
 
 
@@ -678,21 +681,40 @@ S["eki"]["links"] = [BUS_LINK, link("info", "金沢市内1日フリー乗車券"
 NOTES = dict(
     east="「9時半に出発：ひがし茶屋街と兼六園」。金沢駅→近江町市場（早めのお昼）→主計町→ひがし茶屋街（志摩）→兼六園→金沢城公園→尾山神社→魚がし食堂 Rinto店。",
     early="「朝6時台に出発：早朝の兼六園から」。金沢駅6:38（土日祝6:48）→兼六園の早朝開園→金沢城公園→近江町市場で朝ごはん→主計町→ひがし茶屋街→（休む）→石川県立図書館→酒楽。",
-    west="「9時半に出発：長町と美術館」。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。",
+    west="1コース。金沢駅→長町（野村家）→21世紀美術館→鈴木大拙館→妙立寺（予約）→にし茶屋街→魚がし食堂 中央市場店。",
 )
+HEADS = {
+    "kanazawa-city": "金沢 ひがし茶屋街と兼六園（金沢駅のまわりのホテルから。kanazawa-city/ のページ専用。形は eizan-line.json と同じ）。",
+    "kanazawa-west": "金沢 長町と美術館（金沢駅のまわりのホテルから。kanazawa-west/ のページ専用。形は eizan-line.json と同じ）。",
+}
+# ほかの金沢のマップへのリンク（金沢駅のスポットに出す）
+MAP_LINKS = {
+    "kanazawa-city": link("info", "金沢 長町と美術館のマップ", "Kanazawa: Nagamachi & museums map", "../kanazawa-west/"),
+    "kanazawa-west": link("info", "金沢 ひがし茶屋街と兼六園のマップ", "Kanazawa: teahouses & Kenrokuen map", "../kanazawa-city/"),
+}
 
-for C in (EAST, EARLY, WEST):
-    N = {k: i for i, k in enumerate(C["order"], 1)}
-    sections = [{"first": N[a], "last": N[b], "area": area, "title": title} for a, b, area, title in C["sections"]]
-    data = {
-        "id": "kanazawa-city", "course": C["course"],
-        "_note": "金沢市内の1日（金沢駅のまわりのホテルから。kanazawa-city/ のページ専用。形は eizan-line.json と同じ）。" + NOTES[C["course"]]
-                 + "写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
-                 + "このファイルは scripts/build_kanazawa_city_data.py で作る（直接直さない）。",
-        "sections": sections,
-        "photoBase": "../images/kanazawa-city/", "sources": SOURCES,
-        "spots": [spot(C, i, k) for i, k in enumerate(C["order"], 1)],
-    }
-    with open(f"{R}/data/routes/{C['file']}", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-    print("wrote", C["file"], [(s["no"], s["id"]) for s in data["spots"]])
+
+def build(mid, courses, script):
+    img = f"{R}/images/{mid}"
+    base_links = S["eki"]["links"]
+    S["eki"]["links"] = base_links + [MAP_LINKS[mid]]
+    for C in courses:
+        N = {k: i for i, k in enumerate(C["order"], 1)}
+        sections = [{"first": N[a], "last": N[b], "area": area, "title": title} for a, b, area, title in C["sections"]]
+        data = {
+            "id": mid, "course": C["course"],
+            "_note": HEADS[mid] + NOTES[C["course"]]
+                     + "写真はすべてオーナーの写真（金沢のページの写真と写真アプリ）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
+                     + f"このファイルは scripts/{script} で作る（直接直さない）。",
+            "sections": sections,
+            "photoBase": f"../images/{mid}/", "sources": SOURCES,
+            "spots": [spot(C, i, k, img) for i, k in enumerate(C["order"], 1)],
+        }
+        with open(f"{R}/data/routes/{C['file']}", "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+        print("wrote", C["file"], [(s["no"], s["id"]) for s in data["spots"]])
+    S["eki"]["links"] = base_links
+
+
+if __name__ == "__main__":
+    build("kanazawa-city", (EAST, EARLY), "build_kanazawa_city_data.py")
