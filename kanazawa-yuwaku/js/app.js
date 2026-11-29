@@ -1,4 +1,4 @@
-/* 湯涌温泉（金沢駅から。近江町市場で朝ごはん、バスで湯涌へ。江戸村・夢二館・玉泉湖・白鷺の湯） — map, list, spot detail, intro and language switch.
+/* 湯涌温泉（金沢駅から。近江町市場で朝ごはん、バスで湯涌へ。江戸村・夢二館・玉泉湖・白鷺の湯、帰りに県立図書館と酒楽） — map, list, spot detail, intro and language switch.
    Data: ../data/routes/kanazawa-yuwaku.json（コースは1つ。写真は ../images/kanazawa-yuwaku/）. Texts: js/i18n.js
    eizan-line/js/app.js の複製。違いは scripts/sync_higashiyama.py と scripts/sync_kanazawa_yuwaku.py の説明を参照
    （テンプレートを更新したら python3 scripts/sync_kanazawa_yuwaku.py で写し直す） */
@@ -879,7 +879,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=1')
+  fetch('../data/routes/' + course.file + '?v=2')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

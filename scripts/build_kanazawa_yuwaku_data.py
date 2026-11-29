@@ -3,15 +3,19 @@
 
 使い方: python3 scripts/build_kanazawa_yuwaku_data.py   （そのあと python3 scripts/sync_kanazawa_yuwaku.py）
 - data/routes/kanazawa-yuwaku.json … 金沢駅 → 近江町市場で朝ごはん → 武蔵ヶ辻・近江町市場 11:33（土日祝 10:33）の北鉄バス 12湯涌線 →
-  金沢湯涌江戸村 → 温泉街と湯涌稲荷神社 → 金沢湯涌夢二館 → 玉泉湖と氷室小屋 → 総湯 白鷺の湯（足湯）→ 15:57（土日祝 16:47）のバスで金沢駅 → 魚がし食堂で晩ごはん
+  金沢湯涌江戸村 → 温泉街と湯涌稲荷神社 → 金沢湯涌夢二館 → 玉泉湖と氷室小屋 → 総湯 白鷺の湯（足湯）→ 15:57（土日祝 15:30）の帰りのバスを
+  「崎浦・県立図書館口」で降りて石川県立図書館 → 歩いて酒楽で晩ごはん → 天徳院前からバスで金沢駅
+- 2026-11-30 オーナーの案（「湯涌温泉の帰りに酒楽に寄れるんじゃないですか？県立図書館もバスの通り道のはず」）で、最後を魚がし食堂から図書館と酒楽に変えた。
+  湯涌線が崎浦・県立図書館口を通ることは乗換案内で確認（平日・土曜・日曜）。月曜と図書館の休館中（2026-12-21〜2027-01-25）は、バスをそのまま金沢駅まで乗る案内
 - 2026-11-29 オーナーの希望（金沢市内を京都のように何枚ものマップに）で作った。オーナーは湯涌に行っていないので、写真は全部 Wikimedia Commons、文章は中立に
 - 湯涌には、公式に時間を確かめられた食事の店が見つからなかった。だから近江町市場でしっかり食べてから行く形にしてある
 - 火曜は江戸村と夢二館が休み（祝日なら翌平日）、毎月第3木曜は白鷺の湯と足湯が休み。白鷺の湯のタトゥーの扱いは公式に書かれていない（要確認）
 - 江戸村は「写真等の掲載」に事前の許可が必要な施設（公式のご利用案内）。そのため江戸村の写真は、運営する金沢市が Commons に出している写真（2014年2月）と、
   通りから撮った入口の写真（663highland、2013年11月）だけにしている。夢二館も外観だけ
 - バスは乗換案内の2026年12月3日（木）・5日（土）のダイヤと、湯涌温泉観光協会の時刻表（令和8年3月15日現在）
-- 写真：Wikimedia Commons（<id>-w<n>.jpg、一覧は scripts/kanazawa_yuwaku_web_photos.json）。金沢駅は kanazawa-port、近江町市場と魚がし食堂は kanazawa-city と同じオーナーの写真
-- 近江町市場と魚がし食堂の文章は scripts/build_kanazawa_city_data.py の S をそのまま使う（2026-11-30 の決まり「体験の話は書かない」に合わせて中立の言い方に直した文）
+- 写真：Wikimedia Commons（<id>-w<n>.jpg、一覧は scripts/kanazawa_yuwaku_web_photos.json）。金沢駅は kanazawa-port、近江町市場・県立図書館・酒楽は kanazawa-city と同じオーナーの写真
+- 近江町市場・県立図書館の文章は scripts/build_kanazawa_city_data.py の S をそのまま使う（2026-11-30 の決まり「体験の話は書かない」に合わせて中立の言い方に直した文）。
+  酒楽はオーナーの文（kanazawa/js/data.js と同じ）をそのまま使い、そのあとの行き方・帰りのバスだけこのファイルで書いている
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
 """
 import json, os, sys, urllib.parse
@@ -44,11 +48,13 @@ PHOTOS = dict(
     yumeji=W("yumeji"),
     gyokusen=W("gyokusen"),
     shirasagi=W("shirasagi") + [ON[3]],
-    uogashi=own("uogashi", 9),
+    library=own("library", 9),
+    syuraku=own("syuraku", 7),
 )
 
-D1, D2 = "2026-12-03", "2026-12-05"
+D1, D2, D3 = "2026-12-03", "2026-12-05", "2026-12-06"
 STOP_M, STOP_Y = "武蔵ケ辻・近江町市場/北陸鉄道バス", "湯涌温泉/北陸鉄道バス"
+STOP_L, STOP_T = "崎浦・県立図書館口/北陸鉄道バス", "天徳院前/北陸鉄道バス"
 U = dict(
     yw="https://www.yuwaku.gr.jp/", yw_spa="https://www.yuwaku.gr.jp/spa/", yw_spot="https://www.yuwaku.gr.jp/spot/",
     yw_access="https://www.yuwaku.gr.jp/access/", yw_en="https://yuwaku.gr.jp/en/",
@@ -76,7 +82,14 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("湯涌温泉（VISIT KANAZAWA）", U["vk"], "金沢の奥座敷。総湯 白鷺の湯。玉泉湖は周囲500mの人造湖で遊歩道あり、湖畔の氷室小屋に毎年1月に雪を詰め、6月30日に氷室開き。アニメ『花咲くいろは』の舞台のモデル"),
     ("全国共通交通系ICカード（北陸鉄道）", U["ic"], "Suicaなどが使えるのは城下まち金沢周遊バスと金沢ライトアップバスだけ"),
     ("タッチ決済（北陸鉄道）", U["touch"], "路線バス（金沢地区）でクレジットカード等のタッチ決済が使える"),
-]] + [s for s in K.SOURCES if any(k in s["what"] for k in ("近江町", "魚がし"))]
+]] + [dict(what=a, url=b, saw=c, checked="2026-11-30") for a, b, c in [
+    ("湯涌温泉→崎浦・県立図書館口 平日", q(STOP_Y, STOP_L, D1, "15:00"), "15:57→16:22（12湯涌線 金沢駅行、小立野一丁目の次）、510円。次は19:45→20:20"),
+    ("湯涌温泉→崎浦・県立図書館口 土曜", q(STOP_Y, STOP_L, D2, "15:00"), "15:30→15:55、16:47→17:07、18:14→18:39、510円"),
+    ("湯涌温泉→崎浦・県立図書館口 日曜", q(STOP_Y, STOP_L, D3, "15:00"), "15:30→15:50、16:47→17:07、18:14→18:34、510円"),
+    ("天徳院前→金沢駅 平日の夜", q(STOP_T, "金沢", D1, "19:45"), "19:57（11錦町B線→東口20:27）、20:22（12湯涌線→20:51）、21:12（10錦町粟崎線→西口21:44）、21:17（12湯涌線→21:46）。270円。20:07の70錦町粟崎線は学期休み期間運休"),
+    ("天徳院前→金沢駅 土曜・日曜の夜", q(STOP_T, "金沢", D2, "19:45"), "19:57（→西口20:31）、20:28（→東口20:53）、20:37（→西口21:11）、20:57（→21:23）、21:17（→21:51）。270円。12/6日曜も同じ"),
+    ("歩く道のり", "", "崎浦・県立図書館口→図書館 約400m、図書館→酒楽 約1.1km、酒楽→天徳院前 約200m（地図の道のりからの目安）"),
+]] + [s for s in K.SOURCES if "近江町" in s["what"] or s["what"] in ("石川県立図書館", "石川県立図書館（VISIT KANAZAWA）")]
 
 BUS = link("info", "北鉄バスのタッチ決済", "Contactless payment on Hokutetsu buses", U["touch"])
 YW = link("info", "湯涌温泉観光協会", "Yuwaku Onsen Tourist Association (Japanese)", U["yw"], U["yw_en"])
@@ -84,6 +97,10 @@ N_NEWYEAR = {"head": T("年末年始（12月29日〜1月3日）", "New Year (29 
              "text": T("江戸村と夢二館は12月29日〜1月3日が休みです（公式サイト）。年末年始のバスの時刻と白鷺の湯の営業は、北陸鉄道と湯涌温泉観光協会で確かめてください。",
                        "Edomura and the Yumeji museum close from 29 December to 3 January (official sites). Check New Year bus times and the bathhouse’s hours with Hokutetsu and the Yuwaku tourist association."),
              "url": U["yw"], "from": "2026-12-15", "to": "2027-01-03"}
+N_LIB = K.notice("図書館は2026年12月21日〜2027年1月25日 休館", "Library closed 21 Dec 2026–25 Jan 2027",
+                 "石川県立図書館はこの期間、全館休館です（公式サイト）。この間は、帰りのバスをそのまま金沢駅まで乗り（平日16:59着、土日祝は16:47発で17:42着）、晩ごはんは駅の魚がし食堂（Rinto店）へ。",
+                 "The Ishikawa Prefectural Library is closed during this period (official site). Stay on the bus to Kanazawa Station instead (arr. 16:59 on weekdays; at weekends take the 16:47, arr. 17:42) and have dinner at Uogashi Shokudo (Rinto branch) in the station.",
+                 K.U["library"], start="2026-11-30", to="2027-01-25")
 
 S = dict(
     kanazawa=dict(
@@ -220,19 +237,32 @@ S = dict(
         rows=[row("hours", "7:00〜22:00（足湯9:00〜21:00）", "7:00–22:00 (footbath 9:00–21:00)"),
               row("fee", "大人490円、小学生130円（足湯は無料）", "Adults ¥490; children ¥130 (footbath free)"),
               row("closed", "毎月第3木曜", "Third Thursday of each month"),
-              row("bus", "湯涌温泉→金沢駅：平日15:57・19:45、土日祝15:30・16:47・18:14", "To Kanazawa Station: weekdays 15:57, 19:45; weekends 15:30, 16:47, 18:14")],
+              row("bus", "湯涌温泉→崎浦・県立図書館口・金沢駅：平日15:57・19:45、土日祝15:30・16:47・18:14", "To the library stop and Kanazawa Station: weekdays 15:57, 19:45; weekends 15:30, 16:47, 18:14")],
         tip=T("時間・料金・休みは湯涌温泉観光協会の公式サイト、帰りのバスは乗換案内（2026年12月3日・5日）で確かめました。",
               "Hours, fees and closing days from the Yuwaku tourist association; buses from a route planner (3 and 5 Dec 2026).")),
 
-    uogashi=K.S["uogashi"],
+    # 図書館の文は kanazawa-city と同じ。錦町B線での行き方の行だけ外す（このマップは湯涌線の帰りに寄るため）
+    library=dict(K.S["library"], body=T(*["\n".join(x for x in K.S["library"]["body"][l].split("\n") if not x.startswith(("・行き方", "• Getting there")))
+                                         for l in ("ja", "en")]),
+                 rows=[r for r in K.S["library"]["rows"] if r["kind"] != "bus"]
+                      + [row("bus", "湯涌温泉→崎浦・県立図書館口 510円（平日15:57→16:22、土日祝15:30→15:50〜15:55）",
+                             "Yuwaku Onsen → Sakiura / Kenritsu Toshokan-guchi ¥510 (weekdays 15:57→16:22; weekends 15:30→15:50–15:55)")]),
+
+    syuraku=dict(K.S["syuraku"], body=T(
+        K.S["syuraku"]["body"]["ja"].split("\n\n")[0] + "\n\n"
+        "・営業時間と定休日は、公式サイトなどで確かめられませんでした（要確認）。開いていなかったときは、バスで金沢駅に戻って魚がし食堂（Rinto店、21:00まで）へ。\n"
+        "・帰りは、店から歩いて3分の「天徳院前」から金沢駅行き（駅まで25〜35分、270円）。平日は19:57・20:22・21:12・21:17、土日祝は19:57・20:28・20:37・20:57・21:17発など（乗換案内、2026年12月）。",
+        K.S["syuraku"]["body"]["en"].split("\n\n")[0] + "\n\n"
+        "• Opening hours and closing days could not be confirmed (please check). If it’s closed, take the bus back to Kanazawa Station for Uogashi Shokudo (Rinto branch, open until 21:00).\n"
+        "• Buses for Kanazawa Station leave from Tentokuin-mae, 3 minutes’ walk away (25–35 minutes to the station, ¥270): weekdays 19:57, 20:22, 21:12, 21:17; weekends and holidays 19:57, 20:28, 20:37, 20:57, 21:17, among others (route planner, December 2026).")),
 )
 
 COURSE = dict(
     file="kanazawa-yuwaku.json", course="late",
-    order=["kanazawa", "omicho", "edomura", "onsengai", "yumeji", "gyokusen", "shirasagi", "uogashi"],
+    order=["kanazawa", "omicho", "edomura", "onsengai", "yumeji", "gyokusen", "shirasagi", "library", "syuraku"],
     sections=[("kanazawa", "omicho", T("金沢駅 → 近江町市場", "Kanazawa Station → Omicho"), T("市場で朝ごはん、湯涌行きのバスへ", "Breakfast at the market, then the bus to Yuwaku")),
               ("edomura", "shirasagi", T("湯涌温泉", "Yuwaku Onsen"), T("江戸村・夢二館・玉泉湖、白鷺の湯", "Edo houses, Yumeji, the pond and the bathhouse")),
-              ("uogashi", "uogashi", T("金沢駅に戻って", "Back at Kanazawa Station"), T("海鮮の晩ごはん", "A seafood dinner"))],
+              ("library", "syuraku", T("帰り道の小立野", "Kodatsuno, on the way back"), T("図書館に寄って、地元の店で晩ごはん", "The library, then dinner where the locals go"))],
     spots=dict(
         kanazawa=dict(pre=T("平日は9:45ごろ、土日祝は9:00ごろにホテルを出ます。近江町市場までは歩いて15分。",
                             "Leave the hotel around 9:45 on weekdays, 9:00 at weekends. Omicho Market is 15 minutes’ walk."),
@@ -247,18 +277,24 @@ COURSE = dict(
                      time=(VIS, "平日12:25〜13:35・土日祝11:20〜12:40", "12:25–13:35 weekdays; 11:20–12:40 weekends")),
         onsengai=dict(pre=T("江戸村から、湯宿の並ぶ通りを南へ。夢二館の横の稲荷神社の鳥居をくぐって。",
                             "From Edomura, walk south along the street of inns, and through the torii of the shrine beside the Yumeji museum."),
-                      time=(VIS, "平日13:35〜13:50・土日祝12:40〜13:05", "13:35–13:50 weekdays; 12:40–13:05 weekends")),
+                      time=(VIS, "平日13:35〜13:50・土日祝12:40〜13:00", "13:35–13:50 weekdays; 12:40–13:00 weekends")),
         yumeji=dict(pre=T("温泉街の奥の広場に面しています。", "On the square at the end of the village street."),
-                    time=(VIS, "平日13:50〜14:30・土日祝13:05〜13:55", "13:50–14:30 weekdays; 13:05–13:55 weekends")),
+                    time=(VIS, "平日13:50〜14:30・土日祝13:00〜13:45", "13:50–14:30 weekdays; 13:00–13:45 weekends")),
         gyokusen=dict(pre=T("白鷺の湯の広場から南へ歩いて5分ほど。湖をひと回りして、氷室小屋へ。",
                             "About 5 minutes’ walk south of the square. Walk round the pond to the snow hut."),
-                      time=(VIS, "平日14:35〜14:55・土日祝14:00〜14:40", "14:35–14:55 weekdays; 14:00–14:40 weekends")),
-        shirasagi=dict(pre=T("平日は、お湯に入って15:57のバスへ（金沢駅16:59着。次は19:45までありません）。土日祝はゆっくり入って、足湯でひと休みしてから16:47のバスへ（金沢駅17:42着）。早めに戻るなら15:30（16:30着）。",
-                             "On weekdays, have your bath and catch the 15:57 bus (Kanazawa Station 16:59; the next is not until 19:45). At weekends take your time, rest at the footbath, then catch the 16:47 (arr. 17:42), or the 15:30 (arr. 16:30) to get back earlier."),
-                       time=(VIS, "平日15:00〜15:50・土日祝14:45〜16:40", "15:00–15:50 weekdays; 14:45–16:40 weekends")),
-        uogashi=dict(pre=T("帰りのバスは兼六園下や武蔵ヶ辻を通って、金沢駅に着きます（終点の金沢駅東口降車場）。駅の中のRinto店は平日16:30から夜の営業。",
-                           "The bus back passes Kenrokuen-shita and Musashigatsuji on its way to Kanazawa Station (East Exit). The Rinto branch inside the station opens for dinner at 16:30 on weekdays."),
-                     time=(VIS, "平日17:05〜・土日祝17:45〜", "From 17:05 weekdays; 17:45 weekends")),
+                      time=(VIS, "平日14:35〜14:55・土日祝13:50〜14:20", "14:35–14:55 weekdays; 13:50–14:20 weekends")),
+        shirasagi=dict(pre=T("お湯に入ったら、平日は15:57、土日祝は15:30の金沢駅行きのバスへ（次は平日19:45、土日祝16:47）。帰りは県立図書館の近くの「崎浦・県立図書館口」で降ります（25分ほど、510円）。",
+                             "After your bath, catch the bus for Kanazawa Station: 15:57 on weekdays, 15:30 at weekends (the next ones are 19:45 on weekdays, 16:47 at weekends). Get off near the prefectural library at Sakiura / Kenritsu Toshokan-guchi (about 25 minutes, ¥510)."),
+                       time=(VIS, "平日15:00〜15:50・土日祝14:25〜15:20", "15:00–15:50 weekdays; 14:25–15:20 weekends")),
+        library=dict(pre=T("「崎浦・県立図書館口」に平日16:22、土日祝15:50〜15:55に着きます。歩いて5分ほど。閉館は平日19:00、土日祝18:00。"
+                           "月曜（祝日なら翌平日）と2026年12月21日〜2027年1月25日は図書館が休みです。その日はバスをそのまま金沢駅まで乗り（平日16:59着。土日祝は16:47のバスで17:42着）、晩ごはんは駅の魚がし食堂（Rinto店）へ。",
+                           "The bus reaches Sakiura / Kenritsu Toshokan-guchi at 16:22 on weekdays and 15:50–15:55 at weekends; the library is about 5 minutes’ walk. It closes at 19:00 on weekdays and 18:00 at weekends. "
+                           "The library is closed on Mondays (the next weekday if Monday is a holiday) and from 21 Dec 2026 to 25 Jan 2027. On those days stay on the bus to Kanazawa Station (arr. 16:59 on weekdays; at weekends take the 16:47, arr. 17:42) and have dinner at Uogashi Shokudo (Rinto branch) in the station."),
+                     notices=[N_LIB],
+                     time=(VIS, "平日16:30〜18:30・土日祝16:00〜17:45", "16:30–18:30 weekdays; 16:00–17:45 weekends")),
+        syuraku=dict(pre=T("図書館から歩いて15分ほど（約1km）。晩ごはんのあとは、店のすぐ近くの「天徳院前」からバスで金沢駅へ。",
+                           "About 15 minutes’ walk (1 km) from the library. After dinner, take the bus to Kanazawa Station from Tentokuin-mae, just by the restaurant."),
+                     time=(VIS, "平日18:45〜・土日祝18:00〜", "From 18:45 weekdays; from 18:00 weekends")),
     ),
 )
 NOTICES = dict(kanazawa=[N_NEWYEAR], edomura=[N_NEWYEAR], yumeji=[N_NEWYEAR])
@@ -278,7 +314,7 @@ def spot(no, sid):
     info = {"rows": b["rows"], "cash": b.get("cash", False), "tip": b["tip"], "checked": CHECKED}
     if b.get("verified") is False:
         info["verified"] = False
-    out.update(lat=b["lat"], lng=b["lng"], text=text, gmaps=b["gmaps"], links=b.get("links", [BUS]), notices=NOTICES.get(sid, []), info=info, photos=PHOTOS[sid])
+    out.update(lat=b["lat"], lng=b["lng"], text=text, gmaps=b["gmaps"], links=b.get("links", [BUS]), notices=NOTICES.get(sid, []) + o.get("notices", []), info=info, photos=PHOTOS[sid])
     assert out["photos"], sid
     for p in out["photos"]:
         f = p if isinstance(p, str) else p["file"]
@@ -290,7 +326,7 @@ N = {k: i for i, k in enumerate(COURSE["order"], 1)}
 data = {
     "id": "kanazawa-yuwaku", "course": "late",
     "_note": "湯涌温泉（金沢駅のまわりのホテルから。kanazawa-yuwaku/ のページ専用。形は eizan-line.json と同じ）。1コース（平日と土日祝の時刻を両方書いてある）。"
-             "写真は Wikimedia Commons（一覧は scripts/kanazawa_yuwaku_web_photos.json）と、金沢駅・近江町市場・魚がし食堂はオーナーの写真。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
+             "写真は Wikimedia Commons（一覧は scripts/kanazawa_yuwaku_web_photos.json）と、金沢駅・近江町市場・県立図書館・酒楽はオーナーの写真。帰りは湯涌線を崎浦・県立図書館口で降りて、図書館と酒楽へ（2026-11-30 オーナーの案）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。"
              "このファイルは scripts/build_kanazawa_yuwaku_data.py で作る（直接直さない）。",
     "sections": [{"first": N[a], "last": N[b], "area": area, "title": title} for a, b, area, title in COURSE["sections"]],
     "focus": {"first": N["edomura"], "last": N["shirasagi"]},

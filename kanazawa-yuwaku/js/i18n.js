@@ -1,6 +1,6 @@
 /* Page texts in Japanese and English.
    Toshi 個人のマップ。湯涌温泉（金沢駅から日帰り）。コースは1つ（data/routes/kanazawa-yuwaku.json。平日と土日祝の時刻を両方書いてある）。
-   湯涌の写真は Wikimedia Commons、金沢駅・近江町市場・魚がし食堂はオーナーの写真。写真は [スポットの id, 写真の番号]。
+   湯涌の写真は Wikimedia Commons、金沢駅・近江町市場・県立図書館・酒楽はオーナーの写真。酒楽の紹介文はオーナーの文（data の本文）。写真は [スポットの id, 写真の番号]。
    時刻・料金は2026年11月29日に確認（出典は data/routes/kanazawa-yuwaku.json の sources）。「使い方」の2つ目の文は金沢のページのオーナーの文。直すときはこのファイルを直接直してよい */
 window.KANAZAWA_YUWAKU_I18N = {
   "ja": {
@@ -74,8 +74,8 @@ window.KANAZAWA_YUWAKU_I18N = {
     "checked": "{d}に公式サイトやVISIT KANAZAWA、乗換案内で確認しました。変わることがあるので、行く前に公式サイトも見てください。",
     "intro": {
       "kicker": "金沢駅から（バスで50分）・土日祝は1時間ほど早く出発",
-      "h1": "山あいの小さな温泉町で、江戸の民家と夢二の記念館。総湯で温まって、夕方のバスで金沢へ。",
-      "lead": "湯涌温泉は、金沢駅からバスで50分ほどの山あいにある小さな温泉町。開湯1300年といわれ、「金沢の奥座敷」と呼ばれてきました。朝は近江町市場で食べてから、市場の前のバス停で湯涌行きに乗ります。加賀藩の民家を移した江戸村、竹久夢二の記念館、氷室小屋のある玉泉湖を歩いて、最後は総湯 白鷺の湯へ。バスは1日に数本なので、帰りの時刻を先に決めておくのが大事です。",
+      "h1": "山あいの小さな温泉町で、江戸の民家と夢二の記念館。総湯で温まって、帰りに図書館と地元の魚の店へ。",
+      "lead": "湯涌温泉は、金沢駅からバスで50分ほどの山あいにある小さな温泉町。開湯1300年といわれ、「金沢の奥座敷」と呼ばれてきました。朝は近江町市場で食べてから、市場の前のバス停で湯涌行きに乗ります。加賀藩の民家を移した江戸村、竹久夢二の記念館、氷室小屋のある玉泉湖を歩いて、総湯 白鷺の湯で温まります。帰りのバスを県立図書館の近くで降りて、円形の閲覧室の石川県立図書館でひと休み。晩ごはんは、地元の人が集う酒楽で。バスは1日に数本なので、帰りの時刻を先に決めておくのが大事です。",
       "favLabel": "いちばんのおすすめ",
       "favName": "金沢湯涌江戸村",
       "favText": "江戸時代の家に入って、中をゆっくり見られます。",
@@ -85,8 +85,10 @@ window.KANAZAWA_YUWAKU_I18N = {
       ],
       "whoHead": "先に知っておくこと",
       "who": [
-        "バスは1日に数本。湯涌から金沢駅へは、平日は15:57の次が19:45です",
-        "土日祝は1時間ほど早いバス（武蔵ヶ辻・近江町市場 10:33）で行き、16:47のバスで帰ります",
+        "バスは1日に数本。湯涌からの帰りは、平日は15:57（次は19:45）、土日祝は15:30（次は16:47）",
+        "土日祝は1時間ほど早いバス（武蔵ヶ辻・近江町市場 10:33）で行きます",
+        "月曜（祝日なら翌平日）と2026年12月21日〜2027年1月25日は県立図書館が休み。その日はバスで金沢駅まで戻って、駅で晩ごはん",
+        "酒楽は現金のみ・注文は紙に書く・基本は日本語だけ。営業時間は確かめられていません（要確認）",
         "火曜は江戸村と夢二館が休み（祝日なら次の平日）。毎月第3木曜は白鷺の湯が休み",
         "湯涌では、公式に時間を確かめられた食事の店が見つかりませんでした。近江町市場でしっかり食べてから",
         "路線バスではSuicaが使えません。現金かクレジットカードのタッチ決済で",
@@ -160,26 +162,36 @@ window.KANAZAWA_YUWAKU_I18N = {
           "time": "15:00",
           "area": "湯涌",
           "title": "総湯 白鷺の湯",
-          "text": "15:57のバスで金沢駅へ。（写真：663highland / CC BY 2.5）",
+          "text": "15:57のバスで図書館の近くへ。（写真：663highland / CC BY 2.5）",
           "photo": [
             "shirasagi",
             0
           ]
         },
         {
-          "time": "17:05",
-          "area": "金沢駅",
-          "title": "魚がし食堂で晩ごはん",
-          "text": "駅の中のRinto店。",
+          "time": "16:30",
+          "area": "小立野",
+          "title": "石川県立図書館",
+          "text": "円形の閲覧室で閉館まで。",
           "photo": [
-            "uogashi",
+            "library",
+            0
+          ]
+        },
+        {
+          "time": "18:45",
+          "area": "小立野",
+          "title": "酒楽で晩ごはん",
+          "text": "帰りは天徳院前からバスで金沢駅へ。",
+          "photo": [
+            "syuraku",
             0
           ]
         }
       ],
       "dealsHead": "入場料・バス",
       "dealsMore": "公式サイトで見る",
-      "dealsLead": "江戸村310円、夢二館310円（2か所なら1DAYパスポート520円）、白鷺の湯490円。バスは片道630円です。",
+      "dealsLead": "江戸村310円、夢二館310円（2か所なら1DAYパスポート520円）、白鷺の湯490円。図書館は無料。バスは行き630円、帰りは図書館の近くまで510円、夜に金沢駅まで270円です。",
       "deals": [
         {
           "name": "金沢湯涌江戸村",
@@ -208,8 +220,14 @@ window.KANAZAWA_YUWAKU_I18N = {
         {
           "name": "北鉄バス 12湯涌線",
           "price": "630円",
-          "text": "金沢駅・武蔵ヶ辻⇔湯涌温泉（片道）。",
+          "text": "武蔵ヶ辻→湯涌温泉。帰りの湯涌温泉→崎浦・県立図書館口は510円。",
           "url": "https://www.yuwaku.gr.jp/access/"
+        },
+        {
+          "name": "北鉄バス 天徳院前→金沢駅",
+          "price": "270円",
+          "text": "酒楽のあと。平日19:57・20:22・21:12など、土日祝19:57・20:28・20:57など。",
+          "url": "https://www.hokutetsu.co.jp/touch/"
         }
       ],
       "dealsNote": "大人1人の金額です。2026年11月29日に、各施設の公式サイト・湯涌温泉観光協会・乗換案内で確認しました。",
@@ -217,7 +235,7 @@ window.KANAZAWA_YUWAKU_I18N = {
       "how": [
         {
           "title": "帰りのバスを先に決める",
-          "text": "湯涌温泉から金沢駅へのバスは、平日は12:30・15:57・19:45、土日祝は11:30・13:30・15:30・16:47・18:14だけです（乗換案内、2026年12月）。"
+          "text": "湯涌温泉からの帰りのバスは、平日は12:30・15:57・19:45、土日祝は11:30・13:30・15:30・16:47・18:14だけです（乗換案内、2026年12月）。このマップは平日15:57・土日祝15:30のバスで、県立図書館の近くまで乗ります。"
         },
         {
           "title": "詰め込みすぎない",
@@ -307,8 +325,8 @@ window.KANAZAWA_YUWAKU_I18N = {
     "checked": "Checked on official websites, VISIT KANAZAWA and a route planner on {d}. Details can change, so please check before you go.",
     "intro": {
       "kicker": "From Kanazawa Station (50 minutes by bus) · leave about an hour earlier at weekends",
-      "h1": "Edo-period houses and a Yumeji museum in a small hot-spring village in the hills, a bath, then the late-afternoon bus back.",
-      "lead": "Yuwaku Onsen is a small hot-spring village in the hills, about 50 minutes by bus from Kanazawa Station. Said to be 1,300 years old, it has long been Kanazawa’s quiet retreat. Eat at Omicho Market in the morning, then catch the Yuwaku bus outside the market. Walk through Edomura’s Kaga-domain houses, the Takehisa Yumeji museum and the pond with its snow hut, and finish at the village bathhouse. Only a few buses run each day, so decide on your bus back first.",
+      "h1": "Edo-period houses and a Yumeji museum in a small hot-spring village in the hills, a bath, then a library and a local fish restaurant on the way back.",
+      "lead": "Yuwaku Onsen is a small hot-spring village in the hills, about 50 minutes by bus from Kanazawa Station. Said to be 1,300 years old, it has long been Kanazawa’s quiet retreat. Eat at Omicho Market in the morning, then catch the Yuwaku bus outside the market. Walk through Edomura’s Kaga-domain houses, the Takehisa Yumeji museum and the pond with its snow hut, and warm up at the village bathhouse. On the way back, get off near the prefectural library for its round reading room, then have dinner at Syuraku, where the locals go. Only a few buses run each day, so decide on your bus back first.",
       "favLabel": "Don’t miss",
       "favName": "Kanazawa Yuwaku Edo Village",
       "favText": "Step inside Edo-period houses and take your time.",
@@ -318,8 +336,10 @@ window.KANAZAWA_YUWAKU_I18N = {
       ],
       "whoHead": "Know before you go",
       "who": [
-        "Only a few buses a day. On weekdays, after the 15:57 from Yuwaku the next bus to the station is at 19:45",
-        "At weekends take the bus about an hour earlier (10:33 from Musashigatsuji / Omicho Market) and come back on the 16:47",
+        "Only a few buses a day. Back from Yuwaku: 15:57 on weekdays (next 19:45), 15:30 at weekends (next 16:47)",
+        "At weekends take the bus about an hour earlier (10:33 from Musashigatsuji / Omicho Market)",
+        "The prefectural library closes on Mondays (the next weekday if a holiday) and from 21 Dec 2026 to 25 Jan 2027. On those days ride back to the station and eat there",
+        "Syuraku is cash only, you write your order on paper, and staff speak mostly Japanese. Hours unconfirmed (please check)",
         "Edomura and the Yumeji museum close on Tuesdays (the next weekday if a holiday); the bathhouse closes on the third Thursday",
         "We couldn’t find a place to eat in Yuwaku with officially confirmed hours: eat well at Omicho Market first",
         "Route buses don’t take Suica: pay cash or tap a contactless credit card",
@@ -393,26 +413,36 @@ window.KANAZAWA_YUWAKU_I18N = {
           "time": "15:00",
           "area": "Yuwaku",
           "title": "Shirasagi-no-yu bathhouse",
-          "text": "Then the 15:57 bus back. (Photo: 663highland / CC BY 2.5)",
+          "text": "Then the 15:57 bus towards the library. (Photo: 663highland / CC BY 2.5)",
           "photo": [
             "shirasagi",
             0
           ]
         },
         {
-          "time": "17:05",
-          "area": "Kanazawa Sta.",
-          "title": "Seafood dinner at Uogashi",
-          "text": "The Rinto branch inside the station.",
+          "time": "16:30",
+          "area": "Kodatsuno",
+          "title": "Ishikawa Prefectural Library",
+          "text": "The round reading room until closing.",
           "photo": [
-            "uogashi",
+            "library",
+            0
+          ]
+        },
+        {
+          "time": "18:45",
+          "area": "Kodatsuno",
+          "title": "Dinner at Syuraku",
+          "text": "Then the bus from Tentokuin-mae to the station.",
+          "photo": [
+            "syuraku",
             0
           ]
         }
       ],
       "dealsHead": "Admission and buses",
       "dealsMore": "See official site",
-      "dealsLead": "Edomura ¥310, Yumeji museum ¥310 (or the ¥520 1DAY Passport for both), bathhouse ¥490. The bus is ¥630 each way.",
+      "dealsLead": "Edomura ¥310, Yumeji museum ¥310 (or the ¥520 1DAY Passport for both), bathhouse ¥490. The library is free. Buses: ¥630 out, ¥510 back to the library stop, ¥270 to the station at night.",
       "deals": [
         {
           "name": "Kanazawa Yuwaku Edo Village",
@@ -441,8 +471,14 @@ window.KANAZAWA_YUWAKU_I18N = {
         {
           "name": "Hokutetsu bus line 12",
           "price": "¥630",
-          "text": "Kanazawa Station / Musashigatsuji ⇔ Yuwaku Onsen, one way.",
+          "text": "Musashigatsuji → Yuwaku Onsen. Back from Yuwaku to Sakiura / Kenritsu Toshokan-guchi ¥510.",
           "url": "https://www.yuwaku.gr.jp/access/"
+        },
+        {
+          "name": "Hokutetsu bus, Tentokuin-mae → station",
+          "price": "¥270",
+          "text": "After dinner: weekdays 19:57, 20:22, 21:12 and more; weekends 19:57, 20:28, 20:57 and more.",
+          "url": "https://www.hokutetsu.co.jp/touch/"
         }
       ],
       "dealsNote": "Per adult. Checked on Nov 29, 2026 with the official sites, the Yuwaku tourist association and a route planner.",
@@ -450,7 +486,7 @@ window.KANAZAWA_YUWAKU_I18N = {
       "how": [
         {
           "title": "Decide on your bus back first",
-          "text": "Buses from Yuwaku Onsen to Kanazawa Station run only at 12:30, 15:57 and 19:45 on weekdays, and 11:30, 13:30, 15:30, 16:47 and 18:14 at weekends and holidays (route planner, December 2026)."
+          "text": "Buses back from Yuwaku Onsen run only at 12:30, 15:57 and 19:45 on weekdays, and 11:30, 13:30, 15:30, 16:47 and 18:14 at weekends and holidays (route planner, December 2026). This map takes the 15:57 (weekends 15:30) as far as the library stop."
         },
         {
           "title": "Don’t overpack the day",

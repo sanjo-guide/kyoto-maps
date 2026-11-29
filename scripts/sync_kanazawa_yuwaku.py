@@ -15,10 +15,10 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='kanazawa-yuwaku', i18n='KANAZAWA_YUWAKU_I18N', count=8, data_v=1, bump=101,
-    head='湯涌温泉（金沢駅から。近江町市場で朝ごはん、バスで湯涌へ。江戸村・夢二館・玉泉湖・白鷺の湯）',
-    title='湯涌温泉｜金沢湯涌江戸村・夢二館・玉泉湖・総湯 白鷺の湯 Yuwaku Onsen MAP',
-    desc='金沢駅から北鉄バスで50分の山あいの温泉、湯涌温泉へ。朝は近江町市場で食べて、江戸時代の民家を移した江戸村、竹久夢二の記念館、氷室小屋のある玉泉湖を歩き、総湯 白鷺の湯で温まって、夕方のバスで金沢駅へ。バスは1日に数本なので時刻に注意。火曜は江戸村と夢二館が休み。A day trip from Kanazawa Station to Yuwaku Onsen: breakfast at Omicho Market, then Edo-period houses, the Takehisa Yumeji museum, a pond with a snow hut and the village bathhouse, back by the late-afternoon bus.',
+    id='kanazawa-yuwaku', i18n='KANAZAWA_YUWAKU_I18N', count=9, data_v=2, bump=102,
+    head='湯涌温泉（金沢駅から。近江町市場で朝ごはん、バスで湯涌へ。江戸村・夢二館・玉泉湖・白鷺の湯、帰りに県立図書館と酒楽）',
+    title='湯涌温泉｜金沢湯涌江戸村・夢二館・玉泉湖・総湯 白鷺の湯・石川県立図書館・酒楽 Yuwaku Onsen MAP',
+    desc='金沢駅から北鉄バスで50分の山あいの温泉、湯涌温泉へ。朝は近江町市場で食べて、江戸時代の民家を移した江戸村、竹久夢二の記念館、氷室小屋のある玉泉湖を歩き、総湯 白鷺の湯で温まります。帰りのバスを県立図書館の近くで降りて、円形の閲覧室の石川県立図書館と、地元の人が集う酒楽で晩ごはん。バスは1日に数本なので時刻に注意。火曜は江戸村と夢二館、月曜は図書館が休み。A day trip from Kanazawa Station to Yuwaku Onsen: breakfast at Omicho Market, Edo-period houses, the Takehisa Yumeji museum, a pond with a snow hut and the village bathhouse, then on the way back the round reading room of the prefectural library and dinner at a local fish restaurant.',
     main='湯涌温泉', alt='Yuwaku Onsen', sub='金沢 Kanazawa MAP')
 runpy.run_path(os.path.join(R, 'scripts', 'sync_higashiyama.py'), init_globals={'CFG': CFG})
 
