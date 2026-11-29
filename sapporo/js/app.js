@@ -1,5 +1,5 @@
-/* 札幌市内で1日（赤れんが庁舎・大通公園・ビール博物館・藻岩山の夜景） — map, list, spot detail, intro and language switch.
-   Data: ../data/routes/sapporo.json・sapporo-early.json・sapporo-maruyama.json（コースで読み分ける。写真は ../images/sapporo/）. Texts: js/i18n.js
+/* 札幌の街なか（時計台・赤れんが庁舎・大通公園・二条市場・中島公園） — map, list, spot detail, intro and language switch.
+   Data: ../data/routes/sapporo.json と sapporo-early.json（コースで読み分ける。写真は ../images/sapporo/）. Texts: js/i18n.js
    eizan-line/js/app.js の複製。違いは scripts/sync_sapporo.py と scripts/sync_higashiyama.py の説明を参照
    （テンプレートを更新したら python3 scripts/sync_sapporo.py で写し直す） */
 (function () {
@@ -31,16 +31,17 @@
   // 「選んで回る」: mode は 'all'（全部回る）か 'pick'（選んで回る）。picks は選んだ場所の番号
   var KEY_MODE = 'kyoto-maps-sapporo-mode', KEY_PICKS = 'kyoto-maps-sapporo-picks';
   var mode = 'all', picks = {}, routeLine = null;
-  // コース: late（定番・9:15発）・early（朝いちばん・7:00発）・maruyama（もう1日あるなら）。
-  // コースごとにデータファイルが別で、スポットの番号も変わる。一覧の上のボタン（data-course）で切り替える。
-  // ?course=early / ?course=maruyama でも開ける
+  // コース: early（早朝に出発）か late（9〜10時に出発）。コースごとにデータファイルが別で、スポットの番号も変わる。
+  // 一覧の上のボタン（data-course）で切り替える。?course=early でも開ける
   var KEY_COURSE = 'kyoto-maps-sapporo-course';
-  var COURSE_FILES = { late: 'sapporo.json', early: 'sapporo-early.json', maruyama: 'sapporo-maruyama.json' };
-  var course = { id: (location.search.match(/[?&]course=(late|early|maruyama)/) || [])[1] || load(KEY_COURSE) };
-  if (!COURSE_FILES.hasOwnProperty(course.id)) course.id = 'late';
-  course.file = COURSE_FILES[course.id];
+  // 2026-11-29: 前の「円山と白い恋人パーク」のコースは sapporo-maruyama のマップになった
+  if (/[?&]course=maruyama/.test(location.search)) { location.replace('../sapporo-maruyama/'); return; }
+  var course = { id: (location.search.match(/[?&]course=(early|late)/) || [])[1] || load(KEY_COURSE) };
+  if (course.id !== 'early') course.id = 'late';
+  course.file = 'sapporo' + (course.id === 'early' ? '-early' : '') + '.json';
   // 「行った」印・回り方・選んだ場所はコースごとに別に保存する（番号がコースで変わるため）
-  KEY_VISITED += '-' + course.id; KEY_MODE += '-' + course.id; KEY_PICKS += '-' + course.id;
+  // 番号を振り直したので、保存キーの末尾に -b を付けてある
+  KEY_VISITED += '-' + course.id + '-b'; KEY_MODE += '-' + course.id; KEY_PICKS += '-' + course.id + '-b';
   // 紹介ページ: i18n.js の introFor[コース] に書いてある項目で intro を上書きする
   Object.keys(I18N).forEach(function (l) {
     var o = I18N[l].introFor && I18N[l].introFor[course.id];
@@ -881,7 +882,7 @@
     route();
   }
 
-  fetch('../data/routes/' + course.file + '?v=1')
+  fetch('../data/routes/' + course.file + '?v=2')
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

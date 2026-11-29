@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""札幌マップの写真クレジットを、3人の担当のファイルからまとめて1つにする（2026-11-29）。
+"""【もう使わない】2026-11-29 に札幌市内を4つのマップ（sapporo・sapporo-maruyama・sapporo-moerenuma・sapporo-kaitaku）に分けたので、
+クレジットは scripts/sapporo_web_photos.json・sapporo_maruyama_web_photos.json・sapporo_moerenuma_web_photos.json・
+sapporo_kaitaku_web_photos.json を直接直す。このスクリプトを実行すると、何もせずに終わる。
+
+（以下は前の説明）札幌マップの写真クレジットを、3人の担当のファイルからまとめて1つにする（2026-11-29）。
 
 使い方: python3 scripts/merge_sapporo_web_photos.py
 - 入力: scripts/sapporo_web_photos_a.json（eki・jogai・hokudai・akarenga・tokeidai・odori）
@@ -16,6 +20,7 @@
 3つのファイルがそろっていなくても、あるぶんだけでまとめて、足りないものを知らせる。
 """
 import json, os, re, sys
+sys.exit("merge_sapporo_web_photos.py はもう使いません（札幌を4つのマップに分けたため）。各マップの *_web_photos.json を直接直してください")
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = f"{R}/images/sapporo"

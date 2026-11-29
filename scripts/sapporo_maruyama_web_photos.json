@@ -1,0 +1,366 @@
+{
+ "eki": [
+  {
+   "file": "eki-w1.jpg",
+   "author": "Yo Hibino from Lafayette IN, United States",
+   "license": "CC BY 2.0",
+   "title": "Sapporo station.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "eki-w2.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "title": "JR Sapporo Sta04n3200.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "eki-w3.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "Sapporo Station at night 202507.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "eki-w4.jpg",
+   "author": "t-konno",
+   "license": "CC BY-SA 3.0",
+   "title": "札幌駅（Sapporo Station - Hokkaido Railway company） - panoramio.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  }
+ ],
+ "jingu": [
+  {
+   "file": "jingu-w1.jpg",
+   "author": "lienyuan lee",
+   "license": "CC BY 3.0",
+   "title": "北海道神宮 Hokkaido Shrine - panoramio (2).jpg",
+   "size": [
+    1600,
+    1143
+   ]
+  },
+  {
+   "file": "jingu-w2.jpg",
+   "author": "S5A-0043",
+   "license": "CC BY 4.0",
+   "title": "(JPN-Hokkaido) Hokkaido Shrine 2026-06-06.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "jingu-w3.jpg",
+   "author": "lienyuan lee",
+   "license": "CC BY 3.0",
+   "title": "Hokkaido Shrine 北海道神宮 - panoramio.jpg",
+   "size": [
+    1600,
+    1124
+   ]
+  },
+  {
+   "file": "jingu-w4.jpg",
+   "author": "Hideshi Tsunematsu",
+   "license": "CC BY 3.0",
+   "title": "Hokkaido Shrine (53572128).jpeg",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "jingu-w5.jpg",
+   "author": "t-konno",
+   "license": "CC BY-SA 3.0",
+   "title": "北海道神宮（Hokkaido Shrine） - panoramio (7).jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  }
+ ],
+ "zoo": [
+  {
+   "file": "zoo-w1.jpg",
+   "author": "禁樹なずな",
+   "license": "CC BY-SA 4.0",
+   "title": "Entrance of Sapporo Maruyama Zoo.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "zoo-w2.jpg",
+   "author": "Lasermaster",
+   "license": "CC BY-SA 3.0",
+   "title": "Redpandas4430.JPG",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "zoo-w3.jpg",
+   "author": "Rsa",
+   "license": "CC BY-SA 3.0",
+   "title": "Maruyama Zoo Canis lupus occidentalis 001.jpg",
+   "size": [
+    1600,
+    1071
+   ]
+  },
+  {
+   "file": "zoo-w4.jpg",
+   "author": "Lasermaster",
+   "license": "CC BY-SA 3.0",
+   "title": "Redpandas4570.JPG",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "zoo-w5.jpg",
+   "author": "pelican from Tokyo, Japan",
+   "license": "CC BY-SA 2.0",
+   "title": "Maruyama zoo, Sapporo, Japan (2807209192).jpg",
+   "size": [
+    1600,
+    1064
+   ]
+  }
+ ],
+ "okurayama": [
+  {
+   "file": "okurayama-w1.jpg",
+   "author": "hfordsa",
+   "license": "CC BY-SA 2.0",
+   "title": "Okurayama Ski Jump in Summer.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "okurayama-w2.jpg",
+   "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+   "license": "CC BY 2.0",
+   "title": "The OKURAYAMA Jump Stadium..jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "okurayama-w3.jpg",
+   "author": "kanesue",
+   "license": "CC BY 3.0",
+   "title": "大倉山展望台 03.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "okurayama-w4.jpg",
+   "author": "Eckhard Pecher",
+   "license": "CC BY 2.5",
+   "title": "Sapporo Ski Jumping Tower (JAP).JPG",
+   "size": [
+    1600,
+    1374
+   ]
+  },
+  {
+   "file": "okurayama-w5.jpg",
+   "author": "kanesue",
+   "license": "CC BY 3.0",
+   "title": "大倉山展望台 01.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  }
+ ],
+ "shiroi": [
+  {
+   "file": "shiroi-w1.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "Shiroi Koibito Park 20260703g.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "shiroi-w2.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "Shiroi Koibito Park 20260703p.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "shiroi-w3.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "Shiroi Koibito Park 20260703m.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "shiroi-w4.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "Shiroi Koibito Park 20260703o.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "shiroi-w5.jpg",
+   "author": "t-konno",
+   "license": "CC BY-SA 3.0",
+   "title": "石屋製菓チョコレートファクトリー 白い恋人パーク（Ishiya Chocolate Factory SHIROI KOIBITO PARK - panoramio.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  }
+ ],
+ "moiwa": [
+  {
+   "file": "moiwa-w1.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "title": "City nightscape of Sapporo from Mt. Moiwa 20260703a.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "moiwa-w2.jpg",
+   "author": "Benford Choi",
+   "license": "CC BY-SA 3.0",
+   "title": "藻岩山からの札幌夜景 - panoramio.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "moiwa-w3.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "title": "From Mt Moiwa Sapporo01s3200.jpg",
+   "size": [
+    1600,
+    1067
+   ]
+  },
+  {
+   "file": "moiwa-w4.jpg",
+   "author": "Route275 ( talk )",
+   "license": "CC BY-SA 3.0",
+   "title": "Moiwayama Ropeway.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "moiwa-w5.jpg",
+   "author": "Route275",
+   "license": "CC BY-SA 4.0",
+   "title": "Moiwayama Ropeway (4thgen).JPG",
+   "size": [
+    1600,
+    1068
+   ]
+  },
+  {
+   "file": "moiwa-w6.jpg",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "title": "Sapporo Mt.Moiwa view-20091012-RM-123338.jpg",
+   "size": [
+    1600,
+    809
+   ]
+  }
+ ],
+ "susukino": [
+  {
+   "file": "susukino-w1.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "title": "Sapporo - Sapporo7197.jpg",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "susukino-w2.jpg",
+   "author": "MIKI Yoshihito",
+   "license": "CC BY 2.0",
+   "title": "Susukino Intersection, Sapporo - Mar 5, 2024.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "file": "susukino-w3.jpg",
+   "author": "Chatama",
+   "license": "Public domain",
+   "title": "Spectaculars of Susukino-Sapporo.jpg",
+   "size": [
+    1600,
+    1202
+   ]
+  },
+  {
+   "file": "susukino-w4.jpg",
+   "author": "アルトクール",
+   "license": "CC BY-SA 4.0",
+   "title": "Sapporo Ramen-Yokocho North exit.JPG",
+   "size": [
+    1600,
+    1200
+   ]
+  },
+  {
+   "file": "susukino-w5.jpg",
+   "author": "Yamaguchi Yoshiaki from Japan",
+   "license": "CC BY-SA 2.0",
+   "title": "味噌ラーメン (2309860931).jpg",
+   "size": [
+    1280,
+    853
+   ]
+  }
+ ]
+}

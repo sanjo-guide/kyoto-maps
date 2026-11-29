@@ -435,11 +435,3 @@ html[lang="ja"] .in-title { font-family: var(--f); font-weight: 700; font-size: 
 .sw-label { margin: 8px 0 0; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: var(--ink); }
 .sw-label + .modesw { margin-top: 4px; }
 .modesw button { white-space: pre-line; line-height: 1.35; padding: 6px 4px; }
-/* 札幌: コースのボタンは3つ。狭い画面では縦に並べる */
-.coursesw { grid-template-columns: 1fr; }
-.coursesw button { min-height: 42px; font-size: 13px; line-height: 1.35; white-space: pre-line; }
-.coursesw button + button { border-top: 1px solid var(--ink); }
-@media (min-width: 560px) {
-  .coursesw { grid-template-columns: 1fr 1fr 1fr; }
-  .coursesw button + button { border-top: 0; border-left: 1px solid var(--ink); }
-}
