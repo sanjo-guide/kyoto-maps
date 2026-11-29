@@ -1,0 +1,1001 @@
+{
+ "id": "niyodo",
+ "course": "nikobuchi",
+ "_note": "仁淀ブルーの1日（niyodo/ のページ専用。形は eizan-line.json と同じ）。「にこ淵」。高知駅BT8:52→程野入口10:27→にこ淵11:00→程野入口12:54→岩村13:33（くらうど）→15:33→伊野駅15:49→伊野16:57（JR）→高知17:22。写真は、いの町と高知はオーナーの写真（2025-09・2026-09）、にこ淵・中津渓谷・くらうど・名越屋沈下橋・佐川は Wikimedia Commons（一覧は scripts/niyodo_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_niyodo_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "高知 → にこ淵",
+    "en": "Kochi → Nikobuchi"
+   },
+   "title": {
+    "ja": "路線バスで山あいへ、歩いて青い滝つぼへ",
+    "en": "A local bus into the hills, then on foot to the blue pool"
+   }
+  },
+  {
+   "first": 3,
+   "last": 5,
+   "area": {
+    "ja": "仁淀川",
+    "en": "Niyodo River"
+   },
+   "title": {
+    "ja": "和紙の道の駅でお昼と紙すき、川の町を歩く",
+    "en": "Lunch and paper-making by the river, then the washi town"
+   }
+  },
+  {
+   "first": 6,
+   "last": 6,
+   "area": {
+    "ja": "高知の夜",
+    "en": "Kochi by night"
+   },
+   "title": {
+    "ja": "藁焼きの鰹で晩ごはん",
+    "en": "Straw-seared bonito for dinner"
+   }
+  }
+ ],
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。出発の場所（中津渓谷のコースは佐川駅も）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 4,
+    "rule": {
+     "any": [
+      4
+     ],
+     "andAny": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "沈下橋と伊野の町の両方は回れません。沈下橋に寄るなら岩村17:17発のバスで高知へ、伊野に寄るなら15:33発のバスで伊野駅へ。",
+     "en": "You can’t do both the bridge and Ino town. For the bridge, take the 17:17 bus from Iwamura to Kochi; for Ino, the 15:33 bus to Ino Station."
+    }
+   },
+   {
+    "spot": 3,
+    "rule": {
+     "any": [
+      3
+     ],
+     "none": [
+      5,
+      4
+     ]
+    },
+    "text": {
+     "ja": "伊野にも沈下橋にも寄らない日は、岩村15:33発のバスにそのまま乗って高知駅バスターミナルへ（16:32着、960円）。",
+     "en": "Not stopping at Ino or the bridge? Stay on the 15:33 bus from Iwamura to Kochi Station Bus Terminal (16:32, ¥960)."
+    }
+   },
+   {
+    "spot": 2,
+    "rule": {
+     "any": [
+      2
+     ],
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "くらうどに寄らない日（水曜など）は、12:54発のバスを伊野駅まで乗ります（13:49着）。お昼は伊野駅のあたりで遅めに。",
+     "en": "Not stopping at Qraud (e.g. on Wednesdays)? Ride the 12:54 bus to Ino Station (13:49) and have a late lunch around the station."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/niyodo/",
+ "sources": [
+  {
+   "what": "高知駅バスターミナル→程野入口（平日）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5%E9%A7%85%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&to=%E7%A8%8B%E9%87%8E%E5%85%A5%E5%8F%A3&y=2026&m=12&d=03&hh=07&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "県交北部交通 北浦橋−長沢線 程野入口行 8:52発（1番のりば）→10:27着、1,830円。次は11:34発→13:09着、13:35発→15:10着",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→程野入口（土曜・日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E7%A8%8B%E9%87%8E%E5%85%A5%E5%8F%A3&y=2026&m=12&d=06&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "8:52発→10:27着（12月5日・6日も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR伊野駅からバスで行く にこ淵アクセスガイド（いの町観光協会、2026年6月24日）",
+   "url": "https://www.inofan.jp/information/news/n5068/",
+   "saw": "伊野駅→程野入口 約50分、1,430円。行き 7:34・9:32・10:49・12:14・14:15・15:20。帰り 程野入口 9:19・11:23・12:54・14:54・16:38・17:34（17:34は土日祝運休）。程野入口からにこ淵まで約2km・徒歩約30分、やや上り坂。入水・飲食・火気・喫煙・ポイ捨て禁止",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "程野入口→岩村（平日・日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%A8%8B%E9%87%8E%E5%85%A5%E5%8F%A3&to=%E5%B2%A9%E6%9D%91%E3%80%94%E7%9C%8C%E4%BA%A4%E5%8C%97%E9%83%A8%E4%BA%A4%E9%80%9A%E3%80%95&y=2026&m=12&d=03&hh=12&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:54発→13:33着、1,160円（12月6日も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "岩村→高知（平日・日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E6%9D%91%E3%80%94%E7%9C%8C%E4%BA%A4%E5%8C%97%E9%83%A8%E4%BA%A4%E9%80%9A%E3%80%95&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=15&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:33発 高知駅バスターミナル行→高知駅バスターミナル16:32着（960円）。伊野駅15:49で降りてJR 16:02発→高知16:25着でも",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "岩村→高知駅バスターミナル（夕方）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B2%A9%E6%9D%91%E3%80%94%E7%9C%8C%E4%BA%A4%E5%8C%97%E9%83%A8%E4%BA%A4%E9%80%9A%E3%80%95&to=%E9%AB%98%E7%9F%A5%E9%A7%85%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&y=2026&m=12&d=03&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "17:17発→18:16着、960円（12月6日も同じ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "伊野→高知（夕方）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%BC%8A%E9%87%8E&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=16&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 16:57→17:22、17:26→17:45（330円）。特急あしずり12号 16:51→17:04",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "にこ淵（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/feature/detail.php?id=6",
+   "saw": "2025年2月26日に滝つぼまでの新しい遊歩道（前半ゆるいスロープ、後半は段差の小さな階段）。入口付近に公衆トイレ。入水・飲食は厳禁。遊歩道の入口に協力金箱。最寄りのバス停は程野入口か土居",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "土佐和紙工芸村くらうど（いの町観光協会）",
+   "url": "https://www.inofan.jp/spot/lodging/n64/",
+   "saw": "レストラン ランチ11:00〜14:30（LO14:00）、ティータイム10:00〜15:00。SPA（日帰り入浴）11:00〜20:00（19:30受付終了）大人800円。定休日 水曜（繁忙期は休みなし）。JR伊野駅からバスで15分、岩村下車すぐ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "紙漉き体験（いの町観光協会）",
+   "url": "https://www.inofan.jp/spot/recommended/n346/",
+   "saw": "土佐和紙工芸村 和紙体験実習館 9:00〜17:00（最終受付16:00）、水曜休み（繁忙期は休みなし）。はがき8枚か色紙2枚 無地500円（約40分）・草花入り800円（約90分）。20人以上は予約",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "いの町紙の博物館（公式）",
+   "url": "https://kamihaku.com/info/7473",
+   "saw": "施設の改修工事のため、2026年11月16日（月）〜2027年3月31日（水）臨時休館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "名越屋沈下橋（いの町観光協会）",
+   "url": "https://www.inofan.jp/spot/nature/n139/",
+   "saw": "吾川郡いの町勝賀瀬。仁淀川の最下流にある全長191mの沈下橋。今も住民の生活道で、車が来たら待避所へよける。くらうどから車で約3分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中津渓谷（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/feature/detail.php?id=8",
+   "saw": "雨竜の滝。入口から雨竜の滝を経て石柱までの往復は約1.5時間。佐川駅から黒岩観光バスの川渡行きで名野川下車、車道を約700m。佐川駅発の多くは大崎止まり。GW・お盆・11月の土日祝は混む。遊歩道はすべりやすい",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "黒岩観光バス 佐川→川渡（2025年3月15日改正）",
+   "url": "http://kurokan.net/pdf/kawado_2025.pdf",
+   "saw": "佐川10:55発→名野川11:29（★印）。ほかに佐川13:45発→名野川14:19（○印）、16:10発→16:44（★印）。○は日曜・祝日運休、☆（表では★）は祝日運休、元日は全便運休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "黒岩観光バス 川渡→佐川（2025年3月15日改正）",
+   "url": "http://kurokan.net/pdf/sakawa_2025.pdf",
+   "saw": "名野川12:02発（★）→佐川12:40、14:50発（○）→15:28、17:32発（★）→18:10",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "黒岩観光バス 運賃表",
+   "url": "http://kurokan.net/pdf/c_kawado1.pdf",
+   "saw": "佐川→名野川 980円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→名野川（平日・日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%90%8D%E9%87%8E%E5%B7%9D&y=2026&m=12&d=03&hh=09&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 9:34→佐川10:33（630円）、または特急あしずり1号 9:51→佐川10:15。佐川駅10:55発→名野川11:29（980円）。12月6日（日）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "名野川→高知（平日・土曜・日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%90%8D%E9%87%8E%E5%B7%9D&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=05&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日・土曜：12:02発、14:50発→佐川15:28、JR 15:37→高知16:41。日曜は14:50発がなく、17:32発→佐川18:10、JR 18:34→高知19:24",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "佐川→高知（夕方）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E4%BD%90%E5%B7%9D&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通15:37→16:41、16:16→17:22、特急あしずり12号16:38→17:04（自由席760円をたす）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中津渓谷ゆの森（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/hotel/detail.php?id=26",
+   "saw": "日帰り入浴 大人850円（桜・紅葉・年末年始・GW・SW・夏は+100円）、11:00〜20:30（19:30受付終了）。レストラン ポンテ 11:30〜14:00（LO13:30）・17:00〜19:30。定休日 火曜（祝日なら翌日）、水曜（月2回ほど）、12/31〜1/1。12〜2月は火・水・木と3日続けて休む場合あり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中津渓谷ゆの森（公式）",
+   "url": "https://hpdsp.jp/nakatukeikokuyunomori/restaurant",
+   "saw": "レストラン「ポンテ」ランチ11:30〜14:00（13:30ラストオーダー）。休業日 毎週火曜（祝日の場合翌日）・大晦日・元旦・水木不定休あり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "上町地区（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/spot/detail.php?id=166",
+   "saw": "佐川町の中心部、藩政時代の商家と酒蔵の町並み。司牡丹の酒蔵",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "安居渓谷（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/feature/detail.php?id=7",
+   "saw": "狩山口から先は町民バス（1日3本、曜日によって2本）で「あまり現実的ではありません」",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "仁淀ブルー3か所の観光タクシー（仁淀ブルー観光協議会）",
+   "url": "https://niyodoblue.jp/taxi_new/detail.php?id=11",
+   "saw": "にこ淵・中津渓谷・安居渓谷と名越屋沈下橋、約8時間、昼食つき。1人当たり 1名58,900円・2名30,500円・3名21,100円・4名16,400円。利用日の5日前（土日祝を除く）までに申込。火・水曜と混雑日は除外。高知市内・伊野駅で乗り降り。期間 2025年3月24日〜2026年12月31日",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 ICOCAのご利用可能エリア（2024年3月現在）",
+   "url": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+   "saw": "高知県の駅は入っていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（高知）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4012.html",
+   "saw": "12月1日16:58、12月15日16:59",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "start",
+   "name": {
+    "ja": "高知駅バスターミナル（出発）",
+    "en": "Kochi Station bus terminal (start)"
+   },
+   "kind": {
+    "ja": "路線バス（県交北部交通）",
+    "en": "Local bus (Kenko Hokubu Kotsu)"
+   },
+   "blurb": {
+    "ja": "にこ淵へは、高知駅の北側のバスターミナルから1本。山あいの川沿いを1時間半ほど走ります。",
+    "en": "One bus from the terminal on the north side of Kochi Station runs all the way, about 90 minutes along mountain rivers."
+   },
+   "caution": {
+    "ja": "バスもJRも交通系ICカード（Suica・ICOCAなど）は使えないと考えて、現金を用意",
+    "en": "Assume Suica/ICOCA won’t work on the buses or JR here. Carry cash"
+   },
+   "lat": 33.56756,
+   "lng": 133.5444,
+   "text": {
+    "ja": "高知駅バスターミナル（出発）\n\n8:52発のバスに乗るため、8時半すぎにホテルを出ます。高知駅の北口を出たところのバスターミナル、1番のりば。\n\n・にこ淵の最寄りのバス停「程野入口（ほどのいりぐち）」へは、県交北部交通の「程野入口行」が高知駅バスターミナル8:52発（1番のりば）→程野入口10:27着、1,830円。平日も土日も同じ時刻です（乗換案内、2026年12月）。高知城前や伊野駅前も通ります。\n・JRで伊野へ行き、伊野駅9:32発の同じバスに乗ってもかまいません（伊野駅→程野入口1,430円）。\n・JR四国でICOCAなどの交通系ICカードが使えるのは香川県の一部の区間だけで、高知県の駅は入っていません（JR四国、2024年3月現在）。バスも現金を用意しておくと安心です。\n・にこ淵では食べたり飲んだりできず、お昼は13時半すぎになります。朝ごはんをしっかり食べて、飲み物を持って行きましょう。\n\nおすすめ出発時間：高知駅バスターミナル8:52 → 程野入口10:27",
+    "en": "Kochi Station bus terminal (start)\n\nLeave the hotel a little after 8:30 for the 8:52 bus: stand 1 at the bus terminal outside the north exit of Kochi Station.\n\n• For Nikobuchi, the Kenko Hokubu Kotsu bus “bound for Hodono-iriguchi” leaves Kochi Station Bus Terminal at 8:52 (stand 1) and reaches Hodono-iriguchi at 10:27, ¥1,830, at the same time every day (route planner, Dec 2026). It also stops at Kochijo-mae and Ino Station.\n• You can also take JR to Ino and catch the same bus at Ino Station at 9:32 (Ino → Hodono-iriguchi ¥1,430).\n• On JR Shikoku, ICOCA and other IC cards only work on some lines in Kagawa; no station in Kochi Prefecture (JR Shikoku, March 2024). Have cash for the bus too.\n• You can’t eat or drink at Nikobuchi and lunch won’t be until after 13:30, so have a proper breakfast and bring a drink.\n\nRecommended departure time: Kochi Sta. BT 8:52 → Hodono-iriguchi 10:27"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "高知駅バスターミナル",
+      "en": "Kochi Station Bus Terminal"
+     },
+     "lat": 33.56756,
+     "lng": 133.5444,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E7%9F%A5%E9%A7%85%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "にこ淵へのバス（いの町観光協会）",
+      "en": "Bus guide to Nikobuchi (Ino tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/information/news/n5068/",
+      "en": "https://www.inofan.jp/information/news/n5068/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "県交北部交通の時刻表（とさでん交通）",
+      "en": "Kenko Hokubu bus timetables (Tosaden, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.tosaden.co.jp/bus/rosen/timetable/",
+      "en": "https://www.tosaden.co.jp/bus/rosen/timetable/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "高知駅バスターミナル8:52発 → 程野入口10:27着（毎日）",
+       "en": "Kochi Sta. Bus Terminal 8:52 → Hodono-iriguchi 10:27 (daily)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "高知駅バスターミナル→程野入口 1,830円（伊野駅から1,430円）",
+       "en": "Kochi Sta. BT → Hodono-iriguchi ¥1,830 (¥1,430 from Ino Station)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "バスの時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）・6日（日）を、いの町観光協会のアクセスガイド（2026年6月）と見くらべて確かめました。写真は2025年9月（高知駅）。",
+     "en": "Bus times and fares from a route planner (3, 5 and 6 Dec 2026), checked against the Ino tourism association’s access guide (June 2026). Photos: Kochi Station, September 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "start-1.jpg",
+    "start-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "nikobuchi",
+   "name": {
+    "ja": "にこ淵（にこぶち）",
+    "en": "Nikobuchi"
+   },
+   "kind": {
+    "ja": "仁淀ブルーの滝つぼ",
+    "en": "Niyodo Blue waterfall pool"
+   },
+   "blurb": {
+    "ja": "光が差すと、緑がかった青に光る滝つぼ。水の神様の化身の大蛇がすむと伝えられる場所です。",
+    "en": "A waterfall pool that glows green-blue when the light reaches it, said to be home to a great serpent, an incarnation of the water god."
+   },
+   "caution": {
+    "ja": "水に入る・飲食・喫煙は禁止。帰りのバスは程野入口12:54発",
+    "en": "No entering the water, eating, drinking or smoking. Bus back from Hodono-iriguchi at 12:54"
+   },
+   "lat": 33.70514,
+   "lng": 133.3411,
+   "text": {
+    "ja": "にこ淵（にこぶち）\n\n程野入口で降りて、30分ほど歩きます。滝つぼで1時間ほど過ごし、12時ごろに戻り始めれば、12:54発のバスに間に合います。\n\n・仁淀川（によどがわ）の支流の滝つぼで、地元の写真家が「この青こそ仁淀ブルー」と言った場所です（仁淀ブルー観光協議会）。地元の人は神聖な場所として近寄らなかったそうで、水に入ること・飲食・火気・喫煙・ポイ捨ては禁止。静かに眺めます。\n・バス停「程野入口」から約2km、歩いて30分ほど（少し上り坂の一本道。いの町観光協会）。\n・2025年2月に、滝つぼまでの新しい遊歩道（前半はゆるいスロープ、後半は段差の小さな階段）ができました。入口の近くに公衆トイレがあり、遊歩道の入口には環境を守るための協力金箱があります。\n・水の色は日の差し方で変わります。晴れた日の昼ごろがいちばん青く見えやすく、大雨のあとはにごることがあります。岩はすべりやすいので、すべりにくい靴で。\n・大型連休やお盆は、国道からの道が車で渋滞します。\n・3か所（にこ淵・中津渓谷・安居渓谷）を1日で回りたいなら、仁淀ブルー観光協議会の観光タクシー（約8時間・昼食つき。2人なら1人30,500円。利用日の5日前までに予約、火・水曜と混む日は設定なし）。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：11:00〜12:00（程野入口12:54発のバスで戻る）",
+    "en": "Nikobuchi\n\nGet off at Hodono-iriguchi and walk about 30 minutes. Spend about an hour at the pool; start back around 12:00 and you’ll make the 12:54 bus.\n\n• A waterfall pool on a tributary of the Niyodo River, the one a local nature photographer called the true “Niyodo Blue” (Niyodo Blue tourism council). Local people kept away from this sacred place, so entering the water, eating, drinking, fires, smoking and litter are all forbidden. Look quietly.\n• About 2 km from the Hodono-iriguchi bus stop: a 30-minute walk on a single road with a gentle climb (Ino tourism association).\n• A new path to the pool opened in February 2025: a gentle slope, then low steps. There are toilets near the entrance and a donation box for upkeep at the start of the path.\n• The colour changes with the light: around midday on a sunny day it is usually at its bluest; after heavy rain it can turn cloudy. The rocks are slippery, so wear shoes with grip.\n• In Golden Week and Obon the road in from the highway jams with cars.\n• To see all three spots (Nikobuchi, Nakatsu Gorge and Yasui Gorge) in one day, the Niyodo Blue tourism council runs a sightseeing taxi: about 8 hours with lunch, ¥30,500 each for two, book 5 days ahead, not on Tuesdays, Wednesdays or peak days.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 11:00–12:00 (bus back from Hodono-iriguchi at 12:54)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "にこ淵",
+      "en": "Nikobuchi"
+     },
+     "lat": 33.70514,
+     "lng": 133.3411,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%AB%E3%81%93%E6%B7%B5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "にこ淵（仁淀ブルー観光協議会）",
+      "en": "Nikobuchi (Niyodo Blue tourism council, Japanese)"
+     },
+     "url": {
+      "ja": "https://niyodoblue.jp/feature/detail.php?id=6",
+      "en": "https://niyodoblue.jp/feature/detail.php?id=6"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "にこ淵へのバス（いの町観光協会）",
+      "en": "Bus guide to Nikobuchi (Ino tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/information/news/n5068/",
+      "en": "https://www.inofan.jp/information/news/n5068/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "仁淀ブルーの観光タクシー（3か所・8時間）",
+      "en": "Niyodo Blue sightseeing taxi (3 spots, 8 h, Japanese)"
+     },
+     "url": {
+      "ja": "https://niyodoblue.jp/taxi_new/detail.php?id=11",
+      "en": "https://niyodoblue.jp/taxi_new/detail.php?id=11"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "観光タクシーの設定は2026年12月31日まで",
+      "en": "Sightseeing taxi listed until 31 Dec 2026"
+     },
+     "text": {
+      "ja": "公式のページでは、3か所を回る観光タクシーの期間が2026年12月31日までになっています。2027年に使うときは、仁淀ブルー観光協議会のサイトで確かめてください。",
+      "en": "The official page lists the three-spot taxi until 31 December 2026. For 2027, check the Niyodo Blue tourism council’s site."
+     },
+     "from": "2026-12-01",
+     "to": "2027-03-31",
+     "url": "https://niyodoblue.jp/taxi_new/detail.php?id=11"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "程野入口→伊野駅・岩村：9:19・11:23・12:54・14:54・16:38発（平日は17:34発も）",
+       "en": "Hodono-iriguchi → Ino / Iwamura: 9:19, 11:23, 12:54, 14:54, 16:38 (weekdays also 17:34)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "見学は無料（入口に協力金箱）",
+       "en": "Free to visit (donation box at the entrance)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "歩く道とバスはいの町観光協会のアクセスガイド（2026年6月）、遊歩道とトイレは仁淀ブルー観光協議会の公式サイトで確かめました。",
+     "en": "Walk and buses from the Ino tourism association’s guide (June 2026); path and toilets from the Niyodo Blue tourism council."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "nikobuchi-w1.jpg",
+     "credit": {
+      "author": "かるちる",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANiko_Buchi_deep_water_No.1.jpg"
+     }
+    },
+    {
+     "file": "nikobuchi-w2.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANikobuti03.jpg"
+     }
+    },
+    {
+     "file": "nikobuchi-w3.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANikobuti02.jpg"
+     }
+    },
+    {
+     "file": "nikobuchi-w4.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANikobuti_01.jpg"
+     }
+    },
+    {
+     "file": "nikobuchi-w5.jpg",
+     "credit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANiko_Waterfall_pool_%2852005829060%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "qraud",
+   "name": {
+    "ja": "土佐和紙工芸村 くらうど",
+    "en": "Tosa Washi Kogeimura Qraud"
+   },
+   "kind": {
+    "ja": "道の駅（お昼・紙すき・お風呂）",
+    "en": "Roadside station (lunch, paper-making, bath)"
+   },
+   "blurb": {
+    "ja": "仁淀川を見下ろす道の駅。お昼を食べて、土佐和紙の紙すきを体験できます。",
+    "en": "A roadside station above the Niyodo River: have lunch, then make your own sheet of Tosa washi."
+   },
+   "caution": {
+    "ja": "水曜は休み（繁忙期をのぞく）。ランチのラストオーダー14:00",
+    "en": "Closed Wednesdays (except peak seasons). Lunch last order 14:00"
+   },
+   "lat": 33.57351,
+   "lng": 133.36605,
+   "text": {
+    "ja": "土佐和紙工芸村 くらうど\n\n12:54発のバスを岩村で降ります（13:33着、1,160円）。まずお昼（ラストオーダー14:00）、そのあと紙すき。\n\n・にこ淵からの帰りのバスを「岩村」で降りてすぐ。レストランはランチ11:00〜14:30（ラストオーダー14:00）、ティータイム10:00〜15:00（いの町観光協会）。\n・和紙体験実習館で紙すきができます（9:00〜17:00、最終受付16:00）。はがき8枚か色紙2枚、無地500円で約40分、草花入りは800円で約90分。20人以上でなければ予約はいりません。\n・薪でわかす薬草のお風呂（SPA、日帰り入浴）11:00〜20:00（19:30受付終了）、大人800円。タトゥーについての決まりは確かめられませんでした（要確認）。\n・いの町紙の博物館は、2026年11月16日〜2027年3月31日は改修工事で休館（公式）。そのあいだ、紙すきはここで。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：13:35〜15:30（岩村15:33発のバスへ）",
+    "en": "Tosa Washi Kogeimura Qraud\n\nGet off the 12:54 bus at Iwamura (13:33, ¥1,160). Lunch first (last order 14:00), then paper-making.\n\n• Get off the bus back from Nikobuchi at “Iwamura” and it’s right there. Restaurant lunch 11:00–14:30 (last order 14:00), tea time 10:00–15:00 (Ino tourism association).\n• Paper-making at the washi workshop (9:00–17:00, last start 16:00): eight postcards or two boards, plain ¥500 (about 40 min) or ¥800 with pressed flowers (about 90 min). No booking needed for fewer than 20.\n• Wood-fired herbal bath (day use) 11:00–20:00 (last entry 19:30), ¥800. Tattoo rules not confirmed (please check).\n• The Ino-cho Paper Museum is closed for works from 16 Nov 2026 to 31 Mar 2027 (official), so this is the place for paper-making meanwhile.\n• Photo from Wikimedia Commons.\n\nRecommended visit time: 13:35–15:30 (then the 15:33 bus from Iwamura)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "道の駅 土佐和紙工芸村",
+      "en": "Tosa Washi Kogeimura roadside station"
+     },
+     "lat": 33.57351,
+     "lng": 133.36605,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E5%9C%9F%E4%BD%90%E5%92%8C%E7%B4%99%E5%B7%A5%E8%8A%B8%E6%9D%91%20%E3%81%8F%E3%82%89%E3%81%86%E3%81%A9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "土佐和紙工芸村くらうど（いの町観光協会）",
+      "en": "Qraud (Ino tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/spot/lodging/n64/",
+      "en": "https://www.inofan.jp/spot/lodging/n64/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "紙漉き体験（いの町観光協会）",
+      "en": "Paper-making (Ino tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/spot/recommended/n346/",
+      "en": "https://www.inofan.jp/spot/recommended/n346/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "紙の博物館は2027年3月31日まで休館",
+      "en": "Paper Museum closed until 31 March 2027"
+     },
+     "text": {
+      "ja": "いの町紙の博物館は、改修工事で2026年11月16日〜2027年3月31日が臨時休館です（公式）。紙すきは土佐和紙工芸村くらうどでできます。",
+      "en": "The Ino-cho Paper Museum is closed for works from 16 November 2026 to 31 March 2027 (official). You can try paper-making at Tosa Washi Kogeimura Qraud instead."
+     },
+     "from": "2026-11-16",
+     "to": "2027-03-31",
+     "url": "https://kamihaku.com/info/7473"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ランチ11:00〜14:30（LO14:00）、紙すき9:00〜17:00（最終受付16:00）、SPA 11:00〜20:00（受付19:30まで）",
+       "en": "Lunch 11:00–14:30 (LO 14:00); paper-making 9:00–17:00 (last start 16:00); bath 11:00–20:00 (last entry 19:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "紙すき 無地500円・草花入り800円、SPA 大人800円",
+       "en": "Paper-making ¥500 plain / ¥800 with flowers; bath ¥800"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜（繁忙期は休みなし）",
+       "en": "Wednesdays (open every day in peak seasons)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "岩村→高知駅バスターミナル：15:33発（16:32着）、17:17発（18:16着）",
+       "en": "Iwamura → Kochi Sta. BT: 15:33 (16:32), 17:17 (18:16)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みはいの町観光協会のサイト、バスは乗換案内（2026年12月3日・6日）で確かめました。タトゥーの決まりは公式の情報が見つからず要確認です。",
+     "en": "Hours, prices and closing days from the Ino tourism association; buses from a route planner (3 and 6 Dec 2026). Tattoo rules not found in official information."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "qraud-w1.jpg",
+     "credit": {
+      "author": "Puchi-masashi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AR194-2020-087.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "chinka",
+   "name": {
+    "ja": "名越屋沈下橋（なごやちんかばし）",
+    "en": "Nagoya chinkabashi (low-water bridge)"
+   },
+   "kind": {
+    "ja": "沈下橋（くらうどから歩いて約17分）",
+    "en": "Low-water bridge (about 17 min on foot from Qraud)"
+   },
+   "blurb": {
+    "ja": "大水のときに川に沈むよう、欄干をつけずに架けた橋。仁淀川で、いちばん下流にある沈下橋です。",
+    "en": "A bridge built without railings so floods can pour over it: the lowest of the Niyodo’s submersible bridges."
+   },
+   "caution": {
+    "ja": "欄干のない橋で、車も通ります。端に寄りすぎない",
+    "en": "No railings, and cars use it. Keep away from the edges"
+   },
+   "lat": 33.57245,
+   "lng": 133.3563,
+   "text": {
+    "ja": "名越屋沈下橋（なごやちんかばし）\n\n寄るなら、紙すきのあと川沿いを歩いて往復。伊野の町は外して、岩村17:17発のバスで高知駅バスターミナルへ（18:16着）。\n\n・長さ191m。くらうどから川沿いに歩いて約1.3km、17分ほど（経路検索の目安）。\n・今も住民の生活の道で、車も通ります。車が来たら待避所によけます（いの町観光協会）。\n・寄るなら、くらうどで紙すきやお風呂を楽しんで、岩村17:17発のバスで高知駅バスターミナルへ（18:16着）。冬は17時ごろに日が沈むので、橋へは明るいうちに。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：15:00〜16:00（選んだとき）",
+    "en": "Nagoya chinkabashi (low-water bridge)\n\nIf you go, walk there and back along the river after paper-making. Skip Ino town and take the 17:17 bus from Iwamura to Kochi Station Bus Terminal (18:16).\n\n• 191 m long. About 1.3 km along the river from Qraud, roughly 17 minutes on foot (route planner).\n• Still an everyday road for local people, so cars cross it too; step into a passing place when one comes (Ino tourism association).\n• If you come here, take your time at Qraud (paper-making, bath) and catch the 17:17 bus from Iwamura to Kochi Station Bus Terminal (18:16). In winter the sun sets around 17:00, so visit the bridge while it’s light.\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 15:00–16:00 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "名越屋沈下橋",
+      "en": "Nagoya chinkabashi"
+     },
+     "lat": 33.57245,
+     "lng": 133.3563,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E8%B6%8A%E5%B1%8B%E6%B2%88%E4%B8%8B%E6%A9%8B"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "名越屋沈下橋（いの町観光協会）",
+      "en": "Nagoya chinkabashi (Ino tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/spot/nature/n139/",
+      "en": "https://www.inofan.jp/spot/nature/n139/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "場所はいの町観光協会、歩く時間は経路検索（OSRM）の目安、日の入りは国立天文台で確かめました。",
+     "en": "Location from the Ino tourism association; walking time from a routing service (OSRM); sunset from the National Astronomical Observatory."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "chinka-w1.jpg",
+     "credit": {
+      "author": "Localguides tosa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A%E5%90%8D%E8%B6%8A%E5%B1%8B%E6%B2%88%E4%B8%8B%E6%A9%8B_%E9%81%A0%E6%9C%9B.jpg"
+     }
+    },
+    {
+     "file": "chinka-w2.jpg",
+     "credit": {
+      "author": "r18 INO (PACHIMO)",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A%E5%90%8D%E8%B6%8A%E5%B1%8B%E6%B2%88%E4%B8%8B%E6%A9%8B_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "chinka-w3.jpg",
+     "credit": {
+      "author": "Localguides tosa",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B2%88%E4%B8%8B%E6%A9%8B.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "ino",
+   "name": {
+    "ja": "いの（伊野）の町と仁淀川",
+    "en": "Ino town and the Niyodo River"
+   },
+   "kind": {
+    "ja": "土佐和紙の町・川の土手",
+    "en": "Washi town and riverbank"
+   },
+   "blurb": {
+    "ja": "土佐和紙の町。広い河原と鉄橋の向こうに、山が重なります。",
+    "en": "The town of Tosa washi, with a wide riverbed and iron bridges in front of layered hills."
+   },
+   "caution": {
+    "ja": "紙の博物館は2027年3月31日まで休館",
+    "en": "Paper Museum closed until 31 March 2027"
+   },
+   "lat": 33.54988,
+   "lng": 133.41655,
+   "text": {
+    "ja": "いの（伊野）の町と仁淀川\n\n岩村15:33発のバスを伊野駅で降ります（15:49着）。川と町を歩いて、伊野16:57発のJRで高知へ（17:22着）。\n\n・岩村15:33発のバスを伊野駅（15:49着）で降ります。駅から仁淀川の土手まで歩いて15分ほど。仁淀川橋の上からは、広い河原と山が見渡せます。\n・駅と川のあいだに、「いのの大国さま」と呼ばれる椙本（すぎもと）神社。石段の上に社殿があります。\n・いの町紙の博物館は、2026年11月16日〜2027年3月31日は改修工事で休館（公式）。ふだんは土佐和紙の歴史と紙すきの実演が見られます。\n・路面電車（とさでん交通 伊野線）の終点も伊野で、古い電車が走っています（市内均一の区間の外なので運賃は高くなります）。\n・高知へはJRの伊野16:57発（高知17:22着、330円）か17:26発（17:45着）。\n・写真は2025年9月と2026年9月。\n\nおすすめ訪問時間：15:50〜16:50",
+    "en": "Ino town and the Niyodo River\n\nGet off the 15:33 bus from Iwamura at Ino Station (15:49). Walk the river and town, then JR from Ino at 16:57 (Kochi 17:22).\n\n• Get off the 15:33 bus from Iwamura at Ino Station (15:49). The Niyodo riverbank is about 15 minutes on foot; from Niyodogawa Bridge you see the wide riverbed and the hills.\n• Between the station and the river is Sugimoto Shrine, known locally as “Ino no Daikoku-sama”, up a flight of stone steps.\n• The Ino-cho Paper Museum is closed for works from 16 Nov 2026 to 31 Mar 2027 (official). Normally it shows the history of Tosa washi and live paper-making.\n• The streetcar’s Ino Line ends here too, with old cars still running (outside the city flat-fare zone, so fares are higher).\n• Back to Kochi by JR: 16:57 from Ino (Kochi 17:22, ¥330) or 17:26 (17:45).\n• Photos from September 2025 and September 2026.\n\nRecommended visit time: 15:50–16:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR伊野駅",
+      "en": "JR Ino Station"
+     },
+     "lat": 33.54741,
+     "lng": 133.43049,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%87%8E%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "仁淀川橋",
+      "en": "Niyodogawa Bridge"
+     },
+     "lat": 33.54988,
+     "lng": 133.41655,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%81%E6%B7%80%E5%B7%9D%E6%A9%8B%20%E3%81%84%E3%81%AE%E7%94%BA"
+    },
+    {
+     "label": {
+      "ja": "椙本神社",
+      "en": "Sugimoto Shrine"
+     },
+     "lat": 33.55064,
+     "lng": 133.4211,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A4%99%E6%9C%AC%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "いの町紙の博物館（公式）",
+      "en": "Ino-cho Paper Museum (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://kamihaku.com/",
+      "en": "https://kamihaku.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "椙本神社（いの町観光協会）",
+      "en": "Sugimoto Shrine (Ino tourism association, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.inofan.jp/spot/rest/n136/",
+      "en": "https://www.inofan.jp/spot/rest/n136/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "紙の博物館は2027年3月31日まで休館",
+      "en": "Paper Museum closed until 31 March 2027"
+     },
+     "text": {
+      "ja": "いの町紙の博物館は、改修工事で2026年11月16日〜2027年3月31日が臨時休館です（公式）。紙すきは土佐和紙工芸村くらうどでできます。",
+      "en": "The Ino-cho Paper Museum is closed for works from 16 November 2026 to 31 March 2027 (official). You can try paper-making at Tosa Washi Kogeimura Qraud instead."
+     },
+     "from": "2026-11-16",
+     "to": "2027-03-31",
+     "url": "https://kamihaku.com/info/7473"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "伊野→高知：16:57発（17:22着）、17:26発（17:45着）、330円",
+       "en": "Ino → Kochi: 16:57 (17:22), 17:26 (17:45), ¥330"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "いの町紙の博物館：2026年11月16日〜2027年3月31日 臨時休館",
+       "en": "Ino-cho Paper Museum: closed 16 Nov 2026–31 Mar 2027"
+      },
+      "until": "2027-03-31",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "博物館の休館は公式サイト、電車は乗換案内（2026年12月3日）で確かめました。歩く時間は経路検索の目安です。写真は2025年9月と2026年9月。",
+     "en": "Museum closure from its official site; trains from a route planner (3 Dec 2026); walking times are estimates. Photos from September 2025 and September 2026."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "ino-1.jpg",
+    "ino-2.jpg",
+    "ino-3.jpg",
+    "ino-4.jpg",
+    "ino-5.jpg",
+    "ino-6.jpg",
+    "ino-7.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "yoru",
+   "name": {
+    "ja": "高知に戻って夜（ひろめ市場・明神丸）",
+    "en": "Back in Kochi for the evening (Hirome Market, Myojinmaru)"
+   },
+   "kind": {
+    "ja": "晩ごはん",
+    "en": "Dinner"
+   },
+   "blurb": {
+    "ja": "山の水を見た日の夜は、藁の炎で焼く鰹のたたきを。",
+    "en": "After a day of mountain water, straw-seared bonito for dinner."
+   },
+   "caution": {
+    "ja": "明神丸 本店は17:00から・月曜休み。ひろめ市場は23:00まで",
+    "en": "Myojinmaru main shop from 17:00, closed Mondays. Hirome Market until 23:00"
+   },
+   "lat": 33.56045,
+   "lng": 133.53569,
+   "text": {
+    "ja": "高知に戻って夜（ひろめ市場・明神丸）\n\n高知駅に17:22着（くらうどからバスでまっすぐ帰るなら16:32、沈下橋に寄った日は18:16）。晩ごはんは21時ごろまでゆっくり。\n\n・ひろめ市場（月〜土10:00〜23:00、日9:00〜23:00）は、高知駅から路面電車で大橋通まで（はりまや橋で乗り換え、230円）、歩いても20分ほど。藁焼きの鰹のたたきの店があり、夜はいつもにぎやかです。\n・座ってゆっくり食べるなら、明神丸 本店（17:00〜23:30、ラストオーダー23:00。月曜休み）。\n・高知市内の回り方は「高知で1日」のマップに。\n・写真は2025年9月。\n\nおすすめ訪問時間：18:00〜21:00",
+    "en": "Back in Kochi for the evening (Hirome Market, Myojinmaru)\n\nBack at Kochi Station at 17:22 (16:32 on the direct bus from Qraud, or 18:16 after the bridge). Take dinner slowly until about 21:00.\n\n• Hirome Market (Mon–Sat 10:00–23:00, Sun 9:00–23:00) is a streetcar ride from Kochi Station to Ohashi-dori (change at Harimaya-bashi, ¥230), or about 20 minutes on foot. There are straw-seared bonito stalls and the evenings are always lively.\n• To sit down and take your time, Myojinmaru’s main shop (17:00–23:30, last order 23:00; closed Mondays).\n• For the rest of Kochi city, see the “A day in Kochi” map.\n• Photos from September 2025.\n\nRecommended visit time: 18:00–21:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひろめ市場",
+      "en": "Hirome Market"
+     },
+     "lat": 33.56045,
+     "lng": 133.53569,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4"
+    },
+    {
+     "label": {
+      "ja": "明神丸 本店",
+      "en": "Myojinmaru main shop"
+     },
+     "lat": 33.55935,
+     "lng": 133.53815,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E7%A5%9E%E4%B8%B8%20%E6%9C%AC%E5%BA%97%20%E9%AB%98%E7%9F%A5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高知で1日（このサイトのマップ）",
+      "en": "A day in Kochi (map on this site)"
+     },
+     "url": {
+      "ja": "../kochi/",
+      "en": "../kochi/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひろめ市場（公式）",
+      "en": "Hirome Market (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hirome.co.jp/",
+      "en": "https://www.hirome.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ひろめ市場：月〜土10:00〜23:00、日9:00〜23:00。明神丸 本店：17:00〜23:30（月曜休み）",
+       "en": "Hirome Market: Mon–Sat 10:00–23:00, Sun 9:00–23:00. Myojinmaru main shop: 17:00–23:30 (closed Mondays)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "ひろめ市場は公式サイト、明神丸は高知県観光コンベンション協会と明神丸の公式サイト（2026年11月19日のお知らせ）で確かめました。写真は2025年9月。",
+     "en": "Hirome Market from its site; Myojinmaru from the Kochi Visitors & Convention Association and its own notice (19 Nov 2026). Photos from September 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "yoru-2.jpg",
+    "yoru-3.jpg",
+    "yoru-1.jpg"
+   ]
+  }
+ ]
+}

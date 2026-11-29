@@ -1,0 +1,949 @@
+{
+ "id": "kochi",
+ "course": "kure",
+ "_note": "高知市の1日（kochi/ のページ専用。形は eizan-line.json と同じ）。「久礼の市場でお昼」。高知9:51（特急あしずり1号）→土佐久礼10:39→市場→14:12発→高知15:05→路面電車15:13→高知城15:40→ひろめ市場17:00→明神丸 本店18:00。写真はオーナーの写真（2025-09-12）と、高知城・はりまや橋・桂浜・五台山は Wikimedia Commons（一覧は scripts/kochi_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_kochi_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "高知 → 久礼 → 高知",
+    "en": "Kochi → Kure → Kochi"
+   },
+   "title": {
+    "ja": "特急で鰹の港町へ、市場でお昼",
+    "en": "Limited express to a bonito port, lunch at the market"
+   }
+  },
+  {
+   "first": 4,
+   "last": 6,
+   "area": {
+    "ja": "高知の街なか",
+    "en": "Central Kochi"
+   },
+   "title": {
+    "ja": "夕方の高知城、夜は藁焼きの鰹",
+    "en": "The castle late in the day, straw-seared bonito at night"
+   }
+  }
+ ],
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。出発の場所（と久礼のコースの帰りの駅）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "3": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 2,
+    "rule": {
+     "any": [
+      2
+     ]
+    },
+    "text": {
+     "ja": "水曜日は休みの店が多い市場です。水曜は「高知市内で1日」のコースがおすすめ。",
+     "en": "Many market shops close on Wednesdays; on a Wednesday the city course is the better day."
+    }
+   },
+   {
+    "spot": 6,
+    "rule": {
+     "any": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "月曜日は明神丸の本店が休み（2026年12月の公式のお知らせ）。ひろめ市場の中の明神丸へ。",
+     "en": "Myojinmaru’s main shop is closed on Mondays (official notice, Dec 2026); go to its stall in Hirome Market."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/kochi/",
+ "sources": [
+  {
+   "what": "路面電車 高知駅前→高知城前（平日の朝）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5%E9%A7%85%E5%89%8D&to=%E9%AB%98%E7%9F%A5%E5%9F%8E%E5%89%8D&y=2026&m=12&d=03&hh=09&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:13→9:27、9:18→9:34。はりまや橋で乗り換え、230円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "路面電車 高知駅前→高知城前（日曜の朝）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5%E9%A7%85%E5%89%8D&to=%E9%AB%98%E7%9F%A5%E5%9F%8E%E5%89%8D&y=2026&m=12&d=06&hh=09&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:13→9:27、9:23→9:42",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "路面電車 高知駅前→高知城前（平日の午後）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5%E9%A7%85%E5%89%8D&to=%E9%AB%98%E7%9F%A5%E5%9F%8E%E5%89%8D&y=2026&m=12&d=03&hh=15&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:13→15:29、15:23→15:36",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知城（公式）",
+   "url": "https://kochipark.jp/kochijyo/",
+   "saw": "天守・懐徳館 9:00〜17:00（最終入館16:30）。18歳以上500円、18歳未満無料。12月26日〜1月1日休み。GW・よさこい祭のころなどは延長することがある",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知市観光協会『GUIDE KOCHI』（2026年3月発行、高知市のサイトのPDF）",
+   "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/176169.pdf",
+   "saw": "高知城：天守と追手門がそろう城は全国で3か所、本丸の建物が全部残る唯一の城。日曜市：追手門から東へ約1km、約300店、6:00頃〜14:00頃、1月1・2日と8月10〜12日休み。はりまや橋：からくり時計9:00〜21:00の毎正時。路面電車：市内均一230円。桂浜：龍馬像は昭和3年、像5.3m・台座を含め約13.5m、龍王岬に海津見（わたつみ）神社、高知灯台（1883年）、「桂浜 海のテラス」。五台山：頂上の展望テラス、竹林寺（四国霊場31番）、牧野植物園",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知市 街路市の資料（令和6年4月1日現在）",
+   "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/158885.pdf",
+   "saw": "日曜市：毎週日曜、4〜9月5:00〜17:00、10〜3月5:30〜16:00（出店・片付けの時間を含む）、約350店・約900m。木曜市（県庁前、6〜16時）、金曜市（愛宕町、6〜14時）、火曜市（上町、6〜16時）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひろめ市場（公式）",
+   "url": "https://www.hirome.co.jp/",
+   "saw": "月〜土10:00〜23:00、日9:00〜23:00（店ごとに違う）。路面電車の大橋通から歩いて2分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ひろめ市場 2027年の休館日（2026年10月16日発表）",
+   "url": "https://www.hirome.co.jp/notice.php",
+   "saw": "2027年1月1日、2月16〜18日、6月9〜10日、10月6〜7日。台風などで臨時休業あり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "MY遊バス（こうち旅ネット）",
+   "url": "https://www.attaka.or.jp/kanko/kotsu_mybus.php",
+   "saw": "毎日運行。土日・祝日（元日をのぞく）・4/27〜5/6・8/10〜16・3/20〜31は土日祝ダイヤ。桂浜券は大人1,500円（MY遊バス＋路面電車の高知市内均一区間＋とさでん桂浜線の片道）、五台山券1,000円。前もって買う（とさてらす、はりまや橋サービスセンター、ジョルダンのアプリなど）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "MY遊バス 時刻表（2026年4月1日からのチラシ）",
+   "url": "https://www.attaka.or.jp/images/page-image/mybus/chirashi_20260401.pdf",
+   "saw": "平日：高知駅9:00・10:00・11:25・12:35・14:45・15:45発、はりまや橋は8分後、五台山展望台は24分後、桂浜は52分後。桂浜発10:10・11:20・13:30・14:30・16:00・17:00、五台山展望台は26分後、はりまや橋観光BTは47分後、高知駅は56分後。土日祝は高知駅10:35・13:45・16:30発と桂浜12:30・15:15・17:45発が加わる（17:45発は高知駅の北側のバスターミナルに着く）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "とさでん交通 電車のご利用方法（2024年11月1日）",
+   "url": "https://www.tosaden.co.jp/train/annai.php",
+   "saw": "運賃は降りるときに払う。現金・ICカード「ですか」・一日乗車券。おつりは出ない。両替は千円札だけ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "とさでん交通 電車一日乗車券（2024年11月1日）",
+   "url": "https://www.tosaden.co.jp/train/oneday.php",
+   "saw": "市内均一区間 大人500円、軌道全線 大人1,000円。市内均一は高知駅前〜はりまや橋〜桟橋通五丁目と曙町東町〜はりまや橋〜介良通。電車の中、はりまや橋サービスセンター、とさてらすなどで買える",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "とさでん交通 特別デザインの一日乗車券（2025年12月16日）",
+   "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2379",
+   "saw": "はりまや橋サービスセンターの営業時間 8:00〜19:00（年中無休）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 ICOCAのご利用可能エリア（2024年3月現在）",
+   "url": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+   "saw": "四国でICOCAが使えるのは香川県の高松〜多度津〜観音寺・琴平の区間だけ。高知県の駅は入っていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知県立坂本龍馬記念館（ご利用案内）",
+   "url": "https://ryoma-kinenkan.jp/visit/",
+   "saw": "9:00〜17:00（入館16:30ごろまで）、休館日なし。大人500円（企画展のときは900円）、高校生以下無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "坂本龍馬記念館 常設展示室の閉室期間",
+   "url": "https://ryoma-kinenkan.jp/information/2026/04/8.html",
+   "saw": "2027年1月14日〜21日",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "桂浜水族館（公式）",
+   "url": "https://katurahama-aq.jp/price.html",
+   "saw": "9:00〜17:00（最終入館16:30）。大人1,200円、小学生600円。トップページでは1月1日休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "明神丸 本店（高知県観光コンベンション協会 Visit Kochi）",
+   "url": "https://visitkochijapan.com/en/taste-of-kochi/10235",
+   "saw": "高知市本町1-1-2。17:00〜23:30（ラストオーダー23:00）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "明神丸 高知エリアの年末年始（公式、2026年11月19日）",
+   "url": "https://myojinmaru.jp/news/671/",
+   "saw": "本店の店休日は毎週月曜（12月28日は特別営業17:00〜23:30）、12月31日は17:00〜21:00。ひろめ市場店は2027年1月1日休み",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→土佐久礼（平日）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&y=2026&m=12&d=03&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急あしずり1号 9:51→10:39、2,440円（乗車券1,240円＋自由席1,200円）。普通は12:06→13:46",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高知→土佐久礼（日曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&y=2026&m=12&d=06&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "9:51→10:39。土日は観光列車「志国土佐 時代（トキ）の夜明けのものがたり」10:02→11:58（グリーン車）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "土佐久礼→高知（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=12&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急 12:11→13:05、14:12→15:05、16:11→17:04。普通 13:02→14:41（1,240円）。土曜も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "久礼大正町市場（中土佐町）",
+   "url": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=168",
+   "saw": "昼前〜夕方（店ごとに違う）。1月1〜3日と、海が荒れて漁に出られない日は休み。店によって定休日あり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "久礼大正町市場（公式 よくある質問）",
+   "url": "https://xn--3iqz5v2uac6ljot32netg.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e3%81%94%e8%b3%aa%e5%95%8fq%ef%bc%86a",
+   "saw": "水曜が定休日の店が多い。10時〜15時ごろの店が多い。食堂は予約を受けていない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（高知）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s4012.html",
+   "saw": "12月1日16:58、12月15日16:59",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（高知）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s4006.html",
+   "saw": "6月1日19:11、6月15日19:17",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "start",
+   "name": {
+    "ja": "高知駅（出発）",
+    "en": "Kochi Station (start)"
+   },
+   "kind": {
+    "ja": "JR土讃線",
+    "en": "JR Dosan Line"
+   },
+   "blurb": {
+    "ja": "高知の街なかは、路面電車でつながっています。駅前から高知城まで15分ほど、1回230円。",
+    "en": "Kochi’s centre is tied together by streetcars: about 15 minutes from the station to the castle, ¥230 a ride."
+   },
+   "caution": {
+    "ja": "交通系ICカード（Suica・ICOCAなど）は、高知のJRでも路面電車でも使えないと考えて、現金を用意",
+    "en": "Assume Suica/ICOCA won’t work on Kochi’s JR trains or streetcars. Carry cash"
+   },
+   "lat": 33.56678,
+   "lng": 133.54369,
+   "text": {
+    "ja": "高知駅（出発）\n\n9:30ごろホテルを出て、高知駅から特急あしずり1号（9:51発、自由席）で土佐久礼へ。10:39着、毎日同じ時刻です。JRは駅で切符を買います（特急の自由席で2,440円）。\n\n・路面電車（とさでん交通）は、市内均一の区間なら1回230円。降りるときに払います。公式の乗り方の案内にあるのは、現金・高知のICカード「ですか」・一日乗車券だけです。おつりは出ないので、両替（千円札だけ）は止まっているあいだに。\n・高知駅前から高知城前へは、はりまや橋で乗り換えて15分ほど。乗り換えのときは、降りるときに運転士から乗り換え券をもらいます。\n・JR四国でICOCAなどの交通系ICカードが使えるのは香川県の一部の区間だけで、高知県の駅は入っていません（JR四国の案内、2024年3月現在）。JRは駅で切符を買います。\n・桂浜へ行く日は、MY遊バスの「桂浜券」（1,500円）が便利です。MY遊バスに乗り放題のうえ、その日の路面電車（市内均一の区間）も乗り放題。高知駅南口の観光案内所「とさてらす」や、はりまや橋サービスセンター（8:00〜19:00）で、乗る前に買っておきます。\n\nおすすめ出発時間：高知9:51 → 土佐久礼10:39",
+    "en": "Kochi Station (start)\n\nLeave about 9:30 and take the Ashizuri 1 limited express from Kochi (9:51, non-reserved) to Tosa-Kure, arriving 10:39, same every day. Buy JR tickets at the station (¥2,440 with the non-reserved express supplement).\n\n• Streetcars (Tosaden) cost ¥230 a ride within the flat-fare city zone, paid as you get off. The official guide lists only cash, Kochi’s own IC card “Desuca” and day passes. No change is given; the changer (¥1,000 notes only) works while the car is stopped.\n• From Kochi-eki-mae to Kochijo-mae takes about 15 minutes with a change at Harimaya-bashi; ask the driver for a transfer ticket when you get off.\n• On JR Shikoku, IC cards such as ICOCA only work on some lines in Kagawa; no station in Kochi Prefecture is included (JR Shikoku, as of March 2024). Buy JR tickets at the station.\n• On a Katsurahama day, the MY-YU Bus “Katsurahama ticket” (¥1,500) is the easy option: unlimited rides on the bus plus the streetcar’s flat-fare zone for the day. Buy it before boarding at Tosa Terrace (the tourist office at the south exit of Kochi Station) or the Harimaya-bashi Service Center (8:00–19:00).\n\nRecommended departure time: Kochi 9:51 → Tosa-Kure 10:39"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "高知駅前（路面電車）",
+      "en": "Kochi-eki-mae streetcar stop"
+     },
+     "lat": 33.56678,
+     "lng": 133.54369,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E7%9F%A5%E9%A7%85%E5%89%8D%20%E9%9B%BB%E5%81%9C"
+    },
+    {
+     "label": {
+      "ja": "JR高知駅",
+      "en": "JR Kochi Station"
+     },
+     "lat": 33.56721,
+     "lng": 133.54349,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%AB%98%E7%9F%A5%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "とさでん交通 電車の乗り方",
+      "en": "Tosaden: how to ride (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.tosaden.co.jp/train/annai.php",
+      "en": "https://www.tosaden.co.jp/train/annai.php"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "路面電車 市内均一230円（高知駅前→高知城前も230円）",
+       "en": "Streetcar ¥230 in the city zone (Kochi-eki-mae → Kochijo-mae included)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "MY遊バス 桂浜券1,500円（路面電車の市内均一区間も1日乗れる）",
+       "en": "MY-YU Bus Katsurahama ticket ¥1,500 (includes city-zone streetcars for the day)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "路面電車の時刻は乗換案内で2026年12月3日（木）・6日（日）のダイヤ、乗り方はとさでん交通の公式サイト、MY遊バスはこうち旅ネットで確かめました。写真は2025年9月。",
+     "en": "Streetcar times from a route planner (3 and 6 Dec 2026); how to ride from Tosaden; MY-YU Bus from the official tourism site. Photos from September 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "start-2.jpg",
+    "start-1.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "kure",
+   "name": {
+    "ja": "久礼大正町市場（くれ たいしょうまち いちば）",
+    "en": "Kure Taisho-machi Market"
+   },
+   "kind": {
+    "ja": "鰹の港町の市場（お昼）",
+    "en": "Market in a bonito port (lunch)"
+   },
+   "blurb": {
+    "ja": "鰹の一本釣りの港町。屋根のついた細い通りに、とれたての鰹が並びます。",
+    "en": "A pole-and-line bonito port, where fresh fish is laid out along a narrow covered street."
+   },
+   "caution": {
+    "ja": "水曜は休みの店が多い。10時〜15時ごろの店が多く、食堂は予約なし",
+    "en": "Many shops close on Wednesdays. Most open about 10:00–15:00; no bookings at the eateries"
+   },
+   "lat": 33.32907,
+   "lng": 133.2307,
+   "text": {
+    "ja": "久礼大正町市場（くれ たいしょうまち いちば）\n\n駅から歩いて10分ほど。食堂は予約を受けていないので、11時ごろ早めに。\n\n・2025年9月のお昼に行き、市場の中で鰹のたたきとお刺身の定食を食べました。\n・土佐久礼駅から歩いて10分ほど。営業は昼前〜夕方で、10時〜15時ごろの店が多く、水曜日は休みの店が多いです（市場の公式サイト）。1月1〜3日と、海が荒れて漁に出られない日は休み（中土佐町）。\n・食堂は予約を受けていないので、お昼の混む時間の前、11時ごろに入ると楽です。\n・写真は2025年9月。\n\nおすすめ訪問時間：10:45〜12:30",
+    "en": "Kure Taisho-machi Market\n\nAbout ten minutes on foot from the station. The eateries don’t take bookings, so go early, around 11:00.\n\n• I went for lunch in September 2025 and had a set of seared bonito and sashimi inside the market.\n• About ten minutes on foot from Tosa-Kure Station. Shops open from late morning to early evening, most roughly 10:00–15:00, and many close on Wednesdays (market website). Closed 1–3 January and on days when rough seas stop the boats (Nakatosa Town).\n• The eateries don’t take bookings, so arrive around 11:00, before the lunch rush.\n• Photos from September 2025.\n\nRecommended visit time: 10:45–12:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "久礼大正町市場",
+      "en": "Kure Taisho-machi Market"
+     },
+     "lat": 33.32907,
+     "lng": 133.2307,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%A4%BC%E5%A4%A7%E6%AD%A3%E7%94%BA%E5%B8%82%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "久礼大正町市場（公式）",
+      "en": "Kure Taisho-machi Market (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://xn--3iqz5v2uac6ljot32netg.com/",
+      "en": "https://xn--3iqz5v2uac6ljot32netg.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "久礼大正町市場（中土佐町）",
+      "en": "Kure market (Nakatosa Town, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=168",
+      "en": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=168"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "水曜日は休みの店が多い",
+      "en": "Many shops close on Wednesdays"
+     },
+     "text": {
+      "ja": "市場の公式サイトのよくある質問に、水曜日が定休日のお店が多いとあります。水曜日は市内のコースがおすすめです。",
+      "en": "The market’s FAQ says many shops close on Wednesdays. On a Wednesday, the city course is the better choice."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://xn--3iqz5v2uac6ljot32netg.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e3%81%94%e8%b3%aa%e5%95%8fq%ef%bc%86a"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "昼前〜夕方（10時〜15時ごろの店が多い）",
+       "en": "Late morning to early evening (most shops about 10:00–15:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "1月1〜3日、海が荒れて漁に出られない日。水曜休みの店が多い",
+       "en": "1–3 Jan and rough-sea days; many shops close on Wednesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "私が実際に行った市場です。時間と休みは中土佐町のサイトと市場の公式サイトで確かめました。",
+     "en": "A place I’ve been to myself. Hours and closing days from Nakatosa Town and the market’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kure-1.jpg",
+    "kure-2.jpg",
+    "kure-3.jpg",
+    "kure-4.jpg",
+    "kure-5.jpg",
+    "kure-6.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "kurest",
+   "name": {
+    "ja": "久礼の町と土佐久礼駅（帰り）",
+    "en": "Kure town and Tosa-Kure Station (return)"
+   },
+   "kind": {
+    "ja": "町歩き・駅",
+    "en": "Town walk and station"
+   },
+   "blurb": {
+    "ja": "市場のまわりには、古い木造の家や店が残る町並み。駅の前で観光列車に会えることもあります。",
+    "en": "Old wooden houses and shops around the market; you may meet a sightseeing train at the station."
+   },
+   "caution": {
+    "ja": "高知へ戻る特急は14:12発（次は16:11発）",
+    "en": "Limited express back to Kochi at 14:12 (next 16:11)"
+   },
+   "lat": 33.32904,
+   "lng": 133.22669,
+   "text": {
+    "ja": "久礼の町と土佐久礼駅（帰り）\n\n町を歩いて駅へ。14:12発の特急あしずり10号で高知15:05着。\n\n・お昼のあとは、古い家の残る市場のまわりを歩いて駅へ。市場のそばには、中土佐町の観光拠点施設「ぜよぴあ」があります。\n・高知へは特急あしずり10号 14:12発→高知15:05着（平日も土日も同じ）。普通列車なら13:02発→14:41着（1,240円）。\n・12月の土曜・日曜の時刻表には、観光列車「志国土佐 時代（トキ）の夜明けのものがたり」が出てきます（土佐久礼13:50発→高知16:09着、グリーン車）。乗るなら、運転日と予約をJR四国で確かめてください。\n・写真は2025年9月。\n\nおすすめ出発時間：土佐久礼14:12 → 高知15:05",
+    "en": "Kure town and Tosa-Kure Station (return)\n\nWalk the town back to the station. The 14:12 Ashizuri 10 reaches Kochi at 15:05.\n\n• After lunch, wander the old streets around the market back to the station. Zeyopia, Nakatosa’s visitor facility, is next to the market.\n• To Kochi: Ashizuri 10 limited express, 14:12 → Kochi 15:05 (same every day). Local trains: 13:02 → 14:41 (¥1,240).\n• The December Saturday and Sunday timetables also show the sightseeing train “Shikoku Toki no Yoake no Monogatari” (Tosa-Kure 13:50 → Kochi 16:09, Green Car). To ride it, check running days and book with JR Shikoku.\n• Photos from September 2025.\n\nRecommended departure time: Tosa-Kure 14:12 → Kochi 15:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "土佐久礼駅",
+      "en": "Tosa-Kure Station"
+     },
+     "lat": 33.32904,
+     "lng": 133.22669,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%9F%E4%BD%90%E4%B9%85%E7%A4%BC%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 列車運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "土佐久礼→高知：特急 12:11・14:12・16:11発（約53分）、普通 13:02発（1時間39分）",
+       "en": "Tosa-Kure → Kochi: limited express 12:11, 14:12, 16:11 (about 53 min); local 13:02 (1 h 39 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "特急（自由席）2,440円、普通1,240円",
+       "en": "Limited express (non-reserved) ¥2,440; local ¥1,240"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻と運賃は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました。写真は2025年9月（観光列車は土佐久礼駅で）。",
+     "en": "Times and fares from a route planner (3 and 5 Dec 2026). Photos from September 2025 (the sightseeing train at Tosa-Kure Station)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "kurest-1.jpg",
+    "kurest-3.jpg",
+    "kurest-4.jpg",
+    "kurest-5.jpg"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "castle",
+   "name": {
+    "ja": "高知城（こうちじょう）",
+    "en": "Kochi Castle"
+   },
+   "kind": {
+    "ja": "お城（天守と本丸御殿）",
+    "en": "Castle (keep and palace)"
+   },
+   "blurb": {
+    "ja": "江戸時代の天守と、殿様の御殿がつながったまま残るお城。追手門の前から、門と天守が1枚の写真に入ります。",
+    "en": "An Edo-period keep still joined to the lord’s palace. From the Otemon gate, gate and keep fit in one photo."
+   },
+   "caution": {
+    "ja": "最終入館16:30。12月26日〜1月1日は休み",
+    "en": "Last entry 16:30. Closed 26 Dec–1 Jan"
+   },
+   "lat": 33.56069,
+   "lng": 133.53146,
+   "text": {
+    "ja": "高知城（こうちじょう）\n\n高知駅前15:13発の路面電車（はりまや橋で乗り換え）で高知城前15:29着。最終入館16:30なので、まっすぐ天守へ。\n\n・天守と追手門の両方が残るお城は全国で3か所、本丸の建物が全部残るのは高知城だけです（高知市観光協会のガイド）。天守の中と本丸御殿（懐徳館）は18歳以上500円、18歳未満は無料（学生証などを見せる）。9:00〜17:00、最終入館16:30。\n・高知城前の電停から追手門まで歩いて数分、そこから天守までは石段をしばらく上ります（電停から天守まで歩いて10分ほど）。\n・天守のいちばん上の階からは、本丸の屋根と高知の町がぐるりと見えます。お城の公園は無料で歩けます。\n・日曜日は、追手門の前から東へ約1km、追手筋に日曜市が並びます（約300店、店が出そろうのは6:00ごろ〜14:00ごろ。1月1・2日と8月10〜12日は休み）。野菜や果物、田舎寿司、刃物や植木まで。お城のあと、ひろめ市場へ歩きながら見られます。\n・木曜日は、お城の南の県庁前通りで木曜市（6:00〜16:00）。\n・写真は Wikimedia Commons。\n\nおすすめ訪問時間：15:40〜16:50",
+    "en": "Kochi Castle\n\nFrom Kochi-eki-mae take the 15:13 streetcar (change at Harimaya-bashi) to Kochijo-mae, arriving 15:29. Last entry is 16:30, so go straight up to the keep.\n\n• Only three castles in Japan keep both their keep and their main gate, and Kochi is the only one whose entire main enclosure survives (Kochi city tourism guide). Keep and palace (Kaitokukan): ¥500 for 18 and over, free under 18 (show ID). 9:00–17:00, last entry 16:30.\n• The Otemon gate is a few minutes from the Kochijo-mae stop, then stone steps lead up to the keep (about 10 minutes from the stop).\n• From the top floor you look down on the palace roofs and out over the town. The castle park is free to walk around.\n• On Sundays the Sunday market runs for about 1 km east along Otesuji from the Otemon gate: about 300 stalls, fully set up from around 6:00 to 14:00 (none on 1–2 January or 10–12 August). Vegetables, fruit, country-style sushi, knives, plants. Walk through it on your way to Hirome Market.\n• On Thursdays there is a smaller market on the avenue in front of the prefectural office, south of the castle (6:00–16:00).\n• Photos from Wikimedia Commons.\n\nRecommended visit time: 15:40–16:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "高知城 追手門",
+      "en": "Kochi Castle Otemon gate"
+     },
+     "lat": 33.5604,
+     "lng": 133.5334,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E7%9F%A5%E5%9F%8E%20%E8%BF%BD%E6%89%8B%E9%96%80"
+    },
+    {
+     "label": {
+      "ja": "高知城 天守",
+      "en": "Kochi Castle keep"
+     },
+     "lat": 33.56069,
+     "lng": 133.53146,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E7%9F%A5%E5%9F%8E"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "高知城（公式）",
+      "en": "Kochi Castle (official)"
+     },
+     "url": {
+      "ja": "https://kochipark.jp/kochijyo/",
+      "en": "https://kochipark.jp/kochijyo/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高知市観光協会のガイド（PDF）",
+      "en": "Kochi city tourism guide (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.kochi.kochi.jp/uploaded/attachment/176169.pdf",
+      "en": "https://www.city.kochi.kochi.jp/uploaded/attachment/176169.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高知市の街路市（PDF）",
+      "en": "Kochi street markets (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.city.kochi.kochi.jp/uploaded/attachment/158885.pdf",
+      "en": "https://www.city.kochi.kochi.jp/uploaded/attachment/158885.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "高知城は12月26日〜1月1日、ひろめ市場は1月1日が休み。日曜市は1月1・2日がお休みです。明神丸 本店は12月31日が17:00〜21:00（公式のお知らせ）。",
+      "en": "Kochi Castle closes 26 December–1 January and Hirome Market on 1 January; the Sunday market does not run on 1–2 January. Myojinmaru’s main shop opens 17:00–21:00 on 31 December (official notice)."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-03",
+     "url": "https://myojinmaru.jp/news/671/"
+    },
+    {
+     "head": {
+      "ja": "8月10〜12日はよさこい祭り",
+      "en": "Yosakoi Festival, 10–12 August"
+     },
+     "text": {
+      "ja": "追手筋がよさこい祭りの会場になるので、日曜市はお休み。街なかの道路が規制され、路面電車やバスも混みます。高知城は夜まで開く日があります。",
+      "en": "Otesuji becomes a Yosakoi Festival stage, so there is no Sunday market. Streets are closed and trams and buses are crowded; the castle may stay open into the evening."
+     },
+     "from": "2027-07-25",
+     "to": "2027-08-12",
+     "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/176169.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（最終入館16:30）",
+       "en": "9:00–17:00 (last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "18歳以上500円、18歳未満無料",
+       "en": "¥500 for 18 and over; under 18 free"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月26日〜1月1日",
+       "en": "26 Dec–1 Jan"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日曜市：毎週日曜、6:00ごろ〜14:00ごろ（1月1・2日、8月10〜12日は休み）",
+       "en": "Sunday market: every Sunday, about 6:00–14:00 (not 1–2 Jan or 10–12 Aug)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "高知城は公式サイト、日曜市は高知市観光協会のガイド（2026年3月）と高知市の街路市の資料（店の数・時間は資料によって少し違います）で確かめました。",
+     "en": "Castle from its official site; Sunday market from the Kochi city tourism guide (March 2026) and the city’s street-market leaflet (stall numbers and hours differ slightly between them)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "castle-w1.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKochi_Castle_Keep_Tower_20170122-1.jpg"
+     }
+    },
+    {
+     "file": "castle-w2.jpg",
+     "credit": {
+      "author": "Saigen Jiro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKochi_Castle%2C_Outemon-2.jpg"
+     }
+    },
+    {
+     "file": "castle-w3.jpg",
+     "credit": {
+      "author": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKochi_Kochi-Castle_Donjon_From_Sannomaru_1.JPG"
+     }
+    },
+    {
+     "file": "castle-w4.jpg",
+     "credit": {
+      "author": "by Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKochi_Castle_06.JPG"
+     }
+    },
+    {
+     "file": "castle-w5.jpg",
+     "credit": {
+      "author": "baggio4ever",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A%E9%AB%98%E7%9F%A5%E5%9F%8E9_Kochi_Castle_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "hirome",
+   "name": {
+    "ja": "ひろめ市場",
+    "en": "Hirome Market"
+   },
+   "kind": {
+    "ja": "屋台村のような市場",
+    "en": "Covered food market"
+   },
+   "blurb": {
+    "ja": "60軒あまりの店が屋根の下に集まる市場。好きな店で料理とお酒を買って、まん中のテーブルで食べます。",
+    "en": "About sixty stalls under one roof: buy food and drinks wherever you like and eat at the shared tables."
+   },
+   "caution": {
+    "ja": "日曜は9:00、ほかの日は10:00から。席は空いているところに座る",
+    "en": "Opens 9:00 on Sundays, 10:00 other days. Grab any free seat"
+   },
+   "lat": 33.56045,
+   "lng": 133.53569,
+   "text": {
+    "ja": "ひろめ市場\n\nお城から歩いて5分。夕方のひろめ市場で一杯。\n\n・月〜土10:00〜23:00、日曜9:00〜23:00（店ごとに違います）。路面電車の大橋通から歩いて2分、高知城の追手門からは5分ほど。\n・鰹のたたきを目の前で藁で焼いてくれる店があり、夕方からはいつもにぎやか。まん中のテーブルは共用なので、空いている席に座って、好きな店で買ってきます。\n・となりの帯屋町（おびやまち）のアーケードも、雨の日に歩きやすい通りです。\n・写真は2025年9月。\n\nおすすめ訪問時間：17:00〜17:50",
+    "en": "Hirome Market\n\nFive minutes from the castle. A drink at Hirome Market as evening comes on.\n\n• Mon–Sat 10:00–23:00, Sundays 9:00–23:00 (stalls vary). Two minutes from the Ohashi-dori streetcar stop, about five from the castle gate.\n• Some stalls sear bonito over burning straw in front of you, and evenings are always busy. The tables in the middle are shared: find a free seat and bring food from any stall.\n• The Obiyamachi arcade next door is a good dry walk on a rainy day.\n• Photos from September 2025.\n\nRecommended visit time: 17:00–17:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひろめ市場",
+      "en": "Hirome Market"
+     },
+     "lat": 33.56045,
+     "lng": 133.53569,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひろめ市場（公式）",
+      "en": "Hirome Market (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hirome.co.jp/",
+      "en": "https://www.hirome.co.jp/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "ひろめ市場の休館日（2027年）",
+      "en": "Hirome Market closing days in 2027"
+     },
+     "text": {
+      "ja": "2027年は1月1日、2月16〜18日、6月9〜10日、10月6〜7日が休館日です（公式の発表）。",
+      "en": "In 2027 the market closes on 1 January, 16–18 February, 9–10 June and 6–7 October (official announcement)."
+     },
+     "from": "2026-12-20",
+     "to": "2027-10-07",
+     "url": "https://www.hirome.co.jp/notice.php"
+    },
+    {
+     "head": {
+      "ja": "年末年始の休み",
+      "en": "New Year closures"
+     },
+     "text": {
+      "ja": "高知城は12月26日〜1月1日、ひろめ市場は1月1日が休み。日曜市は1月1・2日がお休みです。明神丸 本店は12月31日が17:00〜21:00（公式のお知らせ）。",
+      "en": "Kochi Castle closes 26 December–1 January and Hirome Market on 1 January; the Sunday market does not run on 1–2 January. Myojinmaru’s main shop opens 17:00–21:00 on 31 December (official notice)."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-03",
+     "url": "https://myojinmaru.jp/news/671/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "月〜土10:00〜23:00、日9:00〜23:00（店ごとに違う）",
+       "en": "Mon–Sat 10:00–23:00, Sun 9:00–23:00 (stalls vary)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "年に数日（2027年は1月1日、2月16〜18日、6月9〜10日、10月6〜7日）",
+       "en": "A few days a year (2027: 1 Jan, 16–18 Feb, 9–10 Jun, 6–7 Oct)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と休館日はひろめ市場の公式サイト（2027年の休館日は2026年10月16日の発表）で確かめました。",
+     "en": "Hours and closing days from the official site (2027 dates announced 16 Oct 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "hirome-1.jpg",
+    "hirome-4.jpg",
+    "hirome-3.jpg",
+    "hirome-5.jpg",
+    "hirome-2.jpg",
+    "hirome-6.jpg",
+    "hirome-7.jpg"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "myojin",
+   "name": {
+    "ja": "明神丸（みょうじんまる） 本店",
+    "en": "Myojinmaru (main shop)"
+   },
+   "kind": {
+    "ja": "藁焼きの鰹のたたき",
+    "en": "Straw-seared bonito"
+   },
+   "blurb": {
+    "ja": "強い藁の火で表面だけを焼いた鰹は、香ばしくて中はしっとり。座ってゆっくり食べられる本店です。",
+    "en": "Bonito seared fast over roaring straw: smoky outside, moist inside. The main shop is the place to sit down and take your time."
+   },
+   "caution": {
+    "ja": "17:00から。月曜は休み（2026年12月の公式のお知らせ）。月曜はひろめ市場店へ",
+    "en": "From 17:00. Closed Mondays (official notice, Dec 2026); on Mondays go to the Hirome Market stall"
+   },
+   "lat": 33.55935,
+   "lng": 133.53815,
+   "text": {
+    "ja": "明神丸（みょうじんまる） 本店\n\nひろめ市場から歩いて6分。そのあとは帯屋町やひろめ市場で21〜22時ごろまで。\n\n・2025年9月の夜、ひろめ市場の中の店ではなく、座ってゆっくり食べられる本店に行きました。塩で食べるたたきもおすすめです。\n・17:00〜23:30（ラストオーダー23:00。高知県観光コンベンション協会の案内）。公式の年末年始のお知らせでは、本店は毎週月曜が休み。月曜や満席のときは、ひろめ市場の中の明神丸（ひろめ市場店）へ。\n・注文はテーブルのタブレット。はりまや橋から歩いて6分、ひろめ市場からも6分ほどです。\n・食べたあとは、夜遅くまで開いているひろめ市場（23:00まで）や帯屋町のアーケードへ。\n\nおすすめ訪問時間：18:00〜19:30",
+    "en": "Myojinmaru (main shop)\n\nSix minutes’ walk from Hirome Market. Afterwards, Obiyamachi or Hirome Market until 21:00–22:00.\n\n• One evening in September 2025 I skipped the stall inside Hirome Market and went to the main shop, where you can sit and eat at leisure. Try the salt-seasoned tataki too.\n• 17:00–23:30 (last order 23:00, per the Kochi Visitors & Convention Association). The official New Year notice lists Mondays as the main shop’s day off; on Mondays, or if it’s full, go to the Myojinmaru stall inside Hirome Market.\n• Orders are taken on a tablet at the table. Six minutes on foot from Harimaya-bashi or from Hirome Market.\n• Afterwards, Hirome Market (open until 23:00) and the Obiyamachi arcade carry on late.\n\nRecommended visit time: 18:00–19:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "明神丸 本店",
+      "en": "Myojinmaru main shop"
+     },
+     "lat": 33.55935,
+     "lng": 133.53815,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E7%A5%9E%E4%B8%B8%20%E6%9C%AC%E5%BA%97%20%E9%AB%98%E7%9F%A5"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "明神丸（公式）",
+      "en": "Myojinmaru (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://myojinmaru.jp/",
+      "en": "https://myojinmaru.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "明神丸 本店（Visit Kochi）",
+      "en": "Myojinmaru (Visit Kochi)"
+     },
+     "url": {
+      "ja": "https://visitkochijapan.com/en/taste-of-kochi/10235",
+      "en": "https://visitkochijapan.com/en/taste-of-kochi/10235"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "17:00〜23:30（ラストオーダー23:00）",
+       "en": "17:00–23:30 (last order 23:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（2026年12月の公式のお知らせ）",
+       "en": "Mondays (official notice, Dec 2026)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "私が実際に行ったお店です。時間は高知県観光コンベンション協会の Visit Kochi、休みは明神丸の公式サイトの年末年始のお知らせ（2026年11月19日）で確かめました。写真は2025年9月。",
+     "en": "A place I’ve been to myself. Hours from Visit Kochi; days off from Myojinmaru’s New Year notice (19 Nov 2026). Photos from September 2025."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "myojin-1.jpg",
+    "myojin-2.jpg",
+    "myojin-3.jpg"
+   ]
+  }
+ ]
+}

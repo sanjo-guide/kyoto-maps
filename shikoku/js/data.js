@@ -4,14 +4,14 @@ window.GUIDE = {
   "ja": [
    "夜、明かりのともった道後温泉本館。明治時代に建てられた木造3階建ての共同浴場で、5年半の保存修理を終えて、2024年7月から全館で入れるようになりました。",
    "松山は京都から新幹線で岡山へ行き、特急しおかぜに乗りかえて約4時間。街の真ん中の山の上に松山城があり、路面電車で20分ほどで道後温泉へ。湯上がりは、夜遅くまで明るい道後ハイカラ通りを歩けます。",
-   "足をのばすなら高知へ。ひろめ市場には、鰹のたたきを目の前で藁で焼いてくれるお店があり、夕方はいつもにぎやかです。鰹の港町・久礼の市場、和紙の町・いの、青い水の仁淀ブルーも紹介します。高松は、栗林公園、駅前の無料の展望スペースとさぬきうどん、玉藻公園、屋島、アートの島・直島。",
+   "高知と高松は、松山から日帰りで行く町ではなく、それぞれ泊まって回る町です。高知のひろめ市場には、鰹のたたきを目の前で藁で焼いてくれるお店があり、夕方はいつもにぎやかです。鰹の港町・久礼の市場、和紙の町・いの、青い水の仁淀ブルーも紹介します。高松は、栗林公園、駅前の無料の展望スペースとさぬきうどん、玉藻公園、屋島、アートの島・直島。",
    "「食べる」のお店と高松駅前のうどんは、私が実際に行ったところだけを載せています。高知城・仁淀ブルー・玉藻公園・屋島・直島は、ほかの方の写真をお借りして紹介しています。",
    "四国の中の移動は時間がかかります。町ごとに泊まりながら、ゆっくり回ってください。"
   ],
   "en": [
    "Dogo Onsen Honkan at night, its lights on. This three-storey wooden public bathhouse was built in the Meiji era; after five and a half years of restoration, the whole building reopened in July 2024.",
    "Matsuyama is about 4 hours from Kyoto: shinkansen to Okayama, then the Shiokaze limited express. Matsuyama Castle stands on a hill in the middle of town, and Dogo Onsen is about 20 minutes away by streetcar. After your bath, stroll Dogo Haikara-dori, which stays lit until late.",
-   "If you go further, go to Kochi. At Hirome Market some stalls sear bonito over burning straw right in front of you, and the place is always busy in the evening. I also cover the market in the bonito port of Kure, the paper-making town of Ino and the blue water of the Niyodo River. In Takamatsu: Ritsurin Garden, a free observation floor and Sanuki udon by the station, Tamamo Park, Yashima and the art island of Naoshima.",
+   "Kochi and Takamatsu are not day trips from Matsuyama: each is a town to stay in. At Kochi’s Hirome Market some stalls sear bonito over burning straw right in front of you, and the place is always busy in the evening. I also cover the market in the bonito port of Kure, the paper-making town of Ino and the blue water of the Niyodo River. In Takamatsu: Ritsurin Garden, a free observation floor and Sanuki udon by the station, Tamamo Park, Yashima and the art island of Naoshima.",
    "The places in the food section and the udon shop by Takamatsu Station are all places I have actually been to myself. Kochi Castle, the Niyodo Blue spots, Tamamo Park, Yashima and Naoshima are shown with photos by other photographers, credited on each photo.",
    "Getting around Shikoku takes time. Stay a night in each town and go slowly."
   ]
@@ -536,8 +536,8 @@ window.GUIDE = {
    "ja": "高知市",
    "en": "Kochi",
    "time": {
-    "ja": "JR松山駅前から高速バスで約2時間40分（4,000円）、またはJRの特急で約4時間15分",
-    "en": "About 2 h 40 min by highway bus from JR Matsuyama Station (¥4,000), or about 4 h 15 min by JR limited express"
+    "ja": "松山から移るなら、JR松山駅前から高速バスで約2時間40分（4,000円）、またはJRの特急で約4時間15分",
+    "en": "Moving on from Matsuyama: about 2 h 40 min by highway bus from JR Matsuyama Station (¥4,000), or about 4 h 15 min by JR limited express"
    },
    "body": {
     "ja": [
@@ -1264,8 +1264,8 @@ window.GUIDE = {
    "ja": "高松",
    "en": "Takamatsu",
    "time": {
-    "ja": "JR松山駅から特急いしづちで高松まで約2時間40分（6,160円）。岡山からは快速マリンライナーで瀬戸大橋を渡って約1時間",
-    "en": "About 2 h 40 min from JR Matsuyama to Takamatsu on the Ishizuchi limited express (¥6,160). From Okayama it is about 1 hour on the Marine Liner rapid train across the Seto Ohashi Bridge"
+    "ja": "岡山から快速マリンライナーで瀬戸大橋を渡って約1時間。松山から移るなら、JR松山駅から特急いしづちで約2時間40分（6,160円）",
+    "en": "About 1 hour from Okayama on the Marine Liner rapid train across the Seto Ohashi Bridge. Moving on from Matsuyama, the Ishizuchi limited express from JR Matsuyama takes about 2 h 40 min (¥6,160)"
    },
    "body": {
     "ja": [

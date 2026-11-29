@@ -1,0 +1,1283 @@
+{
+ "id": "naoshima",
+ "course": "late",
+ "_note": "直島の1日（高松駅のまわりのホテルから船で。naoshima/ のページ専用。形は eizan-line.json と同じ）。「9:20の高速船で」。高松港9:20→宮浦9:50→町営バス10:00→本村（家プロジェクト・ANDO MUSEUM）→直島新美術館でお昼→農協前14:05→つつじ荘→シャトル14:25→地中美術館15:00→シャトル16:00→ベネッセハウス ミュージアム→シャトル17:14→町営バス17:57→宮浦港18:10→直島銭湯→高速船19:45→高松20:15。写真は高松港の1枚目だけオーナーの写真、ほかは Wikimedia Commons（一覧は scripts/naoshima_web_photos.json）。作品が主役の写真は使っていない。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_naoshima_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "高松 → 直島",
+    "en": "Takamatsu → Naoshima"
+   },
+   "title": {
+    "ja": "船で瀬戸内海を渡って、宮浦港へ",
+    "en": "Across the Inland Sea to Miyanoura"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "本村",
+    "en": "Honmura"
+   },
+   "title": {
+    "ja": "家並みの中の作品と、新しい美術館",
+    "en": "Art in the old village, and the new museum"
+   }
+  },
+  {
+   "first": 5,
+   "last": 6,
+   "area": {
+    "ja": "美術館エリア",
+    "en": "Museum area"
+   },
+   "title": {
+    "ja": "地下の美術館と、海辺の美術館",
+    "en": "The underground museum and the seaside museum"
+   }
+  },
+  {
+   "first": 7,
+   "last": 7,
+   "area": {
+    "ja": "直島 → 高松",
+    "en": "Naoshima → Takamatsu"
+   },
+   "title": {
+    "ja": "銭湯に寄って、船で帰る",
+    "en": "A soak at the bathhouse, then the boat home"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 7
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。高松港・宮浦港・帰りの船は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "7": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "地中美術館に行かない日（2027年1月12日〜3月19日の休館中など）は、新美術館のあと農協前14:05のバスでつつじ荘へ。海沿いの道を歩いてベネッセハウス ミュージアムへ行き、李禹煥美術館（最終入館16:30）にも寄れます。",
+     "en": "Not visiting Chichu (e.g. while it’s closed 12 Jan–19 Mar 2027)? After the new museum, take the 14:05 bus from Nokyo-mae to Tsutsujiso, walk the coast road to Benesse House Museum, and you also have time for the Lee Ufan Museum (last entry 16:30)."
+    }
+   },
+   {
+    "spot": 7,
+    "rule": {
+     "none": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "ベネッセハウス ミュージアムに行かない日は、地中美術館16:00発のシャトルバスでつつじ荘16:07、16:13の町営バスで宮浦港16:26着。17:00のフェリー（680円）で帰れます。",
+     "en": "Skipping Benesse House Museum? Take the 16:00 shuttle from Chichu to Tsutsujiso (16:07) and the 16:13 town bus to Miyanoura (16:26), in time for the 17:00 ferry (¥680)."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/naoshima/",
+ "sources": [
+  {
+   "what": "四国汽船 高松港－宮浦港（直島）",
+   "url": "https://shikokukisen.com/takamatsu-miyanoura/",
+   "saw": "フェリー 高松発8:12→9:02、10:14→11:04、12:40→13:30、15:35→16:25、18:05→18:55／宮浦発7:00→8:00、9:07→10:07、11:30→12:30、14:20→15:20、17:00→18:00（約50〜60分）。高速旅客船 高松発7:20→7:50、9:20→9:50、20:30→21:00／宮浦発6:45→7:15、8:40→9:10、19:45→20:15（約30分）。大人 フェリー680円・高速船1,590円。高速船は窓口のみ・現金のみ。フェリーの切符は出航40分前、高速船は30分前から販売（売り場は別、徒歩3分）。宮浦の切符売り場5:30〜20:25。往復切符の復路は7日間有効、帰りに高速船に乗るには差額券（大人910円）。乗船予約は受けず先着順。高松港フェリー乗り場のロッカー 特大2・大4・中11・小10、宮浦 大26・中12・小18",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "豊島フェリー 時刻表",
+   "url": "https://t-ferry.com/schedule/",
+   "saw": "冬季12/1〜3/19：月・金・土・日・祝 高松9:07→直島本村9:37→豊島家浦9:57、家浦15:10→本村15:30→高松16:00。3/20〜11/30：月・土・日・祝 9:07・10:45発が本村経由、水〜金は10:45発が本村経由。定員70名、予約不可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "豊島フェリー 運賃表",
+   "url": "https://t-ferry.com/price/",
+   "saw": "直島本村港－高松港 大人1,450円。現金のみ。当日限り有効",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "豊島フェリー 乗り場案内",
+   "url": "https://t-ferry.com/access/",
+   "saw": "高松港は県営第2浮桟橋④乗り場。本村は直島港ターミナル北の桟橋、切符は船内販売",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "直島町営バス時刻表（令和7年4月1日改正）",
+   "url": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf",
+   "saw": "宮浦港発→農協前（家プロジェクト）→つつじ荘：9:06→9:12→9:20、10:00→10:06→10:14、13:57→14:05→14:13。つつじ荘発→農協前→宮浦港：11:45→11:51→11:58、15:05→15:11→15:18、15:50→15:56→16:03、16:13→16:19→16:26、17:57→18:05→18:10。運賃1回100円（小学生50円）、降りるときに運賃箱へ、車内に両替機なし。定員28名。土日祝の午後のつつじ荘〜農協前〜宮浦港の便は非常に混雑",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ベネッセアートサイト直島 場内無料シャトルバス時刻表",
+   "url": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf",
+   "saw": "つつじ荘発9:25→地中美術館9:32、14:25→14:32。地中美術館発11:35→つつじ荘11:42、14:40→ベネッセハウス ミュージアム下14:44→つつじ荘14:47、16:00→16:04→16:07、17:10→17:14→17:17。定員24名。地中美術館・李禹煥美術館の休館日（月曜）は運休",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "直島町観光協会 島内のアクセス",
+   "url": "https://naoshima.net/ja/access/access_from/",
+   "saw": "町営バスは宮浦港〜本村〜つつじ荘。つつじ荘から先の美術館エリアは場内シャトルバスか徒歩。レンタサイクルは宮浦港の向かいと本村に。タクシーは2台だけで予約がおすすめ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "地中美術館（公式）",
+   "url": "https://benesse-artsite.jp/art/chichu.html",
+   "saw": "10:00〜17:00（最終入館16:00）、月曜休館（祝日なら開館し翌日休館）。平日オンライン2,500円・窓口2,800円、土日祝オンライン2,700円・窓口3,000円、15歳以下無料。日時指定の予約制で、オンライン完売時は当日の窓口販売もなし。地中カフェ10:30〜16:45（LO16:30）、館内のためカフェだけの利用は不可。2004年設立、安藤忠雄設計",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "地中美術館 長期メンテナンス休館",
+   "url": "https://benesse-artsite.jp/news/20260525-3518.html",
+   "saw": "2027年1月12日（火）〜3月19日（金）休館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "定期メンテナンス休館（2027年1〜3月）",
+   "url": "https://benesse-artsite.jp/news/20260630-3558.html",
+   "saw": "直島新美術館・李禹煥美術館・ANDO MUSEUM・家プロジェクト（きんざ・はいしゃ除く）・ベネッセハウス ミュージアム・ヴァレーギャラリー・杉本博司ギャラリーは2027年1月12日〜18日休館（南瓜を含む屋外作品も見られない）。はいしゃ1/12〜2/22、きんざ1/12〜1/20、直島銭湯1/12〜1/25",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "直島新美術館の臨時休館",
+   "url": "https://benesse-artsite.jp/news/20261007-3619.html",
+   "saw": "2026年11月24日（火）〜12月12日（土）午前中まで休館（一部展示替え）。12/12は直島新美術館＆CAFE休業",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "李禹煥美術館の開館時間変更",
+   "url": "https://benesse-artsite.jp/news/20261009-3632.html",
+   "saw": "2026年12月19日（土）は10:00〜13:00（最終入館12:30）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "開館カレンダー（2026年11月1日現在）",
+   "url": "https://benesse-artsite.jp/calendar/monthly.html",
+   "saw": "家プロジェクト「きんざ」2026年10月13日〜2027年1月1日休館",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ベネッセハウス ミュージアム（公式）",
+   "url": "https://benesse-artsite.jp/art/benessehouse-museum.html",
+   "saw": "8:00〜21:00（最終入館20:00）、年中無休、オンライン1,300円・窓口1,500円、15歳以下無料。ヴァレーギャラリー9:30〜16:00（最終入館15:30）は同じ入館料に含む。1992年開館、美術館とホテルが一体",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ベネッセハウス レストラン／カフェ",
+   "url": "https://benesse-artsite.jp/stay/benessehouse/restaurant.html",
+   "saw": "ミュージアムカフェ（ミュージアム2F）10:00〜17:00（LO16:30）、年中無休、予約なし、パニーニ・パスタ・ピザなど",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "李禹煥美術館（公式）",
+   "url": "https://benesse-artsite.jp/art/lee-ufan.html",
+   "saw": "10:00〜17:00（最終入館16:30）、月曜休館（祝日なら翌日）、オンライン1,200円・窓口1,400円、15歳以下無料",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "家プロジェクト（公式）",
+   "url": "https://benesse-artsite.jp/art/arthouse.html",
+   "saw": "角屋・石橋・はいしゃ10:00〜12:00／13:00〜16:30、護王神社・碁会所10:00〜13:00／14:00〜16:30、南寺10:00〜16:30（最終受付16:05・日時指定予約制）。月曜休館。共通チケット（南寺・きんざ除く5軒）オンライン1,200円・窓口1,400円、ワンサイト600円・700円、南寺600円・700円。1998年の角屋から始まった",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ANDO MUSEUM（公式）",
+   "url": "https://benesse-artsite.jp/art/ando-museum.html",
+   "saw": "10:00〜13:00／14:00〜16:30（最終入館16:00）、月曜休館、オンライン600円・窓口700円。館内にトイレなし（南寺そばの公衆トイレ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "直島新美術館（公式）",
+   "url": "https://benesse-artsite.jp/art/nnmoa.html",
+   "saw": "2025年春開館、安藤忠雄設計（直島で10番目）。10:00〜16:30（最終入館16:00）、月曜休館、オンライン1,500円・窓口1,700円、15歳以下無料。直島新美術館＆CAFE 10:00〜16:30（LO16:00）、カフェは交通系IC・クレジットカードなども可",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "直島銭湯「I♥湯」（公式）",
+   "url": "https://benesse-artsite.jp/art/naoshimasento.html",
+   "saw": "大竹伸朗が手がける実際に入浴できる美術施設。13:00〜21:00（最終受付20:30）、月曜休館、660円（15歳以下310円）。土日祝13:00〜15:50は浴室見学会。現金・クレジットカード・電子決済。入浴を遠慮してほしい人の一覧にタトゥーの記載はない",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "アート施設および作品の撮影について",
+   "url": "https://benesse-artsite.jp/photography.html",
+   "saw": "撮影は非営利かつ私的利用の場合のみ。館内での動画撮影は不可。施設ごとに撮影できる範囲が決まっている",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "takamatsuko",
+   "name": {
+    "ja": "高松港（出発）",
+    "en": "Takamatsu Port (start)"
+   },
+   "kind": {
+    "ja": "港（四国汽船のフェリー・高速船）",
+    "en": "Port (Shikoku Kisen ferries and fast boats)"
+   },
+   "blurb": {
+    "ja": "高松駅から歩いて5分。フェリーなら約50分、高速船なら約30分で直島の宮浦港へ。船の予約はできず、先着順です。",
+    "en": "Five minutes’ walk from Takamatsu Station. The ferry takes about 50 minutes and the fast boat about 30 to Miyanoura on Naoshima. No reservations: first come, first served."
+   },
+   "lat": 34.3529,
+   "lng": 134.0486,
+   "text": {
+    "ja": "高松港（出発）\n\n9時ごろホテルを出る1日。高速船の切符は専用の売り場で8:50から、現金のみ（1,590円）。9:20発で宮浦9:50着。地中美術館は15:00の回を予約しておきます。曜日によっては、豊島フェリーの9:07発で本村へ直接行く方法もあります（9:37着、1,450円、走る日は時刻表で）。\n\n・時刻は毎日同じです。フェリー（大人680円）は高松発8:12・10:14・12:40・15:35・18:05、宮浦発7:00・9:07・11:30・14:20・17:00（帰りは約60分）。高速旅客船（大人1,590円）は高松発7:20・9:20・20:30、宮浦発6:45・8:40・19:45。\n・フェリーと高速船は切符売り場が別で、歩いて3分離れています。フェリーは出航40分前、高速船は30分前から売り始め、高速船は窓口だけ・現金のみです。\n・フェリーの往復切符は、帰りの分が7日間使えます。帰りに高速船に乗るなら、宮浦の切符売り場で差額券（大人910円）を足します。\n・曜日と季節によっては、豊島フェリーの高速船が高松9:07発で本村の直島港へ直接行きます（9:37着、1,450円、現金のみ、切符は船内で。冬の12月1日〜3月19日は豊島美術館が開いている日だけ）。走る日は豊島フェリーの時刻表で確かめてください。乗り場は高松港の県営第2浮桟橋④。\n・天気で欠航することがあります。運航状況は四国汽船のサイトに出ます。フェリー乗り場にロッカーがあります（特大2・大4・中11・小10）。\n・美術館の予約が、この日の段取りのいちばん大事なところです。地中美術館は日時指定のオンライン予約制で、売り切れると当日の窓口販売もありません。行く日が決まったら先に予約して、それに合わせて船を選んでください。\n・1枚目は高松シンボルタワーの29階から見た高松港（2023年8月）。2枚目はほかの方の写真です。\n\nおすすめ出発時間：9:20（高松港）",
+    "en": "Takamatsu Port (start)\n\nA day that starts around 9. Fast-boat tickets go on sale at their own office at 8:50, cash only (¥1,590). The 9:20 boat reaches Miyanoura at 9:50. Book Chichu for the 15:00 slot. On some days Teshima Ferry’s 9:07 boat goes straight to Honmura instead (9:37, ¥1,450; check its timetable).\n\n• The timetable is the same every day. Ferries (¥680) leave Takamatsu at 8:12, 10:14, 12:40, 15:35 and 18:05, and Miyanoura at 7:00, 9:07, 11:30, 14:20 and 17:00 (about 60 min back). Fast boats (¥1,590) leave Takamatsu at 7:20, 9:20 and 20:30, and Miyanoura at 6:45, 8:40 and 19:45.\n• Ferry and fast-boat tickets are sold at separate offices, three minutes’ walk apart: ferry tickets from 40 minutes before departure, fast-boat tickets from 30 minutes before, at the counter only and cash only.\n• The return half of a ferry round-trip ticket is valid for 7 days. To come back on the fast boat instead, buy a supplement (¥910) at the Miyanoura ticket office.\n• On some days, Teshima Ferry’s fast boat leaves Takamatsu at 9:07 straight for Honmura on Naoshima (9:37, ¥1,450, cash only, tickets on board; from 1 Dec to 19 Mar only on days the Teshima Art Museum is open). Check its timetable for which days. It leaves from pier No. 4 of the Prefectural No. 2 Floating Pier.\n• Boats are cancelled in bad weather; Shikoku Kisen posts the status on its website. There are coin lockers at the ferry terminal.\n• Your museum booking is what the whole day hangs on. Chichu Art Museum takes timed online bookings only, and when they sell out there are no tickets at the door. Book as soon as you know your date, then choose your boat.\n• The first photo is Takamatsu Port from the 29th floor of Symbol Tower (August 2023); the second is by another photographer.\n\nRecommended departure time: 9:20 (Takamatsu Port)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "高松港 フェリーのりば（四国汽船）",
+      "en": "Takamatsu Port ferry terminal (Shikoku Kisen)"
+     },
+     "lat": 34.3529,
+     "lng": 134.0486,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E5%9B%BD%E6%B1%BD%E8%88%B9%20%E9%AB%98%E6%9D%BE%E6%B8%AF%20%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E4%B9%97%E3%82%8A%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "四国汽船 高松－宮浦（時刻・運賃・運航状況）",
+      "en": "Shikoku Kisen Takamatsu–Miyanoura (times, fares)"
+     },
+     "url": {
+      "ja": "https://shikokukisen.com/takamatsu-miyanoura/",
+      "en": "https://shikokukisen.com/en/takamatsu-miyanoura/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "豊島フェリー 時刻表",
+      "en": "Teshima Ferry timetable (Japanese)"
+     },
+     "url": {
+      "ja": "https://t-ferry.com/schedule/",
+      "en": "https://t-ferry.com/schedule/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "開館カレンダー（ベネッセアートサイト直島）",
+      "en": "Opening calendar (Benesse Art Site Naoshima)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/calendar/monthly.html",
+      "en": "https://benesse-artsite.jp/en/calendar/monthly.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "月曜はほとんどの施設が休み",
+      "en": "Most places close on Mondays"
+     },
+     "text": {
+      "ja": "地中美術館・李禹煥美術館・家プロジェクト・ANDO MUSEUM・直島新美術館・直島銭湯は月曜休み（祝日なら開いて翌日休み）。美術館エリアの場内シャトルバスも走りません。月曜に開いているのはベネッセハウス ミュージアムなどだけです。",
+      "en": "Chichu, the Lee Ufan Museum, the Art House Project, ANDO MUSEUM, the Naoshima New Museum of Art and the bathhouse close on Mondays (if Monday is a holiday they open and close the next day). The free shuttle bus in the museum area doesn’t run either. Benesse House Museum is one of the few places open."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://benesse-artsite.jp/calendar/monthly.html"
+    },
+    {
+     "head": {
+      "ja": "1月12〜18日はほぼ全館休み",
+      "en": "12–18 January: almost everything closed"
+     },
+     "text": {
+      "ja": "定期メンテナンスで、2027年1月12日〜18日は直島新美術館・李禹煥美術館・ANDO MUSEUM・家プロジェクト・ベネッセハウス ミュージアム・ヴァレーギャラリーが休館（屋外作品も見られません）。地中美術館は1月12日〜3月19日、直島銭湯は1月12日〜25日が休みです。",
+      "en": "For maintenance, the Naoshima New Museum of Art, Lee Ufan Museum, ANDO MUSEUM, Art House Project, Benesse House Museum and Valley Gallery close 12–18 January 2027 (outdoor works can’t be seen either). Chichu closes 12 January–19 March, and the bathhouse 12–25 January."
+     },
+     "from": "2026-11-29",
+     "to": "2027-01-18",
+     "url": "https://benesse-artsite.jp/news/20260630-3558.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "boat",
+      "text": {
+       "ja": "フェリー 高松発8:12・10:14・12:40・15:35・18:05（約50分）",
+       "en": "Ferry from Takamatsu 8:12, 10:14, 12:40, 15:35, 18:05 (about 50 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "boat",
+      "text": {
+       "ja": "高速船 高松発7:20・9:20・20:30（約30分）",
+       "en": "Fast boat from Takamatsu 7:20, 9:20, 20:30 (about 30 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "フェリー680円、高速船1,590円（高速船は現金のみ）",
+       "en": "Ferry ¥680, fast boat ¥1,590 (fast boat: cash only)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "船の時刻・運賃は四国汽船と豊島フェリーの公式サイトで確かめました（2026年11月29日）。",
+     "en": "Boat times and fares from the Shikoku Kisen and Teshima Ferry websites (29 November 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "takamatsuko-1.jpg",
+    {
+     "file": "takamatsuko-w1.jpg",
+     "credit": {
+      "author": "Spaceaero2",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shikoku_kisen_seto_at_takamatsu_port.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "miyanoura",
+   "name": {
+    "ja": "宮浦港（みやのうらこう）",
+    "en": "Miyanoura Port"
+   },
+   "kind": {
+    "ja": "直島の玄関の港・町営バス",
+    "en": "Naoshima’s main port and town bus"
+   },
+   "blurb": {
+    "ja": "船が着く直島の玄関口。ガラスと白い屋根のターミナル「海の駅なおしま」の前から、町営バスが本村と美術館エリアへ向かいます。",
+    "en": "Where the boats come in. Town buses leave from in front of the Umi-no-Eki Naoshima terminal, with its glass walls and thin white roof, for Honmura and the museum area."
+   },
+   "lat": 34.45635,
+   "lng": 133.97414,
+   "text": {
+    "ja": "宮浦港（みやのうらこう）\n\n宮浦港から10:00の町営バスで本村の農協前へ（10:06着）。港のそばの赤かぼちゃは、バスを待つこの10分で（冬は帰りのころには暗くなっています）。\n\n・町営バスは1回100円（小学生50円）。降りるときに運賃箱へ入れます。車内に両替機はないので、100円玉を用意しておきます。船の時間に合わせて走っていて、宮浦港→本村（農協前）は6分、つつじ荘（美術館エリアの入口）までは14分。\n・つつじ荘から先の美術館エリアは、無料の場内シャトルバス（定員24名）か歩き。シャトルバスは地中美術館・李禹煥美術館が休みの月曜は走りません。\n・港の近くの海辺に、草間彌生の「赤かぼちゃ」があります（屋外の作品）。帰りの船を待つあいだに。\n・坂の多い島です。自転車なら、港の向かいにレンタサイクルの店が並んでいます。タクシーは島に2台だけなので、使うなら予約を。\n・ターミナルの切符売り場は5:30〜20:25。ロッカー（大26・中12・小18）があります。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ移動時間：10:00のバス → 本村10:06",
+    "en": "Miyanoura Port\n\nFrom Miyanoura take the 10:00 town bus to Nokyo-mae in Honmura (10:06). See the Red Pumpkin by the port in the 10 minutes before the bus; in winter it is dark by the time you come back.\n\n• The town bus costs ¥100 (children ¥50), paid into the fare box as you get off. There is no change machine on board, so have ¥100 coins ready. Buses meet the boats: Miyanoura to Honmura (Nokyo-mae) takes 6 minutes, and to Tsutsujiso, the gateway to the museum area, 14.\n• Beyond Tsutsujiso, the museum area is covered by a free shuttle bus (24 seats) or on foot. The shuttle doesn’t run on Mondays, when Chichu and the Lee Ufan Museum are closed.\n• By the water near the port is Yayoi Kusama’s “Red Pumpkin”, an outdoor work. Visit it while you wait for your boat home.\n• The island is hilly. Bicycle rental shops line the street opposite the port. There are only two taxis on the island, so book ahead if you need one.\n• The terminal ticket office is open 5:30–20:25, and there are coin lockers.\n• Photos by other photographers (credited on each photo).\n\nRecommended travel time: 10:00 bus → Honmura 10:06"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "宮浦港（海の駅なおしま）",
+      "en": "Miyanoura Port (Umi-no-Eki Naoshima)"
+     },
+     "lat": 34.45635,
+     "lng": 133.97414,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E3%81%AE%E9%A7%85%E3%81%AA%E3%81%8A%E3%81%97%E3%81%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "町営バス時刻表（PDF）",
+      "en": "Town bus timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf",
+      "en": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "場内無料シャトルバス時刻表（PDF）",
+      "en": "Free shuttle bus timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf",
+      "en": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "島内のアクセス（直島町観光協会）",
+      "en": "Getting around the island (Naoshima Tourism Association)"
+     },
+     "url": {
+      "ja": "https://naoshima.net/ja/access/access_from/",
+      "en": "https://naoshima.net/en/access/access_from/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "土日祝の午後のバスは満員になりやすい",
+      "en": "Weekend afternoon buses fill up"
+     },
+     "text": {
+      "ja": "町営バスは定員28名、場内シャトルバスは24名で、乗り切れないと次の便まで待ちます。直島町観光協会によると、土日祝の午後のつつじ荘→本村→宮浦港の便は非常に混みます。帰りの船の前は1本早いバスに。",
+      "en": "The town bus holds 28 and the museum shuttle 24; if it’s full you wait for the next one. The Naoshima Tourism Association says weekend and holiday afternoon buses from Tsutsujiso via Honmura to Miyanoura are very crowded, so take the bus before the one you need for your boat."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "町営バス1回100円（小銭で。両替機なし）",
+       "en": "Town bus ¥100 per ride (coins; no change machine)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスは直島町観光協会の町営バス時刻表（令和7年4月1日改正）と、ベネッセアートサイト直島の場内シャトルバス時刻表で確かめました。",
+     "en": "Bus times from the town bus timetable (revised 1 April 2025) and Benesse Art Site’s shuttle timetable."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "miyanoura-w1.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyanoura_Port_2025.JPG"
+     }
+    },
+    {
+     "file": "miyanoura-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyanoura_port06s3872.jpg"
+     }
+    },
+    {
+     "file": "miyanoura-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyanoura_port02s3872.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "honmura",
+   "name": {
+    "ja": "本村（ほんむら）の家プロジェクトとANDO MUSEUM",
+    "en": "Art House Project and ANDO MUSEUM in Honmura"
+   },
+   "kind": {
+    "ja": "古い家並みの中の作品",
+    "en": "Art in the old village"
+   },
+   "blurb": {
+    "ja": "古い家並みが残る本村の集落で、古い家などを作品にした「家プロジェクト」。地図を手に、路地を歩いて回ります。",
+    "en": "In Honmura, an old village of narrow lanes, the Art House Project turns old houses and other buildings into artworks. Walk the lanes with a map."
+   },
+   "lat": 34.46021,
+   "lng": 133.99747,
+   "text": {
+    "ja": "本村（ほんむら）の家プロジェクトとANDO MUSEUM\n\n角屋・石橋・はいしゃは12:00から、護王神社・碁会所とANDO MUSEUMは13:00から1時間閉まるので、午前のうちに回ります。南寺は予約した時間に。\n\n・家プロジェクトは1998年の「角屋」から始まり、いまは本村のあちこちに作品の家があります。角屋・石橋・はいしゃは10:00〜12:00と13:00〜16:30、護王神社・碁会所は10:00〜13:00と14:00〜16:30。お昼に1時間閉まる家があるので、順番を考えて。\n・南寺（安藤忠雄の建物）は日時指定の予約制で10:00〜16:30（最終受付16:05）。きんざは2027年1月1日までメンテナンスで休館、はいしゃは2027年1月12日〜2月22日休館。\n・チケットは、南寺・きんざを除く5軒の共通チケットがオンライン1,200円（窓口1,400円）、1軒だけならオンライン600円。南寺は別にオンライン600円。月曜休み（祝日なら翌日）。\n・ANDO MUSEUMは、古い民家の中にコンクリートの空間を入れ子にした小さな美術館。10:00〜13:00と14:00〜16:30（最終入館16:00）、オンライン600円・窓口700円。館内にトイレはなく、南寺のそばの公衆トイレを使います。\n・最寄りのバス停は「農協前（家プロジェクト）」。豊島フェリーで来た日は、本村の直島港に着きます。\n・写真はほかの方の写真をお借りしています（本村の港と、港のターミナル。撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：10:10〜12:30",
+    "en": "Art House Project and ANDO MUSEUM in Honmura\n\nKadoya, Ishibashi and Haisha close for an hour from 12:00, and Go’o Shrine, Gokaisho and ANDO MUSEUM from 13:00, so see them in the morning. Minamidera at your booked time.\n\n• The Art House Project began with Kadoya in 1998, and now there are art houses all over Honmura. Kadoya, Ishibashi and Haisha open 10:00–12:00 and 13:00–16:30; Go’o Shrine and Gokaisho 10:00–13:00 and 14:00–16:30. Some close for an hour at lunchtime, so plan your order.\n• Minamidera (a Tadao Ando building) takes timed bookings, 10:00–16:30 (last entry 16:05). Kinza is closed for maintenance until 1 January 2027, and Haisha from 12 January to 22 February 2027.\n• A combined ticket for five houses (not Minamidera or Kinza) costs ¥1,200 online (¥1,400 at the counter); a single house is ¥600 online. Minamidera is a separate ¥600 online. Closed Mondays (the next day after a holiday).\n• ANDO MUSEUM is a small museum with a concrete space set inside an old house. 10:00–13:00 and 14:00–16:30 (last entry 16:00), ¥600 online, ¥700 at the counter. No toilets inside; use the public toilet near Minamidera.\n• The nearest bus stop is Nokyo-mae (Art House Project). If you came on the Teshima Ferry boat, you land at Naoshima Port in Honmura.\n• Photos by other photographers (Honmura harbour and its terminal; credited on each photo).\n\nRecommended visit time: 10:10–12:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "家プロジェクト「角屋」",
+      "en": "Art House Project “Kadoya”"
+     },
+     "lat": 34.46021,
+     "lng": 133.99747,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%B6%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%20%E8%A7%92%E5%B1%8B%20%E7%9B%B4%E5%B3%B6"
+    },
+    {
+     "label": {
+      "ja": "町営バス 農協前",
+      "en": "Town bus stop Nokyo-mae"
+     },
+     "lat": 34.46085,
+     "lng": 133.99746,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%B2%E5%8D%94%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%20%E7%9B%B4%E5%B3%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "家プロジェクト（オンラインチケット）",
+      "en": "Art House Project (online tickets)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/arthouse.html",
+      "en": "https://benesse-artsite.jp/en/art/arthouse.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ANDO MUSEUM",
+      "en": "ANDO MUSEUM"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/ando-museum.html",
+      "en": "https://benesse-artsite.jp/en/art/ando-museum.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "町営バス時刻表（PDF）",
+      "en": "Town bus timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf",
+      "en": "https://naoshima.net/wp-content/uploads/2025/03/53574bafe4fd10bb87b9b6f9131569fb.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "家により10:00〜12:00／13:00〜16:30など",
+       "en": "10:00–12:00 / 13:00–16:30 etc., depending on the house"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "共通チケット オンライン1,200円",
+       "en": "Combined ticket ¥1,200 online"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら翌日）",
+       "en": "Mondays (next day after a holiday)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金はベネッセアートサイト直島の公式サイトで確かめました。",
+     "en": "Hours and fees from Benesse Art Site Naoshima’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "honmura-w1.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_honmura_port_2025.JPG"
+     }
+    },
+    {
+     "file": "honmura-w2.jpg",
+     "credit": {
+      "author": "Artandgeograph",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_honmura_gallery.jpg"
+     }
+    },
+    {
+     "file": "honmura-w3.jpg",
+     "credit": {
+      "author": "Artandgeograph",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_honmura_port_terminal.jpg"
+     }
+    },
+    {
+     "file": "honmura-w4.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_honmura_port_terminal2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "newmuseum",
+   "name": {
+    "ja": "直島新美術館とカフェ",
+    "en": "Naoshima New Museum of Art and café"
+   },
+   "kind": {
+    "ja": "美術館・カフェ（2025年開館）",
+    "en": "Art museum and café (opened 2025)"
+   },
+   "blurb": {
+    "ja": "2025年春、本村を見下ろす高台に開いた美術館。黒い漆喰の外壁と石積みの塀が、本村の家並みになじむように作られています。",
+    "en": "Opened in spring 2025 on a rise above Honmura. Its black plaster walls and stone-built walls were designed to blend with the village houses."
+   },
+   "lat": 34.45793,
+   "lng": 133.9987,
+   "text": {
+    "ja": "直島新美術館とカフェ\n\n本村から坂を上って5分ほど。まずカフェでお昼、それから展示へ。農協前14:05の町営バスに乗れるように出ます。\n\n・安藤忠雄の設計で、直島で10番目の安藤建築です。日本とアジアの作家の作品を展示していて、展示替えがあります。\n・10:00〜16:30（最終入館16:00）、月曜休み（祝日なら翌日）。オンライン1,500円・窓口1,700円、15歳以下無料。\n・直島新美術館＆CAFE（10:00〜16:30、ラストオーダー16:00）は広いカフェで、瀬戸内のものを使ったランチがあります。カフェでは交通系ICカードやクレジットカードも使えます。\n・本村のバス停（農協前）から歩いて5分ほど、坂を上ります。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：12:40〜13:55（お昼を含む）",
+    "en": "Naoshima New Museum of Art and café\n\nFive minutes uphill from the village. Lunch in the café first, then the galleries. Leave in time for the 14:05 town bus from Nokyo-mae.\n\n• Designed by Tadao Ando, it is his tenth building on Naoshima. It shows artists from Japan and elsewhere in Asia, with changing displays.\n• 10:00–16:30 (last entry 16:00), closed Mondays (the next day after a holiday). Online ¥1,500, counter ¥1,700, free for 15 and under.\n• The museum café (10:00–16:30, last order 16:00) is spacious and serves lunches made with local Setouchi produce. It takes IC cards and credit cards.\n• About five minutes’ walk uphill from the Honmura bus stop (Nokyo-mae).\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 12:40–13:55 (including lunch)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "直島新美術館",
+      "en": "Naoshima New Museum of Art"
+     },
+     "lat": 34.45793,
+     "lng": 133.9987,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9B%B4%E5%B3%B6%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "直島新美術館（オンラインチケット）",
+      "en": "Naoshima New Museum of Art (online tickets)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/nnmoa.html",
+      "en": "https://benesse-artsite.jp/en/art/nnmoa.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "開館カレンダー（ベネッセアートサイト直島）",
+      "en": "Opening calendar (Benesse Art Site Naoshima)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/calendar/monthly.html",
+      "en": "https://benesse-artsite.jp/en/calendar/monthly.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月12日の午前まで休館",
+      "en": "Closed until the morning of 12 December"
+     },
+     "text": {
+      "ja": "直島新美術館は展示替えのため、2026年11月24日〜12月12日（土）の午前中まで休館。12月12日は直島新美術館＆CAFEも休みです。",
+      "en": "The Naoshima New Museum of Art is closed for a partial rehang from 24 November until the morning of Saturday 12 December 2026; the café is also closed on 12 December."
+     },
+     "from": "2026-11-29",
+     "to": "2026-12-12",
+     "url": "https://benesse-artsite.jp/news/20261007-3619.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜16:30（最終入館16:00）、カフェ同じ",
+       "en": "10:00–16:30 (last entry 16:00); café the same"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "オンライン1,500円",
+       "en": "¥1,500 online"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら翌日）",
+       "en": "Mondays (next day after a holiday)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金はベネッセアートサイト直島の公式サイトで確かめました。",
+     "en": "Hours and fees from Benesse Art Site Naoshima’s website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "newmuseum-w1.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_New_Museum_of_Art_2025.jpg"
+     }
+    },
+    {
+     "file": "newmuseum-w2.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_New_Museum_Void_2025.jpg"
+     }
+    },
+    {
+     "file": "newmuseum-w3.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_New_Museum_of_Art_lobby_2025.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "chichu",
+   "name": {
+    "ja": "地中美術館（ちちゅうびじゅつかん）",
+    "en": "Chichu Art Museum"
+   },
+   "kind": {
+    "ja": "美術館（日時指定の予約制）",
+    "en": "Art museum (timed booking only)"
+   },
+   "blurb": {
+    "ja": "建物のほとんどが地下に埋められた美術館。モネの「睡蓮」が、自然の光だけの白い部屋に掛かっています。",
+    "en": "A museum built almost entirely underground. Monet’s Water Lilies hang in a white room lit only by daylight."
+   },
+   "caution": {
+    "ja": "要予約・月曜休み",
+    "en": "Booking required; closed Mon"
+   },
+   "lat": 34.4478,
+   "lng": 133.98476,
+   "text": {
+    "ja": "地中美術館（ちちゅうびじゅつかん）\n\n農協前14:05のバスでつつじ荘14:13着、14:25の場内シャトルバスで地中美術館14:32着。15:00の回で入館します。\n\n・2004年に開いた、安藤忠雄の設計の美術館。クロード・モネの「睡蓮」5点、ジェームズ・タレル、ウォルター・デ・マリアの作品が恒久展示されていて、どの部屋も天井からの自然光で見ます。晴れの日と曇りの日、朝と夕方で見え方が変わります。\n・日時指定のオンライン予約制です。オンラインのチケットが売り切れると、当日の窓口販売もありません。\n・10:00〜17:00（最終入館16:00）。月曜休み（祝日なら開いて翌日休み）。オンラインで平日2,500円・土日祝2,700円（窓口は2,800円・3,000円）、15歳以下無料。\n・館内の地中カフェ（10:30〜16:45、ラストオーダー16:30）からは瀬戸内海が見えます。入館した人だけ使えます。\n・金曜・土曜は、日没に合わせてタレルの「オープン・スカイ」を見るナイトプログラムがあります（完全予約制、3,700円）。\n・美術館の中の撮影は、施設ごとに決まりがあります。入口の案内に従ってください。\n・写真はほかの方の写真をお借りしています（入口の壁と、モネの庭をもとにした「地中の庭」。撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：15:00〜15:55",
+    "en": "Chichu Art Museum\n\nThe 14:05 bus from Nokyo-mae reaches Tsutsujiso at 14:13; the 14:25 shuttle gets you to Chichu at 14:32. Go in at your 15:00 slot.\n\n• Opened in 2004 and designed by Tadao Ando. Five of Claude Monet’s Water Lilies, plus works by James Turrell and Walter De Maria, are permanently installed, and every room is lit by daylight from above, so they look different on a sunny or cloudy day, in the morning or late afternoon.\n• Timed online booking only. When online tickets sell out, nothing is sold at the door.\n• 10:00–17:00 (last entry 16:00). Closed Mondays (open on a holiday Monday and closed the next day). Online ¥2,500 on weekdays, ¥2,700 at weekends and holidays (¥2,800 / ¥3,000 at the counter); free for 15 and under.\n• Chichu Café inside (10:30–16:45, last order 16:30) looks out over the Inland Sea; it’s for museum visitors only.\n• On Fridays and Saturdays there is a night programme to watch Turrell’s Open Sky at sunset (booking only, ¥3,700).\n• Each facility has its own photography rules; follow the signs at the entrance.\n• Photos by other photographers (the entrance wall, and the Chichu Garden modelled on Monet’s garden; credited on each photo).\n\nRecommended visit time: 15:00–15:55"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "地中美術館 チケットセンター",
+      "en": "Chichu Art Museum ticket centre"
+     },
+     "lat": 34.4478,
+     "lng": 133.98476,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E4%B8%AD%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "地中美術館（オンラインチケット）",
+      "en": "Chichu Art Museum (online tickets)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/chichu.html",
+      "en": "https://benesse-artsite.jp/en/art/chichu.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "場内無料シャトルバス時刻表（PDF）",
+      "en": "Free shuttle bus timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf",
+      "en": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "開館カレンダー（ベネッセアートサイト直島）",
+      "en": "Opening calendar (Benesse Art Site Naoshima)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/calendar/monthly.html",
+      "en": "https://benesse-artsite.jp/en/calendar/monthly.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "撮影について",
+      "en": "Photography rules"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/photography.html",
+      "en": "https://benesse-artsite.jp/en/photography.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "2027年1月12日〜3月19日は休館",
+      "en": "Closed 12 January–19 March 2027"
+     },
+     "text": {
+      "ja": "地中美術館はメンテナンスのため、2027年1月12日（火）から3月19日（金）まで休館します。この時期は「9:20の高速船で」のコースで、地中美術館を外して回ってください。",
+      "en": "Chichu Art Museum closes for maintenance from Tuesday 12 January to Friday 19 March 2027. In that period, use the 9:20 fast-boat course and leave Chichu out."
+     },
+     "from": "2026-11-29",
+     "to": "2027-03-19",
+     "url": "https://benesse-artsite.jp/news/20260525-3518.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜17:00（最終入館16:00）",
+       "en": "10:00–17:00 (last entry 16:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "オンライン 平日2,500円・土日祝2,700円",
+       "en": "Online ¥2,500 weekdays, ¥2,700 weekends"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら翌日）。2027年1月12日〜3月19日",
+       "en": "Mondays (Tue after a holiday). 12 Jan–19 Mar 2027"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休館はベネッセアートサイト直島の公式サイトで確かめました（2026年11月29日）。",
+     "en": "Hours, fees and closures from Benesse Art Site Naoshima’s website (29 November 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "chichu-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg"
+     }
+    },
+    {
+     "file": "chichu-w2.jpg",
+     "credit": {
+      "author": "Nissy-KITAQ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoshima_Monet_garden.JPG"
+     }
+    },
+    {
+     "file": "chichu-w3.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Near_Chichu_Art_Museum_%286903506084%29.jpg"
+     }
+    },
+    {
+     "file": "chichu-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Chichu_art_museum01s2560.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "bhm",
+   "name": {
+    "ja": "ベネッセハウス ミュージアムと、李禹煥美術館・ヴァレーギャラリー",
+    "en": "Benesse House Museum, Lee Ufan Museum and Valley Gallery"
+   },
+   "kind": {
+    "ja": "海辺の美術館・カフェ",
+    "en": "Seaside museums and café"
+   },
+   "blurb": {
+    "ja": "海を見下ろす丘の上の、美術館とホテルがひとつになった建物。浜辺や庭にも作品が置かれ、草間彌生の黄色い「南瓜」もこのあたりの海辺にあります。",
+    "en": "A museum and hotel in one building on a hill above the sea. Works are set along the beach and in the gardens too, including Yayoi Kusama’s yellow “Pumpkin” on the shore nearby."
+   },
+   "lat": 34.44524,
+   "lng": 133.99073,
+   "text": {
+    "ja": "ベネッセハウス ミュージアムと、李禹煥美術館・ヴァレーギャラリー\n\n地中美術館16:00発のシャトルバスでミュージアム下へ（16:04着）。ミュージアムは21:00まで開いています。つつじ荘17:57発の町営バスに乗るので、つつじ荘まで歩くなら17:35ごろ出ます（15〜20分。冬は暗いので明かりを）。歩きたくない日は17:14のシャトルバス（その日の最終）でつつじ荘へ。宮浦港18:10着。李禹煥美術館は最終入館16:30なので、このコースでは外しています。\n\n・ベネッセハウス ミュージアムは1992年に開館（安藤忠雄の設計）。8:00〜21:00（最終入館20:00）、年中無休。オンライン1,300円・窓口1,500円、15歳以下無料。同じ券で、谷間に建つ小さなヴァレーギャラリー（9:30〜16:00、最終入館15:30）にも入れます。\n・お昼は、ミュージアム2階のミュージアムカフェ（10:00〜17:00、ラストオーダー16:30、年中無休、予約なし）。パニーニやパスタ、ピザがあり、窓の外は瀬戸内海です。\n・李禹煥（リ・ウファン）美術館は、地中美術館から坂を下りた谷にあります。10:00〜17:00（最終入館16:30）、月曜休み、オンライン1,200円・窓口1,400円。\n・場内の無料シャトルバスは、つつじ荘・ベネッセハウス ミュージアム下・李禹煥美術館とヴァレーギャラリー前・地中美術館を結んでいます（月曜は運休）。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：16:05〜17:35",
+    "en": "Benesse House Museum, Lee Ufan Museum and Valley Gallery\n\nTake the 16:00 shuttle from Chichu to the museum stop (16:04). The museum is open until 21:00. You need the 17:57 town bus from Tsutsujiso, so leave around 17:35 if you walk there (15–20 min; it’s dark in winter, so bring a light), or ride the 17:14 shuttle, the last of the day. You reach Miyanoura at 18:10. The Lee Ufan Museum’s last entry is 16:30, so it isn’t on this course.\n\n• Benesse House Museum opened in 1992 (designed by Tadao Ando). 8:00–21:00 (last entry 20:00), open every day. Online ¥1,300, counter ¥1,500, free for 15 and under. The same ticket covers Valley Gallery, a small building in the valley (9:30–16:00, last entry 15:30).\n• For lunch, the Museum Café on the museum’s 2nd floor (10:00–17:00, last order 16:30, open daily, no bookings) has panini, pasta and pizza, with the Inland Sea outside the windows.\n• The Lee Ufan Museum sits in the valley below Chichu. 10:00–17:00 (last entry 16:30), closed Mondays, online ¥1,200, counter ¥1,400.\n• The free shuttle bus links Tsutsujiso, Benesse House Museum, the Lee Ufan Museum / Valley Gallery stop and Chichu (not on Mondays).\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 16:05–17:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ベネッセハウス ミュージアム",
+      "en": "Benesse House Museum"
+     },
+     "lat": 34.44524,
+     "lng": 133.99073,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%8D%E3%83%83%E3%82%BB%E3%83%8F%E3%82%A6%E3%82%B9%20%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+     "label": {
+      "ja": "李禹煥美術館",
+      "en": "Lee Ufan Museum"
+     },
+     "lat": 34.44909,
+     "lng": 133.9887,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A6%B9%E7%85%A5%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ベネッセハウス ミュージアム",
+      "en": "Benesse House Museum"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/benessehouse-museum.html",
+      "en": "https://benesse-artsite.jp/en/art/benessehouse-museum.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "李禹煥美術館",
+      "en": "Lee Ufan Museum"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/lee-ufan.html",
+      "en": "https://benesse-artsite.jp/en/art/lee-ufan.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ミュージアムカフェ",
+      "en": "Museum Café"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/stay/benessehouse/restaurant.html",
+      "en": "https://benesse-artsite.jp/stay/benessehouse/restaurant.html"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "場内無料シャトルバス時刻表（PDF）",
+      "en": "Free shuttle bus timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf",
+      "en": "https://benesse-artsite.jp/stay/FreeBus_timetable_jp.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月19日は13時まで",
+      "en": "19 December: open until 13:00"
+     },
+     "text": {
+      "ja": "李禹煥美術館は2026年12月19日（土）だけ、10:00〜13:00（最終入館12:30）です。",
+      "en": "On Saturday 19 December 2026 only, the Lee Ufan Museum is open 10:00–13:00 (last entry 12:30)."
+     },
+     "from": "2026-12-10",
+     "to": "2026-12-19",
+     "url": "https://benesse-artsite.jp/news/20261009-3632.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ミュージアム8:00〜21:00、李禹煥美術館10:00〜17:00",
+       "en": "Museum 8:00–21:00; Lee Ufan Museum 10:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "ミュージアム オンライン1,300円、李禹煥美術館 オンライン1,200円",
+       "en": "Museum ¥1,300 online; Lee Ufan Museum ¥1,200 online"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "ミュージアムは年中無休、李禹煥美術館は月曜",
+       "en": "Museum: open daily. Lee Ufan Museum: Mondays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金はベネッセアートサイト直島の公式サイトで確かめました。歩く時間は地図の距離からの目安です。",
+     "en": "Hours and fees from Benesse Art Site Naoshima’s website; walking times are estimates from map distances."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "bhm-w1.jpg",
+     "credit": {
+      "author": "Renate Hano",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Benesse_Art_Museum.jpg"
+     }
+    },
+    {
+     "file": "bhm-w2.jpg",
+     "credit": {
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Benesse_House_Beach_2025.JPG"
+     }
+    },
+    {
+     "file": "bhm-w3.jpg",
+     "credit": {
+      "author": "Joi Ito",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Benesse_House_beach%2C_Naoshima_island_-_Jul_23%2C_2009.jpg"
+     }
+    },
+    {
+     "file": "bhm-w4.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Benesse_Art_House_%286900628038%29.jpg"
+     }
+    },
+    {
+     "file": "bhm-w5.jpg",
+     "credit": {
+      "author": "shoyanishikawa from Japan",
+      "license": "CC BY 2.1 jp",
+      "page": "https://commons.wikimedia.org/wiki/File:View_west_from_Naoshima%2C_-15_Aug._2010_a.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "kaeri",
+   "name": {
+    "ja": "宮浦港から高松へ（直島銭湯「I♥湯」）",
+    "en": "Back to Takamatsu from Miyanoura (I♥湯 bathhouse)"
+   },
+   "kind": {
+    "ja": "港・銭湯",
+    "en": "Port and bathhouse"
+   },
+   "blurb": {
+    "ja": "帰りの船の前に、港のすぐそばの直島銭湯へ。大竹伸朗が手がけた、本当に入浴できる銭湯です。",
+    "en": "Before your boat, stop at the bathhouse by the port: a real public bath created by the artist Shinro Ohtake."
+   },
+   "lat": 34.45799,
+   "lng": 133.97513,
+   "text": {
+    "ja": "宮浦港から高松へ（直島銭湯「I♥湯」）\n\n宮浦港18:10着。港のそばの直島銭湯で温まり、19:45の高速船（現金のみ）で高松20:15着。晩ごはんは高松で。\n\n・帰りの船は、フェリーが宮浦発14:20・17:00（高松15:20・18:00着）、高速船が19:45（高松20:15着、現金のみ1,590円）。17:00のフェリーを逃すと、その日は19:45の高速船だけです。\n・直島銭湯「I♥湯」は13:00〜21:00（最終受付20:30）、月曜休み、660円（15歳以下310円）。支払いは現金・クレジットカード・電子決済。土日祝の13:00〜15:50は浴室の見学会の時間です。船の時間の前後は混みます。\n・公式の「入浴のお願い」にタトゥーについての記載はありません（要確認）。水着では入れません。\n・高松に戻ったら、晩ごはんは「高松の1日」のマップの瓦町へ（骨付鳥の一鶴は23:00まで）。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ出発時間：19:45の高速船（高松20:15着）",
+    "en": "Back to Takamatsu from Miyanoura (I♥湯 bathhouse)\n\nBack at Miyanoura at 18:10. Warm up at the bathhouse by the port and take the 19:45 fast boat (cash only) to Takamatsu (20:15). Dinner in Takamatsu.\n\n• Boats home: ferries leave Miyanoura at 14:20 and 17:00 (Takamatsu 15:20 / 18:00), and the fast boat at 19:45 (Takamatsu 20:15, ¥1,590, cash only). Miss the 17:00 ferry and the 19:45 fast boat is the only one left that day.\n• Naoshima Bath “I♥湯” is open 13:00–21:00 (last entry 20:30), closed Mondays, ¥660 (15 and under ¥310). Cash, cards and e-payments accepted. On weekends and holidays, 13:00–15:50 is set aside for viewing the baths. It gets busy around boat times.\n• The official bathing rules say nothing about tattoos (please check). No swimsuits in the bath.\n• Back in Takamatsu, head to Kawaramachi for dinner (see the Takamatsu map; Ikkaku is open until 23:00).\n• Photos by other photographers (credited on each photo).\n\nRecommended departure time: 19:45 fast boat (Takamatsu 20:15)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "直島銭湯「I♥湯」",
+      "en": "Naoshima Bath I♥湯"
+     },
+     "lat": 34.45799,
+     "lng": 133.97513,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%9B%B4%E5%B3%B6%E9%8A%AD%E6%B9%AF%20I%E2%99%A5%E6%B9%AF"
+    },
+    {
+     "label": {
+      "ja": "宮浦港（海の駅なおしま）",
+      "en": "Miyanoura Port"
+     },
+     "lat": 34.45635,
+     "lng": 133.97414,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E3%81%AE%E9%A7%85%E3%81%AA%E3%81%8A%E3%81%97%E3%81%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "四国汽船 高松－宮浦（時刻・運賃・運航状況）",
+      "en": "Shikoku Kisen Takamatsu–Miyanoura (times, fares)"
+     },
+     "url": {
+      "ja": "https://shikokukisen.com/takamatsu-miyanoura/",
+      "en": "https://shikokukisen.com/en/takamatsu-miyanoura/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "直島銭湯「I♥湯」",
+      "en": "Naoshima Bath I♥湯"
+     },
+     "url": {
+      "ja": "https://benesse-artsite.jp/art/naoshimasento.html",
+      "en": "https://benesse-artsite.jp/en/art/naoshimasento.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高松の1日（マップ）",
+      "en": "A day in Takamatsu (map)"
+     },
+     "url": {
+      "ja": "../takamatsu/",
+      "en": "../takamatsu/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "boat",
+      "text": {
+       "ja": "宮浦発 フェリー14:20・17:00、高速船19:45",
+       "en": "From Miyanoura: ferry 14:20, 17:00; fast boat 19:45"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "直島銭湯13:00〜21:00（月曜休み）",
+       "en": "Bathhouse 13:00–21:00 (closed Mon)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "直島銭湯660円",
+       "en": "Bathhouse ¥660"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "船は四国汽船、銭湯はベネッセアートサイト直島の公式サイトで確かめました。",
+     "en": "Boats from Shikoku Kisen; the bathhouse from Benesse Art Site Naoshima."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "kaeri-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyanoura_port10bs.jpg"
+     }
+    },
+    {
+     "file": "kaeri-w2.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:With_the_Seto_Ohashi_bridge_%287046731871%29.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

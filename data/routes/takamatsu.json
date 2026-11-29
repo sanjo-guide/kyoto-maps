@@ -1,0 +1,1402 @@
+{
+ "id": "takamatsu",
+ "course": "late",
+ "_note": "高松の1日（高松駅のまわりのホテルから。takamatsu/ のページ専用。形は eizan-line.json と同じ）。「9時ごろに出発」（どの曜日でも）。めりけんや8:45→玉藻公園→ことでん10:15→栗林公園→JR12:48→屋島→わら家・四国村→バス15:15→山上→16:54の最終→ことでん17:09→瓦町（一鶴）→シンボルタワー→赤灯台20:30ごろ。写真はオーナーの写真（栗林公園・シンボルタワー・めりけんや・高松駅・アーケード）と、玉藻公園・四国村・屋島・赤灯台は Wikimedia Commons（一覧は scripts/takamatsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_takamatsu_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 3,
+   "area": {
+    "ja": "高松駅のまわり",
+    "en": "Around Takamatsu Station"
+   },
+   "title": {
+    "ja": "朝うどんと、海の水のお堀",
+    "en": "Udon breakfast and the seawater moats"
+   }
+  },
+  {
+   "first": 4,
+   "last": 4,
+   "area": {
+    "ja": "栗林公園",
+    "en": "Ritsurin Garden"
+   },
+   "title": {
+    "ja": "大名庭園を歩く",
+    "en": "A walk through the lord’s garden"
+   }
+  },
+  {
+   "first": 5,
+   "last": 6,
+   "area": {
+    "ja": "屋島",
+    "en": "Yashima"
+   },
+   "title": {
+    "ja": "ふもとの古い村と、平らな山の上",
+    "en": "The old village below and the flat summit above"
+   }
+  },
+  {
+   "first": 7,
+   "last": 9,
+   "area": {
+    "ja": "夜の高松",
+    "en": "Takamatsu at night"
+   },
+   "title": {
+    "ja": "骨付鳥、29階の夜景、赤い灯台",
+    "en": "Roast chicken, the 29th-floor view and the red lighthouse"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 7
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ（全部）。高松駅は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "defaultPicks": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "四国村に行かない日（火曜など）は、栗林公園の吹上亭でお昼まで済ませて、JR栗林公園北口14:21発→屋島14:31着、JR屋島駅15:05発のバスで山上へ（15:23着）。",
+     "en": "Skipping Shikoku-mura (e.g. on a Tuesday)? Have lunch at Fukiage-tei in the garden, take JR from Ritsurin-koen Kitaguchi at 14:21 (Yashima 14:31) and the 15:05 bus from JR Yashima Station (summit 15:23)."
+    }
+   },
+   {
+    "spot": 7,
+    "rule": {
+     "none": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "屋島に行かない日は、四国村のあと琴電屋島駅からことでん志度線で瓦町へ（16分、320円）。",
+     "en": "Not going up Yashima? From Shikoku-mura walk to Kotoden-Yashima and ride the Shido Line to Kawaramachi (16 min, ¥320)."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/takamatsu/",
+ "sources": [
+  {
+   "what": "ことでん 高松築港→栗林公園（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E6%9D%BE%E7%AF%89%E6%B8%AF&to=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92&y=2026&m=12&d=03&hh=09&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "琴平線 毎時0・15・30・45分発、7分、IC 250円（10:15→10:22、10:45→10:52）。12/5（土）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR 栗林公園北口→屋島（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92%E5%8C%97%E5%8F%A3&to=%E5%B1%8B%E5%B3%B6&y=2026&m=12&d=03&hh=12&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "高徳線 12:48→12:58、13:48→13:58、14:21→14:31、IC 280円。12/5（土）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ことでん 琴電屋島→瓦町（木曜・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%90%B4%E9%9B%BB%E5%B1%8B%E5%B3%B6&to=%E7%93%A6%E7%94%BA&y=2026&m=12&d=03&hh=17&m1=0&m2=3&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "志度線 17:09→17:25、17:33→17:49、18:45→19:01、19:09→19:25、16分、IC 320円。12/5（土）も同じ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ことでん 瓦町→高松築港",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E7%93%A6%E7%94%BA&to=%E9%AB%98%E6%9D%BE%E7%AF%89%E6%B8%AF&y=2026&m=12&d=03&hh=20&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "20:07→20:11（長尾線）、20:08→20:13（琴平線）、IC 230円。12/4（金）20:53・20:55発もあり",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR 屋島→高松（参考）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%B1%8B%E5%B3%B6&to=%E9%AB%98%E6%9D%BE%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&y=2026&m=12&d=03&hh=17&m1=1&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "高徳線 17:22→17:37、17:44→18:01、280円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "屋島山上シャトルバス 時刻表（2026年7月18日改正）",
+   "url": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/img/image.jpg",
+   "saw": "毎日：JR屋島駅9:29・10:41・11:53・13:53・15:05・16:17発（琴電屋島は8分後、四國村は10分後）→山上9:47・10:59・12:11・14:11・15:23・16:35。山上発10:06・11:18・13:18・14:30・15:42・16:54（琴電屋島17:02、JR屋島17:11）。金・土・祝前日（やしまーる休館日は運休）：琴電屋島18:01・18:49・19:41・20:29発、山上発18:30・19:20・20:10・21:06（琴電屋島18:38・19:28・20:18・21:14）。土日祝・夏休み・冬休み（12/25〜1/7）：高松駅⑦のりば9:43・11:13・14:03・17:12発、山上発10:29・12:06・15:18・19:44（高松駅11:00・12:37・15:49・20:15）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "屋島山上シャトルバス（高松駅直通便）",
+   "url": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/index.html",
+   "saw": "運行日 土曜・日曜・祝日、夏休み（7/18〜8/31）、冬休み（12/25〜1/7）。1日4往復",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "屋島山上シャトルバス 運賃表（2026年7月18日改定）",
+   "url": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/img/yashimashuttlefare.pdf",
+   "saw": "JR屋島駅・琴電屋島・四國村→屋島山上 200円、高松駅→屋島山上 600円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "屋島の観光マップ（ことでんバスのページ）",
+   "url": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/img/image5.jpg",
+   "saw": "獅子の霊巌・やしまーる・屋島寺（84番札所）・屋嶋城。新屋島水族館は2027年春ごろリニューアルオープン予定。ボランティアガイド詰所は土日10〜15時（夏季・冬季休業あり）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "やしまーる（香川県観光協会）",
+   "url": "https://www.my-kagawa.jp/point/4144",
+   "saw": "9:00〜17:00（金曜・土曜・祝前日は21:00まで）、火曜休み（祝日なら翌平日）、無料（パノラマアート作品は高校生以上1,000円）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "栗林公園 利用案内（公式）",
+   "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide",
+   "saw": "年中無休。開園 12月・1月7:00〜17:00、2月7:00〜17:30、3月6:30〜18:00、4・5月5:30〜18:30、6〜8月5:30〜19:00、9月5:30〜18:30、10月6:00〜17:30、11月6:30〜17:00。大人500円・小人170円。1/1・3/16・12/3は無料。コインロッカー東門30・北門6（200〜400円）。英語の定時ガイド 毎月第1・2日曜（7・8月を除く）10:30",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "栗林公園 お土産・休憩・お食事処（公式）",
+   "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/foods",
+   "saw": "掬月亭 9:00〜16:30（受付16:00）、抹茶付き大人800円。吹上亭8:30〜17:00（本場讃岐うどん・焼きだんご）、小松亭9:00〜16:30（不定休）。Café de Ritsurin 10:00〜16:00・月曜休み。花園亭 朝粥7:00〜10:00（LO9:30・要予約）1,300円〜",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "栗林公園 南湖周遊和船（公式）",
+   "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/wasen",
+   "saw": "大人850円・小人420円、約30分、定員6名。当日券は8:30から乗船券売場。予約は利用月の前月1日から前日まで（電話087-833-7413・ホームページ）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "栗林公園 アクセス（公式）",
+   "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/access",
+   "saw": "JR栗林公園北口駅から徒歩3分、ことでん栗林公園駅から徒歩7分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "玉藻公園（香川県観光協会）",
+   "url": "https://www.my-kagawa.jp/point/285",
+   "saw": "西門 12・1月7:00〜17:00、2月7:00〜17:30、3月6:30〜18:00、4・5月5:30〜18:30、6〜8月5:30〜19:00、9月5:30〜18:30、10月6:00〜17:30、11月6:30〜17:00。東門 10〜3月8:30〜17:00、4〜9月7:00〜18:00。休み12/29〜31。入園料300円、鯛のエサやり100円。JR高松駅から徒歩約3分、ことでん築港駅からすぐ",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "四国村ミウゼアム 入村案内（公式）",
+   "url": "https://www.shikokumura.or.jp/information/",
+   "saw": "9:30〜17:00（入村受付16:30まで）、火曜休み（祝休日なら翌日）。大人2,200円、大学生1,000円、高校・中学生600円、小学生以下無料。現金・クレジットカード・電子マネー・コード決済",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "四国村ミウゼアム アクセス（公式）",
+   "url": "https://www.shikokumura.or.jp/access/",
+   "saw": "ことでん志度線 琴電屋島駅から徒歩5分、JR屋島駅から徒歩10分。屋島山上シャトルバス「四國村」バス停から徒歩すぐ、山上まで約8分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ざいごうどん 本家わら家（四国村）",
+   "url": "https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/",
+   "saw": "9:30〜17:30（ラストオーダー17:00）、年中無休（臨時休業・時間短縮あり）。江戸末期の茅葺きの農家",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "高松シンボルタワー 展望スペース（マリタイムプラザ高松）",
+   "url": "https://maripla.jp/space/",
+   "saw": "タワー棟29階、入場無料、10:00〜20:00。休業日も29階エレベーターホールから西側が見られる。ホール棟8階屋上広場も無料（悪天候・強風の日は閉鎖）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "めりけんや 高松駅前店（公式）",
+   "url": "https://merikenya.com/index.php/merikenyashop",
+   "saw": "高松市西の丸町6-20、全日7:00〜20:00",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "骨付鳥 一鶴 営業案内（2026年11月17日現在）",
+   "url": "https://www.ikkaku.co.jp/timetable.pdf",
+   "saw": "高松店（鍛冶屋町4-11、087-823-3711）：平日17〜23時、土日祝11〜23時。定休日 11/10・17・24、12/1・8・15（火）、12/21（月）・12/31は休業。ラストオーダーは閉店30分前。緑の期間（土日祝・年末年始）は予約を受けず来店順",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "仏生山温泉 天平湯（公式）",
+   "url": "https://busshozan.com/",
+   "saw": "平日11:00〜24:00、土日祝9:00〜24:00、最終受付23:00、火曜休み（祝日なら翌日）、大人700円。ことでん仏生山駅から東へ徒歩10分。タトゥーについての記載なし",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "赤灯台（香川県 高松港管理事務所）",
+   "url": "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st2.html",
+   "saw": "サンポート高松のシンボルの赤灯台、愛称「せとしるべ」は世界初のガラス灯台",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "ICOCAの相互利用他社等一覧（2026年3月14日時点）",
+   "url": "https://www.jr-odekake.net/icoca/pdf/area_icoca.pdf",
+   "saw": "ICOCAエリアに四国旅客鉄道・高松琴平電気鉄道・ことでんバスが入っている",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "JR四国 ICOCAのご利用可能エリア",
+   "url": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+   "saw": "高松〜屋島駅間は表記の駅のみ利用可。地図に栗林公園北口・栗林・屋島",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（高松）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3812.html",
+   "saw": "12/1 16:54、12/15 16:55、12/31 17:04",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "日の入り（高松）6月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s3806.html",
+   "saw": "6/1 19:11、6/15 19:17、6/30 19:20",
+   "checked": "2026-11-29"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "eki",
+   "name": {
+    "ja": "高松駅（出発）",
+    "en": "Takamatsu Station (start)"
+   },
+   "kind": {
+    "ja": "駅・港（JR、ことでん高松築港駅、島への船）",
+    "en": "Station and port (JR, Kotoden Takamatsu-Chikko, island ferries)"
+   },
+   "blurb": {
+    "ja": "駅のまわりに、うどん屋、海の水を引いたお堀のお城の跡、29階の無料の展望スペース、島への船の乗り場が、歩いて5分ほどでまとまっています。",
+    "en": "Around the station, within about five minutes’ walk: an udon shop, a castle whose moats are filled from the sea, a free 29th-floor viewing floor and the ferries to the islands."
+   },
+   "lat": 34.3505,
+   "lng": 134.0466,
+   "text": {
+    "ja": "高松駅（出発）\n\nどの曜日でも回れる1日です（火曜は四国村が休み）。朝は駅前で朝うどん、海水のお堀の玉藻公園、ことでんで栗林公園。昼から屋島へ渡って、茅葺きの家でうどん、四国村、山上の展望台。夜は瓦町で骨付鳥、29階の夜景、赤く光る灯台。\n\n・このマップは、高松駅のまわりのホテルに泊まって、9時ごろに出る1日です。駅前から高松港（直島などへの船）までは歩いて5分。直島の1日は別のマップにあります。\n・JR（高松〜栗林公園北口〜屋島）、ことでんの電車とバスは、交通系ICカード（ICOCA・Suica など）で乗れます。屋島山上へのシャトルバスもことでんバスです。\n・ことでん（高松琴平電気鉄道）の高松築港駅は、玉藻公園のお堀のすぐ横。栗林公園へも、屋島のふもとへも、瓦町（夜の繁華街）へも、ことでんが便利です。\n・火曜は四国村・やしまーる・一鶴が休みになりやすいので、行く日を選べるなら火曜以外に。\n・写真は2025年9月と2026年9月。\n\nおすすめ出発時間：8:45",
+    "en": "Takamatsu Station (start)\n\nA day that works on any day of the week (Shikoku-mura is closed on Tuesdays). Morning: udon by the station, the seawater moats of Tamamo Park and Kotoden to Ritsurin Garden. Afternoon: over to Yashima for udon in a thatched farmhouse, Shikoku-mura and the summit viewpoints. Evening: chicken in Kawaramachi, the night view from the 29th floor and the glowing red lighthouse.\n\n• This map is a day from a hotel near Takamatsu Station, leaving around 9. Takamatsu Port, with ferries to Naoshima and other islands, is five minutes’ walk away; Naoshima has its own map.\n• JR (Takamatsu – Ritsurin-koen Kitaguchi – Yashima) and Kotoden trains and buses all take IC cards such as ICOCA and Suica. The shuttle bus up Yashima is a Kotoden bus too.\n• Kotoden’s Takamatsu-Chikko Station is right beside the moat of Tamamo Park. Kotoden is the easy way to Ritsurin Garden, to the foot of Yashima and to Kawaramachi, the evening district.\n• Shikoku-mura, Yashimaru and Ikkaku tend to close on Tuesdays, so pick another day if you can.\n• Photos from September 2025 and September 2026.\n\nRecommended departure time: 8:45"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR高松駅",
+      "en": "JR Takamatsu Station"
+     },
+     "lat": 34.3505,
+     "lng": 134.0466,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%AB%98%E6%9D%BE%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "ことでん 高松築港駅",
+      "en": "Kotoden Takamatsu-Chikko Station"
+     },
+     "lat": 34.35073,
+     "lng": 134.04949,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E6%9D%BE%E7%AF%89%E6%B8%AF%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "ことでん 乗換検索",
+      "en": "Kotoden route search (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html",
+      "en": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR四国 ICカードが使える駅",
+      "en": "JR Shikoku IC card stations (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+      "en": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "ICOCAが使える会社の一覧（PDF）",
+      "en": "Where ICOCA works (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-odekake.net/icoca/pdf/area_icoca.pdf",
+      "en": "https://www.jr-odekake.net/icoca/pdf/area_icoca.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "火曜は休みが重なります",
+      "en": "Tuesdays: several places close"
+     },
+     "text": {
+      "ja": "四国村ミウゼアム・やしまーる（屋島山上）・仏生山温泉は火曜が休み（祝日なら翌日など）。一鶴 高松店も火曜が定休日の週が多いです。火曜は四国村を外して、栗林公園をゆっくり回るのがおすすめです。",
+      "en": "Shikoku-mura, Yashimaru on Yashima and Busshozan Onsen close on Tuesdays (the next day if Tuesday is a holiday), and Ikkaku’s Takamatsu branch is usually closed on Tuesdays too. On a Tuesday, skip Shikoku-mura and take your time in Ritsurin Garden instead."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.shikokumura.or.jp/information/"
+    }
+   ],
+   "info": {
+    "rows": [],
+    "cash": false,
+    "tip": {
+     "ja": "ICカードはJR四国のICOCAエリアのページ（高松〜屋島間は栗林公園北口・栗林・屋島だけ）と、JR西日本のICOCAの約款の「相互利用他社等一覧」（2026年3月14日時点）で確かめました。",
+     "en": "IC card coverage checked on JR Shikoku’s ICOCA area page (between Takamatsu and Yashima only Ritsurin-koen Kitaguchi, Ritsurin and Yashima) and JR West’s list of ICOCA partner operators (as of 14 March 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "eki-1.jpg",
+    "eki-2.jpg",
+    "eki-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "merikenya",
+   "name": {
+    "ja": "めりけんや 高松駅前店（朝うどん）",
+    "en": "Merikenya Takamatsu Ekimae (udon breakfast)"
+   },
+   "kind": {
+    "ja": "さぬきうどん（セルフ）",
+    "en": "Sanuki udon (self-service)"
+   },
+   "blurb": {
+    "ja": "駅の東、黄色い壁に筆文字の「さぬきうどん」。朝7時から開いているので、出かける前の朝ごはんに。",
+    "en": "East of the station, the yellow wall with “Sanuki udon” in brush letters. Open from 7 am, so it makes a good breakfast before you set out."
+   },
+   "lat": 34.34985,
+   "lng": 134.04755,
+   "text": {
+    "ja": "めりけんや 高松駅前店（朝うどん）\n\nホテルを出たら、まず朝うどん。朝7時から開いています。ホテルで朝ごはんを食べる人は外してください。\n\n高松に着いてすぐ、または帰りの電車の前に、私が寄るお店です。\n\n・セルフのお店です。①お盆を取る ②うどんの種類と、小・大・特大、温かい・冷たいを伝える ③お皿を取って、好きな天ぷらをのせる ④レジで払う、の順番。店内に英語・中国語・韓国語の注文の説明があります。釜あげ・釜玉などは、ゆでるのに少し時間がかかります。\n・初めてなら、冷たい「ぶっかけ」か「かけ」の小に、天ぷらを1つ。小でもしっかり1玉あります。夏は、すだちをのせた冷たいうどんがおすすめです。\n・毎日7:00〜20:00。住所は高松市西の丸町6-20。値段は変わるので店頭のメニューで確かめてください（2026年9月は、かけうどんの小が300円台でした）。\n・写真は2023年8月、2025年9月、2026年9月。\n\nおすすめ訪問時間：8:45〜9:15",
+    "en": "Merikenya Takamatsu Ekimae (udon breakfast)\n\nStart with udon for breakfast; it opens at 7. Skip it if you’re eating at your hotel.\n\nI stop here as soon as I arrive in Takamatsu, or before the train home.\n\n• It’s self-service: (1) take a tray, (2) order your udon type, size (small, large, extra large) and hot or cold, (3) take a plate and pick tempura, (4) pay at the till. There are ordering instructions in English, Chinese and Korean. Kamaage and kamatama take a little longer to cook.\n• First time? A small cold bukkake or kake with one piece of tempura. A small is a full portion of noodles. In summer, try the cold udon with sudachi citrus.\n• Open daily 7:00–20:00, at 6-20 Nishinomaru-cho. Prices change, so check the menu at the counter (a small kake was in the ¥300s in September 2026).\n• Photos from August 2023, September 2025 and September 2026.\n\nRecommended visit time: 8:45–9:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "めりけんや 高松駅前店",
+      "en": "Merikenya Takamatsu Ekimae"
+     },
+     "lat": 34.34985,
+     "lng": 134.04755,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%82%8A%E3%81%91%E3%82%93%E3%82%84%20%E9%AB%98%E6%9D%BE%E9%A7%85%E5%89%8D%E5%BA%97"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "めりけんや 高松駅前店（店舗案内）",
+      "en": "Merikenya Takamatsu Ekimae (Japanese)"
+     },
+     "url": {
+      "ja": "https://merikenya.com/index.php/merikenyashop",
+      "en": "https://merikenya.com/index.php/merikenyashop"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "毎日7:00〜20:00",
+       "en": "Daily 7:00–20:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間はめりけんやの公式サイトで確かめました（2026年11月29日）。",
+     "en": "Hours from Merikenya’s website (checked 29 November 2026)."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "merikenya-1.jpg",
+    "merikenya-2.jpg",
+    "merikenya-3.jpg",
+    "merikenya-4.jpg",
+    "merikenya-5.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "tamamo",
+   "name": {
+    "ja": "玉藻公園（たまもこうえん）・高松城跡",
+    "en": "Tamamo Park (Takamatsu Castle ruins)"
+   },
+   "kind": {
+    "ja": "城跡・庭園",
+    "en": "Castle ruins and garden"
+   },
+   "blurb": {
+    "ja": "海のすぐそばに建てられた「水城（みずじろ）」。お堀には今も瀬戸内海の海水が引きこまれ、鯛が泳いでいます。",
+    "en": "A “water castle” built right by the sea. Its moats are still fed with seawater from the Inland Sea, and sea bream swim in them."
+   },
+   "lat": 34.3505,
+   "lng": 134.0513,
+   "text": {
+    "ja": "玉藻公園（たまもこうえん）・高松城跡\n\nめりけんやから西門まで歩いて3分。12・1月も7:00から開いています。帰りはことでん高松築港駅がお堀のすぐ横です。\n\n・天守は残っていませんが、江戸時代の月見櫓（つきみやぐら）と艮櫓（うしとらやぐら）、石垣、お堀が残っています。松の庭に囲まれた大正時代の御殿、披雲閣（ひうんかく）も見どころです。\n・お堀の鯛にエサをやれます（100円、くじ付き）。お堀の横を、ことでんの電車が走っていきます。\n・西門の開門は季節で変わり、12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。東門は10〜3月が8:30〜17:00、4〜9月が7:00〜18:00。休みは12月29〜31日。入園料300円。\n・JR高松駅から歩いて3分（西門）、ことでん高松築港駅のすぐ横。ひと回りして45分〜1時間。写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：9:20〜10:10",
+    "en": "Tamamo Park (Takamatsu Castle ruins)\n\nThree minutes’ walk to the west gate, which opens at 7:00 even in winter. Kotoden Takamatsu-Chikko Station is right by the moat for the next leg.\n\n• The keep is gone, but the Edo-period Tsukimi and Ushitora turrets, stone walls and moats survive, along with Hiunkaku, a Taisho-era residence set in a pine garden.\n• You can feed the sea bream in the moat (¥100, with a lucky-draw slip). Kotoden trains run right alongside the moat.\n• The west gate’s hours change with the season: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. The east gate opens 8:30–17:00 (Oct–Mar) and 7:00–18:00 (Apr–Sep). Closed 29–31 December. Admission ¥300.\n• Three minutes’ walk from JR Takamatsu Station (west gate), right beside Kotoden Takamatsu-Chikko. Allow 45 minutes to an hour. Photos by other photographers (credited on each photo).\n\nRecommended visit time: 9:20–10:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "玉藻公園 西門",
+      "en": "Tamamo Park (west gate)"
+     },
+     "lat": 34.35,
+     "lng": 134.0493,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%8E%89%E8%97%BB%E5%85%AC%E5%9C%92%20%E8%A5%BF%E9%96%80"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "玉藻公園（香川県観光協会）",
+      "en": "Tamamo Park (Kagawa tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/point/285",
+      "en": "https://www.my-kagawa.jp/point/285"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末の休み",
+      "en": "Year-end closures"
+     },
+     "text": {
+      "ja": "玉藻公園は12月29〜31日が休み。一鶴 高松店は12月31日が休業で、年末年始は予約を受けず来店順です。栗林公園は年中無休、元日は入園無料。",
+      "en": "Tamamo Park closes 29–31 December. Ikkaku’s Takamatsu branch is closed on 31 December and takes no bookings over New Year. Ritsurin Garden is open every day and free on 1 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://www.my-kagawa.jp/point/285"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "西門 12・1月7:00〜17:00（季節で変わる）",
+       "en": "West gate Dec–Jan 7:00–17:00 (changes by season)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "300円",
+       "en": "¥300"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12月29〜31日",
+       "en": "29–31 Dec"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は香川県観光協会の公式サイト（うどん県旅ネット）で確かめました。",
+     "en": "Hours and fees from the Kagawa Tourism Association’s official site."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "tamamo-w1.jpg",
+     "credit": {
+      "author": "先従隗始",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takamatsu_Castle_-_Tamamo_Park_20211125_15.jpg"
+     }
+    },
+    {
+     "file": "tamamo-w2.jpg",
+     "credit": {
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takamatsu_castle_12.JPG"
+     }
+    },
+    {
+     "file": "tamamo-w3.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tamamo-jo_%28Takamatsu_Castle%29_%288825969562%29.jpg"
+     }
+    },
+    {
+     "file": "tamamo-w4.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Takamatsu_Castle_%28Sanuki%29_20170609-3.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "ritsurin",
+   "name": {
+    "ja": "栗林公園（りつりんこうえん）",
+    "en": "Ritsurin Garden"
+   },
+   "kind": {
+    "ja": "大名庭園（国の特別名勝）",
+    "en": "Feudal lord’s garden (Special Place of Scenic Beauty)"
+   },
+   "blurb": {
+    "ja": "紫雲山（しうんざん）を背にした、江戸時代の大名庭園。池と築山、松の間を歩くと、場所ごとに景色が変わります。",
+    "en": "An Edo-period lord’s garden backed by Mt Shiun. Walk between the ponds, hills and pines and the view changes at every turn."
+   },
+   "lat": 34.3295,
+   "lng": 134.04393,
+   "text": {
+    "ja": "栗林公園（りつりんこうえん）\n\nことでん高松築港10:15発で栗林公園駅10:22着（250円）、東門まで歩いて7分。園内を回って北門から出て、JR栗林公園北口12:48発に乗ります。\n\n朱色の偃月橋（えんげつきょう）と、池に面した茶室の掬月亭（きくげつてい）がとくにきれいです。写真は2025年4月1日、桜の季節です。\n\n・掬月亭のお茶席は9:00〜16:30（受付16:00まで）、抹茶とお菓子で大人800円。池を目の前に座れます。\n・南湖を和船でめぐる舟遊び（約30分、大人850円、定員6名）。当日券は8:30から乗船券売場で。前の月の1日から前日まで、電話かホームページで予約できます。\n・園内でお昼なら、偃月橋を渡ったところの吹上亭（ふきあげてい、8:30〜17:00）で讃岐うどん。商工奨励館のCafé de Ritsurin（10:00〜16:00、月曜休み）もあります。\n・開園は日の出から日没ごろまで。12・1月は7:00〜17:00、2月は7:00〜17:30、3月は6:30〜18:00、4・5月は5:30〜18:30、6〜8月は5:30〜19:00、9月は5:30〜18:30、10月は6:00〜17:30、11月は6:30〜17:00。年中無休。入園料は大人500円・小中学生170円。\n・毎月第1・第2日曜日（7・8月を除く）の10:30から、英語の定時ガイド（約60分）があります。\n・荷物は東門（30個）と北門（6個）のコインロッカーへ（200〜400円）。ことでん栗林公園駅から東門まで歩いて7分、北門からJR栗林公園北口駅まで3分。\n\nおすすめ訪問時間：10:30〜12:40",
+    "en": "Ritsurin Garden\n\nTake Kotoden from Takamatsu-Chikko at 10:15 to Ritsurin-koen (10:22, ¥250) and walk 7 minutes to the East Gate. Leave by the North Gate for the 12:48 JR train from Ritsurin-koen Kitaguchi.\n\nThe vermilion Engetsu Bridge and Kikugetsu-tei, the tea house on the pond, are especially beautiful. Photos from 1 April 2025, in cherry-blossom season.\n\n• Tea at Kikugetsu-tei 9:00–16:30 (last entry 16:00): matcha and a sweet for ¥800, sitting right over the pond.\n• A wooden boat takes you round the South Lake (about 30 min, ¥850, six people per boat). Same-day tickets from 8:30 at the boat ticket office; bookings by phone or online from the 1st of the previous month until the day before.\n• For lunch in the garden, Fukiage-tei across Engetsu Bridge (8:30–17:00) serves Sanuki udon. Café de Ritsurin in the Shoko Shoreikan (10:00–16:00, closed Mondays) is another option.\n• Open roughly sunrise to sunset: Dec–Jan 7:00–17:00, Feb 7:00–17:30, Mar 6:30–18:00, Apr–May 5:30–18:30, Jun–Aug 5:30–19:00, Sep 5:30–18:30, Oct 6:00–17:30, Nov 6:30–17:00. Open every day. ¥500 (school-age children ¥170).\n• Free English guided walks (about 60 min) leave at 10:30 on the first and second Sunday of each month (not July or August).\n• Coin lockers at the East Gate (30) and North Gate (6), ¥200–400. Seven minutes’ walk from Kotoden Ritsurin-koen Station to the East Gate; three minutes from the North Gate to JR Ritsurin-koen Kitaguchi.\n\nRecommended visit time: 10:30–12:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "栗林公園 東門",
+      "en": "Ritsurin Garden (East Gate)"
+     },
+     "lat": 34.3293,
+     "lng": 134.0462,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92%20%E6%9D%B1%E9%96%80"
+    },
+    {
+     "label": {
+      "ja": "JR栗林公園北口駅",
+      "en": "JR Ritsurin-koen Kitaguchi Station"
+     },
+     "lat": 34.33403,
+     "lng": 134.04169,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92%E5%8C%97%E5%8F%A3%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "栗林公園 利用案内",
+      "en": "Ritsurin Garden (official)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide",
+      "en": "https://www.my-kagawa.jp/en/ritsurin/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "南湖周遊和船（予約）",
+      "en": "Boat ride (booking, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/wasen",
+      "en": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/wasen"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "園内のお茶席・食事処",
+      "en": "Tea houses and food (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/foods",
+      "en": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/foods"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12月3日は入園無料",
+      "en": "Free entry on 3 December"
+     },
+     "text": {
+      "ja": "香川県民の日（12月3日）・元日・開園記念日（3月16日）は、栗林公園の入園料が無料です。",
+      "en": "Ritsurin Garden is free on Kagawa Prefecture Day (3 December), New Year’s Day and its founding day (16 March)."
+     },
+     "from": "2026-11-29",
+     "to": "2026-12-03",
+     "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "12・1月7:00〜17:00（季節で変わる）",
+       "en": "Dec–Jan 7:00–17:00 (changes by season)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人500円・小中学生170円",
+       "en": "¥500 (children ¥170)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・お茶席・和船は栗林公園の公式サイト（香川県観光協会）で確かめました。",
+     "en": "Hours, fees, tea and boat details from Ritsurin Garden’s official site."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "ritsurin-1.jpg",
+    "ritsurin-2.jpg",
+    "ritsurin-3.jpg",
+    "ritsurin-4.jpg",
+    "ritsurin-5.jpg",
+    "ritsurin-6.jpg",
+    "ritsurin-7.jpg",
+    "ritsurin-8.jpg",
+    "ritsurin-9.jpg",
+    "ritsurin-10.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "shikokumura",
+   "name": {
+    "ja": "四国村ミウゼアムと、わら家のうどん",
+    "en": "Shikoku-mura Museum and Waraya udon"
+   },
+   "kind": {
+    "ja": "野外博物館・うどん",
+    "en": "Open-air museum and udon"
+   },
+   "blurb": {
+    "ja": "屋島のふもとの斜面に、四国の4県から移した古い民家や蔵が並ぶ野外博物館。入口の茅葺きの農家「わら家」で、うどんのお昼を。",
+    "en": "An open-air museum on the slopes at the foot of Yashima, with old farmhouses and storehouses moved here from all four prefectures of Shikoku. Have udon for lunch at Waraya, a thatched farmhouse by the entrance."
+   },
+   "caution": {
+    "ja": "火曜休み・入村は16:30まで",
+    "en": "Closed Tue; last entry 16:30"
+   },
+   "lat": 34.34509,
+   "lng": 134.1096,
+   "text": {
+    "ja": "四国村ミウゼアムと、わら家のうどん\n\nJR栗林公園北口12:48発で屋島12:58着（280円）。歩いて10分で四国村の入口、まずわら家でお昼。四国村を回ったら、15:15のシャトルバスに「四國村」バス停から乗ります。\n\n・四国村ミウゼアムは、四国の4県から移築して復元した33棟の建物が、林の中の坂道に沿って並びます。石段と坂が多いので、歩きやすい靴で。ひと回り1時間〜1時間半。\n・9:30〜17:00（入村受付は16:30まで）、火曜休み（祝休日なら翌日）。大人2,200円、大学生1,000円、高校・中学生600円、小学生以下無料。現金のほか、クレジットカード・電子マネー・コード決済も使えます。\n・ざいごうどん 本家わら家は、江戸時代末期の茅葺きの農家を使ったうどん屋で、9:30〜17:30（ラストオーダー17:00）、年中無休。四国村と同じ駐車場のところにあります。\n・JR屋島駅から歩いて10分、ことでん琴電屋島駅から5分。山上へのシャトルバスは「四國村」バス停から乗れます（山上まで8分、200円）。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：13:10〜15:10（お昼を含む）",
+    "en": "Shikoku-mura Museum and Waraya udon\n\nJR from Ritsurin-koen Kitaguchi at 12:48 to Yashima (12:58, ¥280), then 10 minutes on foot to the museum entrance. Lunch at Waraya first, then the museum, and catch the 15:15 shuttle bus from the Shikoku-mura stop.\n\n• Shikoku-mura Museum has 33 buildings moved here from the four prefectures of Shikoku and rebuilt along woodland paths. There are lots of stone steps and slopes, so wear good shoes. Allow 1 to 1½ hours.\n• 9:30–17:00 (last entry 16:30), closed Tuesdays (the next day if Tuesday is a holiday). Adults ¥2,200, university students ¥1,000, high and junior high ¥600, younger children free. Cash, cards, e-money and QR payments are all accepted.\n• Zaigo Udon Honke Waraya is an udon restaurant in a thatched farmhouse from the late Edo period: 9:30–17:30 (last order 17:00), open every day. It shares its car park with the museum.\n• Ten minutes’ walk from JR Yashima Station, five from Kotoden-Yashima. The shuttle bus up the mountain stops at “Shikoku-mura” (8 minutes to the top, ¥200).\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 13:10–15:10 (including lunch)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "四国村ミウゼアム",
+      "en": "Shikoku-mura Museum"
+     },
+     "lat": 34.34509,
+     "lng": 134.1096,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E5%9B%BD%E6%9D%91%E3%83%9F%E3%82%A6%E3%82%BC%E3%82%A2%E3%83%A0"
+    },
+    {
+     "label": {
+      "ja": "ざいごうどん 本家わら家",
+      "en": "Waraya udon"
+     },
+     "lat": 34.34376,
+     "lng": 134.10824,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%96%E3%81%84%E3%81%94%E3%81%86%E3%81%A9%E3%82%93%20%E6%9C%AC%E5%AE%B6%E3%82%8F%E3%82%89%E5%AE%B6"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "四国村ミウゼアム 入村案内",
+      "en": "Shikoku-mura Museum (visitor info)"
+     },
+     "url": {
+      "ja": "https://www.shikokumura.or.jp/information/",
+      "en": "https://www.shikokumura.or.jp/information/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ざいごうどん 本家わら家",
+      "en": "Waraya udon (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/",
+      "en": "https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "屋島山上シャトルバス（時刻表・運賃）",
+      "en": "Yashima summit shuttle bus (timetable, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/index.html",
+      "en": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "火曜は休みが重なります",
+      "en": "Tuesdays: several places close"
+     },
+     "text": {
+      "ja": "四国村ミウゼアム・やしまーる（屋島山上）・仏生山温泉は火曜が休み（祝日なら翌日など）。一鶴 高松店も火曜が定休日の週が多いです。火曜は四国村を外して、栗林公園をゆっくり回るのがおすすめです。",
+      "en": "Shikoku-mura, Yashimaru on Yashima and Busshozan Onsen close on Tuesdays (the next day if Tuesday is a holiday), and Ikkaku’s Takamatsu branch is usually closed on Tuesdays too. On a Tuesday, skip Shikoku-mura and take your time in Ritsurin Garden instead."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.shikokumura.or.jp/information/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜17:00（入村16:30まで）／わら家9:30〜17:30",
+       "en": "9:30–17:00 (last entry 16:30) / Waraya 9:30–17:30"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人2,200円",
+       "en": "Adults ¥2,200"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝休日なら翌日）。わら家は年中無休",
+       "en": "Tuesdays (next day after a holiday). Waraya: open daily"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金は四国村ミウゼアムの公式サイトで確かめました。",
+     "en": "Hours and fees from the Shikoku-mura Museum website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "shikokumura-w1.jpg",
+     "credit": {
+      "author": "Suikotei",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shikokumura_20100502.jpg"
+     }
+    },
+    {
+     "file": "shikokumura-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Shikokumura06s3200.jpg"
+     }
+    },
+    {
+     "file": "shikokumura-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Shikokumura19s3200.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "yashima",
+   "name": {
+    "ja": "屋島（やしま）山上",
+    "en": "Yashima summit"
+   },
+   "kind": {
+    "ja": "山上の展望台・札所",
+    "en": "Mountain-top viewpoints and temple"
+   },
+   "blurb": {
+    "ja": "高松の東にある、屋根のように平らな形の山。バスで山上に着けば、ほとんど坂のない道で、お寺と海の展望台を回れます。",
+    "en": "The flat, roof-shaped mountain east of Takamatsu. Once the bus drops you on top, almost level paths lead to the temple and the sea viewpoints."
+   },
+   "caution": {
+    "ja": "平日の最終バス16:54",
+    "en": "Last bus down on weekdays 16:54"
+   },
+   "lat": 34.3581,
+   "lng": 134.09863,
+   "text": {
+    "ja": "屋島（やしま）山上\n\n四國村15:15発のシャトルバスで山上15:23着。屋島寺、獅子の霊巌、やしまーるを回ります。12月の日の入りは16時50分台なので、最終バスの前に、傾いた日の差す海が見られます。16:54のバス（平日の最終）で琴電屋島17:02着。\n\n・高さは約290m。源氏と平氏が戦った「屋島の戦い」の場所としても知られています。山上のバス停から歩いてすぐの屋島寺（やしまじ）は、四国八十八ヶ所の84番札所。本堂の横に、大きな狸の石像が並ぶ蓑山大明神（みのやまだいみょうじん）があります。宝物館の時間・料金は要確認です。\n・お寺から西へ歩いて5分ほどの「獅子の霊巌（ししのれいがん）」は、高松の街と瀬戸内海を見下ろす展望台。夕日と夜景でも知られ、素焼きの小さな皿を投げる「かわらけ投げ」ができます。\n・となりの「やしまーる」は、ガラスの回廊がぐるりと続く建物で、歩きながら景色を眺められます。9:00〜17:00（金・土・祝前日は21:00まで）、火曜休み（祝日なら次の平日）、入館無料（パノラマアートは高校生以上1,000円）。\n・シャトルバス（200円）は毎日、JR屋島駅9:29・10:41・11:53・13:53・15:05・16:17発（琴電屋島は8分後、四國村は10分後）。山上発は10:06・11:18・13:18・14:30・15:42・16:54で、16:54が平日の最終です。金・土・祝前日だけは夜の便があり、山上発18:30・19:20・20:10・21:06（琴電屋島まで、やしまーるの休館日は運休）。土日祝と冬休み（12/25〜1/7）・夏休みは、高松駅から直通の便も1日4往復あります（600円）。\n・山上の新屋島水族館は建て替え中で、2027年春ごろに開く予定です。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：15:23〜16:54",
+    "en": "Yashima summit\n\nThe 15:15 shuttle from Shikoku-mura reaches the summit at 15:23. Visit Yashima-ji, Shishi-no-Reigan and Yashimaru. In December the sun sets just before 17:00, so you see the sea in low evening light before the bus. Take the 16:54 bus down (the last on weekdays) to Kotoden-Yashima (17:02).\n\n• About 290 m high, Yashima is also known as the site of the Battle of Yashima between the Genji and Heike clans. A short walk from the bus stop is Yashima-ji, temple no. 84 of the Shikoku 88-temple pilgrimage, with a row of big stone tanuki at Minoyama Daimyojin beside the main hall. Treasure hall hours and fee: please check.\n• About five minutes west of the temple, Shishi-no-Reigan looks down on Takamatsu and the Inland Sea. It is known for sunsets and night views, and you can throw small clay plates (kawarake) off the edge for luck.\n• Next door, Yashimaru is a building with a long glass corridor that curves along the view. 9:00–17:00 (to 21:00 on Fridays, Saturdays and days before holidays), closed Tuesdays (the next weekday after a holiday), free (the panorama artwork is ¥1,000 for high-school age and up).\n• Shuttle buses (¥200) run daily from JR Yashima Station at 9:29, 10:41, 11:53, 13:53, 15:05 and 16:17 (8 minutes later from Kotoden-Yashima, 10 from Shikoku-mura). Buses down leave the summit at 10:06, 11:18, 13:18, 14:30, 15:42 and 16:54; 16:54 is the last on weekdays. On Fridays, Saturdays and days before holidays only, evening buses leave the summit at 18:30, 19:20, 20:10 and 21:06 for Kotoden-Yashima (not on days Yashimaru is closed). At weekends, on holidays and in the school holidays (including 25 Dec–7 Jan) there are also four direct buses a day to and from Takamatsu Station (¥600).\n• The New Yashima Aquarium on the summit is being rebuilt and is due to reopen around spring 2027.\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 15:23–16:54"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "屋島山上（シャトルバスのバス停）",
+      "en": "Yashima summit (shuttle bus stop)"
+     },
+     "lat": 34.3571,
+     "lng": 134.1001,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E5%B3%B6%E5%B1%B1%E4%B8%8A%20%E3%83%90%E3%82%B9%E5%81%9C"
+    },
+    {
+     "label": {
+      "ja": "獅子の霊巌",
+      "en": "Shishi-no-Reigan viewpoint"
+     },
+     "lat": 34.3581,
+     "lng": 134.09863,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%8D%85%E5%AD%90%E3%81%AE%E9%9C%8A%E5%B7%8C"
+    },
+    {
+     "label": {
+      "ja": "屋島寺",
+      "en": "Yashima-ji"
+     },
+     "lat": 34.35668,
+     "lng": 134.10132,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E5%B3%B6%E5%AF%BA"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "屋島山上シャトルバス（時刻表・運賃）",
+      "en": "Yashima summit shuttle bus (timetable, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/index.html",
+      "en": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/index.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "やしまーる（香川県観光協会）",
+      "en": "Yashimaru (Kagawa tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.my-kagawa.jp/point/4144",
+      "en": "https://www.my-kagawa.jp/point/4144"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "屋島の観光マップ（画像）",
+      "en": "Yashima sightseeing map (image, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/img/image5.jpg",
+      "en": "https://www.kotoden.co.jp/publichtm/bus/new/2026/yashima_shuttle7.18/img/image5.jpg"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "JR屋島駅→山上 毎日9:29〜16:17の6本、山上発の最終16:54（金・土・祝前日は21:06）。200円",
+       "en": "JR Yashima → summit: six buses 9:29–16:17 daily; last bus down 16:54 (21:06 Fri, Sat and before holidays). ¥200"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "やしまーる9:00〜17:00（金・土・祝前日は21:00まで）",
+       "en": "Yashimaru 9:00–17:00 (to 21:00 Fri, Sat and before holidays)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "やしまーるは火曜",
+       "en": "Yashimaru: Tuesdays"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスはことでんバスの時刻表（2026年7月18日改正）、やしまーるは香川県観光協会の公式サイトで確かめました。屋島寺の公式サイトは見つからず、宝物館は要確認です。",
+     "en": "Bus times from Kotoden Bus’s timetable (revised 18 July 2026); Yashimaru from the Kagawa Tourism Association. No official site found for Yashima-ji, so the treasure hall is unconfirmed."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "yashima-w1.jpg",
+     "credit": {
+      "author": "ラハール",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt._Yashima.jpg"
+     }
+    },
+    {
+     "file": "yashima-w2.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yashima_and_Takamatsu_3-27_%2825998123744%29.jpg"
+     }
+    },
+    {
+     "file": "yashima-w3.jpg",
+     "credit": {
+      "author": "Reggaeman",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yashimaji_06.JPG"
+     }
+    },
+    {
+     "file": "yashima-w4.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Yashima_tasaburo_tanuki_%28left%29_is_one_of_the_three_famous_tanuki_of_Japan%2C_who_guided_Kobo_Daishi_%28the_founder_of_Shingon_buddhism%29_to_the_top_of_Yashima_among_other_good_deeds._%286480378621%29.jpg"
+     }
+    },
+    {
+     "file": "yashima-w5.jpg",
+     "credit": {
+      "author": "Araiyasushige",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yasima_20250828_4.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "machi",
+   "name": {
+    "ja": "瓦町・丸亀町のアーケード（晩ごはん）",
+    "en": "Kawaramachi and the Marugamemachi arcades (dinner)"
+   },
+   "kind": {
+    "ja": "繁華街・商店街",
+    "en": "Evening district and shopping arcades"
+   },
+   "blurb": {
+    "ja": "ことでんの瓦町駅のまわりが、高松の夜の中心。ガラスのドームのある丸亀町のアーケードが、駅の近くまで続いています。",
+    "en": "The streets around Kotoden’s Kawaramachi Station are the heart of Takamatsu at night, and the Marugamemachi arcades, with their glass dome, run up towards the station."
+   },
+   "lat": 34.34306,
+   "lng": 134.04876,
+   "text": {
+    "ja": "瓦町・丸亀町のアーケード（晩ごはん）\n\n琴電屋島17:09発のことでん志度線で瓦町17:25着（320円）。歩いて一鶴へ。食べたらアーケードを北へ歩いて、駅の方へ戻ります。\n\n・香川の名物の骨付鳥（ほねつきどり）なら、骨付鳥 一鶴（いっかく）高松店（鍛冶屋町4-11、瓦町駅から歩いて8分ほど）。2026年11月17日の営業案内では、平日17:00〜23:00、土日祝11:00〜23:00で、ラストオーダーは閉店の30分前。定休日は火曜が多く（月ごとの営業案内で確認を）、12月31日は休業。土日祝と年末年始は予約を受けず、来た順の案内です。\n・食べたら、丸亀町のアーケードを北へ。ガラスのドームがある丸亀町壱番街の交差点から、高松駅まで歩いて10分ほどです。\n・温泉で締めるなら、ことでん琴平線で仏生山（ぶっしょうざん）駅へ（瓦町から約15分）。仏生山温泉は駅から歩いて10分、平日11:00〜24:00・土日祝9:00〜24:00（最終受付23:00）、火曜休み、大人700円。公式サイトにタトゥーの決まりは書かれていないので、要確認です。\n・写真は2025年9月の夜（アーケードと、ことでんの電車）。\n\nおすすめ訪問時間：17:35〜19:15",
+    "en": "Kawaramachi and the Marugamemachi arcades (dinner)\n\nKotoden Shido Line from Kotoden-Yashima at 17:09 to Kawaramachi (17:25, ¥320) and walk to Ikkaku. After dinner, stroll north through the arcade back towards the station.\n\n• For Kagawa’s famous honetsukidori (roast chicken leg on the bone), go to Ikkaku’s Takamatsu branch (4-11 Kajiyamachi, about 8 minutes’ walk from Kawaramachi Station). Its 17 November 2026 schedule shows weekdays 17:00–23:00 and weekends and holidays 11:00–23:00, last order 30 minutes before closing. It is usually closed on Tuesdays (check the monthly schedule) and closed on 31 December. At weekends and over New Year it takes no bookings: first come, first served.\n• Afterwards, walk north through the Marugamemachi arcade. From the glass dome at the Marugamemachi Ichibangai crossing it is about 10 minutes to Takamatsu Station.\n• To end the day in a hot spring, take the Kotoden Kotohira Line to Busshozan (about 15 minutes from Kawaramachi). Busshozan Onsen is 10 minutes’ walk from the station: weekdays 11:00–24:00, weekends and holidays 9:00–24:00 (last entry 23:00), closed Tuesdays, ¥700. Its website says nothing about tattoos, so please check.\n• Photos from a September 2025 evening (the arcades, and a Kotoden train).\n\nRecommended visit time: 17:35–19:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "骨付鳥 一鶴 高松店",
+      "en": "Ikkaku Takamatsu"
+     },
+     "lat": 34.34306,
+     "lng": 134.04876,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AA%A8%E4%BB%98%E9%B3%A5%20%E4%B8%80%E9%B6%B4%20%E9%AB%98%E6%9D%BE%E5%BA%97"
+    },
+    {
+     "label": {
+      "ja": "ことでん 瓦町駅",
+      "en": "Kotoden Kawaramachi Station"
+     },
+     "lat": 34.33957,
+     "lng": 134.05348,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%93%A6%E7%94%BA%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "丸亀町壱番街（ドーム）",
+      "en": "Marugamemachi Ichibangai (dome)"
+     },
+     "lat": 34.34573,
+     "lng": 134.05025,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E6%9D%BE%E4%B8%B8%E4%BA%80%E7%94%BA%E5%A3%B1%E7%95%AA%E8%A1%97"
+    },
+    {
+     "label": {
+      "ja": "仏生山温泉",
+      "en": "Busshozan Onsen"
+     },
+     "lat": 34.2924,
+     "lng": 134.0497,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%8F%E7%94%9F%E5%B1%B1%E6%B8%A9%E6%B3%89"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "一鶴 高松エリアの店舗",
+      "en": "Ikkaku Takamatsu (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.ikkaku.co.jp/shop-area-takamatsu.html",
+      "en": "https://www.ikkaku.co.jp/shop-area-takamatsu.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "一鶴 今月の営業案内（PDF）",
+      "en": "Ikkaku monthly schedule (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.ikkaku.co.jp/timetable.pdf",
+      "en": "https://www.ikkaku.co.jp/timetable.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "仏生山温泉",
+      "en": "Busshozan Onsen (Japanese)"
+     },
+     "url": {
+      "ja": "https://busshozan.com/",
+      "en": "https://busshozan.com/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "ことでん 乗換検索",
+      "en": "Kotoden route search (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html",
+      "en": "https://www.kotoden.co.jp/publichtm/kotoden/new/2019/gkensaku/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末の休み",
+      "en": "Year-end closures"
+     },
+     "text": {
+      "ja": "玉藻公園は12月29〜31日が休み。一鶴 高松店は12月31日が休業で、年末年始は予約を受けず来店順です。栗林公園は年中無休、元日は入園無料。",
+      "en": "Tamamo Park closes 29–31 December. Ikkaku’s Takamatsu branch is closed on 31 December and takes no bookings over New Year. Ritsurin Garden is open every day and free on 1 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://www.my-kagawa.jp/point/285"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "一鶴 高松店 平日17:00〜23:00、土日祝11:00〜23:00",
+       "en": "Ikkaku: weekdays 17:00–23:00, weekends 11:00–23:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "一鶴は火曜が多い（月ごとの営業案内で確認）",
+       "en": "Ikkaku: usually Tuesdays (see the monthly schedule)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "琴電屋島→瓦町 16分・320円",
+       "en": "Kotoden-Yashima → Kawaramachi 16 min, ¥320"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "一鶴は公式サイトの営業案内（2026年11月17日現在）、仏生山温泉は公式サイトで確かめました。歩く時間は地図の距離からの目安です。",
+     "en": "Ikkaku from its official schedule (as of 17 November 2026); Busshozan Onsen from its website. Walking times are estimates from map distances."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "machi-1.jpg",
+    "machi-2.jpg",
+    "machi-3.jpg",
+    "machi-4.jpg",
+    "machi-5.jpg"
+   ]
+  },
+  {
+   "no": 8,
+   "id": "symboltower",
+   "name": {
+    "ja": "高松シンボルタワーの展望スペース（29階）",
+    "en": "Takamatsu Symbol Tower viewing floor (29F)"
+   },
+   "kind": {
+    "ja": "無料の展望スペース",
+    "en": "Free viewing floor"
+   },
+   "blurb": {
+    "ja": "駅のすぐ横に立つ、四国でいちばん高いビル。29階の展望スペースは無料で、だれでも入れます。",
+    "en": "The tallest building in Shikoku, right next to the station. The 29th-floor viewing floor is free and open to anyone."
+   },
+   "lat": 34.35275,
+   "lng": 134.0465,
+   "text": {
+    "ja": "高松シンボルタワーの展望スペース（29階）\n\n夜は街の明かりと、港を出る船の灯り。展望スペースは20:00までなので、19時台に上がります。\n\n北側の窓からは、高松港と、女木島（めぎじま）・男木島（おぎじま）、その先の瀬戸内海の島々が見えます。フェリーが港を出入りするのを上から眺められます。東には屋島の平らな山、南には高松の街と玉藻公園の緑。窓ぎわにカウンター席があるので、座ってゆっくりできます。\n\n・10:00〜20:00、無料。休業日でも、29階のエレベーターホールから西側の景色は見られます。ホール棟8階の屋上広場も無料です（天気の悪い日・風の強い日は閉鎖）。\n・展望スペースの中は飲食禁止です。JR高松駅から歩いて約3分、タワー棟のエレベーターで29階へ。\n・写真は2023年8月6日の昼すぎ。晴れた日は海の色がきれいです。\n\nおすすめ訪問時間：19:30〜19:55",
+    "en": "Takamatsu Symbol Tower viewing floor (29F)\n\nAt night you see the city lights and the lights of ships leaving port. The floor closes at 20:00, so go up before eight.\n\nFrom the north windows you see Takamatsu Port, the islands of Megijima and Ogijima and the Inland Sea beyond, with ferries coming and going below. To the east is the flat top of Yashima, to the south the city and the green of Tamamo Park. There are counter seats along the windows, so you can sit and take your time.\n\n• 10:00–20:00, free. Even on days it is closed, you can see the western view from the 29th-floor lift lobby. The 8th-floor rooftop of the hall building is free too (closed in bad weather or strong wind).\n• No food or drink on the viewing floor. About 3 minutes’ walk from JR Takamatsu Station; take the tower lift to the 29th floor.\n• Photos from the early afternoon of 6 August 2023. On a clear day the sea is a beautiful colour.\n\nRecommended visit time: 19:30–19:55"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "高松シンボルタワー",
+      "en": "Takamatsu Symbol Tower"
+     },
+     "lat": 34.35275,
+     "lng": 134.0465,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E6%9D%BE%E3%82%B7%E3%83%B3%E3%83%9C%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "展望スペース（マリタイムプラザ高松）",
+      "en": "Viewing floor (Maritime Plaza Takamatsu, Japanese)"
+     },
+     "url": {
+      "ja": "https://maripla.jp/space/",
+      "en": "https://maripla.jp/space/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜20:00",
+       "en": "10:00–20:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間はマリタイムプラザ高松の公式サイトで確かめました。",
+     "en": "Hours from the Maritime Plaza Takamatsu website."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    "symboltower-1.jpg",
+    "symboltower-2.jpg",
+    "symboltower-3.jpg",
+    "symboltower-4.jpg",
+    "symboltower-5.jpg",
+    "symboltower-6.jpg",
+    "symboltower-7.jpg"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "setoshirube",
+   "name": {
+    "ja": "赤灯台「せとしるべ」",
+    "en": "The red glass lighthouse (Setoshirube)"
+   },
+   "kind": {
+    "ja": "港の灯台・夜の散歩",
+    "en": "Harbour lighthouse and an evening walk"
+   },
+   "blurb": {
+    "ja": "サンポートの防波堤の先に立つ、世界初のガラスの灯台。夜は赤く光り、港を出入りする船を見守っています。",
+    "en": "At the end of the Sunport breakwater stands the world’s first glass lighthouse. At night it glows red, watching over the ships in and out of the port."
+   },
+   "lat": 34.36148,
+   "lng": 134.05177,
+   "text": {
+    "ja": "赤灯台「せとしるべ」\n\nシンボルタワーから海沿いを歩いて15分ほどで防波堤の先へ。灯台を見たら、駅のまわりのホテルへ。\n\n・愛称は「せとしるべ」。地元では赤灯台とも呼ばれています。シンボルタワーの足もとから、海沿いのプロムナードを北へ歩き、玉藻防波堤を先まで行きます。\n・防波堤の上は風が強い日があります。冬の夜は上着を1枚多めに。\n・高松駅まで歩いて15〜20分。駅のまわりのホテルなら、ここで1日をしめくくれます。\n・写真はほかの方の写真をお借りしています（撮影者とライセンスは各写真に）。\n\nおすすめ訪問時間：20:10〜20:30",
+    "en": "The red glass lighthouse (Setoshirube)\n\nAbout 15 minutes along the seafront from Symbol Tower to the end of the breakwater, then back to your hotel.\n\n• Its nickname is Setoshirube; locals also just call it the red lighthouse. From the foot of Symbol Tower, follow the seafront promenade north and walk out along the Tamamo breakwater to the end.\n• It can be windy on the breakwater; on winter nights bring an extra layer.\n• It’s 15–20 minutes’ walk back to Takamatsu Station, a good way to end the day if your hotel is nearby.\n• Photos by other photographers (credited on each photo).\n\nRecommended visit time: 20:10–20:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "せとしるべ（赤灯台）",
+      "en": "Setoshirube lighthouse"
+     },
+     "lat": 34.36148,
+     "lng": 134.05177,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9B%E3%81%A8%E3%81%97%E3%82%8B%E3%81%B9%20%E8%B5%A4%E7%81%AF%E5%8F%B0%20%E9%AB%98%E6%9D%BE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "玉藻地区の港湾施設（香川県 高松港管理事務所）",
+      "en": "Takamatsu Port facilities (Kagawa Prefecture, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st2.html",
+      "en": "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st2.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "灯台のことは香川県 高松港管理事務所のページで確かめました。歩く時間は地図の距離からの目安です。",
+     "en": "Lighthouse details from Kagawa Prefecture’s port office; walking times are estimates from map distances."
+    },
+    "checked": "2026-11-29"
+   },
+   "photos": [
+    {
+     "file": "setoshirube-w1.jpg",
+     "credit": {
+      "author": "Yoshio Kohara",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%BE%E6%B8%AF%E7%8E%89%E8%97%BB%E9%98%B2%E6%B3%A2%E5%A0%A4%E7%81%AF%E5%8F%B0_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "setoshirube-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:070504_Tamamo_breakwater_Takamatsu_Kagawa_pref_Japan01bs10.jpg"
+     }
+    },
+    {
+     "file": "setoshirube-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunport-Takamatsu01s3200.jpg"
+     }
+    },
+    {
+     "file": "setoshirube-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Takamatsu_tamamo_breakwater04s3872.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
