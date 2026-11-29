@@ -190,7 +190,7 @@ S = dict(
                "・山中座（8:30〜22:00、冬は20:00まで）にはコインロッカーがあり、土日祝は芸妓さんの「山中節四季の舞」が見られます。\n"
                "・いづみや精肉店の時間と休みは、公式の情報が見つかりませんでした（要確認）。\n"
                "・写真は2026年11月（通り）と2023年2月（コロッケ）。3枚目は店の手作り焼豚。",
-               "I also highly recommend trying the croquettes and minced meat cutlets at Izumiya Seinikuten, near the public bathhouse.\n\n"
+               "Do try the croquettes and minced meat cutlets at Izumiya Seinikuten, near the public bathhouse.\n\n"
                "• Yuge Kaido has no overhead wires and wide pavements. Shops along it will look after your bags or let you use the toilet (Yamanaka Onsen Tourism Association).\n"
                "• In front of Kiku-no-yu and Yamanaka-za are a hot-spring drinking fountain linked to the poet Basho and the Royu foot bath.\n"
                "• Yamanaka-za (8:30–22:00, 20:00 in winter) has coin lockers, and geisha perform the Yamanaka-bushi dance on weekends and holidays.\n"

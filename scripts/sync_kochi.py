@@ -16,7 +16,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='kochi', i18n='KOCHI_I18N', count=7, data_v=1, bump=101,
+    id='kochi', i18n='KOCHI_I18N', count=7, data_v=2, bump=101,
     head='高知市の1日（高知に泊まって回る）',
     title='高知で1日｜高知城・ひろめ市場・桂浜・藁焼きの鰹（久礼の市場のコースも） Kochi MAP',
     desc='高知のホテルから回る1日。路面電車で高知城、日曜は日曜市、お昼はひろめ市場、MY遊バスで桂浜と夕方の五台山、夜は明神丸の藁焼きの鰹。特急で鰹の港町・久礼の市場へ行くコースも。電車・バスの時刻、ICカードが使えないこと、休みの日つき。A day in Kochi from a hotel in town: the streetcar to Kochi Castle (and the Sunday market), lunch at Hirome Market, the MY-YU Bus to Katsurahama and an evening lookout on Mt Godai, then straw-seared bonito at Myojinmaru; or a limited express to the bonito port of Kure for lunch. Times, closing days and why to carry cash.',

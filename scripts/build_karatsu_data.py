@@ -12,7 +12,7 @@
 - 昭和バスの時刻も乗換案内（同じ日）。運賃は昭和バスの呼子線運賃表（2026年10月1日改定）
 - 写真：オーナーの写真は images/karatsu/<スポットのid>-<番号>.jpg（写真アプリから。2022-09-12・2023-08-19・2024-09-10・2025-03-16）。
   呼子の朝市・七ツ釜・曳山展示場は Wikimedia Commons（<スポットのid>-w<番号>.jpg。一覧は scripts/karatsu_web_photos.json）。
-  オーナーが行った場所の文章は福岡のページ（fukuoka/js/data.js）の一人称を生かしている（行った回数は書かない）
+  オーナーが行った場所の文章は福岡のページ（fukuoka/js/data.js）をもとにしている。体験の話（行った・食べた）は書かず、おすすめとして中立に書く（2026-11-30 オーナーの決まり）
 """
 import json, os, urllib.parse
 
@@ -306,11 +306,11 @@ S = dict(
         blurb=T("呼子大橋を渡った先の加部島（かべしま）にある、丘の上の公園です。呼子大橋と青い海を見下ろす景色が本当にきれいです。",
                 "A hilltop park on Kabeshima island, just across Yobuko Bridge. The view down over the bridge and the blue sea is beautiful."),
         lat=33.549496, lng=129.881552,
-        body=T("売店では、加部島の甘夏を使ったシャーベットも売っていました（写真は2024年9月）。\n\n"
+        body=T("売店では、加部島の甘夏を使ったシャーベットを売っていることもあります（写真は2024年9月）。\n\n"
                "・入場無料。建物は9:00〜17:00、火曜と年末年始は休み（唐津観光協会）。\n"
                "・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を渡ります。橋に歩道があるかは要確認）。往復で1時間半はみておきます。\n"
                "・歩くのが大変なら、河太郎の窓や港からも呼子大橋が見えます。",
-               "The little shop there was selling sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n"
+               "The little shop sometimes sells sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n"
                "• Free. The building is open 9:00–17:00, closed Tuesdays and over New Year (Karatsu Tourism Association).\n"
                "• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge; whether the bridge has a footpath is unconfirmed). Allow an hour and a half there and back.\n"
                "• If that’s too far, you can see Yobuko Bridge from Kawataro’s windows and from the harbour."),
@@ -443,7 +443,7 @@ S = dict(
         name=T("うなぎ 竹屋（たけや）", "Takeya eel restaurant"), kind=T("うなぎの店（早めの晩ごはん）", "Eel restaurant (early dinner)"),
         caution=T("水・木曜休み。17時からは予約のみ", "Closed Wed and Thu. Bookings only from 17:00"),
         blurb=T("唐津に来たら寄ってほしい、うなぎのお店です。古い木造3階建ての建物で、うな丼をいただきます。",
-                "An eel restaurant I recommend to anyone visiting Karatsu. You eat your unadon inside an old three-storey wooden building."),
+                "An eel restaurant worth a stop on any visit to Karatsu. You eat your unadon inside an old three-storey wooden building."),
         lat=33.44844, lng=129.96999,
         body=T("香ばしく焼けたうなぎがたっぷりのった一杯は、大満足です。人気店なので、時間に余裕をもって行ってください。\n\n"
                "・明治創業。建物は大正12年の木造3階建てで、国の登録有形文化財（唐津観光協会）。\n"
@@ -462,7 +462,7 @@ S = dict(
         rows=[row("hours", "11:30〜19:00（17:00からは予約のみ）", "11:30–19:00 (bookings only from 17:00)"),
               row("closed", "水曜・木曜、1月1〜3日、8月15日", "Wed, Thu, 1–3 Jan, 15 Aug"),
               row("pay", "現金のみ", "Cash only")],
-        tip=T("時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。現金のみは、実際に行ったときのことです（2026年11月に確認）。", "Hours from the Karatsu Tourism Association (the restaurant has no website). Cash only is from my own visit (confirmed November 2026).")),
+        tip=T("時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。現金のみは、2026年11月の時点の情報です。", "Hours from the Karatsu Tourism Association (the restaurant has no website). Cash only as of November 2026.")),
 
     karae=dict(
         name=T("KARAE TABLE（カラエ テーブル）", "KARAE TABLE café"), kind=T("カフェ（唐津駅前）", "Café (by Karatsu Station)"),
@@ -470,11 +470,11 @@ S = dict(
         blurb=T("唐津駅前の「KARAE（からえ）」という建物の1階のカフェです。ひと休みにぴったりです。",
                 "A café on the ground floor of KARAE, a building by Karatsu Station. A nice place for a break."),
         lat=33.44717, lng=129.96899,
-        body=T("コーヒーフロートや夏のかき氷が好きです。同じ建物には唐津焼の器を見られるコーナーもあります。\n\n"
+        body=T("コーヒーフロートや、夏のかき氷がおすすめです。同じ建物には唐津焼の器を見られるコーナーもあります。\n\n"
                "・7:30〜18:00（ラストオーダー17:00）。同じ建物の唐津焼のギャラリー「GALLERY唐重」とKARAE SHOPは10:00〜18:00（HOTEL KARAEの公式サイト）。休みの日は要確認。\n"
                "・唐津駅北口から歩いて2分。竹屋が休みの水曜・木曜は、ここで軽く食べて早めに福岡へ戻るのも手です。\n"
                "・写真は2023年8月と2024年9月。",
-               "I love their coffee float and, in summer, the kakigori shaved ice. The same building also has a corner where you can see Karatsu-ware pottery.\n\n"
+               "Try the coffee float, or kakigori shaved ice in summer. The same building also has a corner where you can see Karatsu-ware pottery.\n\n"
                "• 7:30–18:00 (last order 17:00). The Karatsu-ware gallery and KARAE SHOP in the same building are open 10:00–18:00 (HOTEL KARAE website). Closing days: please check.\n"
                "• Two minutes from the north exit of Karatsu Station. On Wednesdays and Thursdays, when Takeya is closed, eat something light here and head back to Fukuoka early.\n"
                "• Photos from August 2023 and September 2024."),

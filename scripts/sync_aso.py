@@ -16,7 +16,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='aso', i18n='ASO_I18N', count=12, data_v=1, bump=101,
+    id='aso', i18n='ASO_I18N', count=12, data_v=2, bump=102,
     head='阿蘇（福岡から日帰り・阿蘇に1泊）',
     title='阿蘇｜草千里・中岳・阿蘇神社と南阿蘇（福岡から電車とバスで） Aso MAP',
     desc='車なしで回る阿蘇の時間割。福岡から日帰りで、阿蘇神社の門前町でお昼、バスで米塚と阿蘇山上、草千里の草原、帰りに阿蘇駅の温泉。1泊すれば2日目に白川水源、苔の参道の上色見熊野座神社、南阿蘇鉄道。火口の規制の見方、冬のバス、ICカードが使えない区間、タトゥーの決まりまで。A car-free timetable for Aso from Fukuoka: lunch by Aso Shrine, the bus past Komezuka to the summit and the Kusasenri grassland, a bath by Aso Station; or stay a night and add the Shirakawa spring, the mossy Kamishikimi shrine and the Minamiaso Railway. Crater status, winter buses, IC-card limits and tattoo rules.',

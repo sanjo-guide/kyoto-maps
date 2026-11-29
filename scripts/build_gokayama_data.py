@@ -250,7 +250,7 @@ S = dict(
                "・カフェ「IMONO KITCHEN」は10:00〜18:00（ラストオーダー17:30）。錫の器で出てくるランチ。席の予約はできません。\n"
                "・世界遺産バスの「能作前」で降りてすぐ（新高岡から13分、460円）。新高岡駅からタクシーなら約15分。\n"
                "・写真は2025年11月。",
-               "It’s a really interesting place where you can see traditional craftsmanship up close and experience Japanese culture through making things. I recommend booking both the factory tour and the workshop on the website.\n\n"
+               "It’s a really interesting place where you can see traditional craftsmanship up close and experience Japanese culture through making things. It’s best to book both the factory tour and the workshop on the website.\n\n"
                "• 10:00–18:00, free entry, closed over New Year. You can just visit the gallery, shop and café.\n"
                "• The factory tour is free and takes about 30 minutes, at 11:00, 13:00, 14:00, 15:00 and 16:00. No tours on Sundays and holidays, and some Saturdays.\n"
                "• The casting workshop has a 90-minute course (10:30, 13:30, 15:30; a sake cup ¥4,950, a small plate ¥3,850, etc.) and a 30-minute course (13:00, 15:00; an animal or flower chopstick rest ¥1,100 each). You take your piece home the same day.\n"
@@ -360,7 +360,7 @@ S = dict(
                "・コインロッカーは白川郷方面行きの相倉口バス停と、駐車場の管理事務所の横に（各200円）。\n"
                "・冬の日の入りは16時35分ごろ（12月、富山）。16:45の最終バスに合わせて、明るいうちにバス停へ戻ります。\n"
                "・写真は2025年1月（雪）、2025年5月（初夏の田植えのころ）、2026年11月（秋）。",
-               "It’s a fairly large village with a wonderful atmosphere. It’s often not crowded, which is one of the reasons I especially recommend it.\n\n"
+               "It’s a fairly large village with a wonderful atmosphere. It’s often not crowded, which is one of the reasons it’s especially recommended.\n\n"
                "• Five minutes uphill on foot from the Ainokura-guchi bus stop. Village information hours are 8:30–17:00, every day. Free to walk around.\n"
                "• The whole-village view is from a lookout 5–6 minutes’ walk up along the terraced fields from the car park entrance (Gokayama tourist information). Photo 1 is from there.\n"
                "• Inside thatched houses: the Ainokura Traditional Industry Museum (saltpetre, silk, washi paper) and a washi papermaking workshop. The Ainokura Folk Museum is closed for now.\n"

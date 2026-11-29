@@ -14,7 +14,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='matsuyama', i18n='MATSUYAMA_I18N', count=12, data_v=1, bump=101,
+    id='matsuyama', i18n='MATSUYAMA_I18N', count=12, data_v=2, bump=101,
     head='松山・道後の1日',
     title='松山・道後の1日｜松山城・道後温泉本館・坊っちゃん列車 Matsuyama & Dogo MAP',
     desc='リフトで上る松山城の天守、ロープウェイ乗り場の前の宇和島鯛めし、みかんジュースの飲み比べ、萬翠荘。午後は路面電車で道後へ、伊佐爾波神社と石手寺を歩いて、夕方に道後温泉本館。朝6時の刻太鼓で本館に入るコースも。時刻・料金・最終の路面電車・タトゥーの情報つき。A day in Matsuyama and Dogo: the castle by chairlift, sea-bream rice by the ropeway, mandarin juice tasting and a French-style villa, then the streetcar to Dogo for its shrine, a pilgrimage temple and the Meiji-era Dogo Onsen Honkan. Or start at the 6 a.m. drum with the first bath. With times, fees, the last tram and tattoo notes.',

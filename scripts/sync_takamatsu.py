@@ -14,7 +14,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='takamatsu', i18n='TAKAMATSU_I18N', count=9, data_v=2, bump=102, keyv='-b',   # keyv: 2026-11-29 めりけんや→うどんバカ一代で番号が変わった
+    id='takamatsu', i18n='TAKAMATSU_I18N', count=9, data_v=3, bump=102, keyv='-b',   # keyv: 2026-11-29 めりけんや→うどんバカ一代で番号が変わった
     head='高松の1日（高松駅のまわりから）',
     title='高松の1日｜栗林公園・玉藻公園・屋島・さぬきうどん Takamatsu MAP',
     desc='高松駅のまわりに泊まって回る1日。海の水を引いたお堀の玉藻公園、ことでんでうどんバカ一代の釜バターうどんと栗林公園、屋島のふもとの四国村と山上の展望台、夜は瓦町で骨付鳥と29階の夜景、赤く光る灯台まで。金・土・祝前日は屋島の夕日と夜景のコースも。電車とバスの時刻つき。A day in Takamatsu from a hotel by the station: the seawater moats of Tamamo Park, kama-butter udon at Udon Baka Ichidai, Ritsurin Garden, Shikoku-mura and the Yashima summit, roast chicken in Kawaramachi and the night view, with a sunset course for Fridays and Saturdays.',

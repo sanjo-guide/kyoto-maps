@@ -319,11 +319,11 @@ S = dict(
         blurb=T("強い藁の火で表面だけを焼いた鰹は、香ばしくて中はしっとり。座ってゆっくり食べられる本店です。",
                 "Bonito seared fast over roaring straw: smoky outside, moist inside. The main shop is the place to sit down and take your time."),
         lat=33.55935, lng=133.53815,
-        body=T("・2025年9月の夜、ひろめ市場の中の店ではなく、座ってゆっくり食べられる本店に行きました。塩で食べるたたきもおすすめです。\n"
+        body=T("・ひろめ市場の中の店より、座ってゆっくり食べられる本店がおすすめです。塩で食べるたたきもおすすめです。\n"
                "・17:00〜23:30（ラストオーダー23:00。高知県観光コンベンション協会の案内）。公式の年末年始のお知らせでは、本店は毎週月曜が休み。月曜や満席のときは、ひろめ市場の中の明神丸（ひろめ市場店）へ。\n"
                "・注文はテーブルのタブレット。はりまや橋から歩いて6分、ひろめ市場からも6分ほどです。\n"
                "・食べたあとは、夜遅くまで開いているひろめ市場（23:00まで）や帯屋町のアーケードへ。",
-               "• One evening in September 2025 I skipped the stall inside Hirome Market and went to the main shop, where you can sit and eat at leisure. Try the salt-seasoned tataki too.\n"
+               "• Rather than the stall inside Hirome Market, go to the main shop, where you can sit and eat at leisure. Try the salt-seasoned tataki too.\n"
                "• 17:00–23:30 (last order 23:00, per the Kochi Visitors & Convention Association). The official New Year notice lists Mondays as the main shop’s day off; on Mondays, or if it’s full, go to the Myojinmaru stall inside Hirome Market.\n"
                "• Orders are taken on a tablet at the table. Six minutes on foot from Harimaya-bashi or from Hirome Market.\n"
                "• Afterwards, Hirome Market (open until 23:00) and the Obiyamachi arcade carry on late."),
@@ -332,8 +332,8 @@ S = dict(
                link("info", "明神丸 本店（Visit Kochi）", "Myojinmaru (Visit Kochi)", U["myojin_vk"], U["myojin_vk"])],
         rows=[row("hours", "17:00〜23:30（ラストオーダー23:00）", "17:00–23:30 (last order 23:00)"),
               row("closed", "月曜（2026年12月の公式のお知らせ）", "Mondays (official notice, Dec 2026)")],
-        tip=T("私が実際に行ったお店です。時間は高知県観光コンベンション協会の Visit Kochi、休みは明神丸の公式サイトの年末年始のお知らせ（2026年11月19日）で確かめました。写真は2025年9月。",
-              "A place I’ve been to myself. Hours from Visit Kochi; days off from Myojinmaru’s New Year notice (19 Nov 2026). Photos from September 2025.")),
+        tip=T("時間は高知県観光コンベンション協会の Visit Kochi、休みは明神丸の公式サイトの年末年始のお知らせ（2026年11月19日）で確かめました。写真は2025年9月。",
+              "Hours from Visit Kochi; days off from Myojinmaru’s New Year notice (19 Nov 2026). Photos from September 2025.")),
 
     kure=dict(
         name=T("久礼大正町市場（くれ たいしょうまち いちば）", "Kure Taisho-machi Market"), kind=T("鰹の港町の市場（お昼）", "Market in a bonito port (lunch)"),
@@ -341,11 +341,11 @@ S = dict(
         blurb=T("鰹の一本釣りの港町。屋根のついた細い通りに、とれたての鰹が並びます。",
                 "A pole-and-line bonito port, where fresh fish is laid out along a narrow covered street."),
         lat=33.32907, lng=133.2307,
-        body=T("・2025年9月のお昼に行き、市場の中で鰹のたたきとお刺身の定食を食べました。\n"
+        body=T("・お昼は、市場の中の食堂で鰹のたたきとお刺身の定食を食べるのがおすすめです。\n"
                "・土佐久礼駅から歩いて10分ほど。営業は昼前〜夕方で、10時〜15時ごろの店が多く、水曜日は休みの店が多いです（市場の公式サイト）。1月1〜3日と、海が荒れて漁に出られない日は休み（中土佐町）。\n"
                "・食堂は予約を受けていないので、お昼の混む時間の前、11時ごろに入ると楽です。\n"
                "・写真は2025年9月。",
-               "• I went for lunch in September 2025 and had a set of seared bonito and sashimi inside the market.\n"
+               "• For lunch, a set of seared bonito and sashimi at one of the eateries inside the market is the one to go for.\n"
                "• About ten minutes on foot from Tosa-Kure Station. Shops open from late morning to early evening, most roughly 10:00–15:00, and many close on Wednesdays (market website). Closed 1–3 January and on days when rough seas stop the boats (Nakatosa Town).\n"
                "• The eateries don’t take bookings, so arrive around 11:00, before the lunch rush.\n"
                "• Photos from September 2025."),
@@ -357,8 +357,8 @@ S = dict(
         notices=[notice("水曜日は休みの店が多い", "Many shops close on Wednesdays",
                         "市場の公式サイトのよくある質問に、水曜日が定休日のお店が多いとあります。水曜日は市内のコースがおすすめです。",
                         "The market’s FAQ says many shops close on Wednesdays. On a Wednesday, the city course is the better choice.", U["kure_faq"])],
-        tip=T("私が実際に行った市場です。時間と休みは中土佐町のサイトと市場の公式サイトで確かめました。",
-              "A place I’ve been to myself. Hours and closing days from Nakatosa Town and the market’s website.")),
+        tip=T("時間と休みは中土佐町のサイトと市場の公式サイトで確かめました。",
+              "Hours and closing days from Nakatosa Town and the market’s website.")),
 
     kurest=dict(
         name=T("久礼の町と土佐久礼駅（帰り）", "Kure town and Tosa-Kure Station (return)"), kind=T("町歩き・駅", "Town walk and station"),

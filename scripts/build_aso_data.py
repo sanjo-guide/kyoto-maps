@@ -498,14 +498,14 @@ SHIRAKAWA = dict(
     blurb=T("砂を巻き上げて湧く、透き通った水。熊本市を流れる白川のはじまり。",
             "Crystal water welling up through the sand: the source of the river that flows through Kumamoto."),
     lat=32.82447, lng=131.09453,
-    text=T("白川水源は、熊本市の真ん中を流れる白川の源流です。池の底の砂が動いて見えるほど、水が勢いよく湧いています。現地の案内板には「毎分60トン」と書かれていました（2025年3月）。水は飲めて、くんで持ち帰る人のために空のボトルも売っています。\n\n"
+    text=T("白川水源は、熊本市の真ん中を流れる白川の源流です。池の底の砂が動いて見えるほど、水が勢いよく湧いています。現地の案内板によると、湧く量は「毎分60トン」（2025年3月の時点）。水は飲めて、くんで持ち帰る人のために空のボトルも売っています。\n\n"
            "入口で協力金を払って入ります（金額は要確認）。バス停「白川水源入口」から歩いてすぐ。池をひと回りして、15〜20分で見られます。\n\n"
            "9:32にバスを降りたら、10:00ごろに南阿蘇鉄道の南阿蘇白川水源駅（歩いて7分）へ。10:09発の列車で高森10:15着（230円）。\n\n"
-           "写真の3枚目と4枚目は、雨の日の2025年3月に私が撮ったもの。阿蘇の草原にしみ込んだ雨が、ここで湧いています。",
-           "Shirakawa Suigen is the source of the Shirakawa river that runs through the middle of Kumamoto city. The water wells up so strongly that the sand on the bottom moves. The sign on site said 60 tonnes a minute (March 2025). You can drink it, and empty bottles are sold for people who want to take some home.\n\n"
+           "写真の3枚目と4枚目は、2025年3月の雨の日のもの。阿蘇の草原にしみ込んだ雨が、ここで湧いています。",
+           "Shirakawa Suigen is the source of the Shirakawa river that runs through the middle of Kumamoto city. The water wells up so strongly that the sand on the bottom moves. According to the sign on site, 60 tonnes a minute (as of March 2025). You can drink it, and empty bottles are sold for people who want to take some home.\n\n"
            "You pay a conservation contribution at the entrance (amount unconfirmed). A short walk from the Shirakawa Suigen Iriguchi bus stop. Fifteen to twenty minutes is enough to walk around the pool.\n\n"
            "Getting off the bus at 9:32, walk to Minamiaso-Shirakawasuigen Station (7 minutes) by about 10:00 and take the 10:09 train to Takamori (10:15, ¥230).\n\n"
-           "The third and fourth photos are mine, taken on a rainy day in March 2025. This is rain that soaked into Aso’s grasslands, coming back up."),
+           "The third and fourth photos were taken on a rainy day in March 2025. This is rain that soaked into Aso’s grasslands, coming back up."),
     gmaps=[gm("白川水源", "Shirakawa spring", 32.82447, 131.09453, "白川水源 南阿蘇村"),
            gm("南阿蘇白川水源駅", "Minamiaso-Shirakawasuigen Station", 32.82220, 131.09162, "南阿蘇白川水源駅")],
     links=[L_MT, link("info", "南阿蘇鉄道の運賃（2026年10月から）", "Minamiaso Railway fares from Oct 2026 (PDF)", U["mt_fare"])],
@@ -523,11 +523,11 @@ KAMISHIKIMI = dict(
             "Mossy lanterns and torii up through a cedar forest, and a huge rock with a hole through it behind the shrine."),
     caution=T("バスは1日4本の循環。石段は苔で滑りやすい", "Loop bus four times a day. Mossy steps are slippery"),
     lat=32.85380, lng=131.15850,
-    text=T("杉の森の中に、苔むした石灯籠がずらりと並ぶ参道が続きます。いくつもの鳥居をくぐって石段を上ると、森の奥に小さな社殿。社殿の奥には、大きな岩に穴があいた穿戸岩（うげといわ）もあります。私が行った2025年3月18日の朝は、うっすら雪が残っていました。帰りの道からは根子岳（ねこだけ）のぎざぎざの山並みがよく見えます。\n\n"
+    text=T("杉の森の中に、苔むした石灯籠がずらりと並ぶ参道が続きます。いくつもの鳥居をくぐって石段を上ると、森の奥に小さな社殿。社殿の奥には、大きな岩に穴があいた穿戸岩（うげといわ）もあります。3月でも、朝はうっすら雪が残ることがあります（2025年3月18日の朝など）。帰りの道からは根子岳（ねこだけ）のぎざぎざの山並みがよく見えます。\n\n"
            "高森駅前10:30発の高森町民バス（上色見熊野座神社線、毎日、200円）で、上色見熊野座神社入口10:46着。バス停から歩いてすぐです。\n\n"
            "このバスは町をひと回りする循環で、神社の前を通るのは1日4回（7:39〔平日だけ〕・10:46・13:56・16:43）。10:46に降りると、次のバスは13:56です。神社と穿戸岩で1時間ほど過ごしたら、歩いて40分の休暇村南阿蘇へ向かうのがおすすめ。お昼と温泉のあと、14:10のバスで高森駅前に戻れます。\n\n"
            "石段は苔と落ち葉で滑りやすいので、歩きやすい靴で。冬は朝に凍ることがあります。",
-           "A path of mossy stone lanterns runs up through the cedar forest. Pass under torii after torii and climb the steps to a small shrine deep in the woods. Behind it is Ugeto-iwa, a huge rock with a hole right through it. On the morning I went, 18 March 2025, there was a light dusting of snow. On the way out there is a clear view of the jagged ridge of Mt. Nekodake.\n\n"
+           "A path of mossy stone lanterns runs up through the cedar forest. Pass under torii after torii and climb the steps to a small shrine deep in the woods. Behind it is Ugeto-iwa, a huge rock with a hole right through it. Even in March there can be a light dusting of snow in the morning (as on 18 March 2025). On the way out there is a clear view of the jagged ridge of Mt. Nekodake.\n\n"
            "Take the 10:30 Takamori town bus (the line to Kamishikimi shrine, daily, ¥200) from Takamori-ekimae to the shrine stop, 上色見熊野座神社入口 (10:46). The shrine is a short walk from the stop.\n\n"
            "The bus is a loop around the town and passes the shrine only four times a day (7:39 weekdays only, 10:46, 13:56, 16:43). Get off at 10:46 and the next bus is at 13:56. After about an hour at the shrine and the rock, walk 40 minutes to Kyukamura Minami-Aso for lunch and a bath, then take the 14:10 bus back to Takamori.\n\n"
            "The steps are slippery with moss and leaves: wear good shoes. In winter they can be icy in the morning."),

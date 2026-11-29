@@ -270,10 +270,10 @@ S = dict(
                 "Right by the ropeway station. Uwajima-style tai-meshi, a local Ehime dish: sea bream sashimi dipped in an egg sauce and eaten over rice."),
         caution=T("予約はできず、来た順。鯛がなくなると閉店します", "No bookings, first come first served. Closes when the sea bream runs out"),
         lat=33.84413, lng=132.77185,
-        body=T("・2025年9月のお昼に行きました。鯛がたっぷりで、さっぱりとおいしかったです。\n"
+        body=T("・鯛がたっぷりで、さっぱりと食べられます。お昼におすすめです。\n"
                "・昼11:00〜15:00（ラストオーダー14:30）、夜17:00〜20:30（ラストオーダー20:00）。休みは不定休。\n"
                "・道後商店街の中に道後店もあります（昼11:00〜15:00、夜17:00〜21:00・ラストオーダー20:30、水曜休み）。",
-               "• I went for lunch in September 2025. Plenty of sea bream, fresh and clean-tasting.\n"
+               "• Plenty of sea bream, fresh and clean-tasting: a good choice for lunch.\n"
                "• Lunch 11:00–15:00 (last order 14:30), dinner 17:00–20:30 (last order 20:00). Closes on irregular days.\n"
                "• There is also a Dogo branch in the Dogo shopping arcade (11:00–15:00 and 17:00–21:00, last order 20:30; closed Wednesdays)."),
         gmaps=[gm("丸水 本店", "Gansui main shop", 33.84413, 132.77185, "宇和島鯛めし 丸水 本店 松山")],

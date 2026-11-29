@@ -107,7 +107,7 @@ window.MOJIKO_I18N = {
       ],
       "cta": "地図を見る",
       "favName": "和布刈神社の鳥居と関門橋",
-      "favText": "12月に行ったときは、鳥居と関門橋のあいだに夕日が沈みました（2024年12月22日）。",
+      "favText": "12月ごろの夕方は、鳥居と関門橋のあいだに夕日が沈みます（写真は2024年12月22日）。",
       "favPhoto": [
         "mekari",
         0
@@ -513,7 +513,7 @@ window.MOJIKO_I18N = {
       ],
       "cta": "Open the map",
       "favName": "Mekari Shrine’s torii and Kanmon Bridge",
-      "favText": "When I went in December, the sun set between the torii and the bridge (22 December 2024).",
+      "favText": "Around December, the sun sets between the torii and the bridge (photo: 22 December 2024).",
       "favPhoto": [
         "mekari",
         0

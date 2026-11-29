@@ -18,7 +18,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='mojiko', i18n='MOJIKO_I18N', count=12, data_v=1, bump=101,
+    id='mojiko', i18n='MOJIKO_I18N', count=12, data_v=2, bump=102,
     head='門司港と下関（福岡から日帰り）',
     title='門司港と下関｜福岡から日帰り 唐戸市場・関門海峡・門司港レトロ Mojiko & Shimonoseki MAP',
     desc='福岡から日帰りの門司港と下関。船で関門海峡を渡って唐戸市場の寿司と赤間神宮、門司港レトロの町並みと九州鉄道記念館、トロッコ列車で関門橋の下の和布刈神社、海の下を歩く関門トンネル人道、焼きカレーと展望室の夜景。金土日・祝のコースと月〜木のコース、電車・船・バスの時刻つき。A day trip from Fukuoka to Mojiko and Shimonoseki: the ferry across the Kanmon Strait to Karato Market sushi and Akama Shrine, Mojiko Retro and the railway museum, the trolley to Mekari Shrine under Kanmon Bridge, the undersea footpath, yaki-curry and the night view, with weekend and weekday courses.',

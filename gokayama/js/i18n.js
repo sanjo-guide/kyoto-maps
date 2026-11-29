@@ -153,7 +153,7 @@ window.GOKAYAMA_I18N = {
           "url": "https://www.nousaku.co.jp/factory/imono/"
         }
       ],
-      "footer1": "Toshiが作った、オリジナルマップです。写真はすべて、実際に行ったときに撮ったものです。"
+      "footer1": "Toshiが作った、オリジナルマップです。写真はすべて Toshi が撮ったものです。"
     },
     "introFor": {
       "late": {
@@ -547,7 +547,7 @@ window.GOKAYAMA_I18N = {
           "url": "https://www.nousaku.co.jp/factory/imono/"
         }
       ],
-      "footer1": "An original map by Toshi. All photos were taken on my own visits."
+      "footer1": "An original map by Toshi. All photos are by Toshi."
     },
     "introFor": {
       "late": {

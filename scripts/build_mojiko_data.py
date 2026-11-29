@@ -302,8 +302,8 @@ S = dict(
 
     mekari=dict(
         name=T("関門海峡と和布刈（めかり）神社", "The Kanmon Strait and Mekari Shrine"), kind=T("神社・海峡の眺め", "Shrine and strait view"),
-        blurb=T("関門橋の真下、海に面した古い神社。12月に行ったときは、海の中に立つ鳥居と関門橋のあいだに夕日が沈みました。",
-                "An old shrine right under Kanmon Bridge, facing the strait. When I went in December, the sun set between the torii by the sea and the bridge."),
+        blurb=T("関門橋の真下、海に面した古い神社。12月ごろの夕方は、海の中に立つ鳥居と関門橋のあいだに夕日が沈みます。",
+                "An old shrine right under Kanmon Bridge, facing the strait. Around December, the sun sets between the torii by the sea and the bridge."),
         lat=33.960659, lng=130.962289,
         body=T("・海峡がいちばん狭い早鞆（はやとも）の瀬戸に面していて、目の前を大きな船が行き来します。旧暦の元日の未明には、神職が海に入ってワカメを刈る和布刈神事があります（北九州市）。\n"
                "・福岡の日の入りは12月なら17時10分ごろ、6月なら19時半ごろ（国立天文台）。\n"

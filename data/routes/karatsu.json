@@ -1025,8 +1025,8 @@
    "lat": 33.549496,
    "lng": 129.881552,
    "text": {
-    "ja": "呼子大橋と風の見える丘公園\n\n行くなら、河太郎のあと呼子大橋を歩いて渡ります。帰りは呼子のバス停まで歩いて40分ほど、15:35のバスで大手口16:05着。唐津では竹屋（17時前）だけになります。\n\n売店では、加部島の甘夏を使ったシャーベットも売っていました（写真は2024年9月）。\n\n・入場無料。建物は9:00〜17:00、火曜と年末年始は休み（唐津観光協会）。\n・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を渡ります。橋に歩道があるかは要確認）。往復で1時間半はみておきます。\n・歩くのが大変なら、河太郎の窓や港からも呼子大橋が見えます。\n\nおすすめ訪問時間：13:10〜15:00（選んだとき）",
-    "en": "Yobuko Bridge and Kaze-no-Mieru-Oka Park\n\nIf you go, walk across Yobuko Bridge after lunch. It’s about 40 minutes back to the Yobuko bus stop for the 15:35 bus (Otemachi 16:05), which leaves time only for Takeya (before 17:00).\n\nThe little shop there was selling sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n• Free. The building is open 9:00–17:00, closed Tuesdays and over New Year (Karatsu Tourism Association).\n• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge; whether the bridge has a footpath is unconfirmed). Allow an hour and a half there and back.\n• If that’s too far, you can see Yobuko Bridge from Kawataro’s windows and from the harbour.\n\nRecommended visit time: 13:10–15:00 (if chosen)"
+    "ja": "呼子大橋と風の見える丘公園\n\n行くなら、河太郎のあと呼子大橋を歩いて渡ります。帰りは呼子のバス停まで歩いて40分ほど、15:35のバスで大手口16:05着。唐津では竹屋（17時前）だけになります。\n\n売店では、加部島の甘夏を使ったシャーベットを売っていることもあります（写真は2024年9月）。\n\n・入場無料。建物は9:00〜17:00、火曜と年末年始は休み（唐津観光協会）。\n・行き方：加部島へ行くバスは夕方の1本だけ（呼子18:07発）なので使えません。呼子のバス停から歩いて40分ほど（約3.2km、乗換案内の徒歩ルート。呼子大橋を渡ります。橋に歩道があるかは要確認）。往復で1時間半はみておきます。\n・歩くのが大変なら、河太郎の窓や港からも呼子大橋が見えます。\n\nおすすめ訪問時間：13:10〜15:00（選んだとき）",
+    "en": "Yobuko Bridge and Kaze-no-Mieru-Oka Park\n\nIf you go, walk across Yobuko Bridge after lunch. It’s about 40 minutes back to the Yobuko bus stop for the 15:35 bus (Otemachi 16:05), which leaves time only for Takeya (before 17:00).\n\nThe little shop sometimes sells sherbet made with Kabeshima’s amanatsu oranges (photos from September 2024).\n\n• Free. The building is open 9:00–17:00, closed Tuesdays and over New Year (Karatsu Tourism Association).\n• Getting there: the only bus to Kabeshima leaves Yobuko at 18:07, so it’s no use. On foot it is about 40 minutes from the Yobuko bus stop (about 3.2 km by a route planner’s walking route, across Yobuko Bridge; whether the bridge has a footpath is unconfirmed). Allow an hour and a half there and back.\n• If that’s too far, you can see Yobuko Bridge from Kawataro’s windows and from the harbour.\n\nRecommended visit time: 13:10–15:00 (if chosen)"
    },
    "gmaps": [
     {
@@ -1665,7 +1665,7 @@
    },
    "blurb": {
     "ja": "唐津に来たら寄ってほしい、うなぎのお店です。古い木造3階建ての建物で、うな丼をいただきます。",
-    "en": "An eel restaurant I recommend to anyone visiting Karatsu. You eat your unadon inside an old three-storey wooden building."
+    "en": "An eel restaurant worth a stop on any visit to Karatsu. You eat your unadon inside an old three-storey wooden building."
    },
    "caution": {
     "ja": "水・木曜休み。17時からは予約のみ",
@@ -1734,8 +1734,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。現金のみは、実際に行ったときのことです（2026年11月に確認）。",
-     "en": "Hours from the Karatsu Tourism Association (the restaurant has no website). Cash only is from my own visit (confirmed November 2026)."
+     "ja": "時間・休みは唐津観光協会の案内で確かめました（店の公式サイトはありません）。現金のみは、2026年11月の時点の情報です。",
+     "en": "Hours from the Karatsu Tourism Association (the restaurant has no website). Cash only as of November 2026."
     },
     "checked": "2026-11-29"
    },
@@ -1770,8 +1770,8 @@
    "lat": 33.44717,
    "lng": 129.96899,
    "text": {
-    "ja": "KARAE TABLE（カラエ テーブル）\n\n水・木曜で竹屋が休みの日や、甘いものでひと休みしたい日に。ラストオーダー17:00。\n\nコーヒーフロートや夏のかき氷が好きです。同じ建物には唐津焼の器を見られるコーナーもあります。\n\n・7:30〜18:00（ラストオーダー17:00）。同じ建物の唐津焼のギャラリー「GALLERY唐重」とKARAE SHOPは10:00〜18:00（HOTEL KARAEの公式サイト）。休みの日は要確認。\n・唐津駅北口から歩いて2分。竹屋が休みの水曜・木曜は、ここで軽く食べて早めに福岡へ戻るのも手です。\n・写真は2023年8月と2024年9月。\n\nおすすめ訪問時間：16:30〜17:15（選んだとき）",
-    "en": "KARAE TABLE café\n\nFor Wednesdays and Thursdays when Takeya is closed, or for a sweet break. Last order 17:00.\n\nI love their coffee float and, in summer, the kakigori shaved ice. The same building also has a corner where you can see Karatsu-ware pottery.\n\n• 7:30–18:00 (last order 17:00). The Karatsu-ware gallery and KARAE SHOP in the same building are open 10:00–18:00 (HOTEL KARAE website). Closing days: please check.\n• Two minutes from the north exit of Karatsu Station. On Wednesdays and Thursdays, when Takeya is closed, eat something light here and head back to Fukuoka early.\n• Photos from August 2023 and September 2024.\n\nRecommended visit time: 16:30–17:15 (if chosen)"
+    "ja": "KARAE TABLE（カラエ テーブル）\n\n水・木曜で竹屋が休みの日や、甘いものでひと休みしたい日に。ラストオーダー17:00。\n\nコーヒーフロートや、夏のかき氷がおすすめです。同じ建物には唐津焼の器を見られるコーナーもあります。\n\n・7:30〜18:00（ラストオーダー17:00）。同じ建物の唐津焼のギャラリー「GALLERY唐重」とKARAE SHOPは10:00〜18:00（HOTEL KARAEの公式サイト）。休みの日は要確認。\n・唐津駅北口から歩いて2分。竹屋が休みの水曜・木曜は、ここで軽く食べて早めに福岡へ戻るのも手です。\n・写真は2023年8月と2024年9月。\n\nおすすめ訪問時間：16:30〜17:15（選んだとき）",
+    "en": "KARAE TABLE café\n\nFor Wednesdays and Thursdays when Takeya is closed, or for a sweet break. Last order 17:00.\n\nTry the coffee float, or kakigori shaved ice in summer. The same building also has a corner where you can see Karatsu-ware pottery.\n\n• 7:30–18:00 (last order 17:00). The Karatsu-ware gallery and KARAE SHOP in the same building are open 10:00–18:00 (HOTEL KARAE website). Closing days: please check.\n• Two minutes from the north exit of Karatsu Station. On Wednesdays and Thursdays, when Takeya is closed, eat something light here and head back to Fukuoka early.\n• Photos from August 2023 and September 2024.\n\nRecommended visit time: 16:30–17:15 (if chosen)"
    },
    "gmaps": [
     {

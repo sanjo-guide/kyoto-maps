@@ -105,7 +105,7 @@ window.ASO_I18N = {
         }
       ],
       "cta": "地図を見る",
-      "footer1": "Toshiが作った、オリジナルマップです（上色見熊野座神社・白川水源・南阿蘇鉄道の写真は2025年3月に私が撮ったもの。ほかは公式サイトなどの情報と Wikimedia Commons の写真で紹介しています）。"
+      "footer1": "Toshiが作った、オリジナルマップです（上色見熊野座神社・白川水源・南阿蘇鉄道の写真は Toshi が2025年3月に撮ったもの。ほかは公式サイトなどの情報と Wikimedia Commons の写真で紹介しています）。"
     },
     introFor: {
       "day": {
@@ -481,7 +481,7 @@ window.ASO_I18N = {
         }
       ],
       "cta": "View the map",
-      "footer1": "An original map made by Toshi (the photos of Kamishikimi shrine, the Shirakawa spring and the Minamiaso Railway are mine, from March 2025; the rest is based on official websites and similar sources, with photos from Wikimedia Commons)."
+      "footer1": "An original map made by Toshi (the photos of Kamishikimi shrine, the Shirakawa spring and the Minamiaso Railway are Toshi’s own, from March 2025; the rest is based on official websites and similar sources, with photos from Wikimedia Commons)."
     },
     introFor: {
       "day": {

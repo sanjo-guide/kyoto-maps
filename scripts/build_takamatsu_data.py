@@ -207,13 +207,13 @@ S = dict(
         blurb=T("ことでん花園駅から歩いて5分。いちばん人気は、ゆでたての麺にバターをのせた「釜バターうどん」。朝6時から開いています。",
                 "Five minutes’ walk from Kotoden Hanazono Station. The favourite here is kama-butter udon: freshly boiled noodles topped with butter. Open from 6 am."),
         lat=34.33676, lng=134.05861,
-        body=T("高松で朝に食べに行くうどん屋です。釜バターうどんは、ゆでたての熱い麺にバターと生卵、黒こしょう（写真の1枚目）。\n\n"
+        body=T("高松で朝うどんを食べるなら、ここがおすすめです。釜バターうどんは、ゆでたての熱い麺にバターと生卵、黒こしょう（写真の1枚目）。\n\n"
                "・6:00〜18:00、年中無休（元日だけ休み。12月31日は6:00〜16:00、1月2日は10:00〜16:00）。お昼どきは混むので、朝か午前中が楽です。\n"
                "・セルフのお店です。並んでトレーを取り、店の人に注文→水を入れる→うどんを受け取る→天ぷらなどを取る→会計→席へ、の順番。ゆでてから10分以上たったうどんは出さないそうです（香川県観光協会）。\n"
                "・お品書き（2026年7月18日更新）では、釜バターうどん 小590円・中730円・大890円、かけうどん小380円。支払い方法は公式に書かれていません（要確認。現金を持っていくと安心です）。\n"
                "・ことでん長尾線の花園駅から歩いて5分、瓦町駅から12分ほど。高松築港駅から花園駅までは8〜9分（250円）。\n"
                "・写真は2025年4月と2026年9月、どちらも朝。",
-               "This is where I go for udon in the morning in Takamatsu. Kama-butter udon is hot, freshly boiled noodles with butter, a raw egg and black pepper (first photo).\n\n"
+               "The place to go for morning udon in Takamatsu. Kama-butter udon is hot, freshly boiled noodles with butter, a raw egg and black pepper (first photo).\n\n"
                "• 6:00–18:00, open every day except New Year’s Day (31 Dec 6:00–16:00, 2 Jan 10:00–16:00). It gets busy at lunchtime, so morning is easier.\n"
                "• It’s self-service: queue and take a tray, order from the staff, get water, collect your udon, add tempura or toppings, pay, then sit down. According to the Kagawa Tourism Association they never serve noodles more than 10 minutes after boiling.\n"
                "• On the menu (updated 18 July 2026): kama-butter udon ¥590 small, ¥730 medium, ¥890 large; kake udon ¥380 small. Payment methods aren’t listed officially (please check; bring cash to be safe).\n"

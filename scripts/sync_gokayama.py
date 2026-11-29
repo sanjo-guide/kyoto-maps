@@ -20,7 +20,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='gokayama', i18n='GOKAYAMA_I18N', count=7, data_v=1, bump=101,
+    id='gokayama', i18n='GOKAYAMA_I18N', count=7, data_v=2, bump=102,
     head='五箇山（相倉・菅沼）と白川郷（金沢から日帰り）',
     title='五箇山と白川郷｜金沢から日帰り 相倉・菅沼・白川郷の合掌造り Gokayama &amp; Shirakawa-go MAP',
     desc='金沢から日帰りで、合掌造りの3つの集落を1日で。予約のいらない世界遺産バスで白川郷の展望台と集落、人の少ない五箇山の菅沼と相倉へ。朝8:10の予約バスで混む前の白川郷へ行くコースと、高岡の能作で鋳物を作って相倉へ行くコースも。バスの時刻、最終バス、フリーきっぷ、冬の注意つき。A day trip from Kanazawa to all three gassho-zukuri villages: Shirakawa-go’s viewpoint and lanes, then quieter Suganuma and Ainokura in Gokayama on the World Heritage Bus (no booking), with an early course on a booked bus and a slower course via the Nousaku foundry. Bus times, last buses, the free pass and winter tips.',

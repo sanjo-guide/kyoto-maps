@@ -478,11 +478,11 @@ S = dict(
         blurb=T("鰹の一本釣りの港町。屋根のついた細い通りに、とれたての鰹が並びます。",
                 "A pole-and-line bonito port, where fresh fish is laid out along a narrow covered street."),
         lat=33.329073, lng=133.230696,
-        body=T("・2025年9月のお昼に行き、市場の中で鰹のたたきとお刺身の定食を食べました。\n"
+        body=T("・お昼は、市場の中の食堂で鰹のたたきとお刺身の定食を食べるのがおすすめです。\n"
                "・土佐久礼駅から歩いて10分ほど。営業は昼前〜夕方で、10時〜15時ごろの店が多く、水曜日は休みの店が多いです（市場の公式サイト）。1月1〜3日と、海が荒れて漁に出られない日は休み（中土佐町）。\n"
                "・食堂は予約を受けていません。\n"
                "・写真は2025年9月。",
-               "• I went for lunch in September 2025 and had a set of seared bonito and sashimi inside the market.\n"
+               "• For lunch, a set of seared bonito and sashimi at one of the eateries inside the market is the one to go for.\n"
                "• About ten minutes on foot from Tosa-Kure Station. Shops open from late morning to early evening, most roughly 10:00–15:00, and many close on Wednesdays (market website). Closed 1–3 January and on days when rough seas stop the boats (Nakatosa Town).\n"
                "• The eateries don’t take bookings.\n"
                "• Photos from September 2025."),
@@ -493,8 +493,8 @@ S = dict(
         rows=[row("hours", "昼前〜夕方（10時〜15時ごろの店が多い）", "Late morning to early evening (most shops about 10:00–15:00)"),
               row("closed", "1月1〜3日、海が荒れて漁に出られない日。水曜休みの店が多い", "1–3 Jan and rough-sea days; many shops close on Wednesdays")],
         notices=[N_KURE_WED],
-        tip=T("私が実際に行った市場です。時間と休みは中土佐町のサイトと市場の公式サイトで確かめました。",
-              "A place I’ve been to myself. Hours and closing days from Nakatosa Town and the market’s website.")),
+        tip=T("時間と休みは中土佐町のサイトと市場の公式サイトで確かめました。",
+              "Hours and closing days from Nakatosa Town and the market’s website.")),
 
     kochi=dict(
         name=T("高知駅（到着）", "Kochi Station (arrival)"), kind=T("JR土讃線", "JR Dosan Line"),
