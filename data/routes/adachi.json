@@ -1,0 +1,803 @@
+{
+ "id": "adachi",
+ "course": "late",
+ "_note": "足立美術館（松江から1日。adachi/ のページ専用。形は eizan-line.json と同じ）。late＝9時台に出て安来でゆっくり（温泉か安来節）、松江に戻って夕日。写真はオーナーの写真（2024-09-09・2025-01-25）と Wikimedia Commons（一覧は scripts/adachi_web_photos.json）。このファイルは scripts/build_adachi_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "安来",
+    "en": "Yasugi"
+   },
+   "title": {
+    "ja": "日本一の庭を、窓の額縁ごしに",
+    "en": "Japan’s top garden, framed by the windows"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "さぎの湯温泉",
+    "en": "Saginoyu Onsen"
+   },
+   "title": {
+    "ja": "美術館の前で、温泉か安来節",
+    "en": "A soak or a folk show by the museum"
+   }
+  },
+  {
+   "first": 5,
+   "last": 5,
+   "area": {
+    "ja": "松江",
+    "en": "Matsue"
+   },
+   "title": {
+    "ja": "松江に戻って、宍道湖の夕日",
+    "en": "Back to Matsue for the sunset"
+   }
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 2
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。安来駅（松江からの電車とシャトルバス）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "defaultPicks": [
+   2,
+   4,
+   5
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "any": [
+      3
+     ],
+     "andAny": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "安来節（13:20〜14:00）とさぎの湯の日帰り入浴（受付14:00まで）は同じ時間です。土日祝は安来節、平日はさぎの湯がおすすめです。",
+     "en": "The Yasugi-bushi show (13:20–14:00) and the day bath (entry until 14:00) clash. Choose the show at weekends and on holidays, the bath on weekdays."
+    }
+   },
+   {
+    "spot": 5,
+    "rule": {
+     "none": [
+      3,
+      4
+     ]
+    },
+    "text": {
+     "ja": "温泉も安来節も入れない日は、美術館を13:30か14:00のシャトルで出て、松江で少し早めに夕日の前の時間を過ごせます。",
+     "en": "Without the bath or the show, leave the museum on the 13:30 or 14:00 shuttle and have a little more time in Matsue before the sunset."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/adachi/",
+ "sources": [
+  {
+   "what": "JR松江→安来 平日 朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E6%B1%9F&to=%E5%AE%89%E6%9D%A5&y=2026&m=12&d=03&hh=07&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 8:01→8:27（420円）。特急7:57→8:16（特急料金が別）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR松江→安来 土曜 朝",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E6%B1%9F&to=%E5%AE%89%E6%9D%A5&y=2026&m=12&d=05&hh=07&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 8:34→8:59（420円）。8:01の普通は平日だけ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR松江→安来 9時台（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E6%B1%9F&to=%E5%AE%89%E6%9D%A5&y=2026&m=12&d=03&hh=09&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 9:37→10:04（420円）。土曜（12/5）も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR安来→松江 昼（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%89%E6%9D%A5&to=%E6%9D%BE%E6%B1%9F&y=2026&m=12&d=03&hh=12&m1=1&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "普通 12:27→12:58（420円）。特急12:34→12:49。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR安来→松江 午後（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%AE%89%E6%9D%A5&to=%E6%9D%BE%E6%B1%9F&y=2026&m=12&d=03&hh=14&m1=5&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急15:05→15:19（乗車券420円＋特急料金760円）、普通15:45→16:09。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR松江駅→国宝松江城県庁前（市営バス）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9D%BE%E6%B1%9F&to=%E5%9B%BD%E5%AE%9D%E6%9D%BE%E6%B1%9F%E5%9F%8E%E7%9C%8C%E5%BA%81%E5%89%8D%E3%80%94%E6%9D%BE%E6%B1%9F%E5%B8%82%E5%96%B6%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=03&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "13:10 北循環線外回り（1番のりば）→13:16ごろ、250円。土曜（12/5）も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 無料シャトルバス（2026年3月14日〜2027年3月のJRダイヤ改正まで）",
+   "url": "https://www.adachi-museum.or.jp/admin/wp-content/uploads/2026/02/7b131204c455791bbc12556d99e34841.pdf",
+   "saw": "安来駅発 8:50・9:20・9:50・10:15・10:45・11:05・11:30・11:55・12:30・13:00・13:30・14:00・14:30・15:05・15:30・15:55・16:25（約20分）。美術館発 9:15・9:50・10:15・10:35・11:05・11:30・12:00・12:30・12:55・13:30・14:00・14:30・15:00・15:30・15:55・16:30・17:10。定員25名、先着順・予約不可。帰りは美術館入口で整理券",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 開館時間・入館料（公式）",
+   "url": "https://www.adachi-museum.or.jp/hours-admission",
+   "saw": "4〜9月 9:00〜17:30、10〜3月 9:00〜17:00、年中無休（新館のみ展示替え休館）。大人2,500円、大学生2,000円、高校生1,000円、小中学生500円。クレジットカード・iD可。音声ガイド（日本語・英語）600円。受付横に無料コインロッカー（100円返却式）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 よくある質問（公式）",
+   "url": "https://www.adachi-museum.or.jp/faq",
+   "saw": "2時間以上がおすすめ、最終入場時刻なし、再入館不可。庭園は館内から見る鑑賞式。庭園は撮影可、美術品は撮影禁止。三脚・ドローン不可。さぎの湯温泉は美術館前すぐ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 喫茶室（公式）",
+   "url": "https://www.adachi-museum.or.jp/cafes",
+   "saw": "喫茶室大観：お食事11:00〜15:00（ラストオーダー）、しまね和牛ビーフカレー1,800円など。喫茶室翠：枯山水庭を一望、飲み物1,000円〜。どちらも9:00〜閉館、予約不可、喫茶室のみの利用不可、クレジットカード可",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 茶室 寿楽庵（公式）",
+   "url": "https://www.adachi-museum.or.jp/tea_house",
+   "saw": "見学料・抹茶料1,500円。椅子席。壁をくり抜いた「生の掛軸」",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "足立美術館 日本庭園（公式）",
+   "url": "https://www.adachi-museum.or.jp/gardens",
+   "saw": "庭園日本一23年連続、ミシュラン・グリーンガイド三つ星。枯山水庭・苔庭・白砂青松庭・池庭・亀鶴の滝（15m）・生の額絵・生の掛軸",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "安来節演芸館 営業時間・公演料金（公式）",
+   "url": "https://www.engei-ap.net/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-%E5%AE%89%E6%9D%A5%E7%AF%80%E5%85%AC%E6%BC%94%E9%91%91%E8%B3%9E%E6%96%99%E9%87%91/",
+   "saw": "10:00〜17:00、火曜休み（祝日なら次の平日）、12/29〜1/3休み。安来節公演は土日祝 11:20〜12:00・13:20〜14:00。平日はバーチャルシアター。大人1,000円、小中学生500円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "安来節演芸館（安来市観光協会）",
+   "url": "https://yasugi-kankou.com/spot/yasugibushi-performance-hall/",
+   "saw": "どじょうすくい踊りの体験コーナー（各回5名）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "さぎの湯荘 温泉（公式）",
+   "url": "https://www.saginoyusou.com/onsen/index.html",
+   "saw": "日帰り入浴 12:30〜15:00（受付14:00まで）、18:00〜20:30（受付19:30まで）、15:00〜18:00は利用不可。大人1,000円・子供300円。タオル販売200円、バスタオル貸出200円。貸切風呂（白露・岩露）50分、入浴料1,000円＋貸切料1,000円、受付12:30〜14:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "さぎの湯温泉（安来市観光協会）",
+   "url": "https://yasugi-kankou.com/spot/saginoyu-onsen/",
+   "saw": "神亀年間（724〜729年）に湧き出したと伝わる。足立美術館のすぐ近く",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "松江城 ご利用案内（公式）",
+   "url": "https://www.matsue-castle.jp/userguide/index",
+   "saw": "天守10〜3月 8:30〜17:00（受付16:30）、4〜9月 8:30〜18:00（受付17:30）。大人1,200円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "堀川めぐり 料金・時刻表（公式）",
+   "url": "https://www.matsue-horikawameguri.jp/price/",
+   "saw": "10〜2月 9:00〜16:00、3〜9月 9:00〜17:00。大手前広場15〜20分間隔。一日乗船券 大人2,000円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "武家屋敷・小泉八雲記念館（公式）",
+   "url": "https://www.hearn-museum-matsue.jp/userguide.html",
+   "saw": "10〜3月 9:00〜17:00（受付16:30）。武家屋敷400円、記念館600円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "レイクライン（松江市交通局）",
+   "url": "https://matsue-bus.jp/lakeline",
+   "saw": "1回250円、1日乗車券700円（2026年4月から）。通常ルートはJR松江駅9:00〜15:30の毎時0・30分発、松江城（大手前）まで10分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "レイクライン 嫁ヶ島ルート（2024年10月1日改正）",
+   "url": "https://matsue-bus.jp/wp-content/uploads/2024/11/Lakeline1001-yome-english.pdf",
+   "saw": "10〜2月 JR松江駅16:00発→小泉八雲記念館前16:16→県立美術館16:35→嫁ヶ島夕日公園16:44",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "島根県立美術館 来館案内（公式）",
+   "url": "https://www.shimane-art-museum.jp/visit/",
+   "saw": "10〜2月 10:00〜18:30、3〜9月 10:00〜日没後30分。火曜・12/28〜1/1休み",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "日の入り 松江 2026年12月（国立天文台）",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s3312.html",
+   "saw": "12/1 16:55、12/15 16:56、12/31 17:05",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "yasugi",
+   "name": {
+    "ja": "JR松江駅から安来駅へ、無料シャトルバス",
+    "en": "JR Matsue to Yasugi, then the free shuttle"
+   },
+   "kind": {
+    "ja": "駅・美術館のシャトルバス",
+    "en": "Station and museum shuttle"
+   },
+   "blurb": {
+    "ja": "松江から山陰本線の普通電車で約25分の安来（やすぎ）へ。駅前から足立美術館の無料シャトルバスで20分。",
+    "en": "About 25 minutes on a local San’in Line train from Matsue to Yasugi, then 20 minutes on the Adachi Museum’s free shuttle bus."
+   },
+   "caution": {
+    "ja": "シャトルは定員25人・予約なし。帰りは美術館の入口で整理券",
+    "en": "Shuttle: 25 seats, no booking. For the return, take a numbered ticket at the museum entrance"
+   },
+   "lat": 35.42806,
+   "lng": 133.25925,
+   "text": {
+    "ja": "JR松江駅から安来駅へ、無料シャトルバス\n\nJR松江9:37発の普通電車で安来10:04着（平日も土日祝も同じ）。10:15のシャトルバスで美術館に10:35着。\n\n・JR松江→安来は普通電車で25〜27分、420円。特急なら15分ほどですが、特急料金が別にかかります。\n・シャトルバスは毎日17往復、無料。安来駅の駅舎を出て右へ15mの、駅前バスターミナル2番のりばから出ます。定員25人で、満席だと乗れません（予約なし、先着順）。\n・帰りの便は、美術館の入口のカウンターで、乗る便の整理券を人数分もらいます。\n・混んでいるときは、大きなスーツケースを車内に持ち込めないことがあります（トランクなし）。大きな荷物は安来駅のコインロッカーか有料の手荷物預かりへ。\n・写真は2025年1月。\n\nおすすめ出発時間：JR松江 9:37",
+    "en": "JR Matsue to Yasugi, then the free shuttle\n\nThe 9:37 local train from JR Matsue reaches Yasugi at 10:04 (every day). The 10:15 shuttle gets you to the museum at 10:35.\n\n• JR Matsue → Yasugi takes 25–27 minutes by local train, ¥420. A limited express takes about 15 minutes but costs extra.\n• The free shuttle runs 17 times a day each way. It leaves from stop 2 in the station bus terminal, 15 m to the right as you leave the station building. It seats 25 and you can’t board when it’s full (no bookings, first come first served).\n• For the return, collect numbered tickets for your bus at the counter by the museum entrance.\n• When busy, large suitcases may not be allowed on board (there’s no luggage hold). Use the coin lockers or the paid luggage service at Yasugi Station.\n• Photos from January 2025.\n\nRecommended departure time: JR Matsue 9:37"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR安来駅（シャトルバス 2番のりば）",
+      "en": "JR Yasugi Station (shuttle, stop 2)"
+     },
+     "lat": 35.42806,
+     "lng": 133.25925,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E6%9D%A5%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "JR松江駅",
+      "en": "JR Matsue Station"
+     },
+     "lat": 35.4642,
+     "lng": 133.0629,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%9D%BE%E6%B1%9F%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "無料シャトルバスの時刻表（PDF）",
+      "en": "Free shuttle timetable (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.adachi-museum.or.jp/admin/wp-content/uploads/2026/02/7b131204c455791bbc12556d99e34841.pdf",
+      "en": "https://www.adachi-museum.or.jp/admin/wp-content/uploads/2026/02/7b131204c455791bbc12556d99e34841.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "シャトルバスのご案内",
+      "en": "Shuttle bus information (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.adachi-museum.or.jp/shuttle-bus/",
+      "en": "https://www.adachi-museum.or.jp/shuttle-bus/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "安来駅発 8:50・9:20・9:50・10:15・10:45・11:05・11:30・11:55・12:30・13:00・13:30・14:00・14:30・15:05・15:30・15:55・16:25（約20分）",
+       "en": "From Yasugi 8:50, 9:20, 9:50, 10:15, 10:45, 11:05, 11:30, 11:55, 12:30, 13:00, 13:30, 14:00, 14:30, 15:05, 15:30, 15:55, 16:25 (about 20 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "美術館発 9:15・9:50・10:15・10:35・11:05・11:30・12:00・12:30・12:55・13:30・14:00・14:30・15:00・15:30・15:55・16:30・17:10",
+       "en": "From the museum 9:15, 9:50, 10:15, 10:35, 11:05, 11:30, 12:00, 12:30, 12:55, 13:30, 14:00, 14:30, 15:00, 15:30, 15:55, 16:30, 17:10"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "シャトルバス無料、JR松江→安来420円",
+       "en": "Shuttle free; JR Matsue → Yasugi ¥420"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "シャトルバスは足立美術館の公式の時刻表（2026年3月14日〜2027年3月のJRダイヤ改正まで）、JRの時刻と運賃は乗換案内（2026年12月3日・5日）で確かめました。",
+     "en": "Shuttle times from the museum’s official timetable (14 March 2026 until the JR timetable change in March 2027); JR times and fares from a route planner (3 and 5 December 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "yasugi-1.jpg",
+    "yasugi-2.jpg",
+    "yasugi-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "adachi",
+   "name": {
+    "ja": "足立美術館（あだちびじゅつかん）",
+    "en": "Adachi Museum of Art"
+   },
+   "kind": {
+    "ja": "美術館と日本庭園（大人2,500円）",
+    "en": "Museum and Japanese garden (¥2,500)"
+   },
+   "blurb": {
+    "ja": "白い砂と松の向こうに、本物の山が庭の一部のように重なります。窓の枠を額に見立てて、建物の中から眺める庭です。",
+    "en": "Beyond the white sand and pines, real mountains seem part of the garden. You look at it from inside, through windows that frame it like paintings."
+   },
+   "caution": {
+    "ja": "再入館できません。庭は館内から眺めるだけで、中には入れません",
+    "en": "No re-entry. The garden is viewed from inside; you can’t walk in it"
+   },
+   "lat": 35.38084,
+   "lng": 133.19547,
+   "text": {
+    "ja": "足立美術館（あだちびじゅつかん）\n\n庭と日本画をゆっくり。12時ごろ、館内の喫茶室「大観」でお昼にします（お食事は11:00〜15:00）。\n\nアメリカの日本庭園の専門誌のランキングで、23年続けて日本一に選ばれている庭です（公式サイト）。枯山水の庭、苔の庭、横山大観の絵をもとにした白砂青松の庭、池の庭、山の上から落ちる高さ15mの亀鶴の滝。窓の枠が額縁になる「生の額絵」、壁の穴が掛け軸になる「生の掛軸」もあります。横山大観などの日本画や、北大路魯山人の器も見られます。\n\n・大人2,500円（大学生2,000円、高校生1,000円、小中学生500円）。クレジットカード・iDが使えます。\n・4〜9月 9:00〜17:30、10〜3月 9:00〜17:00、年中無休（新館だけ展示替えの休みあり）。最終入場の時刻はなく、閉館の時刻に全館が閉まります。ゆっくり見るなら2時間以上。\n・一度出ると、もう一度は入れません。お昼は館内で。喫茶室「大観」は池の庭に面していて、お食事は11:00から（ラストオーダー15:00）。しまね和牛のビーフカレー（1,800円）などの軽い食事があります。喫茶室「翠」は枯山水の庭を見ながら飲み物とデザート、茶室「寿楽庵」は椅子席でお抹茶（見学料・抹茶料1,500円）。どれも予約はできず、喫茶だけの利用もできません。\n・庭は撮影できますが、美術品は撮影禁止。三脚は使えません。大きな荷物は受付横の無料コインロッカー（100円が戻るもの）へ。\n・音声ガイドは日本語と英語（600円）。\n・写真は2025年1月25日。冬でも松の緑がきれいです。\n\nおすすめ訪問時間：10:35〜13:00",
+    "en": "Adachi Museum of Art\n\nTake your time with the garden and the paintings, and have lunch around 12:00 at the Taikan café inside (meals 11:00–15:00).\n\nIts garden has been ranked Japan’s best for 23 years running by an American journal of Japanese gardens (museum website). There is a dry landscape garden, a moss garden, a white-sand-and-pine garden based on a painting by Yokoyama Taikan, a pond garden, and the 15-metre Kikaku Falls on the hill beyond. Windows frame the view as “living paintings” and a hole in a wall becomes a “living hanging scroll”. Inside are Japanese paintings by Yokoyama Taikan and others, and ceramics by Kitaoji Rosanjin.\n\n• Adults ¥2,500 (university ¥2,000, high school ¥1,000, elementary and junior high ¥500). Credit cards and iD accepted.\n• April–September 9:00–17:30, October–March 9:00–17:00, open every day (only the new wing closes for exhibition changes). There’s no last-entry time; the whole museum closes at closing time. Allow at least two hours.\n• Once you leave you can’t go back in, so eat inside. The Taikan café overlooks the pond garden and serves light meals such as Shimane wagyu beef curry (¥1,800) from 11:00, last order 15:00. The Midori café has drinks and desserts facing the dry garden, and the Juraku-an tea room serves matcha at tables (¥1,500 including the visit). No bookings, and they’re for museum visitors only.\n• You may photograph the garden but not the artworks. No tripods. Leave big bags in the free coin lockers by the reception (the ¥100 coin comes back).\n• Audio guide in Japanese or English, ¥600.\n• Photos from 25 January 2025: the pines stay green even in winter.\n\nRecommended visit time: 10:35–13:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "足立美術館",
+      "en": "Adachi Museum of Art"
+     },
+     "lat": 35.38084,
+     "lng": 133.19547,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%B6%B3%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "開館時間・入館料",
+      "en": "Hours and admission"
+     },
+     "url": {
+      "ja": "https://www.adachi-museum.or.jp/hours-admission",
+      "en": "https://www.adachi-museum.or.jp/en/hours-admission"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "喫茶室（大観・翠）",
+      "en": "Cafés (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.adachi-museum.or.jp/cafes",
+      "en": "https://www.adachi-museum.or.jp/cafes"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "よくある質問",
+      "en": "FAQ (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.adachi-museum.or.jp/faq",
+      "en": "https://www.adachi-museum.or.jp/faq"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "4〜9月 9:00〜17:30、10〜3月 9:00〜17:00（最終入場の時刻なし）",
+       "en": "Apr–Sep 9:00–17:30, Oct–Mar 9:00–17:00 (no last-entry time)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人2,500円（カード・iD可）",
+       "en": "Adults ¥2,500 (cards and iD accepted)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "なし（新館だけ展示替えの休みあり）",
+       "en": "None (the new wing closes for exhibition changes)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・喫茶室・撮影のきまりは足立美術館の公式サイト（開館時間・入館料、よくある質問、喫茶室、茶室、日本庭園）で確かめました。",
+     "en": "Hours, fees, cafés and photo rules from the museum’s website (hours and admission, FAQ, cafés, tea room, gardens)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "adachi-1.jpg",
+    "adachi-2.jpg",
+    "adachi-3.jpg",
+    "adachi-4.jpg",
+    "adachi-5.jpg",
+    "adachi-6.jpg",
+    "adachi-7.jpg",
+    "adachi-8.jpg",
+    "adachi-9.jpg",
+    "adachi-10.jpg"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "engeikan",
+   "name": {
+    "ja": "安来節演芸館（やすぎぶしえんげいかん）",
+    "en": "Yasugi-bushi theatre"
+   },
+   "kind": {
+    "ja": "郷土の唄と踊り（公演は土日祝）",
+    "en": "Local song and dance (shows at weekends and on holidays)"
+   },
+   "blurb": {
+    "ja": "「あらえっさっさ〜」のかけ声で知られる、安来節の唄と銭太鼓、どじょうすくい踊り。美術館から歩いて5分ほど。",
+    "en": "Yasugi-bushi folk song, coin drums and the comic loach-scooping dance, known for its cry of “Ara essassa!”. About 5 minutes’ walk from the museum."
+   },
+   "caution": {
+    "ja": "公演は土日祝だけ（11:20・13:20）。火曜休み",
+    "en": "Shows only at weekends and on holidays (11:20, 13:20). Closed Tuesdays"
+   },
+   "lat": 35.38108,
+   "lng": 133.19733,
+   "text": {
+    "ja": "安来節演芸館（やすぎぶしえんげいかん）\n\n土日祝なら、美術館から歩いて5分の安来節演芸館で13:20の公演を。終わったら14:30のシャトルバスへ。\n\n・土日祝に1日2回の公演：11:20〜12:00と13:20〜14:00。平日は公演がなく、映像の「バーチャルシアター」を上映しています。予定が変わることがあるので、公式のイベントカレンダーで確かめてください。\n・大人1,000円、小中学生500円。10:00〜17:00、火曜休み（祝日なら次の平日）、12月29日〜1月3日休み。\n・舞台の上で、どじょうすくい踊りを一緒に踊る体験もあります（各回5人。安来市観光協会）。\n・写真は Wikimedia Commons（館の前の大きなどじょうの像）。\n\nおすすめ訪問時間：13:15〜14:05（土日祝）",
+    "en": "Yasugi-bushi theatre\n\nAt weekends and on holidays, walk 5 minutes to the theatre for the 13:20 show, then catch the 14:30 shuttle.\n\n• Two shows a day at weekends and on holidays: 11:20–12:00 and 13:20–14:00. On weekdays there are no live shows, only a video “virtual theatre”. Plans can change, so check the official event calendar.\n• ¥1,000 for adults, ¥500 for elementary and junior-high pupils. Open 10:00–17:00, closed Tuesdays (the next weekday after a holiday) and 29 December – 3 January.\n• You can join the loach-scooping dance on stage (five people per show; Yasugi Tourism Association).\n• Photo from Wikimedia Commons (the big loach figure outside).\n\nRecommended visit time: 13:15–14:05 (weekends/holidays)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "安来節演芸館",
+      "en": "Yasugi-bushi theatre"
+     },
+     "lat": 35.38108,
+     "lng": 133.19733,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E6%9D%A5%E7%AF%80%E6%BC%94%E8%8A%B8%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "営業時間・公演料金",
+      "en": "Hours and show prices (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.engei-ap.net/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-%E5%AE%89%E6%9D%A5%E7%AF%80%E5%85%AC%E6%BC%94%E9%91%91%E8%B3%9E%E6%96%99%E9%87%91/",
+      "en": "https://www.engei-ap.net/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-%E5%AE%89%E6%9D%A5%E7%AF%80%E5%85%AC%E6%BC%94%E9%91%91%E8%B3%9E%E6%96%99%E9%87%91/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "イベント・公演カレンダー",
+      "en": "Event calendar (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.engei-ap.net/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/",
+      "en": "https://www.engei-ap.net/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "年末年始は休み",
+      "en": "Closed over New Year"
+     },
+     "text": {
+      "ja": "安来節演芸館は12月29日〜1月3日が休みです。",
+      "en": "The Yasugi-bushi theatre is closed 29 December – 3 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-03",
+     "url": "https://www.engei-ap.net/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-%E5%AE%89%E6%9D%A5%E7%AF%80%E5%85%AC%E6%BC%94%E9%91%91%E8%B3%9E%E6%96%99%E9%87%91/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "公演 土日祝 11:20〜12:00・13:20〜14:00（館は10:00〜17:00）",
+       "en": "Shows weekends/holidays 11:20–12:00, 13:20–14:00 (open 10:00–17:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,000円、小中学生500円",
+       "en": "Adults ¥1,000; elementary/junior high ¥500"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "火曜（祝日なら次の平日）、12月29日〜1月3日",
+       "en": "Tuesdays (next weekday after a holiday); 29 Dec – 3 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは安来節演芸館の公式サイト、体験は安来市観光協会の案内で確かめました。",
+     "en": "Hours, prices and closing days from the theatre’s website; the dance experience from the Yasugi Tourism Association."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "engeikan-w1.jpg",
+     "credit": {
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bid_loach%2C_Yasugi-bushi_entertainment_hall_01.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "sagino",
+   "name": {
+    "ja": "さぎの湯荘の日帰り入浴（さぎの湯温泉）",
+    "en": "Day bath at Saginoyu-so (Saginoyu Onsen)"
+   },
+   "kind": {
+    "ja": "温泉（日帰り入浴1,000円）",
+    "en": "Hot spring (day bath ¥1,000)"
+   },
+   "blurb": {
+    "ja": "足立美術館の目の前の温泉旅館。奈良時代に湧いたと伝わる、さぎの湯温泉のお湯につかってから松江に戻れます。",
+    "en": "An onsen inn right opposite the Adachi Museum. Soak in Saginoyu’s waters, said to have sprung up in the 8th century, before heading back to Matsue."
+   },
+   "caution": {
+    "ja": "日帰り入浴の受付は14:00まで（15:00〜18:00は入れません）。タトゥーの決まりは要確認",
+    "en": "Day-bath entry until 14:00 (no bathing 15:00–18:00). Tattoo policy: please check"
+   },
+   "lat": 35.38038,
+   "lng": 133.19613,
+   "text": {
+    "ja": "さぎの湯荘の日帰り入浴（さぎの湯温泉）\n\n美術館の向かいの温泉で、ひと風呂。日帰り入浴の受付は14:00まで。上がったら14:30のシャトルバスで安来駅へ。\n\n・日帰り入浴：12:30〜15:00（受付は14:00まで）と18:00〜20:30（受付は19:30まで）。15:00〜18:00は入れません。大人1,000円、子ども300円。タオルは販売200円、バスタオルは貸し出し200円（持っていれば持参）。\n・貸切風呂（内湯「白露」と露天「岩露」）もあり、50分で入浴料1,000円＋貸切料1,000円、受付は12:30〜14:00（公式サイト）。\n・タトゥーについての決まりは公式サイトに書かれていません（要確認）。\n・さぎの湯温泉は、神亀年間（724〜729年）に湧き出したと伝わる温泉です（安来市観光協会）。\n・写真は2025年1月。\n\nおすすめ訪問時間：13:05〜14:15",
+    "en": "Day bath at Saginoyu-so (Saginoyu Onsen)\n\nCross the road for a soak. Day-bath entry closes at 14:00. Then the 14:30 shuttle back to Yasugi.\n\n• Day bathing: 12:30–15:00 (entry until 14:00) and 18:00–20:30 (entry until 19:30); not available 15:00–18:00. ¥1,000 for adults, ¥300 for children. Towels ¥200 to buy, bath towels ¥200 to borrow (bring your own if you have one).\n• Private baths (the indoor “Shiratsuyu” and the open-air “Iwatsuyu”) are available for 50 minutes: ¥1,000 bathing fee plus ¥1,000 for the room, booked 12:30–14:00 (official site).\n• The official site doesn’t give a tattoo policy (please check).\n• Saginoyu Onsen is said to have sprung up between 724 and 729 (Yasugi Tourism Association).\n• Photos from January 2025.\n\nRecommended visit time: 13:05–14:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "さぎの湯荘",
+      "en": "Saginoyu-so"
+     },
+     "lat": 35.38038,
+     "lng": 133.19613,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%8E%E3%81%AE%E6%B9%AF%E8%8D%98"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さぎの湯荘（温泉・日帰り入浴）",
+      "en": "Saginoyu-so baths (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.saginoyusou.com/onsen/index.html",
+      "en": "https://www.saginoyusou.com/onsen/index.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日帰り入浴 12:30〜15:00（受付14:00まで）、18:00〜20:30（受付19:30まで）",
+       "en": "Day bath 12:30–15:00 (entry until 14:00), 18:00–20:30 (entry until 19:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,000円（貸切風呂は＋1,000円）",
+       "en": "Adults ¥1,000 (private bath +¥1,000)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・貸切風呂はさぎの湯荘の公式サイトで確かめました。タトゥーの決まりは書かれていませんでした。",
+     "en": "Hours, fees and private baths from the Saginoyu-so website, which gives no tattoo policy."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "sagino-1.jpg",
+    "sagino-2.jpg",
+    "sagino-3.jpg",
+    "sagino-4.jpg"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "shinjiko",
+   "name": {
+    "ja": "宍道湖（しんじこ）の夕日",
+    "en": "Sunset over Lake Shinji"
+   },
+   "kind": {
+    "ja": "湖岸の夕日（島根県立美術館の前）",
+    "en": "Lakeside sunset (by the Shimane Art Museum)"
+   },
+   "blurb": {
+    "ja": "湖に浮かぶ小さな嫁ヶ島の向こうに日が沈みます。日の入りの30〜40分前に湖岸へ。",
+    "en": "The sun goes down beyond tiny Yomegashima island. Be on the shore 30–40 minutes before sunset."
+   },
+   "lat": 35.4595,
+   "lng": 133.0516,
+   "text": {
+    "ja": "宍道湖（しんじこ）の夕日\n\n安来駅14:50着。15:05の特急（14分、乗車券に特急料金760円が追加）か、15:45の普通（16:09着）で松江へ。12月の日の入りは16:55ごろなので、駅から湖岸へ歩いて15分。3〜9月は日の入りまで時間があるので、ホテルでひと休みしてから。\n\n・JR松江駅から歩いて15分ほど。島根県立美術館の横の芝生には、湖に向かってうさぎの像が並んでいます。美術館の1階ロビーは無料で、寒い日はガラス越しに眺められます（10〜2月は18:30まで、3〜9月は日の入りの30分後まで。火曜休み）。\n・日の入り（松江）：12月は16:55〜17:05、1月17:05〜17:35、2月17:35〜18:00、3月18:00〜18:25、6〜7月は19:15〜19:30ごろ、10月17:50〜17:15。\n・レイクラインの夕日の便（嫁ヶ島ルート）は、10〜2月ならJR松江駅16:00・16:30発で県立美術館16:35・17:06着。\n・夕日のあとは、駅のまわりで晩ごはん。\n・写真は1・4・6枚目が Wikimedia Commons、ほかは2024年9月。\n\nおすすめ訪問時間：16:25〜17:15（12月）",
+    "en": "Sunset over Lake Shinji\n\nBack at Yasugi at 14:50. Take the 15:05 limited express (14 minutes, ¥760 express fee on top) or the 15:45 local (16:09) to Matsue. In December the sun sets about 16:55, so walk 15 minutes from the station to the lake. From March to September there is time to rest at your hotel first.\n\n• About 15 minutes’ walk from JR Matsue Station. On the lawn beside the Shimane Art Museum, bronze rabbits face the lake. The museum’s ground-floor lobby is free, so on a cold day you can watch through the glass (until 18:30 October–February, until 30 minutes after sunset March–September; closed Tuesdays).\n• Sunset in Matsue: December 16:55–17:05, January 17:05–17:35, February 17:35–18:00, March 18:00–18:25, June–July about 19:15–19:30, October 17:50–17:15.\n• From October to February the Lake Line sunset buses (Yomegashima route) leave JR Matsue at 16:00 and 16:30, reaching the art museum at 16:35 and 17:06.\n• Afterwards, dinner near the station.\n• Photos 1, 4 and 6 from Wikimedia Commons; the rest from September 2024.\n\nRecommended visit time: 16:25–17:15 (December)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "島根県立美術館前の湖岸",
+      "en": "Lakeshore by the Shimane Art Museum"
+     },
+     "lat": 35.4595,
+     "lng": 133.0516,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "今日の日の入りの時刻（松江観光協会）",
+      "en": "Today’s sunset time (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.kankou-matsue.jp/omoshiro/sunset/266",
+      "en": "https://www.kankou-matsue.jp/omoshiro/sunset/266"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "嫁ヶ島ルートの時刻表（英語、PDF）",
+      "en": "Yomegashima route timetable (PDF, English)"
+     },
+     "url": {
+      "ja": "https://matsue-bus.jp/wp-content/uploads/2024/11/Lakeline1001-yome-english.pdf",
+      "en": "https://matsue-bus.jp/wp-content/uploads/2024/11/Lakeline1001-yome-english.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "美術館は12月28日〜1月1日が休み",
+      "en": "Art museum closed 28 Dec – 1 Jan"
+     },
+     "text": {
+      "ja": "湖岸の芝生にはいつでも出られますが、県立美術館の建物は12月28日〜1月1日と毎週火曜が休みです。",
+      "en": "The lakeside lawn is always open, but the museum building is closed 28 December – 1 January and every Tuesday."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-01",
+     "url": "https://www.shimane-art-museum.jp/visit/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "美術館：火曜、12月28日〜1月1日（湖岸はいつでも）",
+       "en": "Museum: Tuesdays, 28 Dec – 1 Jan (the lakeshore is always open)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "日の入りは国立天文台の暦計算室（松江）、美術館は公式サイト、夕日の便はレイクラインの公式の時刻表で確かめました。",
+     "en": "Sunset times from the National Astronomical Observatory (Matsue); the museum from its website; sunset buses from the Lake Line timetable."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "shinjiko-w1.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake-Shinji_Yomegashima_sunset.jpg"
+     }
+    },
+    "shinjiko-1.jpg",
+    "shinjiko-2.jpg",
+    {
+     "file": "shinjiko-w2.jpg",
+     "credit": {
+      "author": "島根県",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shimane-Lake_Shinji-m.jpg"
+     }
+    },
+    "shinjiko-3.jpg",
+    {
+     "file": "shinjiko-w3.jpg",
+     "credit": {
+      "author": "yogiyogi",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shimane-Evening_scene_at_the_shores_of_Shinji_Lake_-xl.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
