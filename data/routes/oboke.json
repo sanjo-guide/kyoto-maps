@@ -1,0 +1,1896 @@
+{
+ "id": "oboke",
+ "course": "late",
+ "_note": "大歩危・小歩危と祖谷（oboke/ のページ専用。形は eizan-line.json と同じ）。「高知から」。高知9:13 南風8号→大歩危10:02→バス10:08→かずら橋夢舞台10:29→祖谷渓線10:35→ひの字渓谷10:44〜10:57→夢舞台11:06→かずら橋→12:11 祖谷美人でお昼→13:13→平家屋敷13:26→14:26→大歩危峡14:38 遊覧船→道の駅大歩危→16:28→大歩危16:42 南風15号→高知17:41。祖谷の中の時刻は四国交通の時刻表（2026年10月1日改正）。写真は Wikimedia Commons（一覧は scripts/oboke_web_photos.json）、出発の駅だけオーナーの写真。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_oboke_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "高知 → 大歩危",
+    "en": "Kochi → Oboke"
+   },
+   "title": {
+    "ja": "特急南風で吉野川の谷へ",
+    "en": "The Nanpu express up the Yoshino gorge"
+   }
+  },
+  {
+   "first": 3,
+   "last": 7,
+   "area": {
+    "ja": "祖谷",
+    "en": "Iya Valley"
+   },
+   "title": {
+    "ja": "祖谷渓と、かずら橋",
+    "en": "Iya Gorge and the vine bridge"
+   }
+  },
+  {
+   "first": 8,
+   "last": 9,
+   "area": {
+    "ja": "大歩危",
+    "en": "Oboke"
+   },
+   "title": {
+    "ja": "遊覧船と妖怪の道の駅",
+    "en": "The boat and the yokai roadside station"
+   }
+  },
+  {
+   "first": 10,
+   "last": 11,
+   "area": {
+    "ja": "大歩危 → 高知",
+    "en": "Oboke → Kochi"
+   },
+   "title": {
+    "ja": "夕方の南風で高知へ",
+    "en": "An evening Nanpu back to Kochi"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 9
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。出発の駅・大歩危駅とバス・帰りの駅（高松からのコースは小歩危の車窓も）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   8,
+   9
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "11": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 5,
+    "rule": {
+     "any": [
+      6,
+      7
+     ]
+    },
+    "text": {
+     "ja": "温泉と小便小僧を選んだ日は、平家屋敷とは時間が重なります（祖谷渓線は13:35発、帰りは14:52発の1本だけ）。どちらかを選んでください。",
+     "en": "The hot spring and the Peeing Boy overlap with the Heike house (the Iya Gorge bus goes at 13:35 and returns only at 14:52). Choose one or the other."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "any": [
+      6,
+      7
+     ]
+    },
+    "text": {
+     "ja": "温泉と小便小僧を選んだ日は、遊覧船が15:45ごろになるので、道の駅に寄る時間はほとんどありません。遊覧船のあとは16:27のバスで駅へ。",
+     "en": "On a hot-spring day the boat is at about 15:45, which leaves almost no time for the roadside station. After the boat, take the 16:27 bus to the station."
+    }
+   },
+   {
+    "spot": 6,
+    "rule": {
+     "any": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "ホテル祖谷温泉は水曜休み。タトゥーの決まりは公式に書かれていないので、入る前に確認を（0883-75-2311）。",
+     "en": "Hotel Iya Onsen is closed on Wednesdays, and its tattoo policy isn’t published: check before you go (0883-75-2311, Japanese)."
+    }
+   },
+   {
+    "spot": 4,
+    "rule": {
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "ひの字渓谷に寄らない日は、10:29に夢舞台に着いたらそのまま橋へ。お昼まで時間があるので、琵琶の滝の下の河原や、夢舞台のまわりもゆっくり。",
+     "en": "Skipping Hinoji? Walk straight to the bridge from Yumebutai at 10:29; there is time before lunch for the riverbed below Biwa Falls and the area around Yumebutai."
+    }
+   },
+   {
+    "spot": 4,
+    "rule": {
+     "any": [
+      4
+     ]
+    },
+    "text": {
+     "ja": "2027年1月12日〜2月末ごろは架け替えで橋を渡れません。見学会（1月16日・23日・30日・2月6日の13:00〜14:30）はバスで間に合います。",
+     "en": "From 12 January to about the end of February 2027 the bridge is closed for rebuilding. The 13:00–14:30 viewing sessions (16, 23, 30 Jan and 6 Feb) fit the bus times."
+    },
+    "from": "2026-12-01",
+    "to": "2027-03-10"
+   },
+   {
+    "spot": 10,
+    "rule": {
+     "any": [
+      10
+     ]
+    },
+    "text": {
+     "ja": "小歩危を選んだ日は、道の駅を15:35ごろに出て15:37のバスに。妖怪屋敷は時間が足りないので、遊覧船のあとはまんなかのお土産店をのぞく程度に。",
+     "en": "With Koboke, leave the roadside station by 15:35 for the 15:37 bus. There isn’t time for the yokai museum, so after the boat just browse the Mannaka shop."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/oboke/",
+ "sources": [
+  {
+   "what": "高知→大歩危 朝（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%A4%A7%E6%AD%A9%E5%8D%B1&y=2026&m=12&d=03&hh=06&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急南風4号 7:00→7:50、南風6号 8:01→8:49、南風8号 9:13→10:02。2,630円（乗車券1,430円＋自由席1,200円）。土曜（12/5）も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "高知→大歩危 9時ごろ（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E7%9F%A5&to=%E5%A4%A7%E6%AD%A9%E5%8D%B1&y=2026&m=12&d=03&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南風8号 9:13→10:02、南風10号 10:13→11:04、南風12号 11:13→12:05。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "高松→大歩危 朝（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E6%9D%BE%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&to=%E5%A4%A7%E6%AD%A9%E5%8D%B1&y=2026&m=12&d=03&hh=08&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急しまんと3号 高松8:25→（坂出8:40・多度津8:50・琴平9:01・阿波池田9:24）→大歩危9:42、乗り換えなし、3,210円（乗車券2,010円＋自由席1,200円）。次は9:04 快速サンポート南風リレー号→宇多津9:26／9:33 南風3号→大歩危10:41。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "高松→大歩危 7時台（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%AB%98%E6%9D%BE%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&to=%E5%A4%A7%E6%AD%A9%E5%8D%B1&y=2026&m=12&d=03&hh=07&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "7:10 南風リレー号→宇多津7:44／7:46 南風1号→大歩危8:47",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危→高知 夕方〜夜（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E6%AD%A9%E5%8D%B1&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南風13号 15:42→16:39、15号 16:42→17:41、17号 17:42→18:44、19号 18:52→19:44、21号 19:48→20:42、23号 20:52→21:44、21:58→22:47（最終）。2,630円。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危→高松 夕方〜夜（平日・土曜）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E6%AD%A9%E5%8D%B1&to=%E9%AB%98%E6%9D%BE%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29&y=2026&m=12&d=03&hh=16&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南風20号 16:02→宇多津17:06／17:11 快速→高松17:33、南風22号 17:02→宇多津18:05／18:11→高松18:37、南風24号 18:05→19:35、南風26号 19:30→21:04、南風28号 20:23→21:55、しまんと4号 21:28→22:46（乗り換えなし、最終）。3,210円。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "阿波池田→高知・高松（小歩危をバスで通って帰る日）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E9%98%BF%E6%B3%A2%E6%B1%A0%E7%94%B0&to=%E9%AB%98%E7%9F%A5&y=2026&m=12&d=03&hh=16&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&hb=1&al=1&lb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南風15号 阿波池田16:24→高知17:41（3,030円）、17号 17:24→18:44。高松へは南風20号 16:23→宇多津→高松17:33（2,840円）、南風22号 17:23→18:37。土曜も同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 西祖谷線 時刻表（2026年10月1日改正、PDF）",
+   "url": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+   "saw": "大歩危駅前→かずら橋夢舞台（21分）：8:58・10:08・11:08・11:58・13:08・14:53・16:33・17:08発。かずら橋夢舞台→大歩危駅前：8:11・9:11・11:11・12:11・13:11・14:11・15:11・17:41発。平家屋敷前（下り）9:04・10:14・11:14・12:04・13:14・15:04・16:39・17:14、（上り）8:26・9:26・11:26・12:26・13:26・14:26・15:26・18:01。祖谷美人（上り）8:13・9:13・11:13・12:13・13:13・14:13・15:13・17:43、（下り）9:16・10:26・11:26・12:16・13:26・15:16・16:51・17:26。大歩危峡（上り）8:38・9:38・11:38・12:38・13:38・14:38・15:38・18:13、（下り）8:52・10:02・11:02・11:52・13:02・14:47・16:27・16:52。道の駅大歩危（上り）15:37→小歩危峡15:45→阿波池田バスターミナル16:15、（下り）16:28→大歩危駅前16:31。1月1日は全便運休。平日・土日祝とも同じ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 祖谷渓線 時刻表（2026年10月1日改正、PDF）",
+   "url": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/timetabele_iyakei_20261001.pdf",
+   "saw": "かずら橋夢舞台10:35・13:35・14:35→ひの字渓谷10:44・13:44・14:44→ホテル祖谷温泉10:49・13:49・14:49。ホテル祖谷温泉10:52・13:52・14:52→ひの字渓谷10:57・13:57・14:57→かずら橋夢舞台11:06・14:06・15:06。1月1日は全便運休",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 路線バスダイヤ改正のお知らせ（2026年10月1日）",
+   "url": "https://yonkoh.co.jp/archives/info/local20261001-1",
+   "saw": "西祖谷線を6往復から8往復に。祖谷線（シャトル）を廃止し、かずら橋夢舞台〜ホテル祖谷温泉の祖谷渓線を新設",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 路線バス",
+   "url": "https://yonkoh.co.jp/routebus",
+   "saw": "ホテル祖谷温泉・ひの字渓谷など祖谷渓谷方面は祖谷渓線。大歩危方面からはかずら橋夢舞台で乗り換え",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 GTFS-JP（2026年10月1日版、CC BY 4.0）の運賃",
+   "url": "https://yonkoh.co.jp/gtfs/gtfs.zip",
+   "saw": "大歩危駅前→かずら橋夢舞台670円、かずら橋夢舞台→ひの字渓谷420円、かずら橋夢舞台↔ホテル祖谷温泉570円、かずら橋夢舞台↔祖谷美人250円、祖谷美人→平家屋敷前530円、平家屋敷前→大歩危峡330円、かずら橋夢舞台→大歩危峡730円、大歩危峡・道の駅大歩危→大歩危駅前110円、道の駅大歩危→阿波池田バスターミナル670円。停留所の位置もこのデータから",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "四国交通 定期観光バス 大歩危祖谷コース",
+   "url": "https://yonkoh.co.jp/teikan_oboke_iya",
+   "saw": "JR阿波池田駅10:55発→阿波池田BT11:10→JR大歩危駅11:45（予約専用乗車）→平家屋敷→昼食→かずら橋13:10〜13:55→ひの字渓谷→小便小僧→道の駅大歩危→大歩危峡船下り15:30〜16:15→JR阿波池田駅16:50着。大人13,000円（かずら橋・平家屋敷・道の駅大歩危・船下り・食事込み）。2026年4〜11月の運行日カレンダーの日。2か月前から予約、2日前までに支払い。にし阿波体験割引キャンペーン：2026年12月〜2027年2月の土日祝は8,000円（12/26〜1/3は運休、専用サイトから予約）。大きな荷物は載せられない",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "祖谷のかずら橋（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
+   "saw": "シラクチカズラ（約6トン）、長さ45m・幅2m・水面上14m、3年ごとに架け替え、国の重要有形民俗文化財。4〜6月8:00〜18:00、7〜8月7:30〜18:30、9〜3月8:00〜17:00（時間に橋の入口が閉まる）。年中無休、雨天も営業（大雨警報などで臨時休業あり）。大人550円・小学生350円、キャッシュレス可。かずら橋夢舞台から徒歩約5分。ライトアップ毎日19:00〜21:30（渡橋不可）。橋を渡って左へ50mほどで落差約40mの琵琶の滝",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "祖谷のかずら橋 架け替え工事のお知らせ（三好市観光協会、2026年10月16日）",
+   "url": "https://miyoshi-tourism.jp/news/26012/",
+   "saw": "3年に一度の架け替え。期間中は渡橋できない、夜のライトアップも中止。架け替え期間 2027年1月12日〜2月末日頃まで（雪で遅れることあり）",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "祖谷のかずら橋 架け替え見学会（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/news/25992/",
+   "saw": "2027年1月16日・23日・30日・2月6日（土）の10:00〜11:30と13:00〜14:30、各回約90分・定員15名程度、1人1,500円、集合はかずら橋夢舞台、予約は三好市観光協会（0883-76-0877）。冬の祖谷は積雪・路面凍結の場合がある",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "平家屋敷民俗資料館（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/spot/heikeyashikimuseum/",
+   "saw": "三好市重要有形文化財。安徳帝の御典医・堀川内記の子孫代々の屋敷。樹齢800年の老樹、鎧・旗・古文書・生活用具の展示。3〜11月9:00〜17:00、12〜2月9:00〜16:00、年中無休（臨時休業あり）。一般500円・小学生300円。平家屋敷前バス停下車すぐ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "祖谷渓・小便小僧・ひの字渓谷（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/spot/iyakei-peeingboy/",
+   "saw": "V字の渓谷、エメラルドグリーンの祖谷川。秋は谷底から峰まで紅葉、車・バスからも見える。祖谷街道の開設工事で残った岩の上に、度胸試しの逸話をもとにした小便小僧。無料",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危峡観光遊覧船（公式）",
+   "url": "https://mannaka.co.jp/sightseeingboat/",
+   "saw": "9:00〜17:00（最終出航16:30）、随時運航、年中無休（増水・強風などで欠航、水量が少ないと短縮運航）。大人1,800円・小人900円（3歳〜小学生）。予約不要、1名から。往復約30分（4km）。乗船券は大歩危峡まんなか1階で、乗船名簿を記入。救命具の着用が必要",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危峡観光遊覧船 乗船料金変更のお知らせ（2026年6月17日）",
+   "url": "https://mannaka.co.jp/%e5%a4%a7%e6%ad%a9%e5%8d%b1%e5%b3%a1%e8%a6%b3%e5%85%89%e9%81%8a%e8%a6%a7%e8%88%b9-%e4%b9%97%e8%88%b9%e6%96%99%e9%87%91%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+   "saw": "2026年9月1日から大人1,500円→1,800円、小人750円→900円",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危峡まんなか レストラン（公式）",
+   "url": "https://mannaka.co.jp/restaurant",
+   "saw": "レストラン9:00〜17:00（16:00ラストオーダー）、祖谷そば・川魚の塩焼き。お土産店9:00〜17:00",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "大歩危峡まんなか・遊覧船（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/spot/obokeyuransen/",
+   "saw": "JR大歩危駅から徒歩約25分、またはバスで大歩危峡バス停下車すぐ",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "道の駅大歩危（公式）",
+   "url": "https://yamashiro-info.jp/",
+   "saw": "9:00〜17:00。3〜11月は無休、12〜2月は火曜休館（祝日は翌日）、年末年始は臨時営業。共通手形（大歩危峡観光遊覧船・妖怪屋敷と石の博物館・かずら橋）大人2,550円・小学生1,300円、2日間有効",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "妖怪屋敷と石の博物館（道の駅大歩危）",
+   "url": "https://yamashiro-info.jp/?page_id=71",
+   "saw": "9:00〜16:30（最終入館）、大人800円・小中学生350円（セット）。2008年に世界妖怪協会から「怪遺産」に認定",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "道の駅大歩危（三好市観光協会）",
+   "url": "https://miyoshi-tourism.jp/spot/restareaoboke-lapisoboke/",
+   "saw": "JR大歩危駅から徒歩20分。トイレは24時間",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル祖谷温泉 露天風呂（公式）",
+   "url": "https://www.iyaonsen.co.jp/onsen/roten/",
+   "saw": "日帰り入浴7:30〜17:00（受付16:00まで）、大人2,000円・小人1,000円（ケーブルカー・露天風呂・展望風呂込み）、毎週水曜定休（祝日は別日）。貸切露天風呂 60分3,000円（税別）、日帰りは事前予約不可・空きがあれば、別に入浴料2,000円/人",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル祖谷温泉 温泉（公式）",
+   "url": "https://www.iyaonsen.co.jp/onsen/",
+   "saw": "展望風呂だけの日帰り入浴 大人700円・小人300円、7:30〜17:00（受付16時まで）、水曜定休。写真撮影NG、水着不可。タトゥーについての記載なし",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル祖谷温泉 ケーブルカー（公式）",
+   "url": "https://www.iyaonsen.co.jp/cablecar/",
+   "saw": "高低差170m・レール250m、露天風呂まで約5分、傾斜角42度。2023年春に4代目の新しい車体",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル祖谷温泉 アクセス（公式）",
+   "url": "https://www.iyaonsen.co.jp/access/",
+   "saw": "小便小僧は当館より徒歩5分",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ホテル祖谷温泉 レストラン（公式）",
+   "url": "https://www.iyaonsen.co.jp/restaurant/",
+   "saw": "朝食7:00〜9:00・夕食18:00〜21:00。現在、お昼の営業は休み",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "祖谷美人（公式）",
+   "url": "https://www.iyabijin.jp/",
+   "saw": "そば処・祖谷美人 8:00〜17:00、定休日なし、食事だけの利用可。琵琶の滝の湧水を使う手打ちそば。ざるそば・ぼけあげそば・あめご膳など",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR四国 大歩危駅",
+   "url": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/oboke/",
+   "saw": "駅窓口なし（みどりの窓口・駅窓口とも「−」）。コインロッカー 有",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR四国 ICOCAのご利用可能エリア",
+   "url": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+   "saw": "四国でICOCAが使えるのは香川県の一部の区間だけ。高知県・徳島県の土讃線の駅は入っていない",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "JR四国 ALL SHIKOKU Rail Pass の変更（2026年10月29日）",
+   "url": "https://www.jr-shikoku.co.jp/global/en/news/pdf/20261029_all-shikoku-rail-pass.pdf",
+   "saw": "2026年12月1日から3日間15,000円・7日間23,000円、指定席も利用可。四国の会社のバス路線は対象外。2027年春に特急しおかぜ・南風を全車指定席にする予定",
+   "checked": "2026-11-30"
+  },
+  {
+   "what": "ひろめ市場（公式）",
+   "url": "https://www.hirome.co.jp/",
+   "saw": "月〜土10:00〜23:00、日曜9:00〜23:00。店舗の営業時間は店舗により異なる",
+   "checked": "2026-11-30"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "kochi",
+   "name": {
+    "ja": "高知駅（出発）",
+    "en": "Kochi Station (start)"
+   },
+   "kind": {
+    "ja": "JR土讃線 特急南風",
+    "en": "JR Dosan Line, Nanpu express"
+   },
+   "blurb": {
+    "ja": "特急南風で大歩危まで50分ほど。山に入ると、線路は吉野川の深い谷に沿って走ります。",
+    "en": "The Nanpu express reaches Oboke in about 50 minutes, running up into the mountains along the deep valley of the Yoshino River."
+   },
+   "lat": 33.56721,
+   "lng": 133.54349,
+   "text": {
+    "ja": "高知駅（出発）\n\n9時すぎに高知を出て、夕方の6時前に戻る日帰り。高知9:13の特急南風8号（岡山行き）で、乗り換えなしで大歩危10:02着。もっとゆっくりかずら橋を歩きたいなら、8:01発（8:49着）で8:58のバスに。\n\n・高知→大歩危は2,630円（乗車券1,430円＋自由席特急券1,200円）。南風は毎時ほぼ1本で、平日も土日も同じ時刻です。\n・大歩危駅には切符売り場がありません（JR四国の駅の案内）。帰りの切符も高知駅で一緒に買っておくと、あとが楽です。\n・高知県のJRでは、交通系ICカード（ICOCA・Suicaなど）は使えません（JR四国のICOCAエリアは香川県の一部だけ）。\n・ALL SHIKOKU Rail Pass（2026年12月1日からの販売分は3日間15,000円）でJRは乗れますが、祖谷のバスはパスの対象外です。\n・写真は2025年9月の高知駅。\n\nおすすめ出発時間：高知9:13（大歩危10:02着）",
+    "en": "Kochi Station (start)\n\nA day trip leaving Kochi just after 9 and back before 6 pm. The 9:13 Nanpu 8 (for Okayama) runs straight to Oboke, arriving 10:02. For more time at the vine bridge, take the 8:01 (arriving 8:49) and the 8:58 bus.\n\n• Kochi → Oboke is ¥2,630 (¥1,430 fare + ¥1,200 unreserved express ticket). The Nanpu runs roughly hourly, at the same times on weekdays and weekends.\n• Oboke Station has no ticket office (JR Shikoku station guide). Buy your return ticket at Kochi Station too.\n• IC cards (ICOCA, Suica…) do not work on JR in Kochi Prefecture: JR Shikoku’s ICOCA area covers only part of Kagawa.\n• The ALL SHIKOKU Rail Pass (¥15,000 for 3 days for passes sold from 1 December 2026) covers the trains, but not the buses in Iya.\n• Photos: Kochi Station, September 2025.\n\nRecommended departure time: Kochi 9:13 (Oboke 10:02)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR高知駅",
+      "en": "JR Kochi Station"
+     },
+     "lat": 33.56721,
+     "lng": 133.54349,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E9%AB%98%E7%9F%A5%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR四国 運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "JR四国 ICOCAが使える区間",
+      "en": "Where ICOCA works on JR Shikoku (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html",
+      "en": "https://www.jr-shikoku.co.jp/icoca/icoca03-area.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ALL SHIKOKU Rail Pass の変更（PDF）",
+      "en": "ALL SHIKOKU Rail Pass changes (PDF)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/global/en/news/pdf/20261029_all-shikoku-rail-pass.pdf",
+      "en": "https://www.jr-shikoku.co.jp/global/en/news/pdf/20261029_all-shikoku-rail-pass.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "2027年春から南風は全席指定の予定",
+      "en": "Nanpu to become all-reserved in spring 2027"
+     },
+     "text": {
+      "ja": "JR四国の発表（2026年10月29日）では、特急南風・しおかぜは2027年春に全席指定になる予定です。そのあとは、このマップの自由席の料金と乗り方が変わります。",
+      "en": "JR Shikoku announced (29 Oct 2026) that the Nanpu and Shiokaze expresses will become all-reserved in spring 2027. After that, the unreserved-seat fares on this map no longer apply."
+     },
+     "from": "2027-02-01",
+     "to": "2027-06-30",
+     "url": "https://www.jr-shikoku.co.jp/global/en/news/pdf/20261029_all-shikoku-rail-pass.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "南風8号 9:13→大歩危10:02（早めなら8:01→8:49）",
+       "en": "Nanpu 8: 9:13 → Oboke 10:02 (earlier: 8:01 → 8:49)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "高知→大歩危 2,630円（自由席）",
+       "en": "Kochi → Oboke ¥2,630 (unreserved)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（どちらも同じ）。JR四国は2027年3月ごろにダイヤ改正があるはずです。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (identical). JR Shikoku usually revises its timetable around March."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    "kochi-1.jpg",
+    "kochi-2.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "eki",
+   "name": {
+    "ja": "大歩危駅（おおぼけ）と祖谷へのバス",
+    "en": "Oboke Station and the bus into Iya"
+   },
+   "kind": {
+    "ja": "駅・バス停（四国交通 西祖谷線）",
+    "en": "Station and bus stop (Shikoku Kotsu, West Iya Line)"
+   },
+   "blurb": {
+    "ja": "祖谷（いや）へは、駅前から四国交通のバスで。1日8本なので、この1日はバスの時刻に合わせて組んであります。",
+    "en": "Buses into the Iya Valley leave from in front of the station. There are only eight a day, so this whole day is built around them."
+   },
+   "caution": {
+    "ja": "祖谷へのバスは1日8本。現金を用意",
+    "en": "Only 8 buses a day into Iya. Bring cash"
+   },
+   "lat": 33.8764,
+   "lng": 133.7675,
+   "text": {
+    "ja": "大歩危駅（おおぼけ）と祖谷へのバス\n\n大歩危10:02着、駅前10:08のバスへ（6分の乗り換え）。\n\n・駅前のバス停「大歩危駅前」から西祖谷線で、かずら橋夢舞台まで21分・670円。かずら橋夢舞台行きは8:58・10:08・11:08・11:58・13:08・14:53・16:33・17:08発（2026年10月1日改正、平日も土日も同じ。1月1日は全便運休）。\n・祖谷からの帰り（かずら橋夢舞台発）は8:11・9:11・11:11・12:11・13:11・14:11・15:11・17:41で、大歩危駅前まで21分。\n・運賃は降りるときに払います。交通系ICカードが使えるかは公式に書かれていないので、小銭と千円札を用意しておきます。\n・駅にはコインロッカーがあります。切符売り場はありません（JR四国の駅の案内）。\n・列車が遅れて10:08のバスに乗れなかったら、次は11:08。そのときは、ひの字渓谷は午後の祖谷渓線（13:35）にまわします。\n・ガイドつきで回るなら、四国交通の定期観光バス「大歩危祖谷コース」も。大歩危駅11:45（予約した人だけ乗れる）から、平家屋敷・お昼・かずら橋・ひの字渓谷・小便小僧・道の駅大歩危・遊覧船を回って、阿波池田駅16:50着。大人13,000円（入場料・遊覧船・昼食込み）。2026年は4〜11月の決まった日、2026年12月〜2027年2月は土日祝だけ。2か月前から予約できます（英語・中国語の予約サイトもある）。高知10:13発の南風なら11:04、高松9:04発なら10:41に大歩危に着きます。\n\nおすすめ移動時間：大歩危駅前10:08 → かずら橋夢舞台10:29",
+    "en": "Oboke Station and the bus into Iya\n\nArrive 10:02 and catch the 10:08 bus outside (6-minute change).\n\n• From the “Oboke-eki-mae” stop, the West Iya Line runs to Kazurabashi Yumebutai in 21 minutes for ¥670. Departures for Kazurabashi Yumebutai: 8:58, 10:08, 11:08, 11:58, 13:08, 14:53, 16:33, 17:08 (timetable from 1 October 2026, same every day; no buses on 1 January).\n• Back from Kazurabashi Yumebutai: 8:11, 9:11, 11:11, 12:11, 13:11, 14:11, 15:11, 17:41 (21 minutes to the station).\n• Pay when you get off. The company doesn’t say whether IC cards work, so carry coins and ¥1,000 notes.\n• The station has coin lockers but no ticket office (JR Shikoku station guide).\n• If a late train makes you miss the 10:08 bus, the next is 11:08; then see Hinoji Gorge from the 13:35 Iya Gorge bus instead.\n• For a guided day, Shikoku Kotsu’s Oboke–Iya sightseeing bus picks up at Oboke at 11:45 (booked passengers only) and visits the Heike house, lunch, Kazurabashi, Hinoji Gorge, the Peeing Boy, the roadside station and the boat, ending at Awa-Ikeda at 16:50. ¥13,000 including entries, the boat and lunch. In 2026 it ran on set days from April to November; from December 2026 to February 2027 at weekends and on holidays only. Booking opens two months ahead (English and Chinese booking site available). The 10:13 Nanpu from Kochi reaches Oboke at 11:04; the 9:04 from Takamatsu at 10:41.\n\nRecommended travel time: Oboke-eki-mae 10:08 → Kazurabashi Yumebutai 10:29"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR大歩危駅",
+      "en": "JR Oboke Station"
+     },
+     "lat": 33.8764,
+     "lng": 133.7675,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%A4%A7%E6%AD%A9%E5%8D%B1%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "バス停 大歩危駅前",
+      "en": "Oboke-eki-mae bus stop"
+     },
+     "lat": 33.876675,
+     "lng": 133.767317,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%AD%A9%E5%8D%B1%E9%A7%85%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "四国交通 西祖谷線・祖谷渓線の時刻表",
+      "en": "Shikoku Kotsu bus timetables (Japanese)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/routebus",
+      "en": "https://yonkoh.co.jp/routebus"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "定期観光バス 大歩危祖谷コース",
+      "en": "Oboke–Iya sightseeing bus"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/teikan_oboke_iya",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/08/20260808_teikan_en.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "JR四国 大歩危駅",
+      "en": "JR Shikoku: Oboke Station (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/oboke/",
+      "en": "https://www.jr-shikoku.co.jp/01_trainbus/kakueki/oboke/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "1月1日は祖谷のバスが全部運休",
+      "en": "No Iya buses on 1 January"
+     },
+     "text": {
+      "ja": "四国交通の西祖谷線・祖谷渓線は、1月1日は全便運休です（時刻表）。",
+      "en": "Shikoku Kotsu’s West Iya and Iya Gorge buses do not run at all on 1 January (timetable)."
+     },
+     "from": "2026-12-20",
+     "to": "2027-01-01",
+     "url": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+    },
+    {
+     "head": {
+      "ja": "冬の定期観光バスは土日祝だけ",
+      "en": "Winter sightseeing bus: weekends and holidays only"
+     },
+     "text": {
+      "ja": "四国交通の定期観光バス「大歩危祖谷コース」は、2026年12月〜2027年2月は土日祝だけ（12月26日〜1月3日は運休）。この期間は専用サイトからの予約で8,000円（ふだんは13,000円）。",
+      "en": "Shikoku Kotsu’s Oboke–Iya sightseeing bus runs only at weekends and on holidays from December 2026 to February 2027 (not 26 Dec – 3 Jan). Booked through the campaign site it costs ¥8,000 instead of ¥13,000."
+     },
+     "from": "2026-11-30",
+     "to": "2027-02-28",
+     "url": "https://yonkoh.co.jp/teikan_oboke_iya"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "大歩危駅前→かずら橋夢舞台 8:58・10:08・11:08・11:58・13:08・14:53・16:33・17:08（21分）",
+       "en": "Oboke-eki-mae → Kazurabashi Yumebutai 8:58, 10:08, 11:08, 11:58, 13:08, 14:53, 16:33, 17:08 (21 min)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "バス 大歩危駅前→かずら橋夢舞台 670円",
+       "en": "Bus Oboke-eki-mae → Kazurabashi Yumebutai ¥670"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "バスは現金（ICカードは公式に記載なし）",
+       "en": "Bus: cash (IC cards not mentioned officially)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻は四国交通の時刻表（2026年10月1日改正）、運賃は四国交通の公開データ（GTFS-JP、2026年10月1日版）、駅の設備はJR四国の駅の案内、定期観光バスは四国交通の公式ページで確かめました（2026年11月30日）。",
+     "en": "Bus times from Shikoku Kotsu’s timetable (from 1 October 2026), fares from its open data (GTFS-JP, 1 October 2026), station facilities from JR Shikoku, sightseeing bus from Shikoku Kotsu’s page (checked 30 November 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "eki-w1.jpg",
+     "credit": {
+      "author": "Kzaral",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Oboke_Station_%2817488323992%29.jpg"
+     }
+    },
+    {
+     "file": "eki-w2.jpg",
+     "credit": {
+      "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AD%A5%E5%8D%B1%E8%BB%8A%E7%AB%99_2017_%2833916285512%29.jpg"
+     }
+    },
+    {
+     "file": "eki-w3.jpg",
+     "credit": {
+      "author": "ぺ有家音",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ooboke_station_kounai.JPG"
+     }
+    },
+    {
+     "file": "eki-w4.jpg",
+     "credit": {
+      "author": "Rsa",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke_Station_Overlook_20110906.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "hinoji",
+   "name": {
+    "ja": "ひの字渓谷（ひのじけいこく）",
+    "en": "Hinoji Gorge"
+   },
+   "kind": {
+    "ja": "祖谷渓の展望（バス停の前）",
+    "en": "Iya Gorge viewpoint (at the bus stop)"
+   },
+   "blurb": {
+    "ja": "祖谷川が山すそをぐるりと回って、ひらがなの「ひ」の字を描く場所。深いV字の谷を上からのぞき込みます。",
+    "en": "Here the Iya River loops around a ridge in the shape of the hiragana “ひ” (hi). You look straight down into a deep V-shaped gorge."
+   },
+   "lat": 33.909131,
+   "lng": 133.818476,
+   "text": {
+    "ja": "ひの字渓谷（ひのじけいこく）\n\n大歩危駅前10:08のバスでかずら橋夢舞台10:29着。同じ乗り場から10:35の祖谷渓線に乗り換えて、ひの字渓谷10:44着。10:57の帰りのバスで夢舞台に戻ります（11:06着）。\n\n・祖谷渓（いやけい）は深いV字の谷で、エメラルドグリーンの祖谷川が見下ろせます。秋は谷底から峰まで紅葉します（三好市観光協会）。無料。\n・行き方は、かずら橋夢舞台からの祖谷渓線（9分・420円）。祖谷渓線は1日3往復だけです（夢舞台発10:35・13:35・14:35、ホテル祖谷温泉発10:52・13:52・14:52）。\n・降りたら、帰りのバスまで13分。乗り遅れると次は3時間後なので、時計を見ながら。\n・温泉と小便小僧を選んだ日は、ここは13:44と14:57にバスの窓から見ます。\n\nおすすめ訪問時間：10:44〜10:57",
+    "en": "Hinoji Gorge\n\nThe 10:08 bus from the station reaches Kazurabashi Yumebutai at 10:29. Change to the 10:35 Iya Gorge bus at the same stop, arriving at Hinoji 10:44, and ride the 10:57 back to Yumebutai (11:06).\n\n• Iya Gorge is a deep V-shaped valley with the emerald-green Iya River far below. In autumn it is coloured from the riverbed to the ridges (Miyoshi tourism association). Free.\n• Take the Iya Gorge Line from Kazurabashi Yumebutai (9 minutes, ¥420). It runs only three times each way (from Yumebutai 10:35, 13:35, 14:35; from Hotel Iya Onsen 10:52, 13:52, 14:52).\n• Once off, you have 13 minutes before the bus back. Miss it and the next is three hours later, so keep an eye on the time.\n• If you pick the hot spring and the Peeing Boy, you see this view from the bus window at 13:44 and 14:57 instead.\n\nRecommended visit time: 10:44–10:57"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ひの字渓谷",
+      "en": "Hinoji Gorge"
+     },
+     "lat": 33.909131,
+     "lng": 133.818476,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%AE%E5%AD%97%E6%B8%93%E8%B0%B7"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "祖谷渓線の時刻表（PDF）",
+      "en": "Iya Gorge Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/timetabele_iyakei_20261001.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/timetabele_iyakei_20261001.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "祖谷渓・小便小僧・ひの字渓谷（三好市観光協会）",
+      "en": "Iya Gorge (Miyoshi tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://miyoshi-tourism.jp/spot/iyakei-peeingboy/",
+      "en": "https://miyoshi-tourism.jp/spot/iyakei-peeingboy/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "かずら橋夢舞台10:35→ひの字渓谷10:44、ひの字渓谷10:57→夢舞台11:06",
+       "en": "Yumebutai 10:35 → Hinoji 10:44; Hinoji 10:57 → Yumebutai 11:06"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料（バスは夢舞台から420円）",
+       "en": "Free (bus from Yumebutai ¥420)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は四国交通の祖谷渓線の時刻表（2026年10月1日改正）、運賃は四国交通の公開データで確かめました。",
+     "en": "Times from Shikoku Kotsu’s Iya Gorge Line timetable (from 1 October 2026); fare from its open data."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "hinoji-w1.jpg",
+     "credit": {
+      "author": "Shizuha",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B2%E3%81%AE%E5%AD%97%E6%B8%93%E8%B0%B7_01_20200802.jpg"
+     }
+    },
+    {
+     "file": "hinoji-w2.jpg",
+     "credit": {
+      "author": "As6022014",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iyakeikoku.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "kazura",
+   "name": {
+    "ja": "祖谷のかずら橋（いやのかずらばし）と琵琶の滝",
+    "en": "Iya Kazurabashi vine bridge and Biwa Falls"
+   },
+   "kind": {
+    "ja": "吊り橋（国の重要有形民俗文化財）",
+    "en": "Vine suspension bridge (Important Tangible Folk Cultural Property)"
+   },
+   "blurb": {
+    "ja": "シラクチカズラのつるで編んだ長さ45mの吊り橋。足もとの板のすき間から、14m下の祖谷川が見えます。",
+    "en": "A 45-metre bridge woven from vines. Through the gaps between the boards you see the Iya River 14 metres below."
+   },
+   "caution": {
+    "ja": "2027年1月12日〜2月末ごろは架け替えで渡れない",
+    "en": "Closed for rebuilding 12 Jan – about end of Feb 2027"
+   },
+   "lat": 33.87535,
+   "lng": 133.8356,
+   "text": {
+    "ja": "祖谷のかずら橋（いやのかずらばし）と琵琶の滝\n\n夢舞台から歩いて5分。橋と琵琶の滝を見たら、12:11のバスで「祖谷美人」へ（2分）。お昼のあとは13:13のバスで平家屋敷へ。温泉と小便小僧を選んだ日は、13:26の下りのバスで夢舞台へ戻って（13:29着）、13:35の祖谷渓線に乗ります。\n\n・シラクチカズラ（重さ約6トン）で編んだ吊り橋で、長さ45m・幅2m・水面から14m。3年ごとに架け替えます（三好市観光協会）。\n・渡れる時間は、9〜3月8:00〜17:00、4〜6月8:00〜18:00、7〜8月7:30〜18:30（時間になると橋の入口が閉まる）。年中無休で、雨でも渡れます（大雨警報などで休むことがあります）。550円、キャッシュレス可。\n・橋を渡ってすぐ左へ50mほど行くと、落差約40mの琵琶の滝。\n・バスの終点「かずら橋夢舞台」から歩いて5分。\n・お昼は祖谷そば。夢舞台12:11のバスで2分（250円）の「祖谷美人」は、琵琶の滝の湧き水で打つ手打ちそばの店で、8:00〜17:00・定休日なし（公式サイト）。降りるバス停は「祖谷美人」。\n・夜は19:00〜21:30にライトアップ（橋は渡れません）。帰りのバスはもうないので、祖谷に泊まる人向けです。\n\nおすすめ訪問時間：11:10〜12:05（お昼 12:15〜13:10）",
+    "en": "Iya Kazurabashi vine bridge and Biwa Falls\n\nFive minutes’ walk from Yumebutai. After the bridge and falls, take the 12:11 bus two minutes to “Iya Bijin” for lunch, then the 13:13 bus to the Heike house. If you chose the hot spring and the Peeing Boy, ride the 13:26 bus back to Yumebutai (13:29) for the 13:35 Iya Gorge bus.\n\n• Woven from about six tonnes of silver-vine, the bridge is 45 m long, 2 m wide and 14 m above the water, and is rebuilt every three years (Miyoshi tourism association).\n• Open for crossing 8:00–17:00 (Sep–Mar), 8:00–18:00 (Apr–Jun), 7:30–18:30 (Jul–Aug); the gate closes at that time. Open every day, rain or shine (it may close in heavy-rain warnings). ¥550, cards and e-money accepted.\n• Turn left just after the bridge and walk about 50 m to Biwa Falls, a 40-metre drop.\n• Five minutes’ walk from the bus terminus, “Kazurabashi Yumebutai”.\n• Lunch: Iya soba. Take the 12:11 bus two minutes (¥250) to “Iya Bijin”, a soba restaurant using spring water from Biwa Falls, open 8:00–17:00 every day (official site). Get off at the “Iya Bijin” stop.\n• The bridge is lit 19:00–21:30 (no crossing), but there is no bus back by then, so this is for people staying in Iya.\n\nRecommended visit time: 11:10–12:05 (lunch 12:15–13:10)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "祖谷のかずら橋",
+      "en": "Iya Kazurabashi"
+     },
+     "lat": 33.87535,
+     "lng": 133.8356,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%96%E8%B0%B7%E3%81%AE%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B"
+    },
+    {
+     "label": {
+      "ja": "バス停 かずら橋夢舞台",
+      "en": "Kazurabashi Yumebutai bus terminus"
+     },
+     "lat": 33.874089,
+     "lng": 133.832686,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B%E5%A4%A2%E8%88%9E%E5%8F%B0"
+    },
+    {
+     "label": {
+      "ja": "祖谷美人（そば処）",
+      "en": "Iya Bijin (soba)"
+     },
+     "lat": 33.88321,
+     "lng": 133.82157,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%96%E8%B0%B7%E7%BE%8E%E4%BA%BA%20%E3%81%9D%E3%81%B0%20%E8%A5%BF%E7%A5%96%E8%B0%B7%E5%B1%B1%E6%9D%91%E5%96%84%E5%BE%B3"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "祖谷のかずら橋（三好市観光協会）",
+      "en": "Iya Kazurabashi (Miyoshi tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
+      "en": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "祖谷美人（そば処）",
+      "en": "Iya Bijin soba restaurant (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iyabijin.jp/",
+      "en": "https://www.iyabijin.jp/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "2027年1月12日〜2月末ごろは、かずら橋を渡れません",
+      "en": "Kazurabashi closed to walkers, 12 Jan – about end of Feb 2027"
+     },
+     "text": {
+      "ja": "3年に一度の架け替え工事です。期間中は橋を渡れず、夜のライトアップもありません（雪で工事が延びることもあります）。1月16日・23日・30日・2月6日（土）は架け替えの見学会（13:00〜14:30の回ならバスで間に合います。1,500円、三好市観光協会に予約 0883-76-0877）。",
+      "en": "The bridge is rebuilt every three years. During the work you can’t cross it and there is no night lighting (snow can delay the work). On Saturdays 16, 23, 30 January and 6 February there are guided viewings of the rebuilding (the 13:00–14:30 session fits the bus times; ¥1,500, book with the Miyoshi tourism association, 0883-76-0877, Japanese)."
+     },
+     "from": "2026-11-30",
+     "to": "2027-03-10",
+     "url": "https://miyoshi-tourism.jp/news/26012/"
+    },
+    {
+     "head": {
+      "ja": "冬は雪と凍結に注意",
+      "en": "Snow and ice in winter"
+     },
+     "text": {
+      "ja": "冬の祖谷は、積雪や路面の凍結があります（三好市観光協会）。かずら橋のまわりの道や階段は滑りやすいので、滑りにくい靴で。バスが遅れることもあるので、四国交通の運行情報（0883-72-2171）も見てください。",
+      "en": "In winter Iya can get snow and icy roads (Miyoshi tourism association). Paths and steps around the bridge get slippery, so wear shoes with grip. Buses can run late; check Shikoku Kotsu’s service info (0883-72-2171, Japanese)."
+     },
+     "from": "2026-12-01",
+     "to": "2027-02-28",
+     "url": "https://yonkoh.co.jp/unkouinfo"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9〜3月 8:00〜17:00、4〜6月 8:00〜18:00、7〜8月 7:30〜18:30",
+       "en": "Sep–Mar 8:00–17:00, Apr–Jun 8:00–18:00, Jul–Aug 7:30–18:30"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "550円（小学生350円）",
+       "en": "¥550 (elementary pupils ¥350)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "なし（2027年1月12日〜2月末ごろは架け替えで渡れない）",
+       "en": "None (closed for rebuilding 12 Jan – about end of Feb 2027)"
+      },
+      "until": "2027-03-10",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "祖谷美人（お昼）8:00〜17:00、定休日なし",
+       "en": "Iya Bijin (lunch) 8:00–17:00, open daily"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "かずら橋の時間・料金・架け替えは三好市観光協会、祖谷美人は店の公式サイトで確かめました（2026年11月30日）。",
+     "en": "Bridge hours, fee and rebuilding from the Miyoshi tourism association; Iya Bijin from its own website (checked 30 November 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kazura-w1.jpg",
+     "credit": {
+      "author": "Kzaral",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazurabashi_Bridge%2C_Tokushima_%2816867897704%29.jpg"
+     }
+    },
+    {
+     "file": "kazura-w2.jpg",
+     "credit": {
+      "author": "Hiroaki Kaneko",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E8%91%89%E3%81%A8%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B_%28Kazurabashi_%28Iya%29_in_autumn%29_22_Nov%2C_2011_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "kazura-w3.jpg",
+     "credit": {
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iya_waddle_bridge%28Kazurabashi%29_02.jpg"
+     }
+    },
+    {
+     "file": "kazura-w4.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iya_vine_bridge_%286551509515%29.jpg"
+     }
+    },
+    {
+     "file": "kazura-w5.jpg",
+     "credit": {
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iya_waddle_bridge%28Kazurabashi%29_01.jpg"
+     }
+    },
+    {
+     "file": "kazura-w6.jpg",
+     "credit": {
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Biwano_Falls_%2852005366883%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "heike",
+   "name": {
+    "ja": "平家屋敷民俗資料館（へいけやしき）",
+    "en": "Heike Yashiki folk museum"
+   },
+   "kind": {
+    "ja": "資料館（江戸時代の民家）",
+    "en": "Museum in an Edo-period house"
+   },
+   "blurb": {
+    "ja": "平家の落人とともに祖谷に入ったと伝わる医師・堀川内記の子孫の屋敷。かやぶきの家に、鎧や古文書、山の暮らしの道具。",
+    "en": "The family home of the descendants of Horikawa Naiki, a court physician said to have come into Iya with the fleeing Heike clan. Armour, old documents and mountain tools fill a thatched house."
+   },
+   "lat": 33.88328,
+   "lng": 133.78128,
+   "text": {
+    "ja": "平家屋敷民俗資料館（へいけやしき）\n\n祖谷美人13:13のバスで平家屋敷前13:26着（530円）。見学のあと、14:26のバスで大歩危峡へ（14:38着、330円）。\n\n・安徳天皇の御典医だった堀川内記は、平家が滅んだとき一族とともに祖谷に入り、薬草の多いこの地で医者と神官を務めたと伝わります。江戸時代の民家をそのまま残し、庭には樹齢800年の木（三好市観光協会。三好市の重要有形文化財）。\n・3〜11月9:00〜17:00、12〜2月9:00〜16:00、年中無休（臨時休業あり）。500円（小学生300円）。\n・バス停「平家屋敷前」で降りてすぐ。\n\nおすすめ訪問時間：13:26〜14:20",
+    "en": "Heike Yashiki folk museum\n\nThe 13:13 bus from Iya Bijin reaches Heike-yashiki-mae at 13:26 (¥530). Afterwards, the 14:26 bus takes you to Oboke-kyo (14:38, ¥330).\n\n• Horikawa Naiki, physician to the child emperor Antoku, is said to have come into Iya with the Heike clan after their defeat and worked here as a doctor and priest among the medicinal herbs. The Edo-period house is preserved as it was, with an 800-year-old tree in the garden (Miyoshi tourism association; a Miyoshi City cultural property).\n• 9:00–17:00 (Mar–Nov), 9:00–16:00 (Dec–Feb), open daily (occasional closures). ¥500 (elementary pupils ¥300).\n• Right by the “Heike-yashiki-mae” bus stop.\n\nRecommended visit time: 13:26–14:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "平家屋敷民俗資料館",
+      "en": "Heike Yashiki folk museum"
+     },
+     "lat": 33.88328,
+     "lng": 133.78128,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%AE%B6%E5%B1%8B%E6%95%B7%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "平家屋敷民俗資料館（三好市観光協会）",
+      "en": "Heike Yashiki (Miyoshi tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://miyoshi-tourism.jp/spot/heikeyashikimuseum/",
+      "en": "https://miyoshi-tourism.jp/spot/heikeyashikimuseum/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "3〜11月 9:00〜17:00、12〜2月 9:00〜16:00",
+       "en": "Mar–Nov 9:00–17:00, Dec–Feb 9:00–16:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "500円（小学生300円）",
+       "en": "¥500 (elementary pupils ¥300)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・由来は三好市観光協会のページで確かめました（2026年11月30日）。",
+     "en": "Hours, fee and history from the Miyoshi tourism association (checked 30 November 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "heike-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:150503_The_Folklore_Museum_of_the_Heike_Estate_Miyoshi_Tokushima_pref_Japan01s3.jpg"
+     }
+    },
+    {
+     "file": "heike-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:150503_The_Folklore_Museum_of_the_Heike_Estate_Miyoshi_Tokushima_pref_Japan02s3.jpg"
+     }
+    },
+    {
+     "file": "heike-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:150503_The_Folklore_Museum_of_the_Heike_Estate_Miyoshi_Tokushima_pref_Japan03s3.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "iyaonsen",
+   "name": {
+    "ja": "ホテル祖谷温泉のケーブルカーと露天風呂",
+    "en": "Hotel Iya Onsen: cable car and riverside bath"
+   },
+   "kind": {
+    "ja": "日帰り温泉（水曜休み）",
+    "en": "Day-visit hot spring (closed Wednesdays)"
+   },
+   "blurb": {
+    "ja": "傾斜42度の崖をケーブルカーで5分下ると、祖谷川のすぐ上に源泉かけ流しの露天風呂があります。",
+    "en": "A cable car drops five minutes down a 42-degree cliff to open-air baths of free-flowing spring water right above the Iya River."
+   },
+   "caution": {
+    "ja": "水曜休み。日帰りの受付は16:00まで。タトゥーの決まりは公式に記載なし",
+    "en": "Closed Wednesdays. Day entry until 16:00. Tattoo policy not stated"
+   },
+   "lat": 33.921324,
+   "lng": 133.817731,
+   "text": {
+    "ja": "ホテル祖谷温泉のケーブルカーと露天風呂\n\n選んだ日は、かずら橋夢舞台13:35の祖谷渓線でホテル祖谷温泉13:49着（570円。ひの字渓谷は13:44に窓から）。帰りの14:52のバスまで約1時間なので、露天風呂に入るなら着いてすぐに。急ぐ日は展望風呂だけ（700円）でも。\n\n・ケーブルカーは高低差170m・レール250mで、露天風呂まで約5分。車両は2023年春に新しくなりました（公式）。\n・日帰り入浴は7:30〜17:00（受付16:00まで）、水曜休み（祝日なら別の日）。露天風呂・ケーブルカー・展望風呂で大人2,000円。上の展望風呂だけなら700円。\n・貸切の露天風呂は60分3,000円（税別）＋1人2,000円の入浴料。日帰りは予約できず、空いていれば使えます（公式）。\n・タトゥーについては公式サイトに書かれていません（要確認。電話 0883-75-2311）。\n・お風呂の中は写真撮影ができません。ホテルのレストランは今は昼の営業を休んでいるので、お昼は先に済ませて来ます（公式）。\n・バス停「ホテル祖谷温泉」は祖谷渓線の終点。小便小僧へは歩いて5分です。\n\nおすすめ訪問時間：13:49〜14:30（選んだとき）",
+    "en": "Hotel Iya Onsen: cable car and riverside bath\n\nIf chosen: the 13:35 Iya Gorge bus from Kazurabashi Yumebutai reaches Hotel Iya Onsen at 13:49 (¥570; Hinoji passes at 13:44). You have about an hour before the 14:52 bus back, so head for the bath straight away, or use only the view bath (¥700) if short of time.\n\n• The cable car drops 170 m on 250 m of track, about five minutes to the open-air baths; new cars arrived in spring 2023 (official site).\n• Day visits 7:30–17:00 (last entry 16:00), closed Wednesdays (moved if a holiday). ¥2,000 for the riverside baths, cable car and view bath; the upstairs view bath alone is ¥700.\n• A private open-air bath costs ¥3,000 + tax for 60 minutes plus ¥2,000 entry per person; day visitors can’t book ahead and use it if free (official site).\n• The website says nothing about tattoos (please check by phone, 0883-75-2311, Japanese).\n• No photos in the baths. The hotel restaurant is not serving lunch at present, so eat before you come (official site).\n• The “Hotel Iya Onsen” stop is the end of the Iya Gorge Line. The Peeing Boy is five minutes’ walk.\n\nRecommended visit time: 13:49–14:30 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ホテル祖谷温泉",
+      "en": "Hotel Iya Onsen"
+     },
+     "lat": 33.921324,
+     "lng": 133.817731,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E7%A5%96%E8%B0%B7%E6%B8%A9%E6%B3%89"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ホテル祖谷温泉 露天風呂（公式）",
+      "en": "Hotel Iya Onsen baths (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iyaonsen.co.jp/onsen/roten/",
+      "en": "https://www.iyaonsen.co.jp/en/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ケーブルカー（公式）",
+      "en": "Cable car (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iyaonsen.co.jp/cablecar/",
+      "en": "https://www.iyaonsen.co.jp/cablecar/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "祖谷渓線の時刻表（PDF）",
+      "en": "Iya Gorge Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/timetabele_iyakei_20261001.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/timetabele_iyakei_20261001.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "日帰り入浴 7:30〜17:00（受付16:00まで）",
+       "en": "Day bathing 7:30–17:00 (last entry 16:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "水曜（祝日なら別の日）",
+       "en": "Wednesdays (moved if a holiday)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "露天風呂・ケーブルカー込み2,000円、展望風呂だけ700円",
+       "en": "¥2,000 with cable car and riverside baths; view bath only ¥700"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "tattoo",
+      "text": {
+       "ja": "公式に記載なし（要確認）",
+       "en": "Not stated officially (please check)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休み・ケーブルカーはホテル祖谷温泉の公式サイトで確かめました（2026年11月30日）。タトゥーの決まりは書かれていませんでした。",
+     "en": "Hours, fees, closing day and cable car from Hotel Iya Onsen’s website (checked 30 November 2026). It says nothing about tattoos."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "iyaonsen-w1.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iyaonsen_cablecar.jpg"
+     }
+    },
+    {
+     "file": "iyaonsen-w2.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Photo_of_the_iyaonsencable_car_in_motion.jpg"
+     }
+    },
+    {
+     "file": "iyaonsen-w3.jpg",
+     "credit": {
+      "author": "Yamato",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iya_Valley_c.jpeg"
+     }
+    },
+    {
+     "file": "iyaonsen-w4.jpg",
+     "credit": {
+      "author": "As6022014",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Iya-onsen-spa2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "shoben",
+   "name": {
+    "ja": "祖谷渓の小便小僧（しょうべんこぞう）",
+    "en": "The Peeing Boy of Iya Gorge"
+   },
+   "kind": {
+    "ja": "断崖の上の像（無料）",
+    "en": "Statue on a cliff (free)"
+   },
+   "blurb": {
+    "ja": "谷に突き出た岩の上に、小さな男の子の像。昔はここで度胸試しをしたという話から作られました。",
+    "en": "A small boy’s statue on a rock jutting over the gorge, made after the story of locals testing their nerve here."
+   },
+   "lat": 33.9228,
+   "lng": 133.8183,
+   "text": {
+    "ja": "祖谷渓の小便小僧（しょうべんこぞう）\n\n選んだ日は、ホテル祖谷温泉から歩いて5分。見たら14:52のバスに乗ります（ひの字渓谷を14:57に窓から見て、かずら橋夢舞台15:06着）。夢舞台15:11のバスで大歩危峡へ（15:38着、730円）。\n\n・祖谷街道を開いたときの工事で残った岩が、断崖から突き出ています。昔、地元の子どもや旅人がここで度胸試しをしたという話をもとに作られた像です（三好市観光協会）。無料。\n・ホテル祖谷温泉から歩いて5分（ホテルの案内）。車も通る道なので、端を歩きます。\n・像の向こうに、はるか下の祖谷川が見えます。\n\nおすすめ訪問時間：14:30〜14:50（選んだとき）",
+    "en": "The Peeing Boy of Iya Gorge\n\nIf chosen: five minutes’ walk from Hotel Iya Onsen. Then catch the 14:52 bus (Hinoji from the window at 14:57, Yumebutai 15:06) and the 15:11 bus to Oboke-kyo (15:38, ¥730).\n\n• The rock was left sticking out of the cliff when the old Iya road was cut. The statue is based on the story that local children and travellers tested their courage on it (Miyoshi tourism association). Free.\n• Five minutes’ walk from Hotel Iya Onsen (hotel’s access page). Cars use the road, so keep to the edge.\n• Beyond the statue the Iya River lies far below.\n\nRecommended visit time: 14:30–14:50 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "祖谷渓の小便小僧",
+      "en": "Peeing Boy of Iya Gorge"
+     },
+     "lat": 33.9228,
+     "lng": 133.8183,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%96%E8%B0%B7%E6%B8%93%E3%81%AE%E5%B0%8F%E4%BE%BF%E5%B0%8F%E5%83%A7"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "祖谷渓・小便小僧・ひの字渓谷（三好市観光協会）",
+      "en": "Iya Gorge & Peeing Boy (Miyoshi tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://miyoshi-tourism.jp/spot/iyakei-peeingboy/",
+      "en": "https://miyoshi-tourism.jp/spot/iyakei-peeingboy/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ホテル祖谷温泉 アクセス（小便小僧まで徒歩5分）",
+      "en": "Hotel Iya Onsen access (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.iyaonsen.co.jp/access/",
+      "en": "https://www.iyaonsen.co.jp/access/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "由来は三好市観光協会、歩く時間はホテル祖谷温泉の公式サイトで確かめました。",
+     "en": "Story from the Miyoshi tourism association; walking time from Hotel Iya Onsen’s website."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "shoben-w1.jpg",
+     "credit": {
+      "author": "ball banban",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%96%E8%B0%B7%E6%B8%93%E3%81%AE%E5%B0%8F%E4%BE%BF%E5%B0%8F%E5%83%A7_-_panoramio_%281%29.jpg"
+     }
+    },
+    {
+     "file": "shoben-w2.jpg",
+     "credit": {
+      "author": "tomoha",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E3%81%97%E3%82%87%E3%82%93%E3%81%B9%E3%82%93%E5%B0%8F%E5%83%A7_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "shoben-w3.jpg",
+     "credit": {
+      "author": "メルビル",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shoubenkozou2014iya.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "boat",
+   "name": {
+    "ja": "大歩危峡（おおぼけきょう）の遊覧船",
+    "en": "Oboke Gorge sightseeing boat"
+   },
+   "kind": {
+    "ja": "遊覧船（往復約30分）",
+    "en": "River boat (about 30 min round trip)"
+   },
+   "blurb": {
+    "ja": "2億年から1億年前に海の底でできた白い岩の壁を、エメラルド色の吉野川からゆっくり見上げる30分。",
+    "en": "Thirty minutes on the emerald Yoshino River, looking up at pale rock walls formed on the seabed 100–200 million years ago."
+   },
+   "caution": {
+    "ja": "最終の出航16:30。増水・強風で欠航",
+    "en": "Last sailing 16:30. Cancelled in high water or strong wind"
+   },
+   "lat": 33.8857,
+   "lng": 133.7602,
+   "text": {
+    "ja": "大歩危峡（おおぼけきょう）の遊覧船\n\nバス停「大歩危峡」の前。14:45ごろの船に乗ります。温泉と小便小僧を選んだ日は15:38に着いて、15:45ごろの船（最終の出航16:30）。そのあと16:27のバスで大歩危駅前へ（16:31着、110円）。\n\n・9:00〜17:00（最終の出航16:30）、人が集まりしだい出ます。年中無休（増水・強風などで欠航、水が少ないと短く回ることも）。大人1,800円・小人900円（2026年9月1日から）。予約はいらず、1人でも乗れます。\n・乗船券は「大歩危峡まんなか」の1階で買い、乗船名簿を書きます。乗るときは救命具を着けます。往復約4kmで、乗った場所に戻ります（公式）。\n・両岸の岩は結晶片岩という、海の底で圧力と熱を受けてできた岩。大歩危は国の天然記念物と名勝の両方に指定されています（公式）。\n・春は桜、秋は紅葉の時期です（三好市観光協会）。\n・同じ建物のレストランは9:00〜17:00（ラストオーダー16:00）で、祖谷そばや川魚の塩焼き（公式）。\n・バス停「大歩危峡」の前。大歩危駅から歩くと約25分。\n\nおすすめ訪問時間：14:45〜15:15（温泉の日は15:45〜16:15）",
+    "en": "Oboke Gorge sightseeing boat\n\nRight by the Oboke-kyo stop; take a boat at about 14:45. On a hot-spring day you arrive at 15:38 and take a boat at about 15:45 (last sailing 16:30), then the 16:27 bus to the station (16:31, ¥110).\n\n• 9:00–17:00 (last sailing 16:30), leaving as passengers gather. Open daily but cancelled in high water or strong wind; a shorter course may run when the river is low. ¥1,800 adults, ¥900 children (from 1 September 2026). No booking needed, and one person can ride.\n• Buy tickets on the ground floor of “Oboke-kyo Mannaka” and fill in the passenger list; life jackets are compulsory. It’s about 4 km there and back, returning to the same pier (official site).\n• The rock is crystalline schist, formed under heat and pressure deep under the sea; Oboke is both a Natural Monument and a Place of Scenic Beauty (official site).\n• Cherry blossom in spring, autumn colours in autumn (Miyoshi tourism association).\n• The restaurant in the same building is open 9:00–17:00 (last order 16:00), with Iya soba and salt-grilled river fish (official site).\n• Right by the “Oboke-kyo” bus stop; about 25 minutes’ walk from Oboke Station.\n\nRecommended visit time: 14:45–15:15 (hot-spring day 15:45–16:15)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大歩危峡まんなか（遊覧船乗り場）",
+      "en": "Oboke-kyo Mannaka (boat pier)"
+     },
+     "lat": 33.8857,
+     "lng": 133.7602,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%AD%A9%E5%8D%B1%E5%B3%A1%E3%81%BE%E3%82%93%E3%81%AA%E3%81%8B%20%E9%81%8A%E8%A6%A7%E8%88%B9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "大歩危峡観光遊覧船（公式）",
+      "en": "Oboke Gorge boat (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://mannaka.co.jp/sightseeingboat/",
+      "en": "https://mannaka.co.jp/sightseeingboat/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "レストラン大歩危峡まんなか",
+      "en": "Mannaka restaurant (Japanese)"
+     },
+     "url": {
+      "ja": "https://mannaka.co.jp/restaurant",
+      "en": "https://mannaka.co.jp/restaurant"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（最終の出航16:30）",
+       "en": "9:00–17:00 (last sailing 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,800円・小人900円",
+       "en": "Adults ¥1,800, children ¥900"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "なし（増水・強風で欠航）",
+       "en": "None (cancelled in high water or wind)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・乗り方は大歩危峡観光遊覧船の公式サイトと料金改定のお知らせ（2026年6月17日）で確かめました。",
+     "en": "Hours, fares and procedure from the boat company’s website and its fare notice (17 June 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "boat-w1.jpg",
+     "credit": {
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ooboke_01.jpg"
+     }
+    },
+    {
+     "file": "boat-w2.jpg",
+     "credit": {
+      "author": "misijp",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke_Koboke_01.jpg"
+     }
+    },
+    {
+     "file": "boat-w3.jpg",
+     "credit": {
+      "author": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokushima_Miyoshi_Oboke_Gorge_Of_Yoshino_River_2.JPG"
+     }
+    },
+    {
+     "file": "boat-w4.jpg",
+     "credit": {
+      "author": "さかおり",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke_gorge_pleasure_boat_2106_August_13.A.jpg"
+     }
+    },
+    {
+     "file": "boat-w5.jpg",
+     "credit": {
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke_and_Koboke_Valley_04.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "id": "michinoeki",
+   "name": {
+    "ja": "道の駅大歩危（妖怪屋敷と石の博物館）",
+    "en": "Michi-no-Eki Oboke: yokai house and stone museum"
+   },
+   "kind": {
+    "ja": "道の駅・博物館",
+    "en": "Roadside station and museum"
+   },
+   "blurb": {
+    "ja": "妖怪の言い伝えが多く残る山城（やましろ）の妖怪たちと、大歩危の岩の博物館。売店と展望もあります。",
+    "en": "Yokai spirits from the legends of Yamashiro, plus a museum of the rocks that make the gorge. Shop and river view too."
+   },
+   "caution": {
+    "ja": "12〜2月は火曜休み。最終入館16:30",
+    "en": "Closed Tuesdays Dec–Feb. Last entry 16:30"
+   },
+   "lat": 33.88106,
+   "lng": 133.76,
+   "text": {
+    "ja": "道の駅大歩危（妖怪屋敷と石の博物館）\n\n遊覧船の乗り場から国道沿いに歩いて7〜8分。16:28のバスで大歩危駅前へ（16:31着、110円）。歩いても20分です。\n\n・山城町は妖怪にまつわる祠や言い伝えが多く、2008年に世界妖怪協会から「怪遺産」に認定されました。妖怪屋敷では、出たと言われる場所ごとに妖怪を展示しています（道の駅の公式サイト）。\n・9:00〜17:00。妖怪屋敷と石の博物館は最終入館16:30、大人800円（2つでセット）。3〜11月は無休、12〜2月は火曜休館（祝日なら翌日）、年末年始は臨時で開きます。\n・遊覧船・妖怪屋敷・かずら橋がセットの「共通手形」（2日間有効）も売っていて、公式サイトの表示は大人2,550円。遊覧船の料金が2026年9月に上がっているので、今の値段は要確認です。\n・遊覧船の乗り場から国道沿いに歩いて7〜8分。大歩危駅へは歩いて20分（三好市観光協会）か、バス（16:28発→大歩危駅前16:31、110円）。トイレは24時間使えます。\n\nおすすめ訪問時間：15:25〜16:20",
+    "en": "Michi-no-Eki Oboke: yokai house and stone museum\n\nA 7–8 minute walk along the main road from the boat. The 16:28 bus reaches the station at 16:31 (¥110); it’s also a 20-minute walk.\n\n• Yamashiro has many shrines and tales linked to yokai, and in 2008 the World Yokai Association recognised it as a “Yokai Heritage” site. The museum shows the yokai by where they were said to appear (roadside station website).\n• 9:00–17:00. Yokai house and stone museum: last entry 16:30, ¥800 for both. Open daily March–November; closed Tuesdays December–February (the next day if a holiday); open specially over New Year.\n• It also sells a two-day combined pass (boat, yokai house, Kazurabashi), listed at ¥2,550 on its website. The boat fare rose in September 2026, so please check the current price.\n• 7–8 minutes’ walk along the main road from the boat pier. To Oboke Station: 20 minutes on foot (Miyoshi tourism) or the 16:28 bus (Oboke-eki-mae 16:31, ¥110). Toilets open 24 hours.\n\nRecommended visit time: 15:25–16:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "道の駅大歩危",
+      "en": "Michi-no-Eki Oboke"
+     },
+     "lat": 33.88106,
+     "lng": 133.76,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%E5%A4%A7%E6%AD%A9%E5%8D%B1"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "道の駅大歩危（公式）",
+      "en": "Michi-no-Eki Oboke (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://yamashiro-info.jp/",
+      "en": "https://yamashiro-info.jp/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "妖怪屋敷と石の博物館（公式）",
+      "en": "Yokai house & stone museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://yamashiro-info.jp/?page_id=71",
+      "en": "https://yamashiro-info.jp/?page_id=71"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "12〜2月は火曜休み",
+      "en": "Closed Tuesdays, December–February"
+     },
+     "text": {
+      "ja": "道の駅大歩危（妖怪屋敷と石の博物館）は、12〜2月は火曜が休館です（祝日なら翌日）。年末年始は臨時で開きます。火曜は遊覧船のあと、大歩危峡まんなかのレストランやお土産店（9:00〜17:00）で過ごしてから駅へ。",
+      "en": "The roadside station and its yokai and stone museum close on Tuesdays from December to February (the next day if Tuesday is a holiday); they open specially over New Year. On a Tuesday, spend the time after the boat at the Mannaka restaurant and shop (9:00–17:00) instead."
+     },
+     "from": "2026-12-01",
+     "to": "2027-02-28",
+     "url": "https://yamashiro-info.jp/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:00（妖怪屋敷は最終入館16:30）",
+       "en": "9:00–17:00 (museum last entry 16:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "妖怪屋敷と石の博物館 800円",
+       "en": "Yokai house & stone museum ¥800"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12〜2月の火曜（祝日なら翌日）",
+       "en": "Tuesdays Dec–Feb (next day if a holiday)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休みは道の駅大歩危の公式サイトで確かめました（2026年11月30日）。",
+     "en": "Hours, fees and closing days from the roadside station’s website (checked 30 November 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "michinoeki-w1.jpg",
+     "credit": {
+      "author": "先従隗始",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Michinoeki_%C5%8Cboke_20211128_01.jpg"
+     }
+    },
+    {
+     "file": "michinoeki-w2.jpg",
+     "credit": {
+      "author": "Puchi-masashi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:R032-2020-248.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "id": "koboke",
+   "name": {
+    "ja": "小歩危（こぼけ）",
+    "en": "Koboke Gorge"
+   },
+   "kind": {
+    "ja": "峡谷（列車とバスの窓から）",
+    "en": "Gorge (seen from the train or bus)"
+   },
+   "blurb": {
+    "ja": "大歩危から3kmほど下流の峡谷。谷はせまく、白っぽい岩の間を吉野川が勢いよく流れます。",
+    "en": "About 3 km downstream from Oboke: a narrower gorge where the Yoshino River races between pale rocks."
+   },
+   "lat": 33.924,
+   "lng": 133.76,
+   "text": {
+    "ja": "小歩危（こぼけ）\n\n選んだ日は、道の駅を15:30すぎに出て、道の駅大歩危15:37のバスで阿波池田へ（小歩危峡15:45、阿波池田バスターミナル16:15着、670円）。阿波池田駅16:24の南風15号に乗れば、高知着は大歩危から帰るのと同じ17:41（3,030円）。乗り換えは9分なので、バスが遅れたら次の17:24発（高知18:44着）。\n\n・大歩危と合わせて「大歩危小歩危」として国の名勝です（2018年、三好市観光協会）。\n・車がない日は、列車かバスの窓から見るのがいちばん手軽です。土讃線は小歩危駅のあたりで吉野川のすぐ上を走り、国道32号を通る四国交通のバス（西祖谷線）も、川沿いの「小歩危峡」「小歩危駅前」に止まります。\n・遊覧船が走るのは上流の大歩危の区間です。\n\nおすすめ移動時間：道の駅大歩危15:37 → 小歩危峡15:45 → 阿波池田16:15（選んだとき）",
+    "en": "Koboke Gorge\n\nIf chosen: leave the roadside station by 15:35 and take the 15:37 bus to Awa-Ikeda (Koboke-kyo 15:45, Awa-Ikeda bus terminal 16:15, ¥670). The 16:24 Nanpu 15 from Awa-Ikeda gets you to Kochi at 17:41, the same as from Oboke (¥3,030). It’s a 9-minute change; if the bus is late, take the 17:24 (Kochi 18:44).\n\n• Together with Oboke it is a national Place of Scenic Beauty, “Oboke-Koboke” (2018; Miyoshi tourism association).\n• Without a car, the easiest view is from the train or bus window. The Dosan Line runs just above the river around Koboke Station, and Shikoku Kotsu’s West Iya bus along Route 32 stops at “Koboke-kyo” and “Koboke-eki-mae”.\n• The sightseeing boats run in the Oboke section upstream.\n\nRecommended travel time: Roadside station 15:37 → Koboke 15:45 → Awa-Ikeda 16:15 (if chosen)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "小歩危峡",
+      "en": "Koboke Gorge"
+     },
+     "lat": 33.924,
+     "lng": 133.76,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%AD%A9%E5%8D%B1%E5%B3%A1"
+    },
+    {
+     "label": {
+      "ja": "バス停 小歩危峡",
+      "en": "Koboke-kyo bus stop"
+     },
+     "lat": 33.926313,
+     "lng": 133.760251,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%AD%A9%E5%8D%B1%E5%B3%A1%20%E3%83%90%E3%82%B9%E5%81%9C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "西祖谷線の時刻表（PDF）",
+      "en": "West Iya Line timetable (PDF)"
+     },
+     "url": {
+      "ja": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf",
+      "en": "https://yonkoh.co.jp/wp/wp-content/uploads/2026/09/20260921184153246.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大歩危小歩危（三好市観光協会）",
+      "en": "Oboke & Koboke (Miyoshi tourism, Japanese)"
+     },
+     "url": {
+      "ja": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
+      "en": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [],
+    "cash": false,
+    "tip": {
+     "ja": "名勝の指定は三好市観光協会、バスの時刻は四国交通の時刻表（2026年10月1日改正）で確かめました。",
+     "en": "Scenic designation from the Miyoshi tourism association; bus times from Shikoku Kotsu’s timetable (from 1 October 2026)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "koboke-w1.jpg",
+     "credit": {
+      "author": "Naokijp",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Koboke_Valleys_001.jpg"
+     }
+    },
+    {
+     "file": "koboke-w2.jpg",
+     "credit": {
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke-Koboke_gorges_%286894562606%29.jpg"
+     }
+    },
+    {
+     "file": "koboke-w3.jpg",
+     "credit": {
+      "author": "misijp",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oboke_bridge.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "id": "kaeri",
+   "name": {
+    "ja": "大歩危駅から高知へ（夜は高知の街で）",
+    "en": "Back to Kochi (evening in town)"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "南風で高知まで1時間。夜はひろめ市場で鰹のたたきを。",
+    "en": "An hour on the Nanpu back to Kochi, then seared bonito at Hirome Market."
+   },
+   "lat": 33.8764,
+   "lng": 133.7675,
+   "text": {
+    "ja": "大歩危駅から高知へ（夜は高知の街で）\n\n道の駅16:28のバスで大歩危駅前16:31着。16:42の南風15号（高知行き）で高知17:41着。\n\n・大歩危→高知（2,630円）：16:42→17:41、17:42→18:44、18:52→19:44、19:48→20:42、20:52→21:44。最終は21:58→22:47。平日も土日も同じです。\n・大歩危駅に切符売り場はありません。行きに高知駅で買っていなければ、列車の中で買います。\n・高知駅から路面電車で、はりまや橋・ひろめ市場のあたりへ。ひろめ市場は月〜土10:00〜23:00、日9:00〜23:00（店ごとに違う、公式）。高知の街の過ごし方は、このサイトの「高知の1日」のマップに。\n\nおすすめ出発時間：大歩危16:42（高知17:41着）",
+    "en": "Back to Kochi (evening in town)\n\nThe 16:28 bus reaches the station at 16:31; the 16:42 Nanpu 15 gets to Kochi at 17:41.\n\n• Oboke → Kochi (¥2,630): 16:42→17:41, 17:42→18:44, 18:52→19:44, 19:48→20:42, 20:52→21:44; last train 21:58→22:47. Same every day.\n• Oboke has no ticket office: if you didn’t buy a return at Kochi, buy on the train.\n• From Kochi Station take the streetcar to Harimaya-bashi and Hirome Market (Mon–Sat 10:00–23:00, Sun 9:00–23:00; stalls vary — official site). See the “A day in Kochi” map on this site for the city.\n\nRecommended departure time: Oboke 16:42 (Kochi 17:41)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR大歩危駅",
+      "en": "JR Oboke Station"
+     },
+     "lat": 33.8764,
+     "lng": 133.7675,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E5%A4%A7%E6%AD%A9%E5%8D%B1%E9%A7%85"
+    },
+    {
+     "label": {
+      "ja": "ひろめ市場",
+      "en": "Hirome Market"
+     },
+     "lat": 33.56045,
+     "lng": 133.53569,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR四国 運行情報",
+      "en": "JR Shikoku service status"
+     },
+     "url": {
+      "ja": "https://www.jr-shikoku.co.jp/info/",
+      "en": "https://www.jr-shikoku.co.jp/info/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "高知の1日（このサイトのマップ）",
+      "en": "A day in Kochi (map on this site)"
+     },
+     "url": {
+      "ja": "../kochi/",
+      "en": "../kochi/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ひろめ市場（公式）",
+      "en": "Hirome Market (official, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hirome.co.jp/",
+      "en": "https://www.hirome.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "大歩危16:42→高知17:41（最終21:58→22:47）",
+       "en": "Oboke 16:42 → Kochi 17:41 (last 21:58 → 22:47)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大歩危→高知 2,630円（自由席）",
+       "en": "Oboke → Kochi ¥2,630 (unreserved)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は乗換案内で2026年12月3日（木）・5日（土）のダイヤを確かめました（どちらも同じ）。",
+     "en": "Times from a route planner for 3 and 5 December 2026 (identical)."
+    },
+    "checked": "2026-11-30"
+   },
+   "photos": [
+    {
+     "file": "kaeri-w1.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:JRS_Series2700_Nanpu-4.jpg"
+     }
+    },
+    {
+     "file": "kaeri-w2.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Series2700-2806_Nanpu.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
