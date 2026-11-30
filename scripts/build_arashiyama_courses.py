@@ -302,7 +302,7 @@ BLURB = {
 }
 
 # お昼の店（2026-11-22 オーナーが教えてくれた3軒）。仙翁を1つのスポットにして、茶房さがの・寿楽庵は同じスポットの中で紹介する。
-# 位置はオーナーが Googleマップで教えてくれたもの。仙翁と茶房さがのはオーナーが行った店（感想は仙翁の「ビーフカレーが美味しかった」だけ書く）、
+# 位置はオーナーが Googleマップで教えてくれたもの。仙翁と茶房さがのはオーナーが行った店（仙翁はビーフカレーをおすすめとして書く）、
 # 寿楽庵は行っていない店（中立に書く）。3軒とも公式サイト・公式SNSは見つからず、値段と「現金のみ」はオーナーが撮った店頭・店内の写真から、
 # 時間と休みは食べログ・じゃらんから（要確認）。写真 senno-1〜4 は2025年10月10日（外観・ビーフカレー・店頭のメニュー2枚）
 TABELOG_SENNO = 'https://tabelog.com/kyoto/A2601/A260403/26021386/'
@@ -323,7 +323,7 @@ SENNO = {
     'text': {
         'ja': '\n\n'.join([
             '仙翁（せんおう）',
-            '奥嵯峨は食事の店が少ないので、お昼はここで。私はビーフカレーを食べました。美味しかったです（写真は2025年10月）。',
+            '奥嵯峨は食事の店が少ないので、お昼はここで。おすすめはビーフカレーなので、ぜひ食べてみてください（写真は2025年10月）。',
             '店頭のメニュー（2025年10月の写真）では、カレーは欧風ビーフ、ローストスパイスビーフ、バターチキン、キーマ、チキンの5種類で、どれも税込1,300円。パスタも1,300円、ケーキは800円、コーヒーは550円からでした。1人1品の注文が必要で、支払いは現金だけです。',
             '時間と休みは、お店の公式の案内が見つかりませんでした。食べログでは9:00〜15:30、木曜休みとなっています（要確認）。',
             '休みや満席のときは、すぐ隣の「茶房さがの」へ。店頭のメニュー（2024年7月の写真）には、ビーフカレーとエビピラフが900円、スパゲティが750〜1,000円、サンドイッチ、甘味がありました。時間と休みは確認できていません（要確認）。食べログではカード・電子マネーとも不可となっているので、ここも現金で。',
@@ -332,7 +332,7 @@ SENNO = {
         ]),
         'en': '\n\n'.join([
             'Senno',
-            'There are few places to eat in Oku-Saga, so have lunch here. I had the beef curry, and it was good (photos from October 2025).',
+            'There are few places to eat in Oku-Saga, so have lunch here. Try the beef curry; it’s the one to order (photos from October 2025).',
             'On the menu board outside (photographed in October 2025) there were five curries, European-style beef, roast spice beef, butter chicken, keema and chicken, each ¥1,300 including tax. Pasta was also ¥1,300, cakes ¥800 and coffee from ¥550. Each person needs to order one item, and it’s cash only.',
             'I couldn’t find the café’s own information on hours and closing days. Tabelog lists 9:00–15:30, closed Thursdays (please check).',
             'If it’s closed or full, try Sabo Sagano, right next door. Its menu board (photographed in July 2024) had beef curry and shrimp pilaf at ¥900, spaghetti at ¥750–1,000, sandwiches and Japanese sweets. I couldn’t confirm its hours or closing days (please check). Tabelog lists it as taking neither cards nor e-money, so bring cash here too.',

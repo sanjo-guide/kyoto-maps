@@ -943,11 +943,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "博多一双（はかたいっそう）は、泡立つような、とろっと濃厚な豚骨スープで人気のラーメン屋さんです。博多駅から歩いて行けます。",
-     "私が行ったときは行列ができていました。麺を食べ終わったら「替え玉（かえだま）」でおかわりもできます。"
+     "人気店なので、行列ができることもあります。麺を食べ終わったら「替え玉（かえだま）」でおかわりもできるので、ぜひ。"
     ],
     "en": [
      "A popular ramen shop known for its rich, creamy, almost frothy tonkotsu broth. It’s within walking distance of Hakata Station.",
-     "When I went, there was a queue outside. When you finish your noodles, you can order a kaedama (an extra serving of noodles)."
+     "It’s popular, so there may be a queue. When you finish your noodles, order a kaedama (an extra serving of noodles)."
     ]
    },
    "photos": [
@@ -1178,11 +1178,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "福岡空港の国内線ターミナルには、ラーメン屋さんが集まった「ラーメン滑走路」があります。",
-     "私は「幸ちゃんラーメン」で食べました。飛行機に乗る前の最後の一杯に、または到着してすぐの一杯にどうぞ。"
+     "おすすめは「幸ちゃんラーメン」。飛行機に乗る前の最後の一杯に、または到着してすぐの一杯にどうぞ。"
     ],
     "en": [
      "The domestic terminal of Fukuoka Airport has “Ramen Runway”, a row of ramen shops.",
-     "I ate at Kouchan Ramen. Have one last bowl before your flight, or your first one as soon as you land."
+     "Try Kouchan Ramen: one last bowl before your flight, or your first one as soon as you land."
     ]
    },
    "photos": [
@@ -1360,8 +1360,8 @@ window.GUIDE = {
      "en": "Sakamoto (fish and sushi, Higashi-Karatsu)",
      "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%8B%E3%82%82%E3%81%A8%20%E5%94%90%E6%B4%A5%E5%B8%82%E6%9D%B1%E5%94%90%E6%B4%A5",
      "t": {
-      "ja": "虹の松原の近く、東唐津でお昼を食べたお店です。麺とお寿司のセットをいただきました。",
-      "en": "Where I had lunch in Higashi-Karatsu, near the pine forest: a set of noodles and sushi."
+      "ja": "虹の松原の近く、東唐津のお店です。お昼は麺とお寿司のセットがおすすめです。",
+      "en": "A restaurant in Higashi-Karatsu, near the pine forest. For lunch, try the set of noodles and sushi."
      }
     }
    ],
@@ -1735,11 +1735,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "唐津の中心にある「KARAE（からえ）」という建物の1階のカフェです。ひと休みにぴったりです。",
-     "コーヒーフロートや夏のかき氷が好きです。同じ建物には唐津焼の器を見られるコーナーもあります。"
+     "コーヒーフロートと夏のかき氷が好きなので、ぜひ頼んでみてください。同じ建物には唐津焼の器を見られるコーナーもあります。"
     ],
     "en": [
      "A café on the ground floor of KARAE, a building in central Karatsu. A nice place for a break.",
-     "I love their coffee float and, in summer, the kakigori shaved ice. The same building also has a corner where you can see Karatsu-ware pottery."
+     "The coffee float and, in summer, the kakigori shaved ice are favourites, so do try them. The same building also has a corner where you can see Karatsu-ware pottery."
     ]
    },
    "subs": [
@@ -1985,11 +1985,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "呼子大橋を渡った先の加部島（かべしま）にある、丘の上の公園です。呼子大橋と青い海を見下ろす景色が本当にきれいです。",
-     "売店では、加部島の甘夏を使ったシャーベットも売っていました。"
+     "売店に加部島の甘夏を使ったシャーベットがあれば、ぜひ。"
     ],
     "en": [
      "A hilltop park on Kabeshima island, just across Yobuko Bridge. The view down over the bridge and the blue sea is beautiful.",
-     "The little shop there was selling sherbet made with Kabeshima’s amanatsu oranges."
+     "If the little shop has sherbet made with Kabeshima’s amanatsu oranges, do try it."
     ]
    },
    "photos": [
@@ -2223,11 +2223,11 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E7%B3%B8%E5%B3%B6%E5%B8%82%20%E9%B9%BF%E5%AE%B6",
    "body": {
     "ja": [
-     "呼子からの帰りに車で立ち寄った、糸島の西のはし（鹿家（しかか）のあたり）の砂浜です。有名な観光地ではありませんが、人が少なくて、のんびり海を眺められました。",
+     "糸島の西のはし（鹿家（しかか）のあたり）の砂浜です。有名な観光地ではありませんが、人が少ないので、呼子からの帰りに車で立ち寄って、のんびり海を眺めるのがおすすめです。",
      "唐津湾沿いの国道202号は、海を見ながら走れる気持ちのいい道です。電車（JR筑肥線）もこのあたりは海のすぐそばを走るので、唐津へ行くときは海側の席がおすすめです。"
     ],
     "en": [
-     "A beach at the far western end of Itoshima (around Shikaka) where I stopped on the drive back from Yobuko. It isn’t a famous sight, but it was quiet and perfect for looking out at the sea.",
+     "A beach at the far western end of Itoshima (around Shikaka). It isn’t a famous sight, but it’s quiet: a good stop on the drive back from Yobuko to sit and look out at the sea.",
      "Route 202 along Karatsu Bay is a lovely road with the sea right beside you. The JR Chikuhi Line also runs right along the sea here, so sit on the sea side when you take the train to Karatsu."
     ]
    },
@@ -2627,11 +2627,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "九州と本州のあいだの関門（かんもん）海峡をはさんだ、ふたつの港町です。船でたった数分で行き来できるので、セットで回るのがおすすめ。",
-     "私は昼に下関の唐戸市場、午後に門司港、夕方に和布刈（めかり）神社の夕日…という順番で回りました。"
+     "私は昼に下関の唐戸市場、午後に門司港、夕方に和布刈（めかり）神社の夕日…という順番で回りました。この順番がおすすめです。"
     ],
     "en": [
      "Two port towns facing each other across the Kanmon Strait, which separates Kyushu from Honshu. A ferry links them in just a few minutes, so it’s great to visit both.",
-     "I did Karato Market in Shimonoseki at lunchtime, Mojiko in the afternoon, and the sunset at Mekari Shrine in the evening."
+     "I did Karato Market in Shimonoseki at lunchtime, Mojiko in the afternoon, and the sunset at Mekari Shrine in the evening. This order works well."
     ]
    }
   },
@@ -2889,12 +2889,12 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E5%B8%83%E5%88%88%E7%A5%9E%E7%A4%BE",
    "body": {
     "ja": [
-     "門司港から、窓の大きなトロッコ列車「潮風号」に乗って関門橋のふもとへ。（潮風号は土・日・祝日だけの運行で、平日は走っていません。）和布刈神社では、海の中に立つ鳥居と関門橋のあいだに夕日が沈む景色が見られました。",
-     "橋のふもとからは「関門トンネル人道」で、海の下を歩いて本州（下関）へ渡ることもできます。古い客車を使ったパン屋さんのカフェもありました。"
+     "門司港から、窓の大きなトロッコ列車「潮風号」に乗って関門橋のふもとへ。（潮風号は土・日・祝日だけの運行で、平日は走っていません。）和布刈神社では、海の中に立つ鳥居と関門橋のあいだに夕日が沈む景色が見られます（季節によって沈む位置は変わります）。",
+     "橋のふもとからは「関門トンネル人道」で、海の下を歩いて本州（下関）へ渡ることもできます。古い客車を使ったパン屋さんのカフェもあるので、ひと休みにどうぞ。"
     ],
     "en": [
-     "From Mojiko, ride the Shiokaze trolley train with its big open windows to the foot of Kanmon Bridge. (The Shiokaze runs on weekends and public holidays only, not on weekdays.) At Mekari Shrine I watched the sun set between the torii standing in the sea and the bridge.",
-     "From the foot of the bridge you can even walk under the sea to Honshu (Shimonoseki) through the Kanmon pedestrian tunnel. There was also a bakery café in an old railway carriage."
+     "From Mojiko, ride the Shiokaze trolley train with its big open windows to the foot of Kanmon Bridge. (The Shiokaze runs on weekends and public holidays only, not on weekdays.) At Mekari Shrine you can watch the sun set between the torii standing in the sea and the bridge (where it sets shifts with the season).",
+     "From the foot of the bridge you can even walk under the sea to Honshu (Shimonoseki) through the Kanmon pedestrian tunnel. There’s also a bakery café in an old railway carriage, good for a break."
     ]
    },
    "photos": [
@@ -3266,11 +3266,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "杉の森の中に、苔むした石灯籠がずらりと並ぶ参道が続きます。いくつもの鳥居をくぐって石段を上ると、森の奥に小さな社殿があります。",
-     "社殿の奥には、大きな岩に穴があいた穿戸岩（うげといわ）もあります。私が行った2025年3月18日の朝は、うっすら雪が残っていました。近くからは根子岳もよく見えます。"
+     "社殿の奥には、大きな岩に穴があいた穿戸岩（うげといわ）もあります。3月でも雪が残ることがあるので、足元に気をつけてください（写真は2025年3月18日の朝）。近くからは根子岳もよく見えます。"
     ],
     "en": [
      "An approach of mossy stone lanterns lines a path through the cedar forest. Pass under torii after torii and climb the steps to a small shrine deep in the woods.",
-     "Beyond the shrine is Ugeto-iwa, a huge rock with a hole right through it. On the morning I went, 18 March 2025, there was a light dusting of snow. Mt. Nekodake is clearly visible nearby."
+     "Beyond the shrine is Ugeto-iwa, a huge rock with a hole right through it. Snow can linger even in March, so watch your step (photos: the morning of 18 March 2025). Mt. Nekodake is clearly visible nearby."
     ]
    },
    "note": {

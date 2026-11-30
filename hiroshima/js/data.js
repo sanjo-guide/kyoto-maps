@@ -4,14 +4,14 @@ window.GUIDE = {
   "ja": [
    "満潮の宮島では、朱色の大鳥居と社殿が海に浮かんで見えます。潮が引けば、砂浜を歩いて鳥居の真下まで行けます。同じ日でも、時間で景色ががらっと変わります。",
    "広島は京都から新幹線で約1時間40分。駅から路面電車に乗れば、原爆ドームや平和記念公園、本通の商店街まで、市内の見どころをかんたんに回れます。",
-   "「食べる」は、私が実際に行ったお好み焼き屋さんだけです。広島駅のすぐ近くの「駅前ひろば」、夜遅くに入った袋町の路地の小さな店、カープのポスターが貼られた中町の店。広島に来たら、やっぱりお好み焼きです。",
+   "「食べる」は、私が実際に行ったお好み焼き屋さんだけです。広島駅のすぐ近くの「駅前ひろば」、袋町の路地の小さな店、カープのポスターが貼られた中町の店。広島に来たら、やっぱりお好み焼きです。",
    "広島を拠点にすれば、宮島（厳島神社と弥山）や坂の町・尾道、酒蔵の町・西条、港町・呉、錦帯橋の岩国へも、電車で日帰りで行けます。尾道では、千光寺公園から見る夕暮れの尾道水道と、背脂の浮いた尾道ラーメンを。弥山と錦帯橋は、私はまだ行っていませんが、外せない場所なので公式の情報をもとに紹介しています（写真はクレジットつき）。",
    "宮島へ行く日は、先に潮の時間を確かめてください。海に浮かぶ鳥居を見たいか、鳥居の足もとまで歩きたいかで、着く時間が決まります。"
   ],
   "en": [
    "At high tide on Miyajima, the vermilion torii and the shrine seem to float on the sea. When the tide goes out, you can walk across the sand right up to the foot of the torii. The view changes completely over a single day.",
    "Hiroshima is about 1 h 40 min from Kyoto by shinkansen. From the station, the streetcar takes you to the Atomic Bomb Dome, the Peace Memorial Park and the Hondori shopping arcade with no trouble.",
-   "The food section only lists okonomiyaki places I have actually been to: one in the Ekimae Hiroba building right by Hiroshima Station, a tiny place down a Fukuromachi lane that I went into late at night, and one in Nakamachi with Carp baseball posters on the walls. In Hiroshima, eat okonomiyaki.",
+   "The food section only lists okonomiyaki places I have actually been to: one in the Ekimae Hiroba building right by Hiroshima Station, a tiny place down a Fukuromachi lane, and one in Nakamachi with Carp baseball posters on the walls. In Hiroshima, eat okonomiyaki.",
    "With Hiroshima as your base, you can also take day trips by train to Miyajima (Itsukushima Shrine and Mt. Misen), the hillside town of Onomichi, the sake town of Saijo, the port town of Kure and Iwakuni with its Kintaikyo Bridge. In Onomichi, watch dusk fall over the channel from Senkoji Park, then have a bowl of Onomichi ramen with its specks of pork fat. I haven’t yet been up Mt. Misen or to Kintaikyo, but they shouldn’t be missed, so I’ve described them from official information (photos are credited).",
    "On your Miyajima day, check the tide times first. Whether you want the torii floating on the sea or want to walk out to its feet decides when you should arrive."
   ]
@@ -569,11 +569,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "本通の近く、袋町（ふくろまち）の路地にある小さなお好み焼き屋さんです。",
-     "夜遅くに入りましたが、鉄板の前のカウンターで焼いてもらうお好み焼きは格別でした。"
+     "鉄板の前のカウンターに座って、目の前で焼いてもらうのがおすすめです。焼きたてを鉄板の上から食べるのは格別です。"
     ],
     "en": [
      "A small okonomiyaki shop in a side street in Fukuromachi, near Hondori.",
-     "I went in late at night, and okonomiyaki grilled for me at the counter in front of the griddle was something special."
+     "Sit at the counter in front of the griddle and have it cooked right in front of you. Eating it hot off the griddle is something special."
     ]
    },
    "note": {
@@ -633,11 +633,11 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D%E9%89%84%E6%9D%BF%E7%84%BC%E3%81%8D%20%E6%AC%A1%E9%83%8E%E5%90%89%20%E4%B8%AD%E7%94%BA",
    "body": {
     "ja": [
-     "中町（なかまち）にある、お好み焼きと鉄板焼きのお店です。お昼に寄りました。",
+     "中町（なかまち）にある、お好み焼きと鉄板焼きのお店です。お昼にもおすすめです。",
      "店名のついた「次郎吉」は、肉玉そばにイカ天やネギがのった一枚。カープのポスターが貼られた店内も、いかにも広島らしい雰囲気です。"
     ],
     "en": [
-     "An okonomiyaki and teppanyaki restaurant in Nakamachi. I stopped by for lunch.",
+     "An okonomiyaki and teppanyaki restaurant in Nakamachi. Good for lunch, too.",
      "The house special, the “Jirokichi”, is a pork-egg-and-noodle okonomiyaki topped with squid tempura bits and green onion. With Carp baseball posters on the walls, it feels very Hiroshima."
     ]
    },
@@ -1154,11 +1154,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "坂と路地の町、尾道。山の斜面にお寺や家が重なり、尾道水道（おのみちすいどう）の向こうに向島（むかいしま）の造船所が見える、ほかにはない景色です。",
-     "千光寺公園から見る夕暮れの尾道水道が大好きです。夜は尾道ラーメンで締めくくります。"
+     "千光寺公園から見る夕暮れの尾道水道が大好きなので、ぜひ夕方に合わせて登ってみてください。夜は尾道ラーメンで締めくくるのがおすすめです。"
     ],
     "en": [
      "Onomichi is a town of slopes and alleys. Temples and houses climb the hillside, and across the narrow Onomichi Channel you see the shipyards of Mukaishima: a view like nowhere else.",
-     "I love the evening view over the channel from Senkoji Park. End the night with a bowl of Onomichi ramen."
+     "The evening view over the channel from Senkoji Park is a favourite, so time your climb for sunset. End the night with a bowl of Onomichi ramen."
     ]
    }
   },
@@ -1412,11 +1412,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "しょうゆ味のスープに、豚の背脂のつぶが浮いた尾道ラーメン。あっさりしているのにコクがあって、また食べたくなる味です。",
-     "これまでに、くいしん坊 千両（2022年）、しょうや飯店と朱鳶（あかとび）本店（2026年）で食べました。"
+     "おすすめは、くいしん坊 千両、しょうや飯店、朱鳶（あかとび）本店の3軒です。"
     ],
     "en": [
      "Onomichi ramen is a soy-sauce soup dotted with bits of pork back fat: light yet rich, the kind you want to eat again.",
-     "So far I’ve eaten at Kuishinbo Senryo (2022), and at Shoya Hanten and Akatobi’s main shop (2026)."
+     "Recommended: Kuishinbo Senryo, Shoya Hanten and Akatobi’s main shop."
     ]
    },
    "subs": [
@@ -1425,8 +1425,8 @@ window.GUIDE = {
      "en": "Kuishinbo Senryo",
      "map": "https://www.google.com/maps/search/?api=1&query=%E5%B0%BE%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E3%81%8F%E3%81%84%E3%81%97%E3%82%93%E5%9D%8A%20%E5%8D%83%E4%B8%A1",
      "t": {
-      "ja": "駅から東へ、本通り商店街の中。2022年にお昼に寄りました。",
-      "en": "In the Hondori arcade east of the station; I had lunch here in 2022."
+      "ja": "駅から東へ、本通り商店街の中。お昼におすすめです。",
+      "en": "In the Hondori arcade east of the station; good for lunch."
      }
     },
     {
@@ -1434,8 +1434,8 @@ window.GUIDE = {
      "en": "Shoya Hanten",
      "map": "https://www.google.com/maps/search/?api=1&query=%E5%B0%BE%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E3%81%97%E3%82%87%E3%81%86%E3%82%84%E9%A3%AF%E5%BA%97",
      "t": {
-      "ja": "本通り商店街の中。2026年に夜に入りました。",
-      "en": "In the Hondori arcade; I went in the evening in 2026."
+      "ja": "本通り商店街の中。晩ごはんにもおすすめです。",
+      "en": "In the Hondori arcade; good for dinner, too."
      }
     },
     {
@@ -1527,11 +1527,11 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E5%B0%BE%E9%81%93%20%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D%20%E3%81%BD%E3%81%A3%E3%81%BD%E5%AE%B6",
    "body": {
     "ja": [
-     "海沿いの道にある、尾道のお好み焼き屋さんです。夕方に入って、鉄板の上で焼きたてを食べました。",
+     "海沿いの道にある、尾道のお好み焼き屋さんです。鉄板の上で、焼きたてを食べるのがおすすめです。",
      "尾道のお好み焼きは、砂ずり（砂肝）やイカ天を入れるのが特徴です。"
     ],
     "en": [
-     "An okonomiyaki shop on the road by the sea in Onomichi. I went in the early evening and ate it hot off the griddle.",
+     "An okonomiyaki shop on the road by the sea in Onomichi. Eat it hot, straight off the griddle.",
      "Onomichi-style okonomiyaki is known for adding chicken gizzard and squid tempura bits."
     ]
    },
@@ -1751,8 +1751,8 @@ window.GUIDE = {
     ]
    },
    "note": {
-    "ja": "私が行ったのは改装中の2026年2月でした。開館時間と料金は公式サイトで確認してください。",
-    "en": "I visited in February 2026, during the renovation. Check opening hours and fees on the official websites."
+    "ja": "写真は改装中の2026年2月のものです。開館時間と料金は公式サイトで確認してください。",
+    "en": "The photos are from February 2026, during the renovation. Check opening hours and fees on the official websites."
    },
    "no": 10,
    "photos": [

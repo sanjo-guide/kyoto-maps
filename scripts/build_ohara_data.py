@@ -181,7 +181,7 @@ BASE = dict(
                "・往生極楽院（おうじょうごくらくいん）：苔の庭の奥の小さなお堂。国宝の阿弥陀三尊像がいます。両脇の菩薩が少し前かがみに座る「大和坐り」を、近くで見てください。\n"
                "・わらべ地蔵：往生極楽院の南、弁天池のそばの苔の中に、小さなお地蔵さまがいます。見落としやすいので、足もとを探してください（写真10枚目）。\n\n"
                "その先に、あじさい苑、金色不動堂、観音堂と続きます。奥まで歩いて1時間ほど。靴を脱いで上がるので、脱ぎやすい靴と、冬は厚い靴下を。\n\n"
-               "苔がいちばんきれいなのは雨の日と雨上がりです。私が行った2024年11月18日は雨で、夕方は人も少なく、苔ももみじも色が濃く見えました。写真9枚目は2016年9月の聚碧園で、夏から秋のはじめは緑一色です。\n\n"
+               "苔がいちばんきれいなのは雨の日と雨上がりです。雨の日の夕方は人も少なく、苔ももみじも色が濃く見えるので、雨でもがっかりせずに行ってみてください（写真は2024年11月18日の雨の夕方）。写真9枚目は2016年9月の聚碧園で、夏から秋のはじめは緑一色です。\n\n"
                "あじさいは6月中旬から7月はじめ。冬は雪の日があります。",
                "Sanzen-in\n\nThe temple began as a hall built by Saicho on Mt. Hiei and was headed for centuries by members of the imperial family; it moved to Ohara in the early Meiji period. You enter through the Goten-mon gate, set in a high stone wall.\n\n"
                "Almost everyone who comes to Ohara comes here. Tour groups are thickest from about 10:00 until early afternoon. Right at opening, or after 14:00, it is easier to find a place to sit on the veranda (it varies by day).\n\n"
@@ -191,7 +191,7 @@ BASE = dict(
                "• Ojo Gokuraku-in: a small hall at the back of the moss garden, housing the Amida triad, a National Treasure. Look closely at the two attendant bodhisattvas, kneeling and leaning slightly forward.\n"
                "• Warabe Jizo: small stone Jizo figures half-buried in the moss beside the Benten pond, south of the hall. They are easy to miss, so look down (photo 10).\n\n"
                "Beyond are the hydrangea garden, the Konjiki Fudo hall and the Kannon hall. Allow about an hour to walk to the far end. You take your shoes off to go in, so wear ones that slip off easily, and thick socks in winter.\n\n"
-               "The moss is at its best in rain or just after. I went on a rainy 18 November 2024; late in the afternoon it was quiet, and the moss and maples looked their deepest. Photo 9 is Shuheki-en in September 2016: from summer to early autumn it is all green.\n\n"
+               "The moss is at its best in rain or just after. So don’t be put off by rain: late on a rainy afternoon it is quiet, and the moss and maples look their deepest (photos: a rainy 18 November 2024). Photo 9 is Shuheki-en in September 2016: from summer to early autumn it is all green.\n\n"
                "Hydrangeas bloom from mid June into early July. In winter there are snowy days."),
         gmaps=[gm("三千院", "Sanzen-in", 35.11966, 135.83410, "三千院 大原 京都")],
         links=[link("official", "三千院 公式サイト", "Sanzen-in (official)", "https://www.sanzenin.or.jp/", "https://www.sanzenin.or.jp/en"),
