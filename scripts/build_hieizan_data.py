@@ -308,7 +308,7 @@ def build(W):
                "京阪の近江神宮前駅から歩いて約10分。大きな鳥居をくぐり、森の中の参道を上ると、石段の上に朱色の楼門が見えます（写真1枚目）。\n\n"
                "まつられているのは、1350年ほど前にこの大津に都を置いた天智天皇（てんじてんのう）です。神社ができたのは1940年。百人一首の1番目の歌が天智天皇の歌なので、競技かるたの名人・クイーンを決める試合がここで開かれます。漫画『ちはやふる』の舞台としても知られています。\n\n"
                "天智天皇は日本で初めて水時計（漏刻＝ろうこく）を作らせた人でもあり、境内に漏刻や日時計が置かれ、時計館宝物館があります。\n\n"
-               "私が行ったのは2025年1月18日の朝。人が少なく、楼門に朝日が当たってきれいでした。写真5枚目は、花を浮かべた手水（ちょうず）です。\n\n"
+               "朝は人が少なく、楼門に朝日が当たってきれいなので、早めの時間がおすすめです（写真は2025年1月18日の朝）。写真5枚目は、花を浮かべた手水（ちょうず）です。\n\n"
                "寄る日の行き方\n"
                "坂本へ行く途中の駅なので、早めに出て途中で降ります。三条京阪 平日7:55発（土曜8:03発）の「びわ湖浜大津行き」→ びわ湖浜大津で乗り換え → 近江神宮前 8:26着（土曜8:33着）。520円。\n"
                "参拝は30分ほど。近江神宮前 平日9:14発（土曜9:13発）で坂本比叡山口9:23着（9:22着）、200円。次の平日9:24発・土曜9:32発でも9:33・9:42に着いて、このあとの予定に間に合います。"
@@ -317,7 +317,7 @@ def build(W):
                "About 10 minutes on foot from Omijingu-mae station on the Keihan line. Pass under the big torii, walk up through the woods, and the vermilion gate appears at the top of the stone steps (photo 1).\n\n"
                "The shrine is dedicated to Emperor Tenji, who made Otsu his capital some 1,350 years ago; the shrine itself dates from 1940. The first poem of the Hyakunin Isshu is his, so the national karuta championship finals are held here, and the shrine is known as the setting of the manga Chihayafuru.\n\n"
                "Tenji also had Japan’s first water clock built. There are a water clock and sundials in the grounds, and a clock museum.\n\n"
-               "I went on the morning of 18 January 2025: few people, and the gate catching the early sun. Photo 5 is the purification basin with flowers floating in it.\n\n"
+               "Come early: in the morning there are few people and the gate catches the early sun (photos: the morning of 18 January 2025). Photo 5 is the purification basin with flowers floating in it.\n\n"
                "How to fit it in\n"
                "It is on the way to Sakamoto, so leave earlier and stop off. Sanjo-Keihan 7:55 on weekdays (8:03 on Saturdays), train for Biwako-Hamaotsu → change at Biwako-Hamaotsu → Omijingu-mae 8:26 (Saturdays 8:33). ¥520.\n"
                "Allow half an hour. Then the 9:14 on weekdays (9:13 on Saturdays) from Omijingu-mae to Sakamoto-hieizanguchi, arriving 9:23 (9:22), ¥200. The next ones, 9:24 on weekdays and 9:32 on Saturdays (arr. 9:33 and 9:42), still keep you on schedule."
@@ -445,14 +445,14 @@ def build(W):
                          "・西本宮（にしほんぐう）：楼門をくぐると国宝の本殿。屋根のうしろがすぱっと切れたような「日吉造（ひえづくり）」という形です。楼門の軒下の四すみで、猿の彫刻が屋根を支えています。探してみてください。\n"
                          "・東本宮（ひがしほんぐう）：歩いて5分ほど。こちらの本殿も国宝です。\n\n"
                          "猿は日吉大社の神さまの使いで、「神猿（まさる）」と呼ばれます。「魔が去る」「勝る」にかけた縁起もので、お守りにもなっています。\n\n"
-                         "約3,000本のもみじがあり、見ごろは例年11月の中ごろから下旬です。私が行った2016年11月13日は、赤鳥居のまわりがもう真っ赤でした（写真2枚目）。\n\n")
+                         "約3,000本のもみじがあり、見ごろは例年11月の中ごろから下旬です。11月中ごろには、赤鳥居のまわりが真っ赤になる年もあります（写真2枚目は2016年11月13日）。\n\n")
     hiyoshi_common_en = ("A shrine said to have stood at the foot of Mt. Hiei for about 2,100 years, and regarded as the guardian of Enryaku-ji since the temple was founded. It lies north-east of Kyoto, the unlucky direction, so it also guarded the capital.\n\n"
                          "Go under the red torii, past the ticket booth, over the stone Omiya bridge and up through the woods. In order:\n\n"
                          "• Sanno torii: a torii with a gable on top, a shape found only here (photo 3).\n"
                          "• Nishi Hongu (west shrine): through the two-storey gate is the main hall, a National Treasure, in the Hie style, with a roof that looks cut off square at the back. Under the four corners of the gate’s eaves, carved monkeys hold up the roof. See if you can find them.\n"
                          "• Higashi Hongu (east shrine): about 5 minutes’ walk. Its main hall is a National Treasure too.\n\n"
                          "The monkey is the messenger of the shrine’s gods and is called masaru, a lucky pun on “evil leaves” and “to excel”. You will see it on the charms.\n\n"
-                         "There are about 3,000 maples, usually at their best from mid to late November. When I went on 13 November 2016 the ones round the red torii were already deep red (photo 2).\n\n")
+                         "There are about 3,000 maples, usually at their best from mid to late November. Some years the maples round the red torii are already deep red by mid-November (photo 2: 13 November 2016).\n\n")
     if W:
         h_ja = ("西本宮と東本宮を回って40〜50分。出たら、日吉馬場を駅のほうへ10分ほど下って、お昼にします。\n\n"
                 "お昼：手打蕎麦 鶴屋喜八（つるやきはち）\n"
@@ -717,7 +717,7 @@ def build(W):
                     "The foot of the cable car is a maple spot. 14 minutes to Demachiyanagi by the Eizan railway, then Keihan to Sanjo. Evening in Pontocho and Kiyamachi."),
             lat=35.06692, lng=135.80865,
             text=T("八瀬（やせ）と、帰り・夜\n\n"
-                   "ケーブル八瀬駅を出ると、目の前がもみじの林です。駅のすぐ横に「もみじの小径（こみち）」という短い散歩道があります。私の写真は2024年12月3日のもので、12月に入っても真っ赤でした。町なかより色づきが遅い年もあります。\n\n"
+                   "ケーブル八瀬駅を出ると、目の前がもみじの林です。駅のすぐ横に「もみじの小径（こみち）」という短い散歩道があります。12月に入っても真っ赤なことがあります（写真は2024年12月3日）。町なかより色づきが遅い年もあります。\n\n"
                    "坂を下り、高野川（たかのがわ）の橋を渡ると、叡山電車の八瀬比叡山口（やせひえいざんぐち）駅です。歩いて5分。橋の上から見る川ともみじもきれいです（写真6枚目）。1925年に開業した駅で、古い駅舎が残っています（写真1枚目）。\n\n"
                    "帰り方\n"
                    "・叡山電車：八瀬比叡山口17:00発 → 出町柳17:13着（280円）。昼間から17時台は15分おきくらいで、平日は17:14、17:26発…。秋は臨時の時刻になる日があります。出町柳で京阪に乗り換えて三条へ3〜4分（240円）。17:22発なら三条17:26着。\n"
@@ -727,7 +727,7 @@ def build(W):
                    "叡山電車の沿線（一乗寺・貴船・鞍馬）は、別の「叡山電鉄」のマップで紹介しています。"
                    + time_ja("16:40〜17:00（17:00発の電車）"),
                    "Yase, the way back & the evening\n\n"
-                   "Step out of Cable Yase station and you are in a maple wood. Beside the station is a short path called Momiji-no-komichi. My photos are from 3 December 2024, when the leaves were still deep red. Some years the colour comes later here than in the city.\n\n"
+                   "Step out of Cable Yase station and you are in a maple wood. Beside the station is a short path called Momiji-no-komichi. The leaves can still be deep red in early December (photos: 3 December 2024). Some years the colour comes later here than in the city.\n\n"
                    "Go down the slope and over the bridge across the Takano river to Yase-Hieizanguchi station on the Eizan railway: 5 minutes on foot. The river and maples from the bridge are worth a stop (photo 6). The station opened in 1925 and keeps its old building (photo 1).\n\n"
                    "Getting back\n"
                    "• Eizan railway: Yase-Hieizanguchi 17:00 → Demachiyanagi 17:13 (¥280). About every 15 minutes through the afternoon; on weekdays then 17:14, 17:26… Some autumn days run a special timetable. Change at Demachiyanagi to the Keihan line for Sanjo, 3–4 minutes (¥240): the 17:22 reaches Sanjo at 17:26.\n"

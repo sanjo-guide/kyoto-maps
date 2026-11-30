@@ -141,10 +141,10 @@ BASE = dict(
                 "A lane of tea shops that smells of roasting hojicha. Stop for matcha at Nakamura Tokichi, overlooking the Uji River."),
         lat=34.89147, lng=135.80664,
         body=T("平等院表参道（びょうどういんおもてさんどう）\n\n宇治橋のたもとから平等院の表門まで約200m。古いお茶屋さんや抹茶のお菓子の店が並び、店先でほうじ茶を炒る香りがします。店が開くのは10時ごろからです。\n\n"
-               "ひと休みは、通りの中ほどから宇治川のほうへ入った「中村藤吉（なかむらとうきち）平等院店」で。丸に十の字ののれんが目印です。カウンターで注文して自分で席へ運ぶ形で、窓の向こうは宇治川。写真の抹茶にソフトクリームをのせた一杯と、名物の生茶ゼリイを食べました（写真は2025年2月）。予約はできません。JR宇治駅の近くには本店もあります。\n\n"
+               "ひと休みは、通りの中ほどから宇治川のほうへ入った「中村藤吉（なかむらとうきち）平等院店」で。丸に十の字ののれんが目印です。カウンターで注文して自分で席へ運ぶ形で、窓の向こうは宇治川。おすすめは、写真の抹茶にソフトクリームをのせた一杯と、名物の生茶ゼリイです（写真は2025年2月）。予約はできません。JR宇治駅の近くには本店もあります。\n\n"
                "通りの入口近くには、庭を眺められるスターバックス（京都宇治平等院表参道店）があります。8:00〜20:00で、この通りでは朝いちばんに開いている店です。",
                "Byodoin Omotesando\n\nAbout 200 metres from the foot of Uji Bridge to Byodoin’s main gate, lined with old tea merchants and matcha sweet shops; you can smell hojicha being roasted at the shopfronts. Shops start opening around 10:00.\n\n"
-               "For a break, turn towards the river halfway along to Nakamura Tokichi Byodoin: look for the curtain with a cross in a circle. You order at the counter and carry your tray to a seat; the windows look onto the Uji River. I had the matcha topped with soft-serve in my photo and the “nama-cha jelly” (photos from February 2025). No reservations. The main shop is near JR Uji Station.\n\n"
+               "For a break, turn towards the river halfway along to Nakamura Tokichi Byodoin: look for the curtain with a cross in a circle. You order at the counter and carry your tray to a seat; the windows look onto the Uji River. Try the matcha topped with soft-serve in the photo and the famous “nama-cha jelly” (photos from February 2025). No reservations. The main shop is near JR Uji Station.\n\n"
                "Near the start of the lane there is also a Starbucks with a garden view, open 8:00–20:00: the first place on the street to open in the morning."),
         gmaps=[gm("中村藤吉 平等院店", "Nakamura Tokichi Byodoin", 34.89147, 135.80664, "中村藤吉 平等院店"),
                gm("平等院表参道", "Byodoin Omotesando", 34.89180, 135.80620, "平等院表参道")],

@@ -202,10 +202,10 @@ trips = [
      "map": gmap("八方池"),
      "body": T([
          "八方池山荘から尾根の道を歩いて、標高2,060mの八方池へ。晴れた日は、池の向こうに白馬三山（しろうまさんざん）などの雪山が並び、池の水に山が映ります。",
-         "道は2つあり、木道が続くゆるやかな道で上り約90分、岩の多い近道なら約60分。帰りは約60分です。途中には石を積んだケルンがいくつも立っています。写真は2026年6月11日。池のまわりにはまだ雪が残っていました。",
+         "道は2つあり、木道が続くゆるやかな道で上り約90分、岩の多い近道なら約60分。帰りは約60分です。途中には石を積んだケルンがいくつも立っています。6月でも池のまわりに雪が残ることがあります（写真は2026年6月11日）。",
      ], [
          "From Happo-ike Sanso, follow the ridge path up to Happo Pond at 2,060 m. On a clear day the snowy peaks, including the Hakuba Sanzan, line up beyond the pond and are reflected in the water.",
-         "There are two paths: the gentler one with boardwalks takes about 90 minutes up, the rocky shortcut about 60. Allow about 60 minutes back down. Stone cairns stand along the way. Photos from 11 June 2026, with snow still around the pond.",
+         "There are two paths: the gentler one with boardwalks takes about 90 minutes up, the rocky shortcut about 60. Allow about 60 minutes back down. Stone cairns stand along the way. Snow can still lie around the pond in June (photos: 11 June 2026).",
      ]),
      "note": T("2026年の夏の運行は5月30・31日と6月6日〜11月3日。ゴンドラはふだん8:00〜16:50（混む日は6:30か7:00から）、八方池山荘からの下りの最終は16:30。歩き始めは13時までに。登山靴か歩きなれた靴、雨具と上着を。登山道から外れず、ペットは連れて入れません。2026年11月20日に公式サイトで確認。",
                "2026 summer operation: 30–31 May and 6 June – 3 November. The gondola usually runs 8:00–16:50 (from 6:30 or 7:00 on busy days); the last ride down from Happo-ike Sanso is at 16:30. Start walking by 13:00. Wear hiking boots or well-worn shoes and bring rain gear and a jacket. Stay on the trail; no pets. Checked on the official website on 20 Nov 2026."),
@@ -228,10 +228,10 @@ trips = [
      "map": gmap("HAKUBA MOUNTAIN HARBOR"),
      "body": T([
          "岩岳の山頂の、白馬三山を正面に見る大きなテラスです。中にはニューヨークのベーカリー「THE CITY BAKERY」があり、パンとコーヒーを持ってテラスで景色を楽しめます。",
-         "まわりには芝生の広場やブランコ、森の遊び場もあります。写真は2026年6月10日の午後。雲が流れて、山が見えたり隠れたりしていました。",
+         "まわりには芝生の広場やブランコ、森の遊び場もあります。山は雲に隠れることもあるので、山が見えている時間をねらって上がるのがおすすめです（写真は2026年6月10日の午後）。",
      ], [
          "A big terrace on the summit of Iwatake, looking straight at the Hakuba Sanzan. Inside is THE CITY BAKERY from New York: take bread and coffee out to the terrace and enjoy the view.",
-         "Around it are lawns, swings and play areas in the woods. Photos from the afternoon of 10 June 2026, with clouds drifting across the peaks.",
+         "Around it are lawns, swings and play areas in the woods. The peaks can hide in cloud, so go up while they’re showing (photos: the afternoon of 10 June 2026).",
      ]),
      "note": T("2026年のグリーンシーズンは4月23日〜11月15日、8:30〜17:00（下りのゴンドラの最終は16:50。時期によってちがいます）。入場料は大人2,900円（ゴンドラの往復つき）。2026年11月20日に公式サイトで確認。",
                "2026 green season: 23 April – 15 November, 8:30–17:00 (last gondola down at 16:50; varies by season). Entry ¥2,900 for adults, including the gondola both ways. Checked on the official website on 20 Nov 2026."),

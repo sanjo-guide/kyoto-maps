@@ -297,10 +297,10 @@ S = dict(
         name=T("中之島・中央公会堂と淀屋橋の無料展望テラス", "Nakanoshima: Central Public Hall & the free Yodoyabashi terrace"), kind=T("近代建築・無料の夜景", "Architecture & a free night view"),
         lat=34.69330, lng=135.50390,
         caution=T("テラスの開く時間は要確認", "Terrace hours unconfirmed"),
-        body=T("淀屋橋（よどやばし）駅の真上のビル「淀屋橋ステーションワン」の30階に、「淀屋橋スカイテラス」があります。2025年9月から誰でも無料で入れるようになった展望スペースで、中之島と梅田のビル群を見下ろせます。ぼくは夜に上りました（写真は2025年12月と2026年4月）。有料の展望台に行かない日は、ここで夜景を見て締めくくれます。\n\n"
+        body=T("淀屋橋（よどやばし）駅の真上のビル「淀屋橋ステーションワン」の30階に、「淀屋橋スカイテラス」があります。2025年9月から誰でも無料で入れるようになった展望スペースで、中之島と梅田のビル群を見下ろせます。夜景がおすすめです（写真は2025年12月と2026年4月）。有料の展望台に行かない日は、ここで夜景を見て締めくくれます。\n\n"
                "駅から東へ歩いて約5分の中之島（なかのしま）には、1918年にできた赤レンガの大阪市中央公会堂。国の重要文化財で、夜は明かりがつきます。昼に来るなら、となりの東洋陶磁美術館やバラ園も。\n\n"
                "京都へ帰る人には、ここがいちばん楽な出口です。淀屋橋は京阪の始発駅なので、特急に並べば座って帰れます。",
-               "On the 30th floor of Yodoyabashi Station One, the tower right above Yodoyabashi Station, is the Yodoyabashi Sky Terrace. Opened to everyone free of charge in September 2025, it looks down on Nakanoshima and the Umeda skyline. I went up at night (photos: December 2025 and April 2026). On a day without a paid observatory, this is where to end with a night view.\n\n"
+               "On the 30th floor of Yodoyabashi Station One, the tower right above Yodoyabashi Station, is the Yodoyabashi Sky Terrace. Opened to everyone free of charge in September 2025, it looks down on Nakanoshima and the Umeda skyline. Go up after dark for the night view (photos: December 2025 and April 2026). On a day without a paid observatory, this is where to end with a night view.\n\n"
                "About 5 minutes’ walk east of the station, on Nakanoshima island, stands the red-brick Osaka City Central Public Hall of 1918, an Important Cultural Property, lit up at night. By day there are also the Museum of Oriental Ceramics next door and a rose garden.\n\n"
                "For anyone going back to Kyoto this is the easiest exit: Yodoyabashi is where Keihan trains start, so queue for a limited express and you get a seat."),
         gmaps=[gm("淀屋橋ステーションワン", "Yodoyabashi Station One", 34.69230, 135.50140, "淀屋橋ステーションワン"),
@@ -343,13 +343,13 @@ S = dict(
                         "The udon restaurant Dotonbori Imai is closed on Wednesdays (open if a holiday) and the 4th Tuesday (except December), with last orders at 21:00. Aizuya’s Namba shop closes on the 3rd Thursday of odd-numbered months. Same-day Tombori River Cruise tickets are for a set departure and are sold at the desk by the pier (ground floor of Don Quijote Dotonbori). Evening sailings sell out early, so buy yours during the day or book online. Sailings can be cancelled for weather or river conditions.")],
         body=T("戎橋の西側の欄干が、グリコの看板の定位置です。橋の上は一日じゅう人でいっぱいなので、橋のたもとの階段で川沿いの遊歩道「とんぼりリバーウォーク」に下りるのがおすすめ。水面の高さから、看板と行き交う船を落ち着いて撮れます。看板は日が暮れてからが本番です。\n\n"
                "まず、たこ焼き。道頓堀の通りに何軒も並んでいて、どこも店先で買って立って食べます。行列の長さより、焼き上がりの回転が速い店を選ぶと待ちません。券売機か現金の店が多いです。"
-               "ぼくが食べたのは、なんばの地下街「NAMBAなんなん」にある会津屋（あいづや）の元祖たこ焼き。ソースをかけずに、だしの味で食べる小ぶりのたこ焼きです（写真は2023年6月）。戎橋から歩いて7分ほど、御堂筋線のなんば駅のすぐ近くで、22:00まで開いています。\n\n"
+               "おすすめは、なんばの地下街「NAMBAなんなん」にある会津屋（あいづや）の元祖たこ焼き。ソースをかけずに、だしの味で食べる小ぶりのたこ焼きです（写真は2023年6月）。戎橋から歩いて7分ほど、御堂筋線のなんば駅のすぐ近くで、22:00まで開いています。\n\n"
                "座って晩ごはんにするなら、選び方は2つ。うどんとだしなら、道頓堀の通りにある「道頓堀 今井 本店」（11:30〜21:30）。昼に串カツを食べそこねた人や、もう一度食べたい人は「串かつだるま」の道頓堀店か法善寺店（どちらも22:30まで）。道頓堀店は140席あり、カードも使えます。\n\n"
                "川を20分ほどで回る「とんぼりリバークルーズ」は、夜の看板を水の上から見られます。乗り場の受付で時間を指定した当日券を買うか、WEBで予約します（運航日の3か月前から。WEBチケットなら受付に寄らずに乗り場へ）。\n\n"
                "写真の昼の道頓堀は2023年12月、夜は2024年8月。",
                "The west railing of Ebisubashi bridge is the classic spot for the Glico sign. The bridge is packed all day, so take the steps at its foot down to the Tombori River Walk: from water level you can photograph the signs and the passing boats in peace. The signs come into their own after dark.\n\n"
                "Takoyaki first. Stands line the main street; you buy at the front and eat standing. Choose a stall that turns batches over quickly rather than the longest queue. Most take a ticket machine or cash. "
-               "The one I ate was the original takoyaki at Aizuya, in the NAMBA Nannan underground mall: small, dashi-flavoured, eaten with no sauce (photo: June 2023). It is about 7 minutes’ walk from Ebisubashi, right by Namba Station on the Midosuji Line, and open until 22:00.\n\n"
+               "Try the original takoyaki at Aizuya, in the NAMBA Nannan underground mall: small, dashi-flavoured, eaten with no sauce (photo: June 2023). It is about 7 minutes’ walk from Ebisubashi, right by Namba Station on the Midosuji Line, and open until 22:00.\n\n"
                "For a sit-down dinner there are two ways to go. For udon and dashi, Dotonbori Imai’s main shop on the main street (11:30–21:30). If you missed kushikatsu at lunch, or want it again, Kushikatsu Daruma’s Dotonbori or Hozenji shop (both until 22:30); the Dotonbori shop has 140 seats and takes cards.\n\n"
                "The Tombori River Cruise, about 20 minutes on the canal, shows you the signs from the water at night. Buy a timed same-day ticket at the desk by the pier, or book online (from three months ahead; with a web ticket you go straight to the pier).\n\n"
                "Daytime photos: December 2023; night: August 2024."),

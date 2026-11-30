@@ -480,12 +480,12 @@ window.GUIDE = {
    },
    "body": {
     "ja": [
-     "松江の1日は、宍道湖の夕日で終わるのが定番です。私は島根県立美術館の横の、湖岸の芝生へ行きました。日の入りの1時間ほど前に着くと、まだ人が少なく、湖に光の道ができていくのをゆっくり見られます。写真は2024年9月、17時20分ごろです。",
+     "松江の1日は、宍道湖の夕日で終わるのが定番です。見る場所は、島根県立美術館の横の湖岸の芝生がおすすめです。日の入りの1時間ほど前に着くと、まだ人が少なく、湖に光の道ができていくのをゆっくり見られます。写真は2024年9月、17時20分ごろです。",
      "芝生には、12羽のうさぎの像「宍道湖うさぎ」が湖に向かって並んでいます。美術館は1階のロビーまで無料で入れるので、風の強い日や寒い日はガラス越しに眺められます。",
      "湖岸を南へ600mほど歩くと「宍道湖夕日スポット（とるぱ）」があります。小さな嫁ヶ島（よめがしま）が夕日の手前に入る場所で、腰かけられるテラスがあります。"
     ],
     "en": [
-     "A day in Matsue traditionally ends with the sunset over Lake Shinji. I went to the lakeside lawn beside the Shimane Art Museum. Arrive about an hour before sunset: there are still few people, and you can watch the path of light grow across the water. My photos are from September 2024, at about 17:20.",
+     "A day in Matsue traditionally ends with the sunset over Lake Shinji. The lakeside lawn beside the Shimane Art Museum is a good place to watch it. Arrive about an hour before sunset: there are still few people, and you can watch the path of light grow across the water. My photos are from September 2024, at about 17:20.",
      "Twelve bronze rabbits, the “Shinjiko Usagi”, line up on the lawn facing the lake. The museum’s ground-floor lobby is free to enter, so on a windy or cold day you can watch through the glass.",
      "About 600 m south along the shore is the Lake Shinji Sunset Spot (Torupa), where tiny Yomegashima island sits in front of the setting sun and there are terraces to sit on."
     ]
@@ -580,7 +580,7 @@ window.GUIDE = {
    "body": {
     "ja": [
      "横山大観などの日本画と、5万坪の日本庭園で知られる美術館です。アメリカの日本庭園の専門誌のランキングで、2003年から23年続けて日本一に選ばれています。",
-     "白い砂と松、まるく刈った木々の向こうに、本物の山が庭の一部のように重なります。窓の枠を額に見立てた「生の額絵」など、建物の中から眺めるのが基本です。写真は2025年1月25日。冬でも緑が美しい庭でした。"
+     "白い砂と松、まるく刈った木々の向こうに、本物の山が庭の一部のように重なります。窓の枠を額に見立てた「生の額絵」など、建物の中から眺めるのが基本です。写真は2025年1月25日で、冬でも緑が美しい庭です。"
     ],
     "en": [
      "A museum known for Japanese-style paintings such as those of Yokoyama Taikan, and for its 165,000 m² garden, ranked Japan’s best by an American journal of Japanese gardens for 23 years running since 2003.",

@@ -44,11 +44,11 @@ window.GUIDE = {
    "body": {
     "en": [
      "It’s a classic choice, but it really is worth visiting.",
-     "I think it’s the easiest place to experience the traditional teahouse-district scenery that Kanazawa is known for. The main street is lovely, of course, but I also really like the narrow backstreets just behind it. They’re much quieter and have a very charming atmosphere."
+     "I think it’s the easiest place to experience the traditional teahouse-district scenery that Kanazawa is known for. The main street is lovely, of course, but I also really like the narrow backstreets just behind it, so do wander into them. They’re much quieter and have a very charming atmosphere."
     ],
     "ja": [
      "定番ですが、やっぱり行く価値があります。",
-     "金沢らしい茶屋街の景色を、いちばん気軽に味わえる場所だと思います。メインの通りはもちろん素敵ですが、そのすぐ裏の細い路地も大好きです。ぐっと静かで、とても趣があります。"
+     "金沢らしい茶屋街の景色を、いちばん気軽に味わえる場所だと思います。メインの通りはもちろん素敵ですが、そのすぐ裏の細い路地も大好きなので、ぜひ歩いてみてください。ぐっと静かで、とても趣があります。"
     ]
    },
    "subs": [
@@ -1095,12 +1095,12 @@ window.GUIDE = {
    "body": {
     "en": [
      "If you come to Kanazawa, seafood is definitely something you should try.",
-     "This restaurant is affordable, the portions are generous, and the overall satisfaction level is really high. I like it so much that if I were in Kanazawa, I’d happily go every day. I’ve actually gone there for both lunch and dinner on the same day before.",
+     "This restaurant is affordable, the portions are generous, and the overall satisfaction level is really high. I like it so much that if I were in Kanazawa, I’d happily go every day, so do give it a try.",
      "These are the two branches I recommend:"
     ],
     "ja": [
      "金沢に来たら、海鮮はぜひ食べてほしいです。",
-     "このお店は手頃で量が多く、満足度がとても高いです。金沢にいたら毎日でも通いたいくらい好きで、実際に同じ日のお昼と夜の両方に行ったこともあります。",
+     "このお店は手頃で量が多く、満足度がとても高いです。金沢にいたら毎日でも通いたいくらい好きなお店なので、ぜひ行ってみてください。",
      "おすすめは次の2店舗です。"
     ]
    },
@@ -1119,8 +1119,8 @@ window.GUIDE = {
      "ja": "中央市場店",
      "map": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4%E5%BA%97%20%E9%87%91%E6%B2%A2",
      "t": {
-      "en": "This one is a little farther from the station and requires taking a bus, but personally I recommend it even more. I’ve been several times and never had to wait. It also feels slightly cheaper than the Rinto branch, the portions seem a little larger, and the menu is slightly different.",
-      "ja": "駅から少し離れていてバスに乗る必要がありますが、個人的にはこちらがさらにおすすめです。何度か行きましたが、待ったことは一度もありません。Rinto店より少し安く感じ、量も少し多めで、メニューも少し違います。"
+      "en": "This one is a little farther from the station and requires taking a bus, but personally I recommend it even more. You can usually get in without queuing, which is another reason to go. It also feels slightly cheaper than the Rinto branch, the portions seem a little larger, and the menu is slightly different.",
+      "ja": "駅から少し離れていてバスに乗る必要がありますが、個人的にはこちらがさらにおすすめです。並ばずに入れることが多いのも、おすすめの理由です。Rinto店より少し安く感じ、量も少し多めで、メニューも少し違います。"
      }
     }
    ],
@@ -2769,11 +2769,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "オレンジ色の小さな機関車が、窓のない客車を引いて、黒部川の峡谷を走ります。トンネルと鉄橋を抜けるたびに、目の前に山と川の景色が広がります。",
-     "うなづき湖の赤い橋や、切り立った谷の紅葉は見ごたえがあります。私が乗った2025年11月は途中の猫又（ねこまた）まで、2026年11月は終点の欅平（けやきだいら）まで行けました。"
+     "うなづき湖の赤い橋や、切り立った谷の紅葉は見ごたえがあります。運行区間は年や時期で変わり、2025年11月は途中の猫又（ねこまた）まで、2026年11月は終点の欅平（けやきだいら）まで乗れました。乗る前に公式サイトで運行区間を確かめてください。"
     ],
     "en": [
      "A little orange locomotive pulls open carriages up the gorge of the Kurobe River. Every tunnel and bridge opens onto another view of mountains and river.",
-     "The red bridge over Lake Unazuki and the autumn colours on the sheer valley walls are superb. When I rode in November 2025 the line ran only as far as Nekomata; in November 2026 it went all the way to Keyakidaira."
+     "The red bridge over Lake Unazuki and the autumn colours on the sheer valley walls are superb. How far the line runs changes by year and season: in November 2025 it went only as far as Nekomata, in November 2026 all the way to Keyakidaira. Check the official site for the section in service before you go."
     ]
    },
    "note": {
@@ -2999,12 +2999,12 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%8F%E3%82%8A%E3%81%8C%E6%B1%A0%20%E5%AE%A4%E5%A0%82",
    "body": {
     "ja": [
-     "室堂ターミナルから歩いて15分ほどの火山湖です。私が行った2025年6月19日は、池のまわりにまだ雪が残っていて、青い水面に立山の山々が映っていました。",
-     "室堂へ上るバスからは、道の両側の高い雪の壁も見られました。山の上は天気が変わりやすいので、夏でも上着を持っていきましょう。"
+     "室堂ターミナルから歩いて15分ほどの火山湖です。6月でも池のまわりに雪が残ることがあり、晴れた日は青い水面に立山の山々が映ります（写真は2025年6月19日）。",
+     "春から初夏は、室堂へ上るバスから道の両側の高い雪の壁も見られます。山の上は天気が変わりやすいので、夏でも上着を持っていきましょう。"
     ],
     "en": [
-     "A volcanic lake about 15 minutes’ walk from the Murodo terminal. When I went on 19 June 2025, snow still ringed the pond and the Tateyama peaks were mirrored in the blue water.",
-     "On the bus up, you can see tall walls of snow on both sides of the road. Mountain weather changes fast, so bring a jacket even in summer."
+     "A volcanic lake about 15 minutes’ walk from the Murodo terminal. Snow can still ring the pond in June, and on a clear day the Tateyama peaks are mirrored in the blue water (photos: 19 June 2025).",
+     "In spring and early summer, the bus up passes between tall walls of snow. Mountain weather changes fast, so bring a jacket even in summer."
     ]
    },
    "note": {

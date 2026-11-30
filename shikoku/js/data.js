@@ -385,11 +385,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "ロープウェイ街の近くにある、宇和島鯛めしのお店です。宇和島鯛めしは、鯛のお刺身を卵入りのたれにからめて、ごはんにのせて食べる愛媛の郷土料理です。",
-     "2025年9月のお昼に行きました。鯛がたっぷりで、さっぱりとおいしかったです。"
+     "鯛がたっぷりのっていて、さっぱり食べられるので、お昼におすすめです。"
     ],
     "en": [
      "A restaurant near Ropeway-gai serving Uwajima-style taimeshi: sea bream sashimi dipped in an egg sauce and eaten over rice, a local dish of Ehime.",
-     "I went for lunch in September 2025. Plenty of sea bream, fresh and delicious."
+     "Generous with the sea bream and light and fresh, it makes a great lunch."
     ]
    },
    "note": {
@@ -741,11 +741,11 @@ window.GUIDE = {
    "map": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E7%A5%9E%E4%B8%B8%20%E6%9C%AC%E5%BA%97%20%E9%AB%98%E7%9F%A5",
    "body": {
     "ja": [
-     "藁焼きの鰹のたたきのお店です。ひろめ市場の中にもお店がありますが、2025年9月の夜は、座ってゆっくり食べられる本店に行きました。",
+     "藁焼きの鰹のたたきのお店です。ひろめ市場の中にもお店がありますが、座ってゆっくり食べるなら本店がおすすめです。",
      "強い火で表面だけを焼いた鰹は香ばしく、中はしっとり。塩で食べるたたきもおすすめです。"
     ],
     "en": [
-     "A restaurant specialising in straw-seared bonito. There’s a stall inside Hirome Market too, but one evening in September 2025 I went to the main shop, where you can sit and eat at leisure.",
+     "A restaurant specialising in straw-seared bonito. There’s a stall inside Hirome Market too, but to sit and eat at leisure, the main shop is the one to choose.",
      "Seared quickly over fierce flames, the bonito is smoky outside and moist inside. Try the salt-seasoned version too."
     ]
    },
@@ -828,11 +828,11 @@ window.GUIDE = {
    "body": {
     "ja": [
      "屋根のついた細い通りに、魚屋さんやお店が並ぶ昔ながらの市場です。とれたての鰹がずらりと並びます。",
-     "2025年9月のお昼に行き、市場の中で鰹のたたきとお刺身の定食を食べました。土佐久礼駅には、観光列車が止まっていました。"
+     "お昼は、市場の中で鰹のたたきとお刺身の定食を食べるのがおすすめです。"
     ],
     "en": [
      "An old-style market where fish shops line a narrow covered street, with fresh-caught bonito laid out in rows.",
-     "I went for lunch in September 2025 and had a set of seared bonito and sashimi in the market. A sightseeing train was waiting at Tosa-Kure Station."
+     "For lunch, have a set of seared bonito and sashimi right in the market."
     ]
    },
    "note": {
@@ -1424,12 +1424,12 @@ window.GUIDE = {
     "ja": [
      "駅のすぐ横に立つ、四国でいちばん高いビルです。29階の展望スペースは無料で、だれでも入れます。",
      "北側の窓からは、高松港と、女木島（めぎじま）・男木島（おぎじま）、その先の瀬戸内海の島々が見えます。フェリーが港を出入りするのを上から眺められます。東には屋島の平らな山、南には高松の街と玉藻公園の緑。窓ぎわにカウンター席があるので、座ってゆっくりできます。",
-     "私が行ったのは2023年8月6日の昼すぎ。晴れた日は海の色がきれいです。電車や船の待ち時間が30分あれば寄れます。展望スペースの中は飲食禁止です。"
+     "写真は2023年8月6日の昼すぎ。晴れた日は海の色がきれいです。電車や船の待ち時間が30分あれば寄れます。展望スペースの中は飲食禁止です。"
     ],
     "en": [
      "The tallest building in Shikoku, right beside the station. The observation floor on the 29th floor is free and open to everyone.",
      "The north windows look over Takamatsu Port, the islands of Megijima and Ogijima and the Seto Inland Sea beyond, with ferries coming and going below. To the east is the flat top of Yashima; to the south, the city and the green of Tamamo Park. There are counter seats along the windows, so you can sit and take your time.",
-     "I went just after noon on 6 August 2023. On a clear day the colour of the sea is lovely. If you have 30 minutes before a train or a boat, it is worth going up. No eating or drinking on the observation floor."
+     "The photos are from just after noon on 6 August 2023. On a clear day the colour of the sea is lovely. If you have 30 minutes before a train or a boat, it is worth going up. No eating or drinking on the observation floor."
     ]
    },
    "note": {
