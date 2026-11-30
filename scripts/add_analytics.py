@@ -25,12 +25,17 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JS_HOST = 'https://static.cloudflareinsights.com'
 API_HOST = 'https://cloudflareinsights.com'
 SKIP = {'kanazawa-daytrips/index.html'}          # 他のページへ送るだけのページ
-BEACON_RE = re.compile(r'[ \t]*<script defer src=\'https://static\.cloudflareinsights\.com[^\n]*\n')
+COMMENT = '<!-- アクセス解析（Cloudflare Web Analytics）。scripts/add_analytics.py で出し入れする -->'
+# 古いタグを探す形。Cloudflare が配る素のコード（コメントつき・defer 形式）も拾えるようにしておく
+BEACON_RE = re.compile(
+    r'[ \t]*(?:<!--[^\n]*?Cloudflare Web Analytics[^\n]*?-->[ \t]*\n?)?'
+    r'[ \t]*<script [^\n]*?static\.cloudflareinsights\.com[^\n]*?</script>'
+    r'[ \t]*(?:<!--[^\n]*?End Cloudflare Web Analytics[^\n]*?-->)?[ \t]*\n?')
 
 
 def beacon(token):
-    return ("<script defer src='%s/beacon.min.js' "
-            "data-cf-beacon='{\"token\": \"%s\"}'></script>\n" % (JS_HOST, token))
+    return (COMMENT + '\n<script type="module" src="%s/beacon.min.js" '
+            'data-cf-beacon=\'{"token": "%s"}\'></script>\n' % (JS_HOST, token))
 
 
 def fix_csp(csp):

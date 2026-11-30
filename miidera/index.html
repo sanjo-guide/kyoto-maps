@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://tiles.openfreemap.org https://cloudflareinsights.com; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>京都から春の夜に 三井寺の夜桜 Miidera MAP</title>
 <meta name="description" content="春の夜のマップ。京都の三条から電車で30分、大津の三井寺（園城寺）と琵琶湖疏水の夜桜。夜の受付に合わせた時間割、帰りの電車と最終、昼から来る人の過ごし方。A spring evening map: night cherries at Miidera and the Lake Biwa Canal in Otsu, 30 minutes from Sanjo in Kyoto, with a timetable, the trains back and ideas for coming earlier in the day.">
@@ -16,6 +16,8 @@
 <link rel="stylesheet" href="css/style.css?v=120">
 <meta name="robots" content="noimageindex">
 <script src="../assets/protect.js?v=1" defer></script>
+<!-- アクセス解析（Cloudflare Web Analytics）。scripts/add_analytics.py で出し入れする -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a03a76ba7f7a405383dd6b9b15210e77"}'></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
