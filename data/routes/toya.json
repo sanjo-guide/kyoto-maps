@@ -1,0 +1,1921 @@
+{
+ "id": "toya",
+ "course": "day",
+ "_note": "洞爺湖（toya/ のページ専用。形は eizan-line.json と同じ）。「札幌から日帰り」。札幌8:43→洞爺10:38→バス11:00→昭和新山11:33→ロープウェイ11:45→火山村でお昼→バス13:15→遊覧船14:00→火山科学館→足湯と日の入り→日帰り入浴→光のトンネル→晩ごはん→バス18:50→洞爺19:47→札幌21:41。写真は札幌駅の1枚が Toshi の写真、ほかは Wikimedia Commons（一覧は scripts/toya_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_toya_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "札幌→洞爺",
+    "en": "Sapporo → Toya"
+   },
+   "title": {
+    "ja": "8:43の特急で洞爺へ、バスで昭和新山へ",
+    "en": "The 8:43 express to Toya, then a bus to Showa-shinzan"
+   }
+  },
+  {
+   "first": 3,
+   "last": 4,
+   "area": {
+    "ja": "有珠山・昭和新山",
+    "en": "Mt. Usu · Showa-shinzan"
+   },
+   "title": {
+    "ja": "ロープウェイで山の上へ、麓でお昼",
+    "en": "Up the ropeway, lunch at the foot"
+   }
+  },
+  {
+   "first": 5,
+   "last": 7,
+   "area": {
+    "ja": "洞爺湖温泉",
+    "en": "Toyako Onsen"
+   },
+   "title": {
+    "ja": "遊覧船、火山科学館、足湯で日の入り",
+    "en": "Lake cruise, volcano museum, foot bath at sunset"
+   }
+  },
+  {
+   "first": 8,
+   "last": 11,
+   "area": {
+    "ja": "夜・帰り",
+    "en": "Evening · home"
+   },
+   "title": {
+    "ja": "お風呂、光のトンネル、晩ごはん、19:47の特急で札幌へ",
+    "en": "A bath, the light tunnel, dinner, the 19:47 back to Sapporo"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 11
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。駅（札幌駅・洞爺駅・帰り）は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   },
+   "11": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 3,
+    "rule": {
+     "none": [
+      3
+     ]
+    },
+    "text": {
+     "ja": "ロープウェイに乗らない日（雲・強い風・1月の点検）は、11:00のバスを洞爺湖温泉（11:18）で降りて、先に遊覧船と火山科学館へ。昭和新山へは12:50のバス（13:05着）、帰りは15:05のバスです。",
+     "en": "Not riding the ropeway (cloud, strong wind or the January inspection)? Get off the 11:00 bus at Toyako Onsen (11:18) and do the cruise and museum first. For Showa-shinzan take the 12:50 bus (13:05) and come back on the 15:05."
+    }
+   },
+   {
+    "spot": 11,
+    "rule": {
+     "none": [
+      8,
+      10
+     ]
+    },
+    "text": {
+     "ja": "お風呂と晩ごはんを外すなら、16:01のバス（洞爺駅16:23着）→16:53の北斗15号で札幌18:47着。",
+     "en": "Skipping the bath and dinner? Take the 16:01 bus (Toya Station 16:23) and the 16:53 Hokuto 15, arriving in Sapporo at 18:47."
+    }
+   },
+   {
+    "spot": 9,
+    "rule": {
+     "any": [
+      9
+     ]
+    },
+    "text": {
+     "ja": "3月1日からは光のトンネルの点灯が18:00からになります。晩ごはんを先にして、18:40ごろトンネルへ。",
+     "en": "From 1 March the light tunnel comes on at 18:00. Have dinner first and see it around 18:40."
+    },
+    "from": "2027-02-20",
+    "to": "2027-04-27"
+   }
+  ]
+ },
+ "photoBase": "../images/toya/",
+ "sources": [
+  {
+   "what": "札幌→洞爺 朝 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E6%B4%9E%E7%88%BA&y=2026&m=12&d=08&hh=08&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特急北斗6号 8:43→10:38、6,690円（乗車券3,960円＋指定席2,730円）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→洞爺 朝 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E6%B4%9E%E7%88%BA&y=2026&m=12&d=12&hh=08&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（北斗6号 8:43→10:38）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→洞爺 9時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E6%B4%9E%E7%88%BA&y=2026&m=12&d=08&hh=09&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗8号 9:45→11:38、6,690円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "函館→洞爺 朝 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%87%BD%E9%A4%A8&to=%E6%B4%9E%E7%88%BA&y=2026&m=12&d=08&hh=07&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗3号 7:37→9:33、北斗5号 8:56→10:49、6,250円（乗車券3,520円＋指定席2,730円）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "函館→洞爺 朝 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%87%BD%E9%A4%A8&to=%E6%B4%9E%E7%88%BA&y=2026&m=12&d=12&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗5号 8:56→10:49",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=12&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗9号 12:38→14:41（土曜も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 午後",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=15&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗13号 15:30→17:30、6,690円（土曜も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 16時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=16&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗15号 16:53→18:47",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 夕方 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=17&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗17号 18:34→20:36、北斗19号 19:47→21:41",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 夕方 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=12&hh=17&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（18:34→20:36、19:47→21:41）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→札幌 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=23&m1=3&m2=0&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "最終は北斗21号 20:40→22:41",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→函館 午後 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=08&hh=13&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗12号 14:08→16:08、北斗14号 15:21→17:13、北斗16号 16:38→18:30、6,250円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→函館 夕方 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=08&hh=17&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗18号 17:38→19:29、北斗20号 18:48→20:39",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→函館 夕方 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=12&hh=16&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（16:38→18:30、17:38→19:29、18:48→20:39）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→函館 土曜 午後",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=12&hh=13&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗12号 14:08→16:08",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺→函館 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%B4%9E%E7%88%BA&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=08&hh=23&m1=3&m2=0&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "最終は北斗22号 20:39→22:31",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→函館 乗車券",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E5%87%BD%E9%A4%A8&y=2026&m=12&d=08&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "北斗6号 8:43→12:33、9,770円（乗車券6,600円＋指定席3,170円）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "JR北海道 途中下車",
+   "url": "https://www.jrhokkaido.co.jp/faq/qa0024.html",
+   "saw": "乗車券の区間の営業キロが100キロメートルを超える場合で、経路に沿って利用する場合に途中下車ができる。札幌市内など特定の都区市内発着の乗車券では、その都区市内の駅では途中下車できない",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "Kitaca の使える駅",
+   "url": "https://www.jrhokkaido.co.jp/kitaca/taioukiki.pdf",
+   "saw": "2026年3月14日現在の駅の一覧に洞爺駅はない（苫小牧はある）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺駅のコインロッカー",
+   "url": "https://www.jrhokkaido.co.jp/network/locker/locker.pdf",
+   "saw": "洞爺：中5台500円、大14台700円、大2台800円。使用期間は使用開始の日を含めて3日間以内",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "JR北海道の特急は全車指定席・レールパス",
+   "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+   "saw": "All seats are reserved on all JR Hokkaido’s limited express trains／パスで普通車指定席に乗れる",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "道南バス 洞爺湖温泉地区の時刻表（2026年10月1日改正）",
+   "url": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf",
+   "saw": "洞爺駅前→洞爺湖温泉：8:13・8:55・9:55・11:00・11:43・12:10・13:10・13:43・14:25・14:43・15:45・16:38・17:05・17:48・18:55・19:48（約16〜29分）。洞爺湖温泉→洞爺駅前：7:00・8:00・8:45・9:56・10:56・11:05・11:25・12:01・12:45・13:31・14:55・15:45・16:01・18:05・18:50（最終）。洞爺湖温泉→昭和新山：9:15・10:13・11:18・12:50・13:28・14:43・17:23（15分）。昭和新山→洞爺湖温泉：9:40・10:40・11:45・13:15・15:05・15:45。洞爺駅前11:00発は洞爺湖温泉11:18→昭和新山11:33。洞爺駅前9:55発は西山遊歩道10:07→洞爺湖温泉10:13→昭和新山10:28。洞爺湖温泉8:45発は西山遊歩道8:48。運賃：洞爺駅前〜洞爺湖温泉400円、洞爺湖温泉〜昭和新山400円、洞爺駅前〜昭和新山700円、洞爺湖温泉〜西山遊歩道200円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "道南バス 札幌洞爺湖線（2026年12月1日から）",
+   "url": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/11/R8.12.1_nakayama.pdf",
+   "saw": "札幌駅前7番 7:40・11:30・14:10・16:10発→洞爺湖温泉 10:20・14:10・16:50・19:00着。洞爺湖温泉 7:10・9:50・12:50・17:10発→札幌駅前（北2西3）9:59・12:30・15:30・19:50着。【予約制】。札幌駅前〜洞爺湖温泉3,700円。2026年12月1日〜2027年3月31日は中山峠バス停の乗降取り扱い休止",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "道南バス よくあるご質問",
+   "url": "https://www.donanbus.co.jp/faq/",
+   "saw": "現金またはクレジットカードタッチ決済、各種QR決済、QRバスカード。交通系ICカードは対応していない。現金はおつりが出ない（車内に両替器：千円札・500円・100円・50円）。札幌洞爺湖線は始発出発の2時間前までに予約が必要",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "道南バス 都市間バスのWEB予約",
+   "url": "https://travel.willer.co.jp/brand/donanbus/",
+   "saw": "道南バスの都市間バスのWEB予約ページ（WILLER）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "有珠山ロープウェイ",
+   "url": "https://usuzan.hokkaido.jp/ja/",
+   "saw": "往復 大人（中学生以上）2,000円・小人1,000円。毎時00・15・30・45分の15分間隔（上り最終便は下り最終便の15分前）、片道約6分。2026年の運行予定：1月1〜11日・2月・3月1〜15日・11月16日〜12月は9:00〜16:00（E）、3月16日〜4月15日9:00〜16:30（D）、4月16日〜9月15日8:15〜17:45（A）、9月16日〜10月15日8:15〜17:15（B）、10月16日〜11月15日8:15〜16:30（C）、1月12〜31日は運休。ロープウェイ＋洞爺湖展望台 約40分、＋有珠火口原展望台 約60分。火山村：有珠山食堂 噴火亭10:30〜14:30、Cafe Mt.USU 9:00〜15:30、お山の売店 新山堂9:00〜15:30、火の國屋本舗9:00〜16:00。昭和新山は1943〜45年の山麓噴火で麦畑が押し上げられてできた天然記念物",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖有珠山パノラマルート（外輪山遊歩道）",
+   "url": "https://www.toya-usu-geopark.org/trail/panorama",
+   "saw": "外輪山遊歩道のみ冬期間（11月〜4月）閉鎖",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖汽船 運航時間・料金",
+   "url": "https://www.toyakokisen.com/price/",
+   "saw": "夏季（4月下旬〜10月末日）8:30〜16:30 30分毎、中島に下船可（下船しない場合約50分、下船して30分後の船に乗り換えると約80分）。冬季（11月〜4月初旬）9:00〜16:00 60分毎、中島に下船できない、約45分。大人1,800円。WEBチケットも出航10分前までに窓口で紙のチケットに交換。花火鑑賞船（4月下旬〜10月末日）20:35〜21:20頃、1,900円。中島巡り遊覧船桟橋（駅前桟橋）はホテルグランドトーヤの裏手。花火鑑賞船桟橋（本社前桟橋）は万世閣と乃の風リゾートの間",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖汽船 冬期運航・年末年始（お知らせの画像）",
+   "url": "https://www.toyakokisen.com/news/",
+   "saw": "11月1日〜4月28日は冬期運航：09:00〜16:00 1時間毎、湖上遊覧のみ約45分、中島で下船できない。12月31日9:00〜15:00、1月1〜3日10:00〜15:00、1月4日〜冬期通常運航",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖ロングラン花火大会",
+   "url": "https://www.laketoya.com/event/fireworks/",
+   "saw": "第45回 2026年4月28日〜10月31日 毎夜20:45〜約20分間（20:45〜21:05）、洞爺湖温泉湖畔。雨天決行、風向・風速が不安定な場合中止",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖温泉イルミネーショントンネル",
+   "url": "https://www.laketoya.com/event/illumination/",
+   "saw": "2026年11月1日〜2027年4月27日、にぎわい広場。約40万球、全長約70m。2月28日までは17:00〜22:00、3月1日からは18:00〜22:00",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖温泉冬花火2026",
+   "url": "https://www.laketoya.com/event/winterfireworks/",
+   "saw": "今年は10日間のロングラン開催。打ち上げ20:30〜約8分（荒天時中止）、無料、洞爺湖汽船本社前桟橋（バスターミナルより徒歩10分）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖温泉 日帰り入浴一覧（R8.4月調べ）",
+   "url": "https://www.laketoya.com/toyawp/wp-content/uploads/2026/04/2ad364799ce75c4b718ab0d1ed427786.pdf",
+   "saw": "万世閣レイクサイドテラス 7:00〜10:00・13:00〜21:00 平日1,200円・土日祝1,500円／洞爺湖畔亭 13:00〜19:00 1,200円／ゆとりろ洞爺湖 15:00〜20:00 1,000円／洞爺観光ホテル 7:00〜9:30 700円・13:00〜21:00 1,000円／北海ホテル 14:00〜21:00 500円／ホテルグランドトーヤ 13:00〜21:00 600円／洞爺温泉ホテル華美 5:00〜9:00・12:00〜20:00 800円／洞爺サンパレス（土・日・祝・特別期間）10:00〜15:00 2,000円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "北海ホテル 温泉",
+   "url": "http://www.hokkaihotel.com/spa/index.html",
+   "saw": "大人500円、15:00〜21:00（状況により変更あり）、露天風呂・サウナ",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "ホテルグランドトーヤ 温泉",
+   "url": "http://www.grandtoya.com/hotspring/",
+   "saw": "日帰り入浴 13:00〜21:00、最終受付20:00。混み入った時や特別日はお断りする場合がある（料金はページの画像で読めず、観光協会の一覧の600円を使った）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺温泉ホテル華美",
+   "url": "http://www.toya-hanabi.jp/",
+   "saw": "日帰り入浴 5:00〜9:00（最終入場8:30）・12:00〜20:00（最終入場19:30）、おとな800円、タオルセット300円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖万世閣 日帰り入浴（タトゥー）",
+   "url": "http://www.toyamanseikaku.jp/day/",
+   "saw": "入れ墨（刺青）やタトゥー、疑似シール、ペインティング等をされている方のご入場・ご入浴はお断り",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺サンパレス 日帰り（タトゥー）",
+   "url": "http://www.toyasunpalace.co.jp/dayuse/",
+   "saw": "入れ墨・タトゥー等、ボディーペイントのある方のご入場はお断り",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "足湯・手湯",
+   "url": "https://www.laketoya.com/knowledge/",
+   "saw": "手湯10か所・足湯2か所。洞龍の湯：洞爺観光ホテル前の湖畔遊歩道沿い、4/28〜10/31 9:00〜22:00、以降10:00〜16:00。薬師の湯：洞爺山水ホテル和風横・道道2号沿い、4/28〜10/31 9:00〜22:00、以降10:00〜20:00",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞龍の湯の一時閉鎖（終了）",
+   "url": "https://www.laketoya.com/news/%e6%b4%9e%e9%be%8d%e3%81%ae%e6%b9%af%e9%96%89%e9%8e%96%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+   "saw": "2026年10月13日〜10月30日 防腐剤塗布工事のため閉鎖（終わっている）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "とうや湖ぐるっと彫刻公園・散策路",
+   "url": "https://www.laketoya.com/leisure/",
+   "saw": "湖畔に全58基の彫刻。金比羅火口災害遺構散策路・西山山麓火口散策路とも開放期間4月25日〜10月30日、9:00〜16:00、11月から4月中旬までは閉鎖。洞爺湖温泉バスターミナルから西山山麓火口散策路までバスで3分",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "金比羅山麓ルート",
+   "url": "https://www.toya-usu-geopark.org/trail/konpira",
+   "saw": "2000年の噴火の跡。熱泥流が流れ込んだ公営浴場や公共住宅が砂防施設内にそのまま保存。少し足を延ばすと大きな火口の縁まで",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "西山山麓ルート",
+   "url": "https://www.toya-usu-geopark.org/trail/nishiyama",
+   "saw": "2000年に国道230号を遮るように噴火した跡、枕木を並べた散策路。国道の真ん中にできた巨大な池、階段状のアスファルト、取り残された重機",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖ビジターセンター・火山科学館",
+   "url": "http://www.toyako-vc.jp/",
+   "saw": "金比羅山麓ルートと西山山麓ルートが10月31日から閉鎖。10月から開館10:00〜16:00。毎週月曜日（祝日の場合は翌平日）休館。年末年始 12月29日（火）〜1月4日（月）休館、1月5日から通常開館",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "ビジターセンターの開館時間",
+   "url": "http://www.toyako-vc.jp/about_tvc01.php/",
+   "saw": "9:00〜17:00（4〜9月）／10:00〜16:00（10〜3月）、休館：12月29日〜1月3日、毎週月曜日（祝日の場合は次の平日）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "火山科学館の協力金",
+   "url": "http://www.toyako-vc.jp/revise.php/",
+   "saw": "令和7年4月1日から 一般大人600円→800円、小人300円→400円。大人は16歳以上",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "洞爺湖温泉の店",
+   "url": "https://www.laketoya.com/restaurant/",
+   "saw": "レストラン望羊蹄 11:00〜14:30・17:00〜19:30（ハンバーグセット1,700円）、めしどころ松前屋 12:00〜15:00・17:30〜21:00（ホタテ丼1,650円）、和食レストラン仙堂庵 11:00〜19:00（L.O.18:00、季節により変動）。定休日の記載なし",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "函館山ロープウェイ（立ち寄りのあと函館の夜景へ）",
+   "url": "https://334.co.jp/ropeway/price/",
+   "saw": "10月1日〜4月19日 上り最終20:30・下り最終21:00",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "日の入り・日の出（計算）",
+   "url": "https://www.laketoya.com/",
+   "saw": "洞爺湖温泉（北緯42.566度・東経140.818度）で計算：日の入り 12/1 16:06、12/21 16:06、1/15 16:27、2/15 17:07、3/15 17:42、4/15 18:17、6/21 19:17、9/15 17:49、10/15 16:56、11/15 16:16。日の出 12/21 7:03、1/1 7:06",
+   "checked": "2026-12-06"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "sapporo",
+   "name": {
+    "ja": "札幌駅（JR）",
+    "en": "Sapporo Station (JR)"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "特急北斗で洞爺まで1時間55分。全部の席が指定席なので、先にきっぷを取ります。",
+    "en": "The Hokuto limited express takes 1 hour 55 minutes to Toya. Every seat is reserved, so get your ticket first."
+   },
+   "lat": 43.06866,
+   "lng": 141.35079,
+   "text": {
+    "ja": "札幌駅（JR）\n\n札幌8:43発の特急北斗6号で洞爺10:38着（平日・土曜とも）。バスで昭和新山へ直行して、ロープウェイで山の上へ。麓でお昼を食べたら温泉街に下りて、遊覧船、火山科学館、湖ぞいの足湯で日の入りを待ちます。ホテルのお風呂であたたまって、光のトンネル（冬）と晩ごはん。洞爺湖温泉18:50のバスで駅へ、19:47の北斗19号で札幌21:41着です。\n\n冬（12〜2月）の日の入りに合わせた時間割です。高速バスで行くなら、洞爺湖温泉11:18発のバスから同じ時間割に合流できます。\n\n特急北斗（ほくと）は自由席がありません。乗る前に、みどりの窓口か指定席券売機で指定席を取ってください。札幌→洞爺は片道6,690円（乗車券3,960円＋指定席2,730円）。\n\n洞爺駅は交通系ICカード（Kitaca・Suicaなど）のエリアの外です。紙のきっぷで乗ります。帰りのきっぷも札幌で買っておくと安心です。\n\n外国のパスポートで使えるJR北海道レールパスなら、指定席も追加料金なしで取れます（パスでも席の指定は必要）。\n\n苫小牧（とまこまい）を過ぎると、左の窓に太平洋。雪の日は遅れや運休が出ることがあるので、出る前にJR北海道の運行情報を見てください。\n\n・高速バスで行くなら：札幌駅前7:40発の道南バス「札幌洞爺湖線」で洞爺湖温泉10:20着、3,700円。予約制（乗る2時間前まで、電話かWEB）。交通系ICカードは使えず、現金（おつりは出ません）・クレジットカードのタッチ決済・QR決済。帰りは洞爺湖温泉17:10発→札幌駅前19:50着。\n\nおすすめ出発時間：8:43（札幌駅に8:25ごろ）",
+    "en": "Sapporo Station (JR)\n\nTake the 8:43 Hokuto 6 from Sapporo to Toya, arriving 10:38 (weekdays and Saturdays). A bus takes you straight to Showa-shinzan and the ropeway up Mt. Usu. After lunch at the foot of the mountain, go down to the lakeside town for the cruise, the volcano museum and the foot bath at sunset. Warm up in a hotel bath, see the light tunnel (winter) and have dinner. The 18:50 bus from Toyako Onsen meets the 19:47 Hokuto 19, back in Sapporo at 21:41.\n\nThis timetable follows winter (December–February) sunsets. If you come by highway bus, join it on the 11:18 bus from Toyako Onsen.\n\nThe Hokuto limited express has no unreserved seats. Reserve a seat at the ticket office or a reserved-seat machine before boarding. Sapporo to Toya is ¥6,690 one way (fare ¥3,960 + reserved seat ¥2,730).\n\nToya Station is outside the IC-card area (Kitaca, Suica and others), so you need a paper ticket. Buying your return ticket in Sapporo saves worry later.\n\nWith the JR Hokkaido Rail Pass (for foreign passport holders) reserved seats cost nothing extra, but you still need to get a seat ticket.\n\nAfter Tomakomai the Pacific is on the left. Snow can delay or cancel trains: check JR Hokkaido’s service status before you leave.\n\n· By highway bus: the Donan Bus Sapporo–Toyako line leaves Sapporo-ekimae at 7:40 and reaches Toyako Onsen at 10:20, ¥3,700. Booking is required (by phone or online, up to 2 hours before). No IC cards: cash (no change given), contactless credit card or QR payment. Back: Toyako Onsen 17:10 → Sapporo-ekimae 19:50.\n\nRecommended departure time: 8:43 (be at Sapporo Station by about 8:25)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR札幌駅",
+      "en": "JR Sapporo Station"
+     },
+     "lat": 43.06866,
+     "lng": 141.35079,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%9C%AD%E5%B9%8C%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR北海道 運行情報",
+      "en": "JR Hokkaido service status"
+     },
+     "url": {
+      "ja": "https://www3.jrhokkaido.co.jp/webunkou/",
+      "en": "https://www3.jrhokkaido.co.jp/webunkou/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR北海道のレールパス（英語）",
+      "en": "JR Hokkaido rail passes"
+     },
+     "url": {
+      "ja": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+      "en": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "道南バス 都市間バスの予約",
+      "en": "Donan Bus highway bus booking"
+     },
+     "url": {
+      "ja": "https://travel.willer.co.jp/brand/donanbus/",
+      "en": "https://travel.willer.co.jp/brand/donanbus/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "冬は道と階段が凍ります",
+      "en": "Snow and ice in winter"
+     },
+     "text": {
+      "ja": "12〜3月は、温泉街の歩道もロープウェイの展望台への道も雪と氷です。底に溝の深い、滑りにくい靴で。雪の日は特急やバスが遅れることがあるので、帰りは1本早めの便も頭に入れておいてください。",
+      "en": "From December to March the pavements in town and the paths at the ropeway lookouts are snow and ice. Wear shoes with deep tread. Snow can delay trains and buses, so keep the earlier connection home in mind."
+     },
+     "from": "2026-11-20",
+     "to": "2027-03-31"
+    },
+    {
+     "head": {
+      "ja": "4月下旬〜10月末 毎晩の花火",
+      "en": "Fireworks every night, late April to October"
+     },
+     "text": {
+      "ja": "洞爺湖ロングラン花火大会。2026年は4月28日〜10月31日の毎晩20:45から約20分、湖の上を移動しながら打ち上げました。2027年の日程は観光協会のサイトで。札幌からの日帰りでは、帰りのバスと電車に間に合いません。",
+      "en": "The Lake Toya Long-Run Fireworks. In 2026 they ran every night from 28 April to 31 October, from 20:45 for about 20 minutes, launched from boats moving along the lake. Check the 2027 dates with the tourism association. A day trip from Sapporo cannot stay for them: the last bus and train leave earlier."
+     },
+     "from": "2027-03-15",
+     "to": "2027-10-31",
+     "url": "https://www.laketoya.com/event/fireworks/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "札幌8:43→洞爺10:38（特急北斗6号）",
+       "en": "Sapporo 8:43 → Toya 10:38 (Hokuto 6)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "札幌→洞爺 6,690円（乗車券3,960円＋指定席2,730円）",
+       "en": "Sapporo → Toya ¥6,690 (fare ¥3,960 + reserved seat ¥2,730)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "高速バス 札幌駅前7:40→洞爺湖温泉10:20、3,700円（予約制）",
+       "en": "Highway bus Sapporo-ekimae 7:40 → Toyako Onsen 10:20, ¥3,700 (booking required)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "特急の時刻と運賃は乗換案内で2026年12月8日（火）・12日（土）のダイヤを確認しました。2027年3月のダイヤ改正のあとは確かめ直してください。高速バスは道南バスの公式の時刻表（2026年12月1日から）とよくある質問で確認しました。",
+     "en": "Train times and fares from a route planner for Tuesday 8 and Saturday 12 December 2026; check again after the March 2027 timetable change. Highway bus details from Donan Bus’s official timetable (from 1 December 2026) and FAQ."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    "sapporo-1.jpg",
+    {
+     "file": "sapporo-w1.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_in_November_2025.jpg"
+     }
+    },
+    {
+     "file": "sapporo-w2.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Kiha261-1000_Hokuto-4.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "eki",
+   "name": {
+    "ja": "洞爺（とうや）駅と道南バス",
+    "en": "Toya Station and the Donan bus"
+   },
+   "kind": {
+    "ja": "駅・バス",
+    "en": "Station, bus"
+   },
+   "blurb": {
+    "ja": "湖までは駅前から道南バスで約20分。昭和新山まで行く便もあります。",
+    "en": "The lake is about 20 minutes by Donan bus from the station. Some buses go on to Showa-shinzan."
+   },
+   "lat": 42.550889,
+   "lng": 140.763499,
+   "text": {
+    "ja": "洞爺（とうや）駅と道南バス\n\n10:38に着いたら、駅の中で待って、11:00発の道南バスへ。洞爺湖温泉（11:18）を通って昭和新山11:33着、700円です。\n\n・バス：乗り場は駅を出てすぐの「洞爺駅前」。洞爺湖温泉まで約20分・400円、昭和新山まで約35分・700円。\n\n・支払い：交通系ICカードは使えません。現金（おつりは出ないので、車内の両替機で千円札などを崩します）か、クレジットカードのタッチ決済・QR決済。\n\n・洞爺駅前→洞爺湖温泉：8:13・8:55・9:55・11:00・11:43・12:10・13:10・13:43・14:25・14:43・15:45・16:38・17:05・17:48・18:55・19:48。\n・洞爺湖温泉→洞爺駅前：8:00・8:45・9:56・10:56・11:05・11:25・12:01・12:45・13:31・14:55・15:45・16:01・18:05・18:50（最終）。18:50より後の電車に乗るならタクシーです。\n\n・コインロッカー：駅にあります（中500円・大700円・800円、3日以内）。途中で寄る日は、ここに大きな荷物を入れてから湖へ。\n\n・冬はバス停も雪です。待つあいだは駅の中で。\n\nおすすめ訪問時間：10:38〜11:00",
+    "en": "Toya Station and the Donan bus\n\nArriving at 10:38, wait inside the station for the 11:00 Donan bus. It passes Toyako Onsen (11:18) and reaches Showa-shinzan at 11:33; ¥700.\n\n· Bus: the stop is Toya-ekimae, just outside the station. About 20 minutes and ¥400 to Toyako Onsen, about 35 minutes and ¥700 to Showa-shinzan.\n\n· Paying: no IC cards. Cash (no change is given, so break notes in the changer on board), contactless credit card or QR payment.\n\n· Toya-ekimae → Toyako Onsen: 8:13, 8:55, 9:55, 11:00, 11:43, 12:10, 13:10, 13:43, 14:25, 14:43, 15:45, 16:38, 17:05, 17:48, 18:55, 19:48.\n· Toyako Onsen → Toya-ekimae: 8:00, 8:45, 9:56, 10:56, 11:05, 11:25, 12:01, 12:45, 13:31, 14:55, 15:45, 16:01, 18:05, 18:50 (last). For later trains, take a taxi.\n\n· Coin lockers: in the station (¥500 medium, ¥700 and ¥800 large, up to 3 days). On a stopover, leave big bags here before heading to the lake.\n\n· In winter the bus stop is snowy too: wait inside the station.\n\nRecommended visit time: 10:38–11:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR洞爺駅",
+      "en": "JR Toya Station"
+     },
+     "lat": 42.550889,
+     "lng": 140.763499,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%B4%9E%E7%88%BA%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "道南バス 洞爺湖温泉地区の時刻表（PDF）",
+      "en": "Donan Bus timetable, Lake Toya area (PDF)"
+     },
+     "url": {
+      "ja": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf",
+      "en": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "道南バス よくあるご質問（支払い）",
+      "en": "Donan Bus FAQ (paying)"
+     },
+     "url": {
+      "ja": "https://www.donanbus.co.jp/faq/",
+      "en": "https://www.donanbus.co.jp/faq/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR北海道 運行情報",
+      "en": "JR Hokkaido service status"
+     },
+     "url": {
+      "ja": "https://www3.jrhokkaido.co.jp/webunkou/",
+      "en": "https://www3.jrhokkaido.co.jp/webunkou/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "洞爺駅前11:00→昭和新山11:33、700円",
+       "en": "Toya-ekimae 11:00 → Showa-shinzan 11:33, ¥700"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "バス 洞爺駅前→洞爺湖温泉400円、→昭和新山700円",
+       "en": "Bus Toya-ekimae → Toyako Onsen ¥400, → Showa-shinzan ¥700"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "洞爺湖温泉からの最終 18:50発（洞爺駅19:08着）",
+       "en": "Last bus from Toyako Onsen 18:50 (Toya Station 19:08)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "バスの時刻と運賃は道南バスの公式の時刻表（2026年10月1日改正）、支払い方法は道南バスのよくある質問、ロッカーはJR北海道のコインロッカー設置駅一覧で確認しました。",
+     "en": "Bus times and fares from Donan Bus’s official timetable (revised 1 October 2026), payment from its FAQ, lockers from JR Hokkaido’s coin-locker list."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "eki-w1.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toya_20161230131150_%2832203784965%29.jpg"
+     }
+    },
+    {
+     "file": "eki-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toya_Station_Toyako_Hokkaido_Japan01s5.jpg"
+     }
+    },
+    {
+     "file": "eki-w3.jpg",
+     "credit": {
+      "author": "Mister0124",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Muroran-Main-Line_Toya_Station_building.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "ropeway",
+   "name": {
+    "ja": "有珠山（うすざん）ロープウェイ",
+    "en": "Mt. Usu Ropeway"
+   },
+   "kind": {
+    "ja": "ロープウェイ・展望台",
+    "en": "Ropeway, lookouts"
+   },
+   "blurb": {
+    "ja": "6分で山の上へ。片側に洞爺湖と昭和新山、反対側に噴火でできた火口原と太平洋。",
+    "en": "Six minutes to the top: Lake Toya and Showa-shinzan on one side, the crater basin and the Pacific on the other."
+   },
+   "lat": 42.540281,
+   "lng": 140.844363,
+   "text": {
+    "ja": "有珠山（うすざん）ロープウェイ\n\n昭和新山に着いたら、先にロープウェイへ（11:45の便）。洞爺湖展望台と火口原展望台まで行って、12:40ごろ下ります。\n\n山頂駅のすぐ上が洞爺湖展望台。湖と中島（なかじま）、晴れていれば羊蹄山（ようていざん）まで見えます。そこから歩いて有珠火口原展望台へ行くと、噴火でできた火口原と、その向こうに太平洋。ロープウェイと洞爺湖展望台だけなら約40分、火口原展望台まで行くと約60分が目安です。\n\n・15分おき（毎時00・15・30・45分）、片道約6分。上りの最終は、下りの最終の15分前。\n・時間（2026年の運行予定表）：11月中旬〜3月中旬 9:00〜16:00、3月中旬〜4月中旬 9:00〜16:30、4月中旬〜9月中旬 8:15〜17:45、9月中旬〜10月中旬 8:15〜17:15、10月中旬〜11月中旬 8:15〜16:30。\n・往復2,000円（中学生以上）、小学生1,000円。\n\n外輪山遊歩道（有珠外輪山展望台まで片道約1.1km）は11月〜4月は閉鎖です。天気で運休や時間の変更があるので、行く日の運行状況を公式サイトで見てください。\n\nおすすめ訪問時間：11:45〜12:40",
+    "en": "Mt. Usu Ropeway\n\nAt Showa-shinzan, go up first (the 11:45 car). Take in both the lake lookout and the crater-basin lookout and come down around 12:40.\n\nThe Lake Toya lookout is just above the top station: the lake, Nakajima island and, on a clear day, Mt. Yotei. Walk on to the Usu crater-basin lookout to see the basin left by eruptions and the Pacific beyond. Allow about 40 minutes for the ropeway and the lake lookout, about 60 minutes if you add the crater basin.\n\n· Every 15 minutes (on the hour, :15, :30, :45), about 6 minutes each way. The last ride up is 15 minutes before the last ride down.\n· Hours (2026 schedule): mid-November to mid-March 9:00–16:00; mid-March to mid-April 9:00–16:30; mid-April to mid-September 8:15–17:45; mid-September to mid-October 8:15–17:15; mid-October to mid-November 8:15–16:30.\n· Return ticket ¥2,000 (junior high and older), ¥1,000 for primary pupils.\n\nThe outer-rim trail (about 1.1 km to the rim lookout) is closed from November to April. Weather can stop the ropeway or change its hours: check the official site on the day.\n\nRecommended visit time: 11:45–12:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "有珠山ロープウェイ 山麓駅",
+      "en": "Mt. Usu Ropeway base station"
+     },
+     "lat": 42.539048,
+     "lng": 140.860459,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4"
+    },
+    {
+     "label": {
+      "ja": "有珠山ロープウェイ 山頂駅",
+      "en": "Mt. Usu Ropeway top station"
+     },
+     "lat": 42.540281,
+     "lng": 140.844363,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%B1%B1%E9%A0%82%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "有珠山ロープウェイ",
+      "en": "Mt. Usu Ropeway"
+     },
+     "url": {
+      "ja": "https://usuzan.hokkaido.jp/ja/",
+      "en": "https://usuzan.hokkaido.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "洞爺湖有珠山ジオパーク（外輪山の道）",
+      "en": "Toya-Usu Geopark: summit trails"
+     },
+     "url": {
+      "ja": "https://www.toya-usu-geopark.org/trail/panorama",
+      "en": "https://www.toya-usu-geopark.org/trail/panorama"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "1月に点検で運休する期間があります",
+      "en": "Closed for inspection for part of January"
+     },
+     "text": {
+      "ja": "2026年は1月12日〜31日がロープウェイの点検で運休でした。2027年の日程は、公式サイトの運行予定表で確かめてください。運休の日は、昭和新山を麓から見て、温泉街で過ごす時間を長くします。",
+      "en": "In 2026 the ropeway was closed for inspection from 12 to 31 January. Check the 2027 dates on the official schedule. On closed days, see Showa-shinzan from the foot of the mountain and spend longer in the lakeside town."
+     },
+     "from": "2026-12-15",
+     "to": "2027-02-05",
+     "url": "https://usuzan.hokkaido.jp/ja/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "往復2,000円",
+       "en": "Return ¥2,000"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "冬（11月中旬〜3月中旬）9:00〜16:00（上りの最終15:45）",
+       "en": "Winter (mid-Nov to mid-Mar) 9:00–16:00 (last ride up 15:45)"
+      },
+      "until": "2027-03-15",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "3月中旬〜4月中旬 9:00〜16:30、4月中旬〜9月中旬 8:15〜17:45（2026年の予定表）",
+       "en": "Mid-Mar to mid-Apr 9:00–16:30, mid-Apr to mid-Sep 8:15–17:45 (2026 schedule)"
+      },
+      "until": null,
+      "from": "2027-03-01"
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・運賃・所要時間・火山村の店の時間は有珠山ロープウェイの公式サイト（2026年の運行予定表）で、外輪山遊歩道の冬の閉鎖は洞爺湖有珠山ジオパークのサイトで確認しました。2027年の運行予定は公式サイトで確かめてください。",
+     "en": "Hours, fares, timings and the shops at the base from the ropeway’s official site (2026 schedule); the winter closure of the rim trail from the Toya-Usu Geopark site. Check the 2027 schedule on the official site."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "ropeway-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan04s3.jpg"
+     }
+    },
+    {
+     "file": "ropeway-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130921_Toyako_Onsen_Toyako_Hokkaido_Japan00s.jpg"
+     }
+    },
+    {
+     "file": "ropeway-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Mount_Usu_Sobetsu_Hokkaido_Japan09bs5.jpg"
+     }
+    },
+    {
+     "file": "ropeway-w4.jpg",
+     "credit": {
+      "author": "lumoplank",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_%26_Usuzan_-_Usuzan7155.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "showa",
+   "name": {
+    "ja": "昭和新山（しょうわしんざん）と火山村",
+    "en": "Showa-shinzan and the Kazan-mura shops"
+   },
+   "kind": {
+    "ja": "火山・お昼",
+    "en": "Volcano, lunch"
+   },
+   "blurb": {
+    "ja": "麦畑が持ち上がってできた、赤い溶岩の山。ロープウェイの麓の火山村でお昼とお土産。",
+    "en": "A red lava dome that pushed up through a wheat field. Lunch and souvenirs in Kazan-mura at the foot of the ropeway."
+   },
+   "lat": 42.54111,
+   "lng": 140.86095,
+   "text": {
+    "ja": "昭和新山（しょうわしんざん）と火山村\n\n麓の火山村でお昼（噴火亭は14:30まで）。食べたら広場で昭和新山を正面に。13:15のバスで温泉街へ（洞爺湖温泉13:31着、400円）。これを逃すと次は15:05です。\n\n1943〜45年の噴火で、麦畑が押し上げられてできた山です（天然記念物）。ロープウェイ山麓駅の前の広場から、正面に見えます。ところどころ白い湯気が上がります。\n\n・火山村（ロープウェイ山麓駅）：有珠山食堂 噴火亭（10:30〜14:30）、Cafe Mt.USU（9:00〜15:30）、お山の売店 新山堂（9:00〜15:30）、火の國屋本舗（9:00〜16:00）。\n\n・バス 昭和新山→洞爺湖温泉：9:40・10:40・11:45・13:15・15:05・15:45発、約16分・400円。13:15のあとは15:05まで間があきます。\n\nおすすめ訪問時間：12:40〜13:15",
+    "en": "Showa-shinzan and the Kazan-mura shops\n\nLunch in Kazan-mura (Funkatei is open until 14:30), then look at Showa-shinzan from the square. Take the 13:15 bus to the lakeside town (Toyako Onsen 13:31, ¥400). Miss it and the next is 15:05.\n\nThis mountain rose out of a wheat field in the eruptions of 1943–45 and is a protected natural monument. You see it straight ahead from the square in front of the ropeway base station, with wisps of steam here and there.\n\n· Kazan-mura (the ropeway base): Usuzan Shokudo Funkatei (10:30–14:30), Cafe Mt.USU (9:00–15:30), the Shinzando kiosk (9:00–15:30) and Hinokuniya Honpo (9:00–16:00).\n\n· Bus Showa-shinzan → Toyako Onsen: 9:40, 10:40, 11:45, 13:15, 15:05, 15:45; about 16 minutes, ¥400. After 13:15 there is nothing until 15:05.\n\nRecommended visit time: 12:40–13:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "昭和新山",
+      "en": "Showa-shinzan"
+     },
+     "lat": 42.542553,
+     "lng": 140.864352,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%98%AD%E5%92%8C%E6%96%B0%E5%B1%B1"
+    },
+    {
+     "label": {
+      "ja": "昭和新山 バス停（ロープウェイ山麓駅）",
+      "en": "Showa-shinzan bus stop (ropeway base)"
+     },
+     "lat": 42.539048,
+     "lng": 140.860459,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "有珠山ロープウェイ",
+      "en": "Mt. Usu Ropeway"
+     },
+     "url": {
+      "ja": "https://usuzan.hokkaido.jp/ja/",
+      "en": "https://usuzan.hokkaido.jp/en/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "道南バス 洞爺湖温泉地区の時刻表（PDF）",
+      "en": "Donan Bus timetable, Lake Toya area (PDF)"
+     },
+     "url": {
+      "ja": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf",
+      "en": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "昭和新山13:15→洞爺湖温泉13:31、400円",
+       "en": "Showa-shinzan 13:15 → Toyako Onsen 13:31, ¥400"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "昭和新山→洞爺湖温泉 9:40・10:40・11:45・13:15・15:05・15:45、400円",
+       "en": "Showa-shinzan → Toyako Onsen 9:40, 10:40, 11:45, 13:15, 15:05, 15:45, ¥400"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "噴火亭 10:30〜14:30、Cafe Mt.USU 9:00〜15:30",
+       "en": "Funkatei 10:30–14:30, Cafe Mt.USU 9:00–15:30"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の時間と昭和新山の成り立ちは有珠山ロープウェイの公式サイト、バスは道南バスの公式の時刻表（2026年10月1日改正）で確認しました。店の休みの日は書かれていません。",
+     "en": "Shop hours and the mountain’s history from the ropeway’s official site; buses from Donan Bus’s official timetable (revised 1 October 2026). Shop closing days are not listed."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "showa-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Showa-shinzan_Sobetsu_Hokkaido_Japan03s3.jpg"
+     }
+    },
+    {
+     "file": "showa-w2.jpg",
+     "credit": {
+      "author": "Raita Futo",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Dwa-shinzan_volcanic_dome_%2846537247911%29.jpg"
+     }
+    },
+    {
+     "file": "showa-w3.jpg",
+     "credit": {
+      "author": "pelican",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt._Showa-Shinzan_%2853919282657%29.jpg"
+     }
+    },
+    {
+     "file": "showa-w4.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181106_Showa_5319_%2848429714361%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "kisen",
+   "name": {
+    "ja": "洞爺湖汽船（中島めぐりの遊覧船）",
+    "en": "Lake Toya cruise to Nakajima"
+   },
+   "kind": {
+    "ja": "遊覧船",
+    "en": "Lake cruise"
+   },
+   "blurb": {
+    "ja": "お城のような船で、湖の真ん中の中島をひと回り。冬は約45分、夏は島に降りられます。",
+    "en": "A castle-shaped boat around Nakajima in the middle of the lake: 45 minutes in winter, with a landing on the island in summer."
+   },
+   "lat": 42.56646,
+   "lng": 140.818179,
+   "text": {
+    "ja": "洞爺湖汽船（中島めぐりの遊覧船）\n\nバスターミナルから乗り場まで歩いて5分。冬は毎正時に出るので、14:00の船に（約45分）。\n\n乗り場は、洞爺湖温泉のバスターミナルから歩いて5分ほどの「駅前桟橋」（ホテルグランドトーヤの裏手）。\n\n・冬（11月1日〜4月28日）：9:00〜16:00の毎正時に出て、湖をひと回り約45分。中島には降りられません。\n・夏（4月下旬〜10月末）：8:30〜16:30の30分おき。中島で降りて、30分後の船に乗り換えると約80分。島には森の博物館（中島・湖の森博物館）があります。\n・大人1,800円、小学生900円。WEBで買ったチケットも、出航10分前までに窓口で紙のチケットに交換します。\n\n花火の季節（4月下旬〜10月末）は、湖の上から花火を見る船も出ます（20:35〜21:20ごろ、1,900円。乗り場は万世閣と乃の風リゾートのあいだの本社前桟橋）。\n\n冬の湖の上は風が冷たいので、外のデッキに出るなら手袋と帽子を。\n\nおすすめ訪問時間：14:00〜14:45",
+    "en": "Lake Toya cruise to Nakajima\n\nFive minutes’ walk from the bus terminal to the pier. In winter boats leave on the hour: take the 14:00 (about 45 minutes).\n\nThe pier is Ekimae Sanbashi, about 5 minutes’ walk from the Toyako Onsen bus terminal (behind Hotel Grand Toya).\n\n· Winter (1 November–28 April): boats leave on the hour from 9:00 to 16:00 for a 45-minute loop. No landing on Nakajima.\n· Summer (late April to end of October): every 30 minutes from 8:30 to 16:30. Land on Nakajima and catch the boat 30 minutes later: about 80 minutes in all. The island has a small forest museum.\n· Adults ¥1,800, primary pupils ¥900. Tickets bought online must be exchanged for paper tickets at the window at least 10 minutes before departure.\n\nIn the fireworks season (late April to end of October) a boat also goes out to watch the fireworks from the water (about 20:35–21:20, ¥1,900, from the main pier between Manseikaku and Nonokaze Resort).\n\nThe wind on the lake is cold in winter: bring gloves and a hat if you go out on deck.\n\nRecommended visit time: 14:00–14:45"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "洞爺湖汽船 駅前桟橋",
+      "en": "Lake Toya cruise pier (Ekimae Sanbashi)"
+     },
+     "lat": 42.56646,
+     "lng": 140.818179,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B1%BD%E8%88%B9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "洞爺湖汽船（運航時間・料金）",
+      "en": "Toyako Kisen (times, fares)"
+     },
+     "url": {
+      "ja": "https://www.toyakokisen.com/price/",
+      "en": "https://www.toyakokisen.com/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "冬期運航・年末年始のお知らせ",
+      "en": "Winter and New Year sailings (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.toyakokisen.com/news/",
+      "en": "https://www.toyakokisen.com/news/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "11月〜4月下旬は中島に降りられません",
+      "en": "No landing on Nakajima from November to late April"
+     },
+     "text": {
+      "ja": "冬は9:00〜16:00の毎正時に出て、湖をひと回り（約45分）。中島で降りられるのは4月下旬〜10月末です。",
+      "en": "In winter boats leave on the hour from 9:00 to 16:00 for a 45-minute loop of the lake. Landing on Nakajima is possible from late April to the end of October."
+     },
+     "from": "2026-11-01",
+     "to": "2027-04-28",
+     "url": "https://www.toyakokisen.com/news/"
+    },
+    {
+     "head": {
+      "ja": "年末年始は時間が変わります",
+      "en": "Different hours over New Year"
+     },
+     "text": {
+      "ja": "遊覧船は12月31日9:00〜15:00、1月1日〜3日10:00〜15:00。ビジターセンター・火山科学館は12月29日〜1月4日休み。",
+      "en": "Lake cruises run 9:00–15:00 on 31 December and 10:00–15:00 from 1 to 3 January. The visitor centre and volcano museum close from 29 December to 4 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-04",
+     "url": "https://www.toyakokisen.com/news/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人1,800円",
+       "en": "Adults ¥1,800"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "冬（11/1〜4/28）9:00〜16:00の毎正時、約45分",
+       "en": "Winter (1 Nov–28 Apr) on the hour 9:00–16:00, about 45 min"
+      },
+      "until": "2027-04-28",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "夏（4月下旬〜10月末）8:30〜16:30の30分おき、中島に降りられる",
+       "en": "Summer (late Apr–end Oct) every 30 min 8:30–16:30, landing on Nakajima"
+      },
+      "until": null,
+      "from": "2027-04-01"
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・乗り場は洞爺湖汽船の公式サイトの「運航時間・料金」と、冬期運航・年末年始のお知らせで確認しました。",
+     "en": "Times, fares and piers from Toyako Kisen’s official fares page and its winter and New Year notice."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "kisen-w1.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toyako_Onsen_Toyako_Hokkaido_Japan04bs.jpg"
+     }
+    },
+    {
+     "file": "kisen-w2.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_touya_espoir.jpg"
+     }
+    },
+    {
+     "file": "kisen-w3.jpg",
+     "credit": {
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Toya_20140808.jpg"
+     }
+    },
+    {
+     "file": "kisen-w4.jpg",
+     "credit": {
+      "author": "ブルーノ・プラス",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nakashima.mizuuminomorihakubutsukan.jpg"
+     }
+    },
+    {
+     "file": "kisen-w5.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130921_Toyako_Onsen_Toyako_Hokkaido_Japan02bs.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "vc",
+   "name": {
+    "ja": "洞爺湖ビジターセンター・火山科学館",
+    "en": "Toyako Visitor Center and Volcano Science Museum"
+   },
+   "kind": {
+    "ja": "火山の博物館",
+    "en": "Volcano museum"
+   },
+   "blurb": {
+    "ja": "2000年の噴火では、温泉街のすぐ裏に火口ができました。その日の映像と、裏に残る壊れた建物。",
+    "en": "In 2000 craters opened right behind the hot-spring town. Film of the eruption, and the damaged buildings left behind it."
+   },
+   "lat": 42.563891,
+   "lng": 140.815034,
+   "text": {
+    "ja": "洞爺湖ビジターセンター・火山科学館\n\n船を降りて西へ歩いて約5分。冬は16:00まで。月曜（祝日なら次の平日）は休みなので、その日は湖ぞいをゆっくり歩いてください。\n\nバスターミナルから西へ歩いて3〜4分。ビジターセンターでは洞爺湖のまわりの自然と有珠山の噴火の歴史、火山科学館では噴火の映像や実物の展示が見られます。2000年の噴火では、噴火の予測にしたがって前もって避難し、亡くなった人はいませんでした。\n\n・開館：10〜3月 10:00〜16:00、4〜9月 9:00〜17:00。月曜休み（祝日なら次の平日）、年末年始（2026年は12月29日〜1月4日）休み。\n・火山科学館：大人800円、小人400円。\n\n・金比羅火口災害遺構散策路（4月25日〜10月30日、9:00〜16:00）：裏の山へ上がる散策路。2000年の噴火の熱泥流が流れ込んだ公営浴場や住宅が、そのまま残されています。少し足をのばすと大きな火口の縁まで。冬は閉鎖。\n\nおすすめ訪問時間：14:55〜15:35",
+    "en": "Toyako Visitor Center and Volcano Science Museum\n\nAbout 5 minutes’ walk west from the pier. Open until 16:00 in winter. It closes on Mondays (the next weekday after a holiday): on those days, take the lakeside slowly instead.\n\nThree or four minutes’ walk west of the bus terminal. The visitor centre covers the lake’s nature and Mt. Usu’s eruptions; the Volcano Science Museum shows film of the eruptions and real objects. In 2000 people evacuated in advance, following the eruption forecast, and no one died.\n\n· Hours: October–March 10:00–16:00, April–September 9:00–17:00. Closed Mondays (the next weekday if Monday is a holiday) and over New Year (29 December–4 January in 2026–27).\n· Volcano Science Museum: adults ¥800, children ¥400.\n\n· Konpira crater disaster-remains trail (25 April–30 October, 9:00–16:00): a path up the hill behind the centre, past a public bath and housing hit by a hot mudflow in 2000 and left as they were. Go a little further to the rim of a large crater. Closed in winter.\n\nRecommended visit time: 14:55–15:35"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "洞爺湖ビジターセンター",
+      "en": "Toyako Visitor Center"
+     },
+     "lat": 42.563891,
+     "lng": 140.815034,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E7%88%BA%E6%B9%96%E3%83%93%E3%82%B8%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "洞爺湖ビジターセンター・火山科学館",
+      "en": "Toyako Visitor Center"
+     },
+     "url": {
+      "ja": "http://www.toyako-vc.jp/",
+      "en": "http://www.toyako-vc.jp/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "金比羅山麓ルート（ジオパーク）",
+      "en": "Konpira trail (Geopark)"
+     },
+     "url": {
+      "ja": "https://www.toya-usu-geopark.org/trail/konpira",
+      "en": "https://www.toya-usu-geopark.org/trail/konpira"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "月曜は休館",
+      "en": "Closed on Mondays"
+     },
+     "text": {
+      "ja": "ビジターセンター・火山科学館は毎週月曜（祝日なら次の平日）が休みです。",
+      "en": "The visitor centre and volcano museum close every Monday (the next weekday when Monday is a holiday)."
+     },
+     "from": null,
+     "to": null,
+     "url": "http://www.toyako-vc.jp/"
+    },
+    {
+     "head": {
+      "ja": "火山の散策路は4月下旬まで閉鎖",
+      "en": "Volcano trails closed until late April"
+     },
+     "text": {
+      "ja": "金比羅火口と西山の火口の散策路は、11月から4月中旬まで閉鎖です（開くのは4月25日〜10月30日、9:00〜16:00）。冬は火山科学館で噴火のことを見て、ロープウェイの上から火口原を見ます。",
+      "en": "The Konpira and Nishiyama crater trails are closed from November to mid-April (open 25 April–30 October, 9:00–16:00). In winter, learn about the eruptions at the volcano museum and see the crater basin from the ropeway."
+     },
+     "from": "2026-10-31",
+     "to": "2027-04-24",
+     "url": "https://www.laketoya.com/leisure/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "火山科学館 大人800円",
+       "en": "Volcano Science Museum: adults ¥800"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10〜3月 10:00〜16:00、4〜9月 9:00〜17:00",
+       "en": "Oct–Mar 10:00–16:00, Apr–Sep 9:00–17:00"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "月曜（祝日なら次の平日）、12/29〜1/4",
+       "en": "Mondays (next weekday after a holiday), 29 Dec–4 Jan"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・休み・料金はビジターセンターの公式サイト、散策路の期間は洞爺湖温泉観光協会のレジャーのページとビジターセンターのお知らせ、散策路の中身は洞爺湖有珠山ジオパークのサイト、避難のことは有珠山ロープウェイの公式サイトで確認しました。",
+     "en": "Hours, closures and fees from the visitor centre’s site; trail season from the tourism association and the centre’s notice; trail details from the Toya-Usu Geopark; the evacuation from the ropeway’s official site."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "vc-w1.jpg",
+     "credit": {
+      "author": "Raki_Man",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2002_Crater_above_Toyako_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "ashiyu",
+   "name": {
+    "ja": "湖ぞいの遊歩道と足湯「洞龍の湯」",
+    "en": "Lakeside promenade and Toron-no-yu foot bath"
+   },
+   "kind": {
+    "ja": "湖・足湯",
+    "en": "Lake, foot bath"
+   },
+   "blurb": {
+    "ja": "湖ぞいの遊歩道に彫刻が並びます。足湯につかって、正面に中島と羊蹄山。",
+    "en": "Sculptures line the lakeside promenade. Soak your feet with Nakajima and Mt. Yotei straight ahead."
+   },
+   "lat": 42.566108,
+   "lng": 140.819607,
+   "text": {
+    "ja": "湖ぞいの遊歩道と足湯「洞龍の湯」\n\n洞龍の湯は冬は16:00まで。先に足湯、そのあと遊歩道を歩いて日の入り（12月は16:05ごろ）を見ます。\n\n温泉街の前は湖ぞいの遊歩道。「とうや湖ぐるっと彫刻公園」として、湖のまわりに58の彫刻が置かれています。\n\n・足湯「洞龍（とうろん）の湯」：洞爺観光ホテルの前の遊歩道ぞい。4月28日〜10月31日は9:00〜22:00、それ以外は10:00〜16:00。タオルの販売機があります。受付はありません。\n・足湯ポケットパーク「薬師（やくし）の湯」：道道2号ぞい。4月28日〜10月31日は9:00〜22:00、それ以外は10:00〜20:00。\n・手湯：温泉街のホテルや店の前に10か所。\n\n・日の入りの目安（洞爺湖温泉の位置で計算）：12月16:05ごろ、1月16:15〜16:45、2月16:50〜17:20、3月17:25〜18:00、6月19:15ごろ、10月17:20〜16:30。\n\nおすすめ訪問時間：15:40〜16:10",
+    "en": "Lakeside promenade and Toron-no-yu foot bath\n\nToron-no-yu closes at 16:00 in winter, so soak your feet first, then walk the promenade for the sunset (around 16:05 in December).\n\nIn front of the town runs a lakeside promenade. Fifty-eight sculptures stand around the lake as the Lake Toya Gurutto Sculpture Park.\n\n· Toron-no-yu foot bath: on the promenade in front of Toya Kanko Hotel. 9:00–22:00 from 28 April to 31 October, 10:00–16:00 the rest of the year. There is a towel vending machine and no front desk.\n· Yakushi-no-yu foot-bath park: on prefectural road 2. 9:00–22:00 from 28 April to 31 October, otherwise 10:00–20:00.\n· Hand baths: ten of them outside hotels and shops in town.\n\n· Sunset (calculated for the town): about 16:05 in December, 16:15–16:45 in January, 16:50–17:20 in February, 17:25–18:00 in March, about 19:15 in June, 17:20 down to 16:30 in October.\n\nRecommended visit time: 15:40–16:10"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "足湯 洞龍の湯",
+      "en": "Toron-no-yu foot bath"
+     },
+     "lat": 42.566108,
+     "lng": 140.819607,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E9%BE%8D%E3%81%AE%E6%B9%AF"
+    },
+    {
+     "label": {
+      "ja": "足湯 薬師の湯",
+      "en": "Yakushi-no-yu foot bath"
+     },
+     "lat": 42.564632,
+     "lng": 140.823798,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%96%AC%E5%B8%AB%E3%81%AE%E6%B9%AF%20%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%89"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "洞爺湖温泉の足湯・手湯（観光協会）",
+      "en": "Foot and hand baths (tourism association)"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/knowledge/",
+      "en": "https://www.laketoya.com/knowledge/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "洞爺湖温泉観光協会",
+      "en": "Lake Toya Onsen Tourism Association"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/",
+      "en": "https://www.laketoya.com/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "洞龍の湯 11月〜4月27日 10:00〜16:00",
+       "en": "Toron-no-yu Nov–27 Apr 10:00–16:00"
+      },
+      "until": "2027-04-27",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "洞龍の湯 4月28日〜10月31日 9:00〜22:00",
+       "en": "Toron-no-yu 28 Apr–31 Oct 9:00–22:00"
+      },
+      "until": null,
+      "from": "2027-04-01"
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "足湯・手湯の場所と時間は洞爺湖温泉観光協会の「洞爺湖温泉を知ろう」のページ、彫刻公園はレジャーのページで確認しました。日の入りは計算した目安です。",
+     "en": "Foot and hand baths from the tourism association’s guide page, the sculpture park from its leisure page. Sunset times are calculated estimates."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "ashiyu-w1.jpg",
+     "credit": {
+      "author": "洞爺湖町",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hokkaido-Toya_Lake-xl.jpg"
+     }
+    },
+    {
+     "file": "ashiyu-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toyako_Onsen_Toyako_Hokkaido_Japan01s3.jpg"
+     }
+    },
+    {
+     "file": "ashiyu-w3.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toyako_Onsen_Toyako_Hokkaido_Japan03s5.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "yu",
+   "name": {
+    "ja": "ホテルの日帰り入浴",
+    "en": "Day baths at the hotels"
+   },
+   "kind": {
+    "ja": "温泉",
+    "en": "Hot spring"
+   },
+   "blurb": {
+    "ja": "日帰りで入れるホテルのお風呂が8か所。いちばん安いところで500円。",
+    "en": "Eight hotels let day visitors use their baths, from ¥500."
+   },
+   "lat": 42.565378,
+   "lng": 140.809859,
+   "text": {
+    "ja": "ホテルの日帰り入浴\n\n日が沈んだら、ホテルの日帰り入浴であたたまります。17:20ごろに出ます。\n\n夕方に入りやすいところ（洞爺湖温泉観光協会の一覧 2026年4月調べと、各ホテルの公式サイト）：\n\n・北海ホテル：500円、15:00〜21:00。露天風呂・サウナ。タオルは別。いちばん西のはずれで、バスターミナルから歩いて7分ほど。\n・ホテルグランドトーヤ：600円、13:00〜21:00（最終受付20:00）。遊覧船の乗り場のすぐ前。\n・洞爺温泉ホテル華美：800円、12:00〜20:00（最終受付19:30）、朝は5:00〜9:00。\n・洞爺湖万世閣ホテルレイクサイドテラス：平日1,200円・土日祝1,500円、13:00〜21:00。プール・サウナ。\n\n混む日や特別な日は、日帰りを断られることがあります。\n\n・タトゥー：洞爺湖万世閣と洞爺サンパレスは、公式サイトで入れ墨・タトゥー（タトゥーシールやペイントも）のある人の入浴をお断りしています。ほかのホテルは公式サイトに書かれていません（要確認）。入る前に受付で聞いてください。断られたら、足湯と手湯であたたまってください。\n\nおすすめ訪問時間：16:15〜17:20",
+    "en": "Day baths at the hotels\n\nAfter sunset, warm up in a hotel day bath. Leave around 17:20.\n\nEasy ones for the late afternoon (from the tourism association’s list of April 2026 and the hotels’ own sites):\n\n· Hokkai Hotel: ¥500, 15:00–21:00. Outdoor bath and sauna; towels extra. At the far west end of town, about 7 minutes’ walk from the bus terminal.\n· Hotel Grand Toya: ¥600, 13:00–21:00 (last entry 20:00). Right by the cruise pier.\n· Toya Onsen Hotel Hanabi: ¥800, 12:00–20:00 (last entry 19:30), and 5:00–9:00 in the morning.\n· Toyako Manseikaku Hotel Lakeside Terrace: ¥1,200 on weekdays, ¥1,500 at weekends and on holidays, 13:00–21:00, with a pool and sauna.\n\nOn busy or special days hotels may turn day visitors away.\n\n· Tattoos: Toyako Manseikaku and Toya Sun Palace state on their sites that guests with tattoos (including stickers or paint) may not bathe. The others say nothing on their sites, so ask at the front desk before you pay. If the answer is no, the foot and hand baths will still warm you up.\n\nRecommended visit time: 16:15–17:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "北海ホテル",
+      "en": "Hokkai Hotel"
+     },
+     "lat": 42.565378,
+     "lng": 140.809859,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E3%83%9B%E3%83%86%E3%83%AB%20%E6%B4%9E%E7%88%BA%E6%B9%96"
+    },
+    {
+     "label": {
+      "ja": "ホテルグランドトーヤ",
+      "en": "Hotel Grand Toya"
+     },
+     "lat": 42.565643,
+     "lng": 140.817844,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%88%E3%83%BC%E3%83%A4"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "日帰り入浴一覧（PDF、観光協会）",
+      "en": "Day-bath list (PDF, tourism association)"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/toyawp/wp-content/uploads/2026/04/2ad364799ce75c4b718ab0d1ed427786.pdf",
+      "en": "https://www.laketoya.com/toyawp/wp-content/uploads/2026/04/2ad364799ce75c4b718ab0d1ed427786.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "北海ホテル 温泉",
+      "en": "Hokkai Hotel baths"
+     },
+     "url": {
+      "ja": "http://www.hokkaihotel.com/spa/index.html",
+      "en": "http://www.hokkaihotel.com/spa/index.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ホテルグランドトーヤ 温泉",
+      "en": "Hotel Grand Toya baths"
+     },
+     "url": {
+      "ja": "http://www.grandtoya.com/hotspring/",
+      "en": "http://www.grandtoya.com/hotspring/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "タトゥーのある人へ",
+      "en": "If you have tattoos"
+     },
+     "text": {
+      "ja": "洞爺湖万世閣と洞爺サンパレスは、公式サイトで入れ墨・タトゥー（タトゥーシールやペイントも）のある人の入浴をお断りしています。ほかのホテルの日帰り入浴は公式サイトに書かれていません（要確認）。入る前に受付で聞いてください。足湯と手湯は受付がありません。",
+      "en": "Toyako Manseikaku and Toya Sun Palace state on their official sites that guests with tattoos (including stickers or body paint) may not bathe. The other hotels’ day-bath pages say nothing either way, so ask at the front desk first. The foot baths and hand baths have no front desk."
+     },
+     "from": null,
+     "to": null,
+     "url": "http://www.toyamanseikaku.jp/day/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "500〜1,500円（ホテルによる）",
+       "en": "¥500–1,500 depending on the hotel"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "料金と時間は洞爺湖温泉観光協会の日帰り入浴一覧（2026年4月調べ）と各ホテルの公式サイトで確認しました（北海ホテルの時間は公式サイトの15:00〜を使いました）。タトゥーは公式サイトに書いてあるところだけ書いています。",
+     "en": "Prices and hours from the tourism association’s day-bath list (April 2026) and the hotels’ sites (Hokkai Hotel’s own site gives 15:00 as the opening time). Tattoo rules only where the official site states them."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "yu-w1.jpg",
+     "credit": {
+      "author": "Soica2001",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Shiawase_no_Teyu.JPG"
+     }
+    },
+    {
+     "file": "yu-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toyako_Onsen_Toyako_Hokkaido_Japan11s.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "id": "yoru",
+   "name": {
+    "ja": "夜の洞爺湖（光のトンネル・ロングラン花火）",
+    "en": "Lake Toya at night (light tunnel, fireworks)"
+   },
+   "kind": {
+    "ja": "夜",
+    "en": "Evening"
+   },
+   "blurb": {
+    "ja": "冬は温泉街の広場に光のトンネル。春から秋は、毎晩湖の上に花火が上がります。",
+    "en": "A tunnel of lights in the town square in winter; fireworks over the lake every night from spring to autumn."
+   },
+   "lat": 42.5648,
+   "lng": 140.8182,
+   "text": {
+    "ja": "夜の洞爺湖（光のトンネル・ロングラン花火）\n\nお風呂のあと、バスターミナルのそばの広場へ。冬は17:00から点灯しています（3月からは18:00からなので、晩ごはんのあとに）。\n\n・冬：洞爺湖温泉イルミネーショントンネル。バスターミナルのそばのにぎわい広場に、約40万球・長さ約70mの光のトンネル。2026年11月1日〜2027年4月27日、2月28日までは17:00〜22:00、3月1日からは18:00〜22:00。\n\n・春〜秋：洞爺湖ロングラン花火大会。2026年は4月28日〜10月31日の毎晩20:45から約20分、船で湖の上を動きながら打ち上げました。湖ぞいの遊歩道や、宿の湖側の部屋から見られます。雨でも上がりますが、風が不安定な日は中止。20:45は札幌への最終のバス・電車より後なので、見るなら1泊で。\n\n・冬花火：2026年は2月に10日間、20:30から約8分（洞爺湖汽船の本社前桟橋）。\n\nおすすめ訪問時間：17:25〜17:40",
+    "en": "Lake Toya at night (light tunnel, fireworks)\n\nAfter the bath, go to the square by the bus terminal. In winter the lights are on from 17:00 (from 18:00 in March, so go after dinner then).\n\n· Winter: the Toyako Onsen illumination tunnel, about 400,000 lights over 70 metres in Nigiwai Square by the bus terminal. 1 November 2026 to 27 April 2027: 17:00–22:00 until 28 February, 18:00–22:00 from 1 March.\n\n· Spring to autumn: the Lake Toya Long-Run Fireworks. In 2026 they ran every night from 28 April to 31 October, from 20:45 for about 20 minutes, launched from boats moving along the lake. Watch from the lakeside promenade or a lake-view room. They go ahead in rain but stop in unsteady wind. 20:45 is after the last bus and train to Sapporo, so stay the night to see them.\n\n· Winter fireworks: in 2026 there were ten nights in February, from 20:30 for about 8 minutes, at the cruise company’s main pier.\n\nRecommended visit time: 17:25–17:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "洞爺湖温泉 にぎわい広場（バスターミナルのそば）",
+      "en": "Nigiwai Square (by the bus terminal)"
+     },
+     "lat": 42.564434,
+     "lng": 140.817699,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%89%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "イルミネーショントンネル（観光協会）",
+      "en": "Illumination tunnel (tourism association)"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/event/illumination/",
+      "en": "https://www.laketoya.com/event/illumination/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ロングラン花火大会（観光協会）",
+      "en": "Long-Run Fireworks (tourism association)"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/event/fireworks/",
+      "en": "https://www.laketoya.com/event/fireworks/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "11月〜4月下旬 イルミネーショントンネル",
+      "en": "Illumination tunnel, November to late April"
+     },
+     "text": {
+      "ja": "温泉街のにぎわい広場に約40万球、長さ約70mの光のトンネル。2026年11月1日〜2027年4月27日。2月28日までは17:00〜22:00、3月1日からは18:00〜22:00。",
+      "en": "A 70-metre tunnel of about 400,000 lights in Nigiwai Square in the town, from 1 November 2026 to 27 April 2027: 17:00–22:00 until 28 February, 18:00–22:00 from 1 March."
+     },
+     "from": "2026-11-01",
+     "to": "2027-04-27",
+     "url": "https://www.laketoya.com/event/illumination/"
+    },
+    {
+     "head": {
+      "ja": "2月に冬花火がある年も",
+      "en": "Winter fireworks in February in some years"
+     },
+     "text": {
+      "ja": "2026年は2月に10日間、20:30から約8分の冬花火がありました（洞爺湖汽船の本社前桟橋）。2027年の日程は観光協会のサイトで確かめてください。",
+      "en": "In 2026 there were winter fireworks on ten nights in February, from 20:30 for about 8 minutes, at the cruise company’s main pier. Check the tourism association’s site for 2027."
+     },
+     "from": "2027-01-10",
+     "to": "2027-02-28",
+     "url": "https://www.laketoya.com/event/winterfireworks/"
+    },
+    {
+     "head": {
+      "ja": "4月下旬〜10月末 毎晩の花火",
+      "en": "Fireworks every night, late April to October"
+     },
+     "text": {
+      "ja": "洞爺湖ロングラン花火大会。2026年は4月28日〜10月31日の毎晩20:45から約20分、湖の上を移動しながら打ち上げました。2027年の日程は観光協会のサイトで。札幌からの日帰りでは、帰りのバスと電車に間に合いません。",
+      "en": "The Lake Toya Long-Run Fireworks. In 2026 they ran every night from 28 April to 31 October, from 20:45 for about 20 minutes, launched from boats moving along the lake. Check the 2027 dates with the tourism association. A day trip from Sapporo cannot stay for them: the last bus and train leave earlier."
+     },
+     "from": "2027-03-15",
+     "to": "2027-10-31",
+     "url": "https://www.laketoya.com/event/fireworks/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "光のトンネル 2月28日まで17:00〜22:00",
+       "en": "Light tunnel 17:00–22:00 until 28 Feb"
+      },
+      "until": "2027-02-28",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "光のトンネル 3月1日〜4月27日 18:00〜22:00",
+       "en": "Light tunnel 1 Mar–27 Apr 18:00–22:00"
+      },
+      "until": "2027-04-27",
+      "from": "2027-02-15"
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "日程と時間は洞爺湖温泉観光協会のイベントのページ（イルミネーション・ロングラン花火・冬花火）、花火を見る場所は洞爺湖汽船の案内で確認しました。地図の位置はバスターミナルにしてあります（広場はそのそば）。",
+     "en": "Dates and times from the tourism association’s event pages; viewing spots from Toyako Kisen. The map pin is on the bus terminal; the square is next to it."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "yoru-w1.jpg",
+     "credit": {
+      "author": "hasano_jp",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%9E%E7%88%BA%E6%B9%96%E3%81%AE%E8%8A%B1%E7%81%AB_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "yoru-w2.jpg",
+     "credit": {
+      "author": "hasano_jp",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%9E%E7%88%BA%E6%B9%96%E3%81%AE%E8%8A%B1%E7%81%AB_-_panoramio_-_hasano_jp.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "id": "machi",
+   "name": {
+    "ja": "洞爺湖温泉の町で食べる",
+    "en": "Eating in Toyako Onsen"
+   },
+   "kind": {
+    "ja": "お昼・晩ごはん",
+    "en": "Lunch, dinner"
+   },
+   "blurb": {
+    "ja": "バスターミナルのまわりに洋食・海鮮・和食の店。夜は閉まる時間に気をつけて。",
+    "en": "Western-style, seafood and Japanese restaurants near the bus terminal. Watch the closing times in the evening."
+   },
+   "lat": 42.565045,
+   "lng": 140.819057,
+   "text": {
+    "ja": "洞爺湖温泉の町で食べる\n\n17:45ごろから晩ごはん。18:50のバスに乗るので、18:40には店を出ます。\n\n洞爺湖温泉観光協会の店の紹介で時間を確かめた店：\n\n・レストラン望羊蹄（ぼうようてい）：昭和レトロな洋食店。11:00〜14:30、17:00〜19:30。名物はハンバーグセット（1,700円）。\n・めしどころ松前屋（まつまえや）：魚介の食事処。12:00〜15:00、17:30〜21:00。名物はホタテ丼（1,650円）。\n・和食レストラン仙堂庵（せんどうあん）：湖を見ながら食べられる店。11:00〜19:00（L.O.18:00、季節により変わります）。\n\n定休日は書かれていません（要確認）。泊まる人は、宿の夕食つきで予約するのが楽です。\n\nおすすめ訪問時間：17:45〜18:40",
+    "en": "Eating in Toyako Onsen\n\nDinner from about 17:45. Leave the restaurant by 18:40 for the 18:50 bus.\n\nRestaurants whose hours we checked on the tourism association’s listings:\n\n· Restaurant Boyotei: a retro Western-style diner. 11:00–14:30 and 17:00–19:30. Known for its hamburg steak set (¥1,700).\n· Meshidokoro Matsumaeya: a seafood restaurant. 12:00–15:00 and 17:30–21:00. Known for its scallop bowl (¥1,650).\n· Sendoan: Japanese food with a view of the lake. 11:00–19:00 (last order 18:00; varies by season).\n\nClosing days are not listed. If you are staying the night, booking a room with dinner is the easy option.\n\nRecommended visit time: 17:45–18:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "レストラン望羊蹄",
+      "en": "Restaurant Boyotei"
+     },
+     "lat": 42.565045,
+     "lng": 140.819057,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%9B%E7%BE%8A%E8%B9%84%20%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%89"
+    },
+    {
+     "label": {
+      "ja": "めしどころ松前屋",
+      "en": "Meshidokoro Matsumaeya"
+     },
+     "lat": 42.564893,
+     "lng": 140.821836,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%81%E3%81%97%E3%81%A9%E3%81%93%E3%82%8D%E6%9D%BE%E5%89%8D%E5%B1%8B%20%E6%B4%9E%E7%88%BA%E6%B9%96"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "洞爺湖温泉の飲食店（観光協会）",
+      "en": "Restaurants (tourism association)"
+     },
+     "url": {
+      "ja": "https://www.laketoya.com/restaurant/",
+      "en": "https://www.laketoya.com/restaurant/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "望羊蹄 11:00〜14:30・17:00〜19:30／松前屋 12:00〜15:00・17:30〜21:00",
+       "en": "Boyotei 11:00–14:30, 17:00–19:30 / Matsumaeya 12:00–15:00, 17:30–21:00"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の時間と名物の値段は洞爺湖温泉観光協会の飲食のページで確認しました。定休日と支払い方法は書かれていないので、要確認です。",
+     "en": "Hours and signature-dish prices from the tourism association’s restaurant page. Closing days and payment methods are not listed."
+    },
+    "checked": "2026-12-06",
+    "verified": false
+   },
+   "photos": [
+    {
+     "file": "machi-w1.jpg",
+     "credit": {
+      "author": "inunami",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Toya_20161230140717_%2831393442613%29.jpg"
+     }
+    },
+    {
+     "file": "machi-w2.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:130922_Toyako_Onsen_Toyako_Hokkaido_Japan08s5.jpg"
+     }
+    },
+    {
+     "file": "machi-w3.jpg",
+     "credit": {
+      "author": "Wakimasa",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_T%C5%8Dyako-onsen_town.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "id": "kaeri",
+   "name": {
+    "ja": "洞爺駅から札幌・函館へ",
+    "en": "From Toya Station to Sapporo or Hakodate"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "特急北斗で札幌へ約2時間、函館へ約1時間50分。洞爺湖温泉からの最終バスは18:50発。",
+    "en": "About 2 hours to Sapporo and 1 hour 50 minutes to Hakodate on the Hokuto. The last bus from Toyako Onsen is 18:50."
+   },
+   "lat": 42.55095,
+   "lng": 140.7634,
+   "text": {
+    "ja": "洞爺駅から札幌・函館へ\n\n洞爺湖温泉18:50の最終バスで洞爺駅19:08着。19:47の北斗19号で札幌21:41着です。早く帰るなら、18:05のバス→18:34の北斗17号（札幌20:36着）。高速バスで帰るなら洞爺湖温泉17:10発→札幌駅前19:50着（予約制。晩ごはんを外します）。\n\n・洞爺→札幌（6,690円）：12:38→14:41、15:30→17:30、16:53→18:47、18:34→20:36、19:47→21:41、最終20:40→22:41。\n・洞爺→函館（6,250円）：14:08→16:08、15:21→17:13、16:38→18:30、17:38→19:29、18:48→20:39、最終20:39→22:31。\n・バス 洞爺湖温泉→洞爺駅：12:01・12:45・13:31・14:55・15:45・16:01・18:05・18:50（最終）。約15〜22分。\n\n時刻は2026年12月のダイヤです。2027年3月のダイヤ改正のあとは確かめ直してください。\n\nおすすめ出発時間：19:47（バスは洞爺湖温泉18:50発）",
+    "en": "From Toya Station to Sapporo or Hakodate\n\nThe last bus leaves Toyako Onsen at 18:50 and reaches Toya Station at 19:08. The 19:47 Hokuto 19 arrives in Sapporo at 21:41. To get back earlier, take the 18:05 bus and the 18:34 Hokuto 17 (Sapporo 20:36). By highway bus: Toyako Onsen 17:10 → Sapporo-ekimae 19:50 (booking required; skip dinner).\n\n· Toya → Sapporo (¥6,690): 12:38 → 14:41, 15:30 → 17:30, 16:53 → 18:47, 18:34 → 20:36, 19:47 → 21:41, last 20:40 → 22:41.\n· Toya → Hakodate (¥6,250): 14:08 → 16:08, 15:21 → 17:13, 16:38 → 18:30, 17:38 → 19:29, 18:48 → 20:39, last 20:39 → 22:31.\n· Bus Toyako Onsen → Toya Station: 12:01, 12:45, 13:31, 14:55, 15:45, 16:01, 18:05, 18:50 (last); 15–22 minutes.\n\nThese are December 2026 times. Check again after the March 2027 timetable change.\n\nRecommended departure time: 19:47 (bus from Toyako Onsen at 18:50)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR洞爺駅",
+      "en": "JR Toya Station"
+     },
+     "lat": 42.550889,
+     "lng": 140.763499,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%B4%9E%E7%88%BA%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR北海道 運行情報",
+      "en": "JR Hokkaido service status"
+     },
+     "url": {
+      "ja": "https://www3.jrhokkaido.co.jp/webunkou/",
+      "en": "https://www3.jrhokkaido.co.jp/webunkou/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "道南バス 洞爺湖温泉地区の時刻表（PDF）",
+      "en": "Donan Bus timetable, Lake Toya area (PDF)"
+     },
+     "url": {
+      "ja": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf",
+      "en": "https://www.donanbus.co.jp/cms/wp-content/uploads/2026/09/7_R8.10.1_toya.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "洞爺湖温泉18:50→洞爺駅19:08（最終）",
+       "en": "Toyako Onsen 18:50 → Toya Station 19:08 (last bus)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "洞爺19:47→札幌21:41（特急北斗19号）",
+       "en": "Toya 19:47 → Sapporo 21:41 (Hokuto 19)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "洞爺→札幌 最終20:40、洞爺→函館 最終20:39",
+       "en": "Last trains: Toya → Sapporo 20:40, Toya → Hakodate 20:39"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "特急の時刻と運賃は乗換案内の2026年12月8日（火）・12日（土）のダイヤ、バスは道南バスの公式の時刻表で確認しました。",
+     "en": "Train times and fares from a route planner for 8 and 12 December 2026; buses from Donan Bus’s official timetable."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "kaeri-w1.jpg",
+     "credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Series_Kiha261-ST1112_Hokuto-6.jpg"
+     }
+    },
+    {
+     "file": "kaeri-w2.jpg",
+     "credit": {
+      "author": "Mister0124",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:JR_Muroran-Main-Line_T%C5%8Dya_Station_Platform.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

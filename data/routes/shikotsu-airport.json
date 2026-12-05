@@ -1,0 +1,1291 @@
+{
+ "id": "shikotsu",
+ "course": "airport",
+ "_note": "支笏湖と千歳（shikotsu/ のページ専用。形は eizan-line.json と同じ）。「飛行機の日」。札幌9:49→新千歳空港（荷物を預ける）→28番11:35のバス→支笏湖12:32→お昼→ビジターセンター→山線鉄橋→休暇村の日帰り温泉→15:45のバス→空港16:34（夜の便なら17:45→18:34）。写真：札幌駅と新千歳空港はオーナーの写真、ほかは Wikimedia Commons（一覧は scripts/shikotsu_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_shikotsu_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 2,
+   "area": {
+    "ja": "札幌・新千歳空港",
+    "en": "Sapporo · New Chitose Airport"
+   },
+   "title": {
+    "ja": "荷物を空港に預けて、11:35のバスへ",
+    "en": "Bags at the airport, then the 11:35 bus"
+   }
+  },
+  {
+   "first": 3,
+   "last": 6,
+   "area": {
+    "ja": "支笏湖温泉",
+    "en": "Shikotsuko Onsen"
+   },
+   "title": {
+    "ja": "支笏湖ブルーと赤い鉄橋、湖畔の温泉",
+    "en": "Shikotsu blue, the red bridge and a lakeside bath"
+   }
+  }
+ ],
+ "focus": {
+  "first": 2,
+  "last": 6
+ },
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ。札幌駅・千歳駅・新千歳空港は自動で入る。",
+  "defaultMode": "pick",
+  "picks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "defaultPicks": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "auto": {
+   "1": {
+    "always": true
+   },
+   "2": {
+    "always": true
+   }
+  },
+  "hints": [
+   {
+    "spot": 5,
+    "rule": {
+     "none": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "温泉に入らない日（火曜・水曜は休み）は、鉄橋から親水広場・休暇村広場を回る湖畔の散策コース（1周約1時間）をゆっくり歩いて、15:45のバスへ。",
+     "en": "Not bathing (closed Tuesdays and Wednesdays)? Walk the lakeside loop from the bridge past the Shinsui and Kyukamura plazas (about an hour) and catch the 15:45."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/shikotsu/",
+ "sources": [
+  {
+   "what": "札幌→千歳 平日（火）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E5%8D%83%E6%AD%B3&y=2026&m=12&d=08&hh=09&m1=0&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "快速エアポート44号 札幌9:18→千歳9:49、1,040円（IC）。11:00→11:29（快速エアポート64号）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→千歳 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E5%8D%83%E6%AD%B3&y=2026&m=12&d=12&hh=09&m1=0&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（9:18→9:49、11:00→11:29）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→新千歳空港 平日（火）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&y=2026&m=12&d=08&hh=09&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "快速エアポート50号 札幌9:49→（千歳10:20・南千歳10:24）→新千歳空港駅、乗車38分、空港の建物まで歩いて10:36着。1,230円（IC）。次は10:00発",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "札幌→新千歳空港 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%9C%AD%E5%B9%8C&to=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&y=2026&m=12&d=12&hh=09&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "平日と同じ（9:49発、乗車38分、10:36着）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→札幌 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=16&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "16:37→17:08（快速エアポート131号）、16:49→17:21、1,040円（12日（土）も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→札幌 18時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=18&m1=2&m2=8&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "18:37→19:09（快速エアポート151号）、18:49→19:20、19:01→19:33（12日（土）も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→札幌 19時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=19&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "19:25→19:55（快速エアポート159号）、19:37→20:08（12日（土）も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→札幌 20時台",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=20&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "20:27→20:58（快速エアポート169号）、20:39→21:12",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→札幌 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "23:00→23:32（快速エアポート193号）、最終23:09→23:51（千歳線 普通）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港→札幌 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=16&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "空港の建物16:45発（新千歳空港駅まで歩く）→札幌17:33、1,230円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港→札幌 夜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=19&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "空港の建物19:33発→新千歳空港駅19:42発 快速エアポート163号→札幌20:20。次は特別快速で札幌20:24着（12日（土）も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港→札幌 最終",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&to=%E6%9C%AD%E5%B9%8C&y=2026&m=12&d=08&hh=23&m1=5&m2=9&type=2&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "特別快速エアポート195号で札幌23:54着が最後",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→支笏湖 バス（乗換案内）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%94%AF%E7%AC%8F%E6%B9%96%E3%80%94%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=12&hh=11&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "千歳駅前11:48発 空4 支笏湖線→支笏湖12:32、1,140円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳→支笏湖 朝のバス（乗換案内）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%8D%83%E6%AD%B3&to=%E6%94%AF%E7%AC%8F%E6%B9%96%E3%80%94%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=08&hh=08&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "千歳駅前8:38発→支笏湖9:22、1,140円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港→支笏湖 バス（乗換案内）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&to=%E6%94%AF%E7%AC%8F%E6%B9%96%E3%80%94%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9%E3%80%95&y=2026&m=12&d=08&hh=11&m1=2&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "新千歳空港28番11:35発→千歳駅前11:48→支笏湖12:32、1,260円（12日（土）も同じ）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖→千歳・新千歳空港 バス（乗換案内）",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%94%AF%E7%AC%8F%E6%B9%96%E3%80%94%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9%E3%80%95&to=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&y=2026&m=12&d=12&hh=15&m1=4&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "支笏湖15:45発→千歳駅前16:23→新千歳空港28番16:34。17:45発→千歳駅前18:23→空港18:34。支笏湖→空港1,260円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "中央バス 支笏湖 停留所時刻表（2026年12月11日改正）",
+   "url": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%94%AF%E7%AC%8F%E6%B9%96&displist=20261211_3_P238820_%E6%94%AF%E7%AC%8F%E6%B9%96.pdf&hdnki=20261211",
+   "saw": "空4 新千歳空港ゆき（千歳駅前経由）：平日も土日祝も 9:35・12:50・15:45・17:45（17:45は1/1運休）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "中央バス 新千歳空港28番 停留所時刻表（2026年12月11日改正）",
+   "url": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&displist=20261211_3_P250020_%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF28%E7%95%AA.pdf&hdnki=20261211",
+   "saw": "空4 支笏湖ゆき：平日 8:25・11:35・14:30・16:30、土日祝も同じ（8:25は1/1運休）。12/29〜1/3は日曜・祝日ダイヤ",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "中央バス 千歳駅前 停留所時刻表（2026年12月11日改正、4ページ目）",
+   "url": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E5%8D%83%E6%AD%B3%E9%A7%85%E5%89%8D&displist=20261211_3_%E5%8D%83%E6%AD%B3%E9%A7%85%E5%89%8D.pdf&hdnki=20261211",
+   "saw": "空4 支笏湖ゆき：8:38・11:48・14:43・16:45（平日・土日祝とも）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "中央バス 千歳路線 時刻表（2026夏ダイヤ・2026年4月1日改正）",
+   "url": "https://www.chuo-bus.co.jp/city_route/pdf/chitose.pdf",
+   "saw": "支笏湖線 運賃（大人片道）：新千歳空港→支笏湖1,260円、支笏湖→千歳駅前1,140円。夏ダイヤは土日祝に空港9:35・12:35発の支笏湖ゆきが加わる。千歳駅前のりば：西口④が支笏湖ゆき、⑤が新千歳空港ゆき。千円札は乗務員に申し出て紙幣の入口へ",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "中央バス 冬ダイヤの停留所時刻表の案内",
+   "url": "https://www.chuo-bus.co.jp/city_route/timetable/index.20261211.php",
+   "saw": "【2026年12月11日改正時刻表】一部時刻が変更",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港 バスのりば（支笏湖観光船のサイトのアクセス案内）",
+   "url": "https://shikotsu-ship.co.jp/",
+   "saw": "路線バス：新千歳空港バスターミナル28番（国内線）、66番（国際線）、千歳駅前→支笏湖。冬でも凍らない最北の不凍湖",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "サケのふるさと 千歳水族館 営業・料金",
+   "url": "https://chitose-aq.jp/info/ticket.html",
+   "saw": "通常9:00〜17:00（2026年3月1日〜11月30日）。冬季時短10:00〜16:00（2026/12/1〜12/28、2027/1/2〜1/11、2/1〜2/28）。休館：2026/12/29〜2027/1/1、メンテナンス休館 2027/1/12〜1/31。大人800円、高校生500円、小中学生300円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳水族館 アクセス",
+   "url": "https://chitose-aq.jp/info/access.html",
+   "saw": "JR千歳駅から徒歩15分（約900m）。道の駅サーモンパーク千歳内、千歳市花園2丁目312",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳水族館 サービスガイド",
+   "url": "https://chitose-aq.jp/info/service.html",
+   "saw": "コインロッカー1階入口付近（100円返金式、入館者のみ）。入らない荷物は受付で相談。館内6か所でQRコードの多言語案内（日英韓繁簡タイ）。当日は再入館可",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳水族館 インディアン水車",
+   "url": "https://chitose-aq.jp/map/outside.html",
+   "saw": "水車の設置は例年7月中旬、捕獲開始は8月20日ごろ、終了は12月上旬（2024年は7/21設置、12/6撤去）。大雨のあとはサケが多い",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "千歳水族館について",
+   "url": "https://chitose-aq.jp/info/about.html",
+   "saw": "北海道最大の淡水水槽。千歳川の水中を直接見る日本初の「水中観察ゾーン」",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖ビジターセンター（公式）",
+   "url": "https://shikotsukovc.sakura.ne.jp/",
+   "saw": "開館 9:00〜17:30（4〜11月）、9:30〜16:30（12〜3月）。休館 12〜3月は火曜（祝日なら翌日）、年末年始",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖ビジターセンター（支笏湖観光情報サイト）",
+   "url": "https://lake-shikotsu.jp/archives/info/167.html",
+   "saw": "12〜3月の火曜休館は氷濤まつり期間中は休みなし。入館無料",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖温泉散策マップ・商店街MAP（ビジターセンター、2026年7月）",
+   "url": "https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf",
+   "saw": "ゆっくり散策コース 周回約1時間（ビジターセンター→山線鉄橋→親水広場→休暇村広場→湖畔橋→山線鉄橋）。山線鉄橋は北海道現役最古の鉄橋。日帰り入浴：休暇村支笏湖・水の謌・丸駒温泉旅館。千歳観光連盟 支笏湖支所（案内所）10:00〜18:00（年末年始休業）、手荷物預かりあり",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "山線鉄橋（支笏湖観光情報サイト）",
+   "url": "https://lake-shikotsu.jp/archives/info/177.html",
+   "saw": "明治32年に空知川の「第一空知川橋梁」として架けられ、大正12年に王子製紙の軽便鉄道用に移設された英国製ダブルワーレントラス橋。軽便鉄道は明治41年〜昭和26年",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "王子軽便鉄道ミュージアム 山線湖畔驛",
+   "url": "https://lake-shikotsu.jp/archives/info/162.html",
+   "saw": "9:00〜17:00（4〜11月）、9:30〜16:00（12〜3月）。12〜3月は火曜休み（祝日なら翌日）、12/29〜1/3休み。無料",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "民宿・食事 支笏荘",
+   "url": "https://lake-shikotsu.jp/archives/info/249.html",
+   "saw": "自家製の味噌を使った味噌ラーメン。11:00〜15:00（LO14:30）、不定休、0123-25-2718",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "昭和物産",
+   "url": "https://lake-shikotsu.jp/archives/info/220.html",
+   "saw": "ヒメマス魚醤を使ったラーメン。11:00〜、不定休",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "memere",
+   "url": "https://lake-shikotsu.jp/archives/info/272.html",
+   "saw": "レストランとテイクアウトの店。10:00〜17:30（LO17:00）、テイクアウト9:00〜17:30、不定休",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "LOG BEAR",
+   "url": "https://lake-shikotsu.jp/archives/info/211.html",
+   "saw": "丸太小屋の自家焙煎珈琲館。9:00〜22:00（LO21:30）、不定休",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "お食事処 寿",
+   "url": "https://lake-shikotsu.jp/archives/info/279.html",
+   "saw": "10:30〜17:00。定休 12月〜4月中旬（氷濤祭り期間中は営業）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "水中観光船（支笏湖観光情報サイト）",
+   "url": "https://lake-shikotsu.jp/archives/info/607.html",
+   "saw": "4月中旬〜11月上旬、9:00〜17:00（30分間隔、季節で変動）、大人2,000円・小学生1,000円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖観光船（公式）",
+   "url": "https://shikotsu-ship.co.jp/",
+   "saw": "2026年度は営業終了。2026年10月16日〜11月3日は9:00〜最終15:30発。水中観光船は約30分",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "休暇村支笏湖 日帰り入浴",
+   "url": "https://www.qkamura.or.jp/shikotsu/oneday/",
+   "saw": "受付11:00〜14:30（15:00まで）、毎週火曜・水曜休業。大人800円、小学生400円。シャンプー・ボディソープ・コンディショナーあり、タオルは持参。日帰りのレストラン・喫茶はなし。入浴着の貸し出しあり（傷あとなどのある人向け）。タトゥーの記載なし",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "休暇村支笏湖 よくある質問",
+   "url": "https://www.qkamura.or.jp/shikotsu/faq/",
+   "saw": "日帰りのレストラン・喫茶の営業はなし。バス停からの送迎は宿泊客のみ",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "しこつ湖鶴雅リゾートスパ 水の謌 日帰り",
+   "url": "https://www.mizunouta.com/daytrip/",
+   "saw": "ランチビュッフェは土日祝のみ（2026/4/1〜2027/3/31）、1部11:30〜12:40・2部13:00〜14:10。ランチ＋日帰り入浴 大人4,500円。日帰り入浴11:30〜15:00、入浴だけは不可、タオル付き",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "水の謌 よくある質問",
+   "url": "https://www.mizunouta.com/faq/",
+   "saw": "入れ墨・タトゥー（シール類含む）は大浴場の利用不可。日帰り入浴は昼食とのセット",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "2027 千歳・支笏湖氷濤まつり（公式）",
+   "url": "https://hyoutou-special.asia/",
+   "saw": "2027年1月30日（土）〜2月23日（火・祝）、10:00〜20:00、ライトアップ16:30〜20:00。入場料 平日 中学生以上1,000円、土日祝 中学生以上3,000円（小学生以下無料）。支払い 現金・各種クレジット・PayPay",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "氷濤まつり 入場料金改定のお知らせ",
+   "url": "https://hyoutou-special.asia/2026/07/02/news-price",
+   "saw": "次回から 平日1,000円（据え置き）、土日祝1,000円→3,000円",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "氷濤BLUE LINER（札幌観光バス）",
+   "url": "https://www.sakkan.com/lp/hyoutou-bus/",
+   "saw": "2027/1/30〜2/23。片道2,000円、事前予約制（前日20:30まで、当日不可、便の変更不可）。往路 新千歳空港国内線1F 9:00・10:30・11:00・13:00・14:00・14:30・15:00・16:30・17:10 → JR千歳駅東口（7番）20分後 → 支笏湖温泉。復路 支笏湖温泉 11:30・12:30・13:30・15:00・16:00・16:30・17:00・18:15・18:30・19:30・20:30 → JR千歳駅45分後 → 空港（20:30発は千歳駅まで）",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "氷濤まつり（北海道観光振興機構）",
+   "url": "https://www.visit-hokkaido.jp/event/detail_11029.html",
+   "saw": "2027/1/30-2/23、10:00-20:00（ライトアップ16:30-20:00）、期間中無休",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港 コインロッカー・バゲッジポート",
+   "url": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/locker/",
+   "saw": "コインロッカー 使用期限3日、12時間ごとに300・400・500・800・900円。バゲッジポート（大型荷物）1時間200円、以降30分ごとに100円、交通系ICカードやQRコード決済のみ",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港 手荷物一時預かり",
+   "url": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/baggage-checkroom/",
+   "saw": "国内線ターミナルビル1F、7時〜20時。小（〜120cm）400円/日、中（120〜200cm）600円/日、大（200cm〜）1,000円/日",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港 北海道ラーメン道場（えびそば一幻）",
+   "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/146/",
+   "saw": "国内線ターミナルビル3F、9時〜21時（ラストオーダー20時30分）。道場のほかの店も多くが9時〜21時",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "新千歳空港 ラーメン特集",
+   "url": "https://www.hokkaido-airports.com/ja/new-chitose/special/airport-noodle/",
+   "saw": "北海道ラーメン道場の店：雪あかり、けやき、白樺山荘、札幌飛燕、一幻、梅光軒、空、弟子屈ラーメン など",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "日の入り（札幌）12月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s0012.html",
+   "saw": "12/1 16:01、12/10 16:00、12/31 16:09",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "日の入り（札幌）1月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0001.html",
+   "saw": "1/1 16:10、1/30 16:44",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "日の入り（札幌）2月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0002.html",
+   "saw": "2/1 16:46、2/10 16:58、2/23 17:15",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "JR北海道 レールパス",
+   "url": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+   "saw": "Hokkaido Rail Pass：JR北海道の全線（バスは含まない）",
+   "checked": "2026-12-06"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "sapporo",
+   "name": {
+    "ja": "札幌駅（快速エアポート）",
+    "en": "Sapporo Station (Rapid Airport)"
+   },
+   "kind": {
+    "ja": "駅",
+    "en": "Station"
+   },
+   "blurb": {
+    "ja": "新千歳空港ゆきの快速エアポートで、千歳まで30分。指定席の「uシート」車両もあります。",
+    "en": "The Rapid Airport train reaches Chitose in about 30 minutes. One car has reserved “u-seat” seats."
+   },
+   "lat": 43.06866,
+   "lng": 141.35079,
+   "text": {
+    "ja": "札幌駅（快速エアポート）\n\n飛行機に乗る日に、新千歳空港の手前で半日。ホテルを出て札幌9:49の快速エアポートで空港へ、荷物を預けて11:35のバスで支笏湖へ（12:32着）。お昼、ビジターセンター、山線鉄橋、湖畔の温泉のあと、15:45のバスで空港16:34着。夜の便なら17:45のバス（空港18:34着）で、3階のラーメン道場で晩ごはんにもできます。\n\n北海道に着いた日にも、同じ順番で回れます（帰りは千歳駅前から札幌へ）。\n\n・快速エアポートは札幌駅の5・6番線あたりから、新千歳空港ゆき。千歳まで1,040円、新千歳空港まで1,230円（交通系ICカード可）。JR北海道レールパスで乗れます。\n\n・すすきの・大通からは地下鉄南北線でさっぽろ駅へ。乗り換えも入れて15分ほどみておきます。\n\n・支笏湖へは、千歳駅前か新千歳空港から中央バスの支笏湖線（1日4往復）だけです。電車は、バスの時刻に合わせて選びます。\n\nおすすめ出発時間：9:49（札幌駅に9:35ごろ）",
+    "en": "Sapporo Station (Rapid Airport)\n\nHalf a day by the lake on the day you fly out of New Chitose. Leave your hotel for the 9:49 rapid train to the airport, leave your bags, and take the 11:35 bus to the lake (12:32). Lunch, the visitor centre, the Yamasen Bridge and a lakeside hot spring, then the 15:45 bus back to the airport (16:34). For an evening flight, take the 17:45 (airport 18:34) and have ramen on the 3rd floor.\n\nIt works on the day you arrive, too (head back to Sapporo from Chitose Station).\n\n• Rapid Airport trains for New Chitose Airport leave from around platforms 5–6. ¥1,040 to Chitose, ¥1,230 to the airport (IC cards accepted). Covered by the Hokkaido Rail Pass.\n\n• From Susukino or Odori, take the Namboku subway line to Sapporo; allow about 15 minutes including the walk.\n\n• The only public transport to Lake Shikotsu is Chuo Bus’s Shikotsu line from Chitose Station or the airport (four round trips a day), so pick your train to fit the bus.\n\nRecommended departure time: 9:49 (be at Sapporo Station by about 9:35)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "JR札幌駅",
+      "en": "JR Sapporo Station"
+     },
+     "lat": 43.06866,
+     "lng": 141.35079,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR%E6%9C%AD%E5%B9%8C%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "JR北海道 運行情報",
+      "en": "JR Hokkaido service status"
+     },
+     "url": {
+      "ja": "https://www3.jrhokkaido.co.jp/webunkou/",
+      "en": "https://www3.jrhokkaido.co.jp/webunkou/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "JR北海道レールパス",
+      "en": "Hokkaido Rail Pass"
+     },
+     "url": {
+      "ja": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+      "en": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "火曜・水曜は温泉が休み",
+      "en": "No hot spring on Tuesdays and Wednesdays"
+     },
+     "text": {
+      "ja": "休暇村支笏湖の日帰り入浴は毎週火曜・水曜が休みです。12〜3月の火曜は支笏湖ビジターセンターと山線湖畔驛も休み（氷濤まつりの期間中、ビジターセンターは開館）。冬は、火曜・水曜を避けると1日が組みやすくなります。",
+      "en": "Kyukamura Shikotsuko’s day-use bath is closed every Tuesday and Wednesday. From December to March, the visitor centre and the small railway museum also close on Tuesdays (the visitor centre stays open during the ice festival). In winter, avoid Tuesdays and Wednesdays if you can."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.qkamura.or.jp/shikotsu/oneday/"
+    },
+    {
+     "head": {
+      "ja": "冬の支笏湖へ行くとき",
+      "en": "Visiting Lake Shikotsu in winter"
+     },
+     "text": {
+      "ja": "湖は冬も凍りませんが、湖畔の道は雪と氷です。底に溝の深い、滑りにくい靴と手袋・帽子を。12月は16時ごろに日が沈み、湖畔はすぐ暗くなります。雪の日はバスも電車も遅れるので、帰りは乗るバスを先に決めておきます。",
+      "en": "The lake does not freeze, but the lakeside paths are snow and ice. Wear boots with deep-tread soles, gloves and a hat. In December the sun sets around 16:00 and the shore gets dark quickly. Buses and trains run late on snowy days, so settle on your bus back early."
+     },
+     "from": "2026-11-25",
+     "to": "2027-03-31"
+    },
+    {
+     "head": {
+      "ja": "1月30日〜2月23日は氷濤まつり",
+      "en": "Ice festival: 30 January – 23 February"
+     },
+     "text": {
+      "ja": "2027年の千歳・支笏湖氷濤まつりは1月30日〜2月23日。夜のライトアップまでいるなら、一覧の上のボタンで「氷濤まつりの日」を選んでください（帰りは予約制のシャトルバス）。",
+      "en": "The 2027 Lake Shikotsu Ice Festival runs from 30 January to 23 February. To stay for the evening lights, choose “Ice festival day” with the buttons above the list (the bus back is a booked shuttle)."
+     },
+     "from": "2027-01-05",
+     "to": "2027-02-22",
+     "url": "https://hyoutou-special.asia/"
+    },
+    {
+     "head": {
+      "ja": "年末年始",
+      "en": "New Year"
+     },
+     "text": {
+      "ja": "中央バスは12月29日〜1月3日が日曜・祝日ダイヤ（支笏湖線の時刻は同じ）、1月1日は空港8:25発と支笏湖17:45発が運休です。ビジターセンターと千歳観光連盟の支笏湖案内所は年末年始休み（日付は要確認）、山線湖畔驛は12月29日〜1月3日休み。",
+      "en": "Chuo Bus runs its Sunday timetable from 29 December to 3 January (the Shikotsu line times stay the same); on 1 January the 8:25 from the airport and the 17:45 from Shikotsuko do not run. The visitor centre and the tourist information office close over New Year (exact dates not published), and the railway museum closes 29 December – 3 January."
+     },
+     "from": "2026-12-15",
+     "to": "2027-01-03",
+     "url": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%94%AF%E7%AC%8F%E6%B9%96&displist=20261211_3_P238820_%E6%94%AF%E7%AC%8F%E6%B9%96.pdf&hdnki=20261211"
+    },
+    {
+     "head": {
+      "ja": "4月1日から中央バスは夏ダイヤ",
+      "en": "Summer bus timetable from 1 April"
+     },
+     "text": {
+      "ja": "支笏湖線は4月1日に時刻が変わります。2026年の夏ダイヤでは、土日祝に空港9:35発・12:35発（支笏湖10:32・13:32着）が増えていました。2027年の時刻は中央バスの時刻表で確かめてください。",
+      "en": "The Shikotsu line changes its timetable on 1 April. In summer 2026, two extra runs on weekends and holidays left the airport at 9:35 and 12:35 (Shikotsuko 10:32 and 13:32). Check Chuo Bus for the 2027 times."
+     },
+     "from": "2027-03-15",
+     "to": "2027-04-30",
+     "url": "https://www.chuo-bus.co.jp/city_route/pdf/chitose.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "札幌→千歳 1,040円、札幌→新千歳空港 1,230円",
+       "en": "Sapporo → Chitose ¥1,040; Sapporo → New Chitose Airport ¥1,230"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "電車の時刻と運賃は乗換案内（2026年12月8日（火）・12日（土）のダイヤ）で確認しました。写真は札幌駅の快速エアポートです。",
+     "en": "Train times and fares from a route planner for 8 and 12 December 2026. The photo shows the Rapid Airport train at Sapporo."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    "sapporo-2.jpg",
+    "sapporo-1.jpg",
+    "sapporo-3.jpg"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "airport",
+   "name": {
+    "ja": "新千歳空港（荷物を預けて、帰りに晩ごはん）",
+    "en": "New Chitose Airport (bags, bus and dinner)"
+   },
+   "kind": {
+    "ja": "空港・バスのりば",
+    "en": "Airport and bus stop"
+   },
+   "blurb": {
+    "ja": "スーツケースは空港に置いて、身軽に湖へ。帰りは同じバスで空港に戻り、3階のラーメン道場で晩ごはん。",
+    "en": "Leave your suitcase at the airport and travel light to the lake. The same bus brings you back for ramen on the 3rd floor."
+   },
+   "lat": 42.7876,
+   "lng": 141.6808,
+   "text": {
+    "ja": "新千歳空港（荷物を預けて、帰りに晩ごはん）\n\n札幌9:49発、空港の駅10:27着。国内線ターミナル1階で荷物を預け、28番のりばから11:35の支笏湖ゆきへ。\n\n・荷物：国内線ターミナル1階の手荷物一時預かり（7:00〜20:00、1日 小400円・中600円・大1,000円、3辺の合計で決まる）。コインロッカーは12時間ごとに300〜900円（3日まで）。大きなスーツケースは「バゲッジポート」（1時間200円、そのあと30分100円、交通系ICカードかQRコード決済だけ）にも入ります。\n\n・支笏湖ゆきのバスは国内線ターミナルの28番のりば（中央バス 空4 支笏湖線）。空港発は8:25・11:35・14:30・16:30、支笏湖まで約1時間で1,260円です。\n\n・帰り：支笏湖15:45発→空港16:34着、17:45発→18:34着。乗る便の時刻から逆算して、余裕のあるバスを選びます（雪の日はバスが遅れます）。\n\n・晩ごはん：国内線ターミナル3階の「北海道ラーメン道場」。えびそば一幻・札幌味噌拉麺専門店けやき・白樺山荘など、道内の店が並びます（多くは9:00〜21:00、ラストオーダー20:30）。\n\n・着いた日に寄るなら：午前に着いて荷物を預け、11:35のバスへ。帰りは17:45のバスで千歳駅前18:23着、18:37の快速エアポートで札幌19:09着です。\n\nおすすめ訪問時間：10:35〜11:35（荷物を預けてバスへ）",
+    "en": "New Chitose Airport (bags, bus and dinner)\n\nLeave Sapporo 9:49 and reach the airport station at 10:27. Leave your bags on the 1st floor of the domestic terminal and catch the 11:35 for Shikotsuko from stop 28.\n\n• Bags: the baggage counter on the 1st floor of the domestic terminal (7:00–20:00; ¥400 / ¥600 / ¥1,000 a day for small / medium / large, by the sum of the three sides). Coin lockers cost ¥300–900 per 12 hours (up to three days). Big suitcases also fit the “Baggage Port” lockers (¥200 for the first hour, then ¥100 per 30 minutes; IC card or QR payment only).\n\n• The bus to the lake leaves from stop 28 at the domestic terminal (Chuo Bus route Kū 4). Departures 8:25, 11:35, 14:30 and 16:30; about an hour to Shikotsuko, ¥1,260.\n\n• Back: 15:45 from the lake (airport 16:34) or 17:45 (airport 18:34). Work back from your flight time and leave plenty of margin; snow can delay the bus.\n\n• Dinner: Hokkaido Ramen Dojo on the 3rd floor of the domestic terminal, with ramen shops from around Hokkaido such as Ebisoba Ichigen, Keyaki and Shirakabasanso (most 9:00–21:00, last order 20:30).\n\n• On the day you arrive: land in the morning, leave your bags and catch the 11:35. Come back on the 17:45 to Chitose Station (18:23) and take the 18:37 rapid train to Sapporo (19:09).\n\nRecommended visit time: 10:35–11:35 (bags, then the bus)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "新千歳空港 国内線ターミナル",
+      "en": "New Chitose Airport domestic terminal"
+     },
+     "lat": 42.7876,
+     "lng": 141.6808,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%83%93%E3%83%AB"
+    },
+    {
+     "label": {
+      "ja": "北海道ラーメン道場",
+      "en": "Hokkaido Ramen Dojo"
+     },
+     "lat": 42.7876,
+     "lng": 141.6808,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "手荷物一時預かり（新千歳空港）",
+      "en": "Baggage storage (New Chitose Airport, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/baggage-checkroom/",
+      "en": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/baggage-checkroom/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "コインロッカー・バゲッジポート",
+      "en": "Coin lockers and Baggage Port (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/locker/",
+      "en": "https://www.hokkaido-airports.com/ja/new-chitose/service/baggage/locker/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "空港のラーメン特集",
+      "en": "Airport ramen guide (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.hokkaido-airports.com/ja/new-chitose/special/airport-noodle/",
+      "en": "https://www.hokkaido-airports.com/ja/new-chitose/special/airport-noodle/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "中央バス 新千歳空港28番の時刻表（PDF）",
+      "en": "Chuo Bus timetable at airport stop 28 (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&displist=20261211_3_P250020_%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF28%E7%95%AA.pdf&hdnki=20261211",
+      "en": "https://www.chuo-bus.co.jp/city_route/timetable/pdf_download.pdf?teiname=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF&displist=20261211_3_P250020_%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF28%E7%95%AA.pdf&hdnki=20261211"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "バスの運賃は小銭と千円札で",
+      "en": "Have coins and ¥1,000 notes for the bus"
+     },
+     "text": {
+      "ja": "中央バスの支笏湖線で交通系ICカードが使えるかは、公式サイトで確かめられませんでした（要確認）。現金で払えるように小銭を用意します。千円札は、運転士に声をかけてから運賃箱の紙幣の入口へ。運賃は降りるときに払います。JR北海道レールパスでは乗れません。",
+      "en": "We could not confirm on Chuo Bus’s website whether IC cards work on the Shikotsu line. Have coins ready to pay in cash. For a ¥1,000 note, tell the driver and feed it into the note slot of the fare box. You pay when you get off. Rail passes do not cover the bus."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.chuo-bus.co.jp/city_route/pdf/chitose.pdf"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "空港28番→支笏湖：8:25・11:35・14:30・16:30（1,260円）",
+       "en": "Airport stop 28 → Shikotsuko: 8:25, 11:35, 14:30, 16:30 (¥1,260)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "支笏湖→空港：9:35・12:50・15:45・17:45発（空港16:34・18:34着は15:45・17:45発）",
+       "en": "Shikotsuko → airport: 9:35, 12:50, 15:45, 17:45 (the 15:45 and 17:45 arrive 16:34 and 18:34)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "手荷物一時預かり 7:00〜20:00（国内線1階）、ラーメン道場 多くの店が9:00〜21:00（LO20:30）",
+       "en": "Baggage counter 7:00–20:00 (domestic 1F); Ramen Dojo shops mostly 9:00–21:00 (LO 20:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "手荷物一時預かり 1日400〜1,000円、コインロッカー12時間300〜900円",
+       "en": "Baggage counter ¥400–1,000 a day; lockers ¥300–900 per 12 hours"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "荷物預かりとラーメン道場は新千歳空港の公式サイト、バスは中央バスの2026年12月11日改正の時刻表で確認しました。写真は2026年12月1日の新千歳空港（最後の1枚は Wikimedia Commons）。",
+     "en": "Bag storage and Ramen Dojo from the airport’s website; buses from Chuo Bus’s timetable revised 11 December 2026. Photos taken at the airport on 1 December 2026 (the last one from Wikimedia Commons)."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    "airport-1.jpg",
+    "airport-2.jpg",
+    "airport-4.jpg",
+    "airport-5.jpg",
+    {
+     "file": "airport-w1.jpg",
+     "credit": {
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_Ramen_Dojo_02.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "onsengai",
+   "name": {
+    "ja": "支笏湖温泉の商店街（お昼）",
+    "en": "Shikotsuko Onsen village (lunch)"
+   },
+   "kind": {
+    "ja": "温泉街・食事",
+    "en": "Lakeside village, lunch"
+   },
+   "blurb": {
+    "ja": "バスを降りると、湖の手前に小さな商店街。支笏湖のヒメマス（チップ）の魚醤を使ったラーメンや、味噌ラーメンの店があります。",
+    "en": "The bus stops beside a small row of shops near the shore, with ramen made with fish sauce from the lake’s kokanee salmon, or with house-made miso."
+   },
+   "lat": 42.7725,
+   "lng": 141.405,
+   "text": {
+    "ja": "支笏湖温泉の商店街（お昼）\n\nバスを降りてすぐ。12:35からお昼にします。\n\n・お昼の店（どれも不定休。冬は休むこともあるので、確実に食べたい日は電話で）：\n　民宿・食事 支笏荘：自家製の味噌を使った味噌ラーメン。11:00〜15:00（ラストオーダー14:30）、0123-25-2718。\n　昭和物産：ヒメマスの魚醤を使ったラーメン。11:00〜。\n　memere：レストランとテイクアウトの店。10:00〜17:30（ラストオーダー17:00）。\n　お食事処 寿：12月〜4月中旬は休み（氷濤まつりの期間は営業、10:30〜17:00）。\n・支払い方法は、どの店も公式に書かれていません（要確認）。現金を用意しておくと安心です。\n・支笏湖のヒメマスは「チップ」と呼ばれる名物です。\n・商店街の中に千歳観光連盟の支笏湖案内所（10:00〜18:00、年末年始休み）があり、手荷物を預けられます（料金は要確認）。\n・コーヒーと休憩は、丸太小屋の自家焙煎の店 LOG BEAR（9:00〜22:00、ラストオーダー21:30）。帰りのバスを待つ間にも。\n\nおすすめ訪問時間：12:35〜13:15",
+    "en": "Shikotsuko Onsen village (lunch)\n\nRight by the bus stop. Lunch from 12:35.\n\n• Lunch (all close on irregular days, and some may close in winter; phone ahead if it matters):\n　Shikotsuso: miso ramen made with house-made miso. 11:00–15:00 (last order 14:30), tel. 0123-25-2718.\n　Showa Bussan: ramen seasoned with kokanee fish sauce. From 11:00.\n　memere: a restaurant with a takeaway counter. 10:00–17:30 (last order 17:00).\n　Kotobuki: closed December to mid-April except during the ice festival (10:30–17:00).\n• None of them lists payment methods, so bring cash.\n• The lake’s kokanee salmon, called “chippu”, is the local speciality.\n• The tourist information office in the row of shops (10:00–18:00, closed over New Year) can hold your luggage (fee not published).\n• For coffee, LOG BEAR roasts its own beans in a log cabin (9:00–22:00, last order 21:30), also a warm place to wait for the bus.\n\nRecommended visit time: 12:35–13:15"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "支笏湖（バス停）",
+      "en": "Shikotsuko bus stop"
+     },
+     "lat": 42.7725,
+     "lng": 141.405,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%94%AF%E7%AC%8F%E6%B9%96%20%E3%83%90%E3%82%B9%E5%81%9C%20%E4%B8%AD%E5%A4%AE%E3%83%90%E3%82%B9"
+    },
+    {
+     "label": {
+      "ja": "支笏荘",
+      "en": "Shikotsuso"
+     },
+     "lat": 42.7725,
+     "lng": 141.405,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%94%AF%E7%AC%8F%E8%8D%98%20%E6%94%AF%E7%AC%8F%E6%B9%96%E6%B8%A9%E6%B3%89"
+    },
+    {
+     "label": {
+      "ja": "LOG BEAR",
+      "en": "LOG BEAR"
+     },
+     "lat": 42.7725,
+     "lng": 141.405,
+     "url": "https://www.google.com/maps/search/?api=1&query=LOG%20BEAR%20%E6%94%AF%E7%AC%8F%E6%B9%96"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "支笏荘（支笏湖観光情報サイト）",
+      "en": "Shikotsuso (Lake Shikotsu tourism site, Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/249.html",
+      "en": "https://lake-shikotsu.jp/archives/info/249.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "昭和物産",
+      "en": "Showa Bussan (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/220.html",
+      "en": "https://lake-shikotsu.jp/archives/info/220.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "memere",
+      "en": "memere (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/272.html",
+      "en": "https://lake-shikotsu.jp/archives/info/272.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "LOG BEAR",
+      "en": "LOG BEAR (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/211.html",
+      "en": "https://lake-shikotsu.jp/archives/info/211.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "散策マップ・商店街MAP（PDF）",
+      "en": "Village and walking map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf",
+      "en": "https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "支笏荘 11:00〜15:00（LO14:30）、memere 10:00〜17:30（LO17:00）、LOG BEAR 9:00〜22:00（LO21:30）",
+       "en": "Shikotsuso 11:00–15:00 (LO 14:30); memere 10:00–17:30 (LO 17:00); LOG BEAR 9:00–22:00 (LO 21:30)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "どの店も不定休",
+       "en": "All close on irregular days"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "公式に記載なし（現金を用意）",
+       "en": "Not stated (bring cash)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "店の時間は支笏湖観光情報サイト（国立公園支笏湖運営協議会）、案内所はビジターセンターの商店街MAP（2026年7月）で確認しました。",
+     "en": "Shop hours from the Lake Shikotsu tourism site run by the national park council; the information office from the visitor centre’s village map (July 2026)."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "onsengai-w1.jpg",
+     "credit": {
+      "author": "MIKI Yoshihito",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_Shikotsu%2C_Hokkaido%3B_August_2021_%2809%29.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w2.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6321_%2848436856271%29.jpg"
+     }
+    },
+    {
+     "file": "onsengai-w3.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6372_%2848436956292%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "vc",
+   "name": {
+    "ja": "支笏湖ビジターセンター",
+    "en": "Shikotsuko Visitor Center"
+   },
+   "kind": {
+    "ja": "ビジターセンター（無料）",
+    "en": "Visitor centre (free)"
+   },
+   "blurb": {
+    "ja": "支笏湖が深さ日本2位のカルデラ湖になった成り立ちと、湖の生き物を展示。冬は暖かい休憩場所にも。",
+    "en": "Displays on how the caldera lake formed (Japan’s second deepest) and what lives in it. A warm place to rest in winter."
+   },
+   "lat": 42.77274,
+   "lng": 141.40407,
+   "text": {
+    "ja": "支笏湖ビジターセンター\n\n商店街のとなり。12〜3月の火曜は休みです。\n\n・入館無料。湖のでき方、水中の様子、周りの山や動物の展示があります。散策マップ（日本語）もここで。\n\n・すぐ隣に「王子軽便鉄道ミュージアム 山線湖畔驛」（無料）。かつて苫小牧から湖まで走った軽便鉄道の歴史を、ジオラマと鉄道模型で見せる小さな展示です（冬は9:30〜16:00、12〜3月は火曜休み、12月29日〜1月3日休み）。\n\n・支笏湖は約3万2千年前の火山活動でできたカルデラ湖で、深さは田沢湖に次いで日本2位。冬も凍らない湖としても知られています。\n\nおすすめ訪問時間：13:15〜13:40",
+    "en": "Shikotsuko Visitor Center\n\nNext to the shops. Closed Tuesdays December–March.\n\n• Free. Exhibits on how the lake formed, life under the water and the surrounding mountains and animals. Pick up the walking map (Japanese) here.\n\n• Next door, the free Yamasen Kohan-eki railway museum tells the story of the light railway that once ran from Tomakomai to the lake, with a diorama and models (winter 9:30–16:00; closed Tuesdays December–March and 29 December – 3 January).\n\n• Lake Shikotsu is a caldera lake formed by eruptions about 32,000 years ago, the second deepest in Japan after Lake Tazawa, and known for not freezing in winter.\n\nRecommended visit time: 13:15–13:40"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "支笏湖ビジターセンター",
+      "en": "Shikotsuko Visitor Center"
+     },
+     "lat": 42.77274,
+     "lng": 141.40407,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%94%AF%E7%AC%8F%E6%B9%96%E3%83%93%E3%82%B8%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "支笏湖ビジターセンター",
+      "en": "Shikotsuko Visitor Center (Japanese)"
+     },
+     "url": {
+      "ja": "https://shikotsukovc.sakura.ne.jp/",
+      "en": "https://shikotsukovc.sakura.ne.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "山線湖畔驛（支笏湖観光情報サイト）",
+      "en": "Yamasen Kohan-eki museum (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/162.html",
+      "en": "https://lake-shikotsu.jp/archives/info/162.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:30〜16:30（12〜3月）",
+       "en": "9:30–16:30 (December–March)"
+      },
+      "until": "2027-03-31",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜17:30（4〜11月）",
+       "en": "9:00–17:30 (April–November)"
+      },
+      "until": null,
+      "from": "2027-04-01"
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "12〜3月は火曜（祝日なら翌日。氷濤まつりの期間は開館）、年末年始",
+       "en": "Tuesdays December–March (next day after a holiday; open during the ice festival); New Year"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "無料",
+       "en": "Free"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間と休館日はビジターセンターの公式サイトと支笏湖観光情報サイト、湖の深さは氷濤まつりの公式サイトの案内で確認しました。",
+     "en": "Hours and closing days from the visitor centre’s website and the Lake Shikotsu tourism site; the lake’s depth from the ice festival’s official site."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "vc-w1.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6297_%2848436883181%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "tekkyo",
+   "name": {
+    "ja": "山線鉄橋と湖畔の散歩道",
+    "en": "Yamasen Railway Bridge and the lakeside path"
+   },
+   "kind": {
+    "ja": "鉄橋・散歩",
+    "en": "Old railway bridge, walk"
+   },
+   "blurb": {
+    "ja": "湖から千歳川が流れ出す口にかかる、赤い鉄橋。橋の上から、底まで透ける「支笏湖ブルー」の水が見えます。",
+    "en": "A red iron bridge over the spot where the Chitose River leaves the lake. From the deck, the clear “Shikotsu blue” water shows the bottom."
+   },
+   "lat": 42.77115,
+   "lng": 141.40352,
+   "text": {
+    "ja": "山線鉄橋と湖畔の散歩道\n\nビジターセンターから歩いて3分。橋を渡って湖沿いに休暇村へ（10分ほど）。\n\n・明治32年（1899年）に空知川の鉄道橋として架けられ、大正12年（1923年）に王子製紙の軽便鉄道「山線」の橋としてここへ移された、英国製のトラス橋。北海道でいちばん古い現役の鉄橋で、今は歩いて渡る橋です。\n\n・ビジターセンターから歩いて3分ほど。橋を渡って湖沿いに進むと、水ぎわまで下りられる階段のある「親水広場」、その先が休暇村支笏湖。湖畔橋を回って戻る散策コースは1周約1時間（ビジターセンターの散策マップ）。\n\n・冬は道に雪と氷。階段は避けて、湖沿いの平らな道を歩きます。氷濤まつりの期間は、夜に鉄橋もライトアップされます。\n\n・4月中旬〜11月上旬は、橋の近くの乗り場から水中観光船（約30分、大人2,000円）。船底の窓から湖の中が見えます。冬は運航していません。\n\nおすすめ訪問時間：13:40〜14:05",
+    "en": "Yamasen Railway Bridge and the lakeside path\n\nThree minutes from the visitor centre. Cross the bridge and follow the shore to Kyukamura (about 10 minutes).\n\n• Built in 1899 as a railway bridge over the Sorachi River and moved here in 1923 for Oji Paper’s light railway, the “Yamasen”, this British-made truss bridge is the oldest railway bridge in Hokkaido still in use. Today you walk across it.\n\n• About 3 minutes’ walk from the visitor centre. Cross it and follow the shore to the Shinsui Plaza, where steps lead down to the water, and on to Kyukamura Shikotsuko. The loop back via the Kohan Bridge takes about an hour (visitor centre walking map).\n\n• In winter the paths are snow and ice; skip the stairs and keep to the flat lakeside path. During the ice festival the bridge is lit at night.\n\n• From mid-April to early November, the underwater sightseeing boat (about 30 minutes, ¥2,000) leaves near the bridge; you look into the lake through windows below the waterline. No boats in winter.\n\nRecommended visit time: 13:40–14:05"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "山線鉄橋",
+      "en": "Yamasen Railway Bridge"
+     },
+     "lat": 42.77115,
+     "lng": 141.40352,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E7%B7%9A%E9%89%84%E6%A9%8B%20%E6%94%AF%E7%AC%8F%E6%B9%96"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "山線鉄橋（支笏湖観光情報サイト）",
+      "en": "Yamasen Railway Bridge (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/177.html",
+      "en": "https://lake-shikotsu.jp/archives/info/177.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "散策マップ（PDF）",
+      "en": "Walking map (PDF, Japanese)"
+     },
+     "url": {
+      "ja": "https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf",
+      "en": "https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "支笏湖観光船",
+      "en": "Lake Shikotsu sightseeing boats (Japanese)"
+     },
+     "url": {
+      "ja": "https://shikotsu-ship.co.jp/",
+      "en": "https://shikotsu-ship.co.jp/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "walk",
+      "text": {
+       "ja": "湖畔の散策コース 1周約1時間（冬は平らな道だけで）",
+       "en": "Lakeside loop about 1 hour (in winter keep to the flat path)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "season",
+      "text": {
+       "ja": "水中観光船は4月中旬〜11月上旬（大人2,000円）",
+       "en": "Underwater boat mid-April to early November (¥2,000)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "鉄橋の歴史は支笏湖観光情報サイトとビジターセンターの散策マップ、観光船は支笏湖観光情報サイトと支笏湖観光船の公式サイトで確認しました。",
+     "en": "Bridge history from the Lake Shikotsu tourism site and the visitor centre map; the boat from the tourism site and the boat company’s website."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "tekkyo-w1.jpg",
+     "credit": {
+      "author": "Takisaw",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yamasen_Railway_Bridge.jpg"
+     }
+    },
+    {
+     "file": "tekkyo-w2.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_7487_%2848436920907%29.jpg"
+     }
+    },
+    {
+     "file": "tekkyo-w3.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6328_%2848436995982%29.jpg"
+     }
+    },
+    {
+     "file": "tekkyo-w4.jpg",
+     "credit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Chitose_River_Lake_Shikotsu03n3200.jpg"
+     }
+    },
+    {
+     "file": "tekkyo-w5.jpg",
+     "credit": {
+      "author": "Ray Swi-hymn",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20181107_Shikotsuko_6342_%2848436984007%29.jpg"
+     }
+    },
+    {
+     "file": "tekkyo-w6.jpg",
+     "credit": {
+      "author": "kazppi77",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%94%AF%E7%AC%8F%E6%B9%96_%E5%B1%B1%E7%B7%9A%E9%89%84%E6%A9%8B_-_panoramio.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "onsen",
+   "name": {
+    "ja": "休暇村支笏湖の日帰り温泉（こもれびの湯）",
+    "en": "Kyukamura Shikotsuko day-use bath"
+   },
+   "kind": {
+    "ja": "日帰り温泉",
+    "en": "Day-use hot spring"
+   },
+   "blurb": {
+    "ja": "湖畔の森の中の宿の温泉に、昼だけ日帰りで入れます。とろりとした湯で、湯上がりがしっとりする湯と紹介されています。",
+    "en": "A lakeside lodge in the woods opens its hot spring to day visitors at midday. The water is described as soft and silky on the skin."
+   },
+   "caution": {
+    "ja": "日帰り入浴は火曜・水曜休み。受付は14:30まで。タトゥーの決まりは公式に書かれていません（要確認）",
+    "en": "Closed Tuesdays and Wednesdays; last entry 14:30. Tattoo policy not published: please check"
+   },
+   "lat": 42.76884,
+   "lng": 141.40473,
+   "text": {
+    "ja": "休暇村支笏湖の日帰り温泉（こもれびの湯）\n\n受付は14:30まで。14:50に出て、湖沿いにバス停へ（20分ほど）。15:45のバスで新千歳空港16:34着。\n\n夜の便なら、LOG BEAR でコーヒーを飲んで17:45のバス（空港18:34着）。空港の3階、北海道ラーメン道場で晩ごはん（多くの店が21:00まで）。\n\n・受付11:00〜14:30（入浴は15:00まで）。毎週火曜・水曜は休み。点検で休むこともあるので、公式サイトのブログか電話（0123-25-2201）で確かめます。人数を制限していて、受付を早く切り上げる日もあります。\n\n・大人800円。シャンプー・コンディショナー・ボディソープはあり、タオルは持っていきます。日帰りの人はレストランと喫茶は使えません。\n\n・タトゥー：公式サイトに決まりが書かれていません（要確認）。入る前に電話で聞いてください。傷あとのある人向けの入浴着は借りられます。\n\n・初めての人へ：洗い場で体を洗ってから湯船へ。タオルは湯船に入れません。\n\n・山線鉄橋から湖沿いに歩いて10分ほど。バス停からの送迎は泊まる人だけです。\n\n・ほかの日帰り：しこつ湖鶴雅リゾートスパ 水の謌は、土日祝だけ昼のビュッフェとセット（大人4,500円、入浴だけは不可）で、タトゥー（シールも）は大浴場に入れません。\n\n・写真は冬の支笏湖です（温泉の写真はまだありません）。\n\nおすすめ出発時間：15:45のバス（空港16:34着）",
+    "en": "Kyukamura Shikotsuko day-use bath\n\nEntry closes at 14:30. Leave at 14:50 and walk back along the shore to the bus stop (about 20 minutes). The 15:45 bus reaches the airport at 16:34.\n\nFor a later flight, have coffee at LOG BEAR and take the 17:45 (airport 18:34), then dinner at Hokkaido Ramen Dojo on the 3rd floor (most shops open until 21:00).\n\n• Entry 11:00–14:30 (bathing until 15:00). Closed every Tuesday and Wednesday, and sometimes for maintenance: check the lodge’s blog or call 0123-25-2201. Numbers are limited, and entry may close early.\n\n• ¥800. Shampoo, conditioner and body soap provided; bring a towel. Day visitors cannot use the restaurant or café.\n\n• Tattoos: no policy is published (please check). Phone before you go. Bathing covers for people with scars can be borrowed.\n\n• First time? Wash at the showers before getting in, and keep your towel out of the water.\n\n• About 10 minutes’ walk along the shore from the Yamasen Bridge. The shuttle from the bus stop is for overnight guests only.\n\n• Another option: the Tsuruga resort “Mizu no Uta” offers its bath only with a weekend and holiday lunch buffet (¥4,500, no bath-only entry) and does not admit tattoos (including stickers) to its baths.\n\n• The photos show the lake in winter (no photos of the bath yet).\n\nRecommended departure time: 15:45 bus (airport 16:34)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "休暇村支笏湖",
+      "en": "Kyukamura Shikotsuko"
+     },
+     "lat": 42.76884,
+     "lng": 141.40473,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%91%E6%9A%87%E6%9D%91%E6%94%AF%E7%AC%8F%E6%B9%96"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "休暇村支笏湖 日帰り入浴",
+      "en": "Kyukamura Shikotsuko day-use bath (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.qkamura.or.jp/shikotsu/oneday/",
+      "en": "https://hotel.qkamura.or.jp/en/shikotsuko/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "水の謌 日帰りプラン",
+      "en": "Mizu no Uta lunch and bath (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.mizunouta.com/daytrip/",
+      "en": "https://www.mizunouta.com/daytrip/"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "火曜・水曜は温泉が休み",
+      "en": "No hot spring on Tuesdays and Wednesdays"
+     },
+     "text": {
+      "ja": "休暇村支笏湖の日帰り入浴は毎週火曜・水曜が休みです。12〜3月の火曜は支笏湖ビジターセンターと山線湖畔驛も休み（氷濤まつりの期間中、ビジターセンターは開館）。冬は、火曜・水曜を避けると1日が組みやすくなります。",
+      "en": "Kyukamura Shikotsuko’s day-use bath is closed every Tuesday and Wednesday. From December to March, the visitor centre and the small railway museum also close on Tuesdays (the visitor centre stays open during the ice festival). In winter, avoid Tuesdays and Wednesdays if you can."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.qkamura.or.jp/shikotsu/oneday/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "受付11:00〜14:30（入浴は15:00まで）",
+       "en": "Entry 11:00–14:30 (bathe until 15:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "closed",
+      "text": {
+       "ja": "毎週火曜・水曜",
+       "en": "Every Tuesday and Wednesday"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人800円（タオルは持参）",
+       "en": "¥800 (bring a towel)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "tattoo",
+      "text": {
+       "ja": "公式サイトに記載なし（要確認、0123-25-2201）",
+       "en": "Not stated on the website (please check: 0123-25-2201)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・休み・設備は休暇村支笏湖の公式サイト、水の謌は公式サイトの日帰りプランとよくある質問で確認しました。休暇村のタトゥーの決まりは書かれていませんでした。",
+     "en": "Hours, fees, closing days and facilities from Kyukamura Shikotsuko’s website; Mizu no Uta from its day-plan page and FAQ. Kyukamura does not publish a tattoo policy."
+    },
+    "checked": "2026-12-06"
+   },
+   "photos": [
+    {
+     "file": "onsen-w1.jpg",
+     "credit": {
+      "author": "Inlet Masu",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_%28134159351%29.jpeg"
+     }
+    },
+    {
+     "file": "onsen-w2.jpg",
+     "credit": {
+      "author": "Inlet Masu",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_%28134159287%29.jpeg"
+     }
+    }
+   ]
+  }
+ ]
+}
