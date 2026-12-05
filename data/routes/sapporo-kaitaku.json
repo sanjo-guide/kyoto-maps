@@ -874,8 +874,8 @@
    "lat": 43.05533,
    "lng": 141.35322,
    "text": {
-    "ja": "すすきの（晩ごはん）\n\n新さっぽろから地下鉄で大通へ戻ると16:40ごろ。12月25日までなら大通公園のイルミネーション（16:30〜22:00）を歩いてから、すすきので晩ごはんです。\n\n大通の南、南4条から南7条あたりに広がる繁華街です。交差点のニッカウヰスキーの看板が目印で、夜はこの一帯が明るくなります。\n\n札幌の味噌ラーメンは、この近くの「元祖さっぽろラーメン横丁」（南5条西3丁目）に17軒ほどが並んでいます。路地の幅は人がすれ違うくらいで、どの店も数席から十数席。ジンギスカン（羊肉の焼き肉）、スープカレー、海鮮、北海道の日本酒とワインも、この一帯にそろいます。\n\nこのマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針で、横丁の多くの店に公式サイトがないため）。横丁は入口から見て、空いている店に入るのがふつうです。\n\n地下鉄南北線「すすきの」駅から札幌駅までは11分・210円、終電は0時すぎまであります。大通までは歩いて10分ほど。冬は地下街を通って帰れます。\n\n2月4日〜11日の雪まつりのときは、駅前通に氷像が並ぶ「すすきの会場」になり、とても混みます。\n\nおすすめ訪問時間：17:00〜21:00（晩ごはん）",
-    "en": "Susukino (dinner)\n\nBack at Odori by subway at about 16:40: until 25 December you can walk through the Odori Park illumination (16:30–22:00) before dinner in Susukino.\n\nThe nightlife district spreads south of Odori, roughly between Minami 4-jo and Minami 7-jo. The Nikka whisky sign at the crossing is the landmark, and the whole area lights up after dark.\n\nSapporo’s miso ramen has its own lane here: Ganso Sapporo Ramen Yokocho at Minami 5-jo Nishi 3-chome, with some seventeen shops. The alley is barely wide enough for two people to pass, and each shop seats a handful. Jingisukan (grilled lamb), soup curry, seafood and Hokkaido sake and wine are all in these blocks.\n\nNo individual restaurants are named on this map: it only names places whose hours could be checked on an official site, and most of the shops in the alley have none. In the alley, people simply look in and take whichever shop has a seat.\n\nFrom Susukino station on the Namboku subway line, Sapporo Station is 11 minutes and ¥210, with the last trains after midnight. Odori is about a ten-minute walk, or underground in winter.\n\nDuring the Snow Festival, 4–11 February, the Ekimae-dori avenue here becomes the Susukino site, lined with ice sculptures, and gets very crowded.\n\nRecommended visit time: 17:00–21:00 (dinner)"
+    "ja": "すすきの（晩ごはん）\n\n新さっぽろから地下鉄で大通へ戻ると16:40ごろ。12月25日までなら大通公園のイルミネーション（16:30〜22:00）を歩いてから、すすきので晩ごはんです。\n\n大通の南、南4条から南7条あたりに広がる繁華街です。交差点のニッカウヰスキーの看板が目印で、夜はこの一帯が明るくなります。\n\n札幌の味噌ラーメンは、この近くの「元祖さっぽろラーメン横丁」（南5条西3丁目）に17軒ほどが並んでいます。路地の幅は人がすれ違うくらいで、どの店も数席から十数席。ジンギスカン（羊肉の焼き肉）、スープカレー、海鮮、北海道の日本酒とワインも、この一帯にそろいます。\n\nこのマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針で、横丁の多くの店に公式サイトがないため）。横丁は入口から見て、空いている店に入るのがふつうです。\n\n地下鉄南北線「すすきの」駅から札幌駅（さっぽろ駅）までは4分・210円、終電は0時すぎまであります。大通までは歩いて10分ほど。冬は地下街を通って帰れます。\n\n2月4日〜11日の雪まつりのときは、駅前通に氷像が並ぶ「すすきの会場」になり、とても混みます。\n\nおすすめ訪問時間：17:00〜21:00（晩ごはん）",
+    "en": "Susukino (dinner)\n\nBack at Odori by subway at about 16:40: until 25 December you can walk through the Odori Park illumination (16:30–22:00) before dinner in Susukino.\n\nThe nightlife district spreads south of Odori, roughly between Minami 4-jo and Minami 7-jo. The Nikka whisky sign at the crossing is the landmark, and the whole area lights up after dark.\n\nSapporo’s miso ramen has its own lane here: Ganso Sapporo Ramen Yokocho at Minami 5-jo Nishi 3-chome, with some seventeen shops. The alley is barely wide enough for two people to pass, and each shop seats a handful. Jingisukan (grilled lamb), soup curry, seafood and Hokkaido sake and wine are all in these blocks.\n\nNo individual restaurants are named on this map: it only names places whose hours could be checked on an official site, and most of the shops in the alley have none. In the alley, people simply look in and take whichever shop has a seat.\n\nFrom Susukino station on the Namboku subway line, Sapporo Station is 4 minutes and ¥210, with the last trains after midnight. Odori is about a ten-minute walk, or underground in winter.\n\nDuring the Snow Festival, 4–11 February, the Ekimae-dori avenue here becomes the Susukino site, lined with ice sculptures, and gets very crowded.\n\nRecommended visit time: 17:00–21:00 (dinner)"
    },
    "gmaps": [
     {
@@ -967,8 +967,8 @@
      {
       "kind": "train",
       "text": {
-       "ja": "すすきの 21:36 → 札幌 21:47（地下鉄南北線、11分・210円）",
-       "en": "Susukino 21:36 → Sapporo 21:47 (Namboku line, 11 min, ¥210)"
+       "ja": "すすきの 21:36 → さっぽろ 21:40（地下鉄南北線、4分・210円）",
+       "en": "Susukino 21:36 → Sapporo 21:40 (Namboku line, 4 min, ¥210)"
       },
       "until": null,
       "from": null

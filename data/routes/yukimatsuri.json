@@ -1,0 +1,1518 @@
+{
+ "id": "yukimatsuri",
+ "course": "day",
+ "_note": "さっぽろ雪まつり（季節限定。yukimatsuri/ のページ専用。形は eizan-line.json と同じ）。「朝から」。9時すぎにホテルを出る。大通会場1〜11丁目（昼）→8丁目の屋台でお昼→西11丁目12:51の地下鉄でつどーむ→15:35の地下鉄で大通→テレビ塔で日の入り→夜の大通会場（プロジェクションマッピング）→すすきの会場→晩ごはん。2027年の会期は2月4日〜11日。雪像・催し・時刻は2026年の実績。写真はすべて Wikimedia Commons（一覧は scripts/yukimatsuri_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容。このファイルは scripts/build_yukimatsuri_data.py で作る（直接直さない）。",
+ "sections": [
+  {
+   "first": 1,
+   "last": 4,
+   "area": {
+    "ja": "大通会場・昼",
+    "en": "Odori site · daytime"
+   },
+   "title": {
+    "ja": "昼の雪像を、1丁目から11丁目へ",
+    "en": "The sculptures by day, from block 1 to block 11"
+   }
+  },
+  {
+   "first": 5,
+   "last": 5,
+   "area": {
+    "ja": "つどーむ会場",
+    "en": "Tsudome site"
+   },
+   "title": {
+    "ja": "地下鉄とシャトルバスで、雪の滑り台へ",
+    "en": "Subway and shuttle bus to the snow slides"
+   }
+  },
+  {
+   "first": 6,
+   "last": 7,
+   "area": {
+    "ja": "大通会場・夜",
+    "en": "Odori site · evening"
+   },
+   "title": {
+    "ja": "テレビ塔で日の入り、プロジェクションマッピング",
+    "en": "Sunset from the TV Tower, then projection mapping"
+   }
+  },
+  {
+   "first": 8,
+   "last": 9,
+   "area": {
+    "ja": "すすきの",
+    "en": "Susukino"
+   },
+   "title": {
+    "ja": "氷像と晩ごはん",
+    "en": "Ice sculptures and dinner"
+   }
+  }
+ ],
+ "plan": {
+  "_note": "defaultPicks は時間割どおりの組み合わせ（全部）。",
+  "defaultMode": "pick",
+  "picks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "defaultPicks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "auto": {},
+  "hints": [
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      5
+     ]
+    },
+    "text": {
+     "ja": "つどーむに行かない日は、13時から16時を、札幌市内のマップの時計台・赤れんが庁舎・二条市場か、ホテルでひと休みに。16時ごろテレビ塔に来れば、日の入りに間に合います。",
+     "en": "Skipping Tsudome? Spend 13:00–16:00 at the Clock Tower, the Red Brick Office or Nijo Market (Central Sapporo map), or rest at your hotel. Be at the TV Tower around 16:00 for sunset."
+    }
+   },
+   {
+    "spot": 7,
+    "rule": {
+     "none": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "テレビ塔に上がらない日は、16:30ごろに1丁目から歩きはじめると、明かりがつくところを会場の中で見られます。",
+     "en": "Not going up the TV Tower? Start walking from block 1 around 16:30 and watch the lights come on from inside the site."
+    }
+   }
+  ]
+ },
+ "photoBase": "../images/yukimatsuri/",
+ "sources": [
+  {
+   "what": "さっぽろ雪まつり 公式サイト トップ（開催期間）",
+   "url": "https://www.snowfes.com/",
+   "saw": "開催期間 大通会場［大通公園］・つどーむ会場・すすきの会場 いずれも2027年2月4日（木）〜2月11日（木・祝）。「2027さっぽろ雪まつりの情報は、順次更新予定です」",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 大通会場",
+   "url": "https://www.snowfes.com/sites/odori/",
+   "saw": "開催期間 2027年2月4日（木）〜2月11日（木・祝）、ライトアップは22:00まで。「下記の情報は2026年開催内容となります。2027年開催内容は2026年12月中旬より更新予定です」。2026年：大雪像 4丁目STV広場・5丁目道新 雪の広場・7丁目HBC広場・8丁目雪のHTB広場・10丁目UHBファミリーランド。1丁目 雪板アクティビティ・アロマの足湯。市民雪像は2丁目・9丁目で80基（「2026さっぽろ雪まつり（第76回）市民雪像人気投票」）。3丁目 スマイルリンクさっぽろ（1/28〜2/11 10:00〜21:00、当日 大人3,000円）、3丁目東側に暖房のある無料休憩所。11丁目 国際広場 2026国際雪像コンクール（第50回）10チーム、2/3制作開始（6日まで、4〜6日は制作の様子を見られる）、2/7 11:00 表彰式",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 【大通会場】2026年イベントスケジュール一覧",
+   "url": "https://www.snowfes.com/news/923.html",
+   "saw": "プロジェクションマッピング（毎日開催）：5丁目 17:30〜21:45、8丁目 大雪像プロジェクションマッピング 17:30〜20:30。10丁目 大雪像ライトアップショー 2/4〜2/11 18:00〜21:00（来場者がボタンを押すと始まる）。11丁目 SNOW MIKU 2026 スペシャルライトアップ 18:00〜22:00。1丁目 雪板アクティビティ・アロマの足湯 11:00〜20:00。8丁目 会津の宝ブース 毎日10:00〜21:00（最終日は20:00まで）",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 2026 大通会場マップ（PDF）",
+   "url": "https://www.snowfes.com/uploads/sapporo-snow-festival_2026_map-odori.pdf",
+   "saw": "「大通会場の歩行者通路は、北側通路が東から西へ、南側通路が西から東へ向かう一方通行となります」。「大通会場の照明は22:00に消灯」。「会場内は大変すべりやすい」。飲食ブースは1・3・4・5・7・8・10丁目。6丁目に運営本部・臨時観光案内所・迷子センター・救急センター・福祉ボランティアハウス。手荷物一時預かり所（地下1階東西線西改札口付近）",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 すすきの会場",
+   "url": "https://www.snowfes.com/sites/susukino/",
+   "saw": "2027年2月4日（木）〜2月11日（木・祝）。2026年は「すすきのアイスワールド2026」、会場は南4条通から南6条通までの西3・4丁目線（札幌駅前通）、氷像60基、魚入り氷像、氷彫刻コンクール。歩行者天国 2月4日〜6日・9日・10日 15:00〜23:00、7日〜8日 10:00〜23:00、11日 10:00〜22:00",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 つどーむ会場",
+   "url": "https://www.snowfes.com/sites/tsudome/",
+   "saw": "2027年2月4日（木）〜2月11日（木・祝）10:00〜16:00（混雑状況で一部アトラクションの受付を早めに終了する場合あり）。地下鉄東豊線「栄町駅」から徒歩15分、シャトルバス運行。アトラクションには帽子・手袋が必要。土日祝はチューブスライダーの整理券（2026年は1回目10時から1,500枚、2回目12時から500枚、先着300名は待機列）。一般用駐車場なし。会場内全面禁煙。2026年：チキンラーメンチューブスライダー（4歳以上・1人乗り）、ファミリーチューブスライダー、そりゲレンデ、雪遊び広場、雪の迷路、屋内会場の巨大すべり台と飲食ブース",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 つどーむ会場 シャトルバスのご案内（2026年）",
+   "url": "https://www.snowfes.com/news/842.html",
+   "saw": "栄町駅⇔つどーむ会場。のりば 2/4〜6・9・10は栄町駅2番出口前、2/7・8・11は1番出口前。栄町駅発 9:40〜14:30、つどーむ会場発 12:00〜16:20、概ね5〜10分間隔。大人片道200円（現金のみ）、小学生以下・65歳以上（証明が必要）は無料。地下鉄との乗り継ぎ不可、ICカード利用不可",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 よくあるご質問",
+   "url": "https://www.snowfes.com/faq/",
+   "saw": "2月の平均気温は-2.3℃。路面は凍結、滑り止めは1つ1,000円くらいでオフィシャルショップなどで販売。全会場無料。大通会場は夜10時までライトアップ、すすきの会場はライトアップ23時まで（最終日は22時まで）、つどーむ10:00〜16:00。大通会場は西1丁目から西11丁目、約1.1km。大通・つどーむは会期前に入れない、すすきのは会期前3日頃から氷像制作を見られる。雪像は1月7日の雪輸送開始式から約1か月で制作、大雪像は陸上自衛隊のさっぽろ雪まつり協力団とさっぽろ雪まつり大雪像制作委員会。すすきのの氷像は司厨士協会や北海道氷彫刻会の調理師など約200人が丸3日間、夜間に制作。会期終了後翌朝には雪氷像を壊す。手荷物一時預かり所を開設",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "公式 貸出物品",
+   "url": "https://www.snowfes.com/rental-items/",
+   "saw": "大通会場のオフィシャルショップ（1、3〜6、8〜11丁目）と福祉ボランティアハウスで転倒防止用の杖（ストック）を無料で貸し出し。オフィシャルショップでは靴の裏に付ける滑り止めを販売",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "さっぽろテレビ塔 展望台入場料金・営業時間",
+   "url": "https://www.tv-tower.co.jp/pricetime.html",
+   "saw": "9:00〜22:00（展望最終入場21:50）、イベントにより変更の場合あり。休業日 2027年1月1日。大人（高校生以上）1,200円、小学生・中学生600円。昼・夜チケット 大人1,700円（通常2,400円）・小中学生800円、3階展望台入場券売場で販売、有効期間 購入日より3日間",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "さっぽろテレビ塔 よくあるご質問",
+   "url": "https://www.tv-tower.co.jp/faq.html",
+   "saw": "キャリーケースほか荷物の預かりはしていない。展望台への再入場は原則不可。「雪まつり等の繁忙期につきましてはお待ち時間が発生する場合がございます」",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "札幌の日の出・日の入り（国立天文台 暦計算室。札幌 北緯43.0667° 東経141.35°）2027年2月",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0002.html",
+   "saw": "日の入り 2月4日16:50、5日16:52、8日16:56、11日17:00",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "手荷物一時預かりサービス（札幌市の観光サイト ようこそさっぽろ）",
+   "url": "https://www.sapporo.travel/?p=115168",
+   "saw": "2026年：札幌駅 JR札幌駅西コンコース 北海道さっぽろ観光案内所内 1月20日〜2月28日 9:00〜19:30。大通駅 地下鉄大通駅構内 地下1階東西線西改札口付近 2月3日〜2月12日 9:00〜19:30。手荷物1個につき1,000円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "札幌駅前通地下歩行空間（チ・カ・ホ）（ようこそさっぽろ）",
+   "url": "https://www.sapporo.travel/find/shops/chikaho/",
+   "saw": "地下鉄南北線さっぽろ〜大通、営業時間 5時45分〜24時30分",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "さっぽろ地下街 公式サイト",
+   "url": "https://www.sapporo-chikagai.jp/",
+   "saw": "営業時間 10:00〜20:00、年中無休（1/1・設備点検日を除く）、一部営業時間が異なる店舗あり",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "ココノ ススキノ 営業時間のご案内（公式）",
+   "url": "https://cocono-susukino.jp/facility/detail/2",
+   "saw": "南4条西4丁目。スーパーマーケット（B2F）・食料品（B1F）10:00〜21:00、フード＆アミューズメント（3F）11:00〜23:00、ダイニング＆バー（4F）11:00〜24:00。一部営業時間が異なる店舗あり",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "札幌市交通局 ドニチカキップ",
+   "url": "https://www.city.sapporo.jp/st/s109/23591.html",
+   "saw": "土曜・日曜・祝日と年末年始のいずれか1日、地下鉄全線。大人520円・こども260円。支払いは現金のみ（ICカードやクレジットカードでは買えない）",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "西11丁目→栄町 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%A5%BF11%E4%B8%81%E7%9B%AE&to=%E6%A0%84%E7%94%BA%28%E5%8C%97%E6%B5%B7%E9%81%93%29&y=2026&m=12&d=08&hh=12&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:51発（東西線）→大通で東豊線に乗り換え 13:01発→栄町13:15着、290円（ICカード）",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "西11丁目→栄町 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E8%A5%BF11%E4%B8%81%E7%9B%AE&to=%E6%A0%84%E7%94%BA%28%E5%8C%97%E6%B5%B7%E9%81%93%29&y=2026&m=12&d=12&hh=12&m1=4&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "12:50発→大通 13:02発→栄町13:15着、290円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "大通→栄町 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E5%A4%A7%E9%80%9A&to=%E6%A0%84%E7%94%BA%28%E5%8C%97%E6%B5%B7%E9%81%93%29&y=2026&m=12&d=08&hh=12&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "東豊線 12:31→12:45、12:39→12:52、12:46→13:00（13〜14分）、290円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "栄町→大通 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%A0%84%E7%94%BA%28%E5%8C%97%E6%B5%B7%E9%81%93%29&to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=08&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:35発（福住行・当駅始発）→大通15:48着、次は15:42発→15:56着、290円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "栄町→大通 土曜",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E6%A0%84%E7%94%BA%28%E5%8C%97%E6%B5%B7%E9%81%93%29&to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=12&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "15:35発→15:49着、15:43発→15:56着、290円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "すすきの→さっぽろ 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE&to=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D&y=2026&m=12&d=08&hh=21&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南北線 21:36→21:40、21:44→21:48（4分）、210円",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "すすきの→さっぽろ 終電",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE&to=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D&y=2026&m=12&d=08&hh=23&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "最終 0:14発→0:18着（その前は0:05発・23:56発）",
+   "checked": "2026-12-05"
+  },
+  {
+   "what": "すすきの→大通 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?from=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE&to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=08&hh=21&m1=0&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=1&hb=1&sr=0&s=0&userpass=0&ws=3",
+   "saw": "南北線 21:04→21:06（2分）、210円",
+   "checked": "2026-12-05"
+  }
+ ],
+ "spots": [
+  {
+   "no": 1,
+   "id": "odori1",
+   "name": {
+    "ja": "大通会場 1〜3丁目（テレビ塔の下）",
+    "en": "Odori site, blocks 1–3 (below the TV Tower)"
+   },
+   "kind": {
+    "ja": "雪像・市民雪像",
+    "en": "Snow sculptures"
+   },
+   "blurb": {
+    "ja": "テレビ塔の足もとから西へ。2丁目には、市民のグループが作った雪像がずらり。",
+    "en": "From the foot of the TV Tower westwards. Block 2 is lined with sculptures made by local groups."
+   },
+   "lat": 43.06058,
+   "lng": 141.35446,
+   "text": {
+    "ja": "大通会場 1〜3丁目（テレビ塔の下）\n\n9時すぎにホテルを出て、テレビ塔の下の1丁目から。昼のうちに雪像を1丁目から11丁目まで見て、午後はつどーむの雪の滑り台、日の入りにテレビ塔、夜はプロジェクションマッピングとすすきのの氷像。21時ごろホテルに戻ります。\n\n大通公園（おおどおりこうえん）の西1丁目から西11丁目まで、約1.1kmが大通会場です。入場は無料で、公園なので昼も夜も歩けます。雪像を照らす明かりは22時まで。\n\n2026年は、1丁目に雪板（ゆきいた）の体験と足湯（11:00〜20:00）、2丁目に市民雪像（9丁目と合わせて80基）、3丁目に有料のスケートリンクと、暖房の入った無料の休憩所がありました。雪像と催しは毎年変わります。\n\n会場の中の通路は、北側が東から西へ、南側が西から東への一方通行でした（2026年）。1丁目から11丁目へは北側を歩き、戻るときは南側を歩きます。\n\n地下鉄「大通」駅のすぐ上です。札幌駅のあたりのホテルからは地下のチ・カ・ホを歩いて10分ほど、すすきのからは地下街を通って10分ほど。\n\nおすすめ訪問時間：9:30〜10:00",
+    "en": "Odori site, blocks 1–3 (below the TV Tower)\n\nLeave your hotel a little after 9:00 and start in block 1, under the TV Tower. See the sculptures from block 1 to block 11 by daylight, the snow slides at Tsudome in the afternoon, sunset from the TV Tower, then projection mapping and the Susukino ice at night. Back at your hotel around 21:00.\n\nThe Odori site runs for about 1.1 km along Odori Park (おおどおりこうえん), from block Nishi 1 to Nishi 11. It is free and, being a park, open day and night. The sculptures are lit until 22:00.\n\nIn 2026, block 1 had snow-surfing boards to try and a foot bath (11:00–20:00), block 2 had sculptures made by local groups (80 in blocks 2 and 9), and block 3 had a paid skating rink and a free heated rest area. The sculptures and events change every year.\n\nThe paths through the site were one-way in 2026: the north path runs east to west and the south path west to east. Walk out to block 11 on the north side and come back on the south side.\n\nOdori subway station is right underneath. From hotels near Sapporo Station, walk the Chi-Ka-Ho underground walkway (about 10 minutes); from Susukino, the underground mall (about 10 minutes).\n\nRecommended visit time: 9:30–10:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大通公園 西2丁目",
+      "en": "Odori Park, Nishi 2-chome"
+     },
+     "lat": 43.06058,
+     "lng": 141.35446,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF2%E4%B8%81%E7%9B%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり 大通会場（公式）",
+      "en": "Snow Festival, Odori site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/odori/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場マップ（2026年・PDF）",
+      "en": "Odori site map (2026, PDF)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/uploads/sapporo-snow-festival_2026_map-odori.pdf",
+      "en": "https://www.snowfes.com/uploads/sapporo-snow-festival_2026_map-odori.pdf"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "開催は2027年2月4日（木）から",
+      "en": "The festival opens on Thursday 4 February 2027"
+     },
+     "text": {
+      "ja": "2027年のさっぽろ雪まつりは、大通・すすきの・つどーむの3会場とも2月4日（木）〜11日（木・祝）。どこも無料です。雪像は1月7日から約1か月かけて作られ、大通とつどーむの会場には会期前は入れません。すすきのでは、会期前の3日ほど、氷像を作っているところを見られます（公式サイトのよくある質問）。",
+      "en": "The 2027 Sapporo Snow Festival runs from Thursday 4 to Thursday 11 February (a public holiday) at all three sites: Odori, Susukino and Tsudome. All are free. The snow sculptures take about a month to build from 7 January, and the Odori and Tsudome sites are closed until opening day. In Susukino you can watch the ice sculptures being carved for about three days beforehand (official FAQ)."
+     },
+     "from": null,
+     "to": "2027-02-03",
+     "url": "https://www.snowfes.com/"
+    },
+    {
+     "head": {
+      "ja": "雪像の中身と時刻は2026年の例です",
+      "en": "Sculptures and times shown are from 2026"
+     },
+     "text": {
+      "ja": "雪像・催し・プロジェクションマッピングの時刻・シャトルバスの時刻は、2026年（第76回）の実績です。2027年の内容は、2026年12月中旬から公式サイトで順に発表されます。行く前に公式サイトで確かめてください。",
+      "en": "The sculptures, events, projection-mapping times and shuttle-bus times on this map are from the 2026 festival. The 2027 programme is published on the official site from mid-December 2026, so please check there before you go."
+     },
+     "from": null,
+     "to": "2027-02-11",
+     "url": "https://www.snowfes.com/sites/odori/"
+    },
+    {
+     "head": {
+      "ja": "2027年の雪まつりは終わりました",
+      "en": "The 2027 Snow Festival is over"
+     },
+     "text": {
+      "ja": "2027年のさっぽろ雪まつりは2月11日で終わりました。雪像と氷像は、終わった次の朝から壊されます（公式サイトのよくある質問）。次の会期は公式サイトで発表されます（2024年から2027年までは、どれも2月4日〜11日でした）。雪まつりのない時期の大通公園・テレビ塔・すすきのは、札幌市内のマップで案内しています。",
+      "en": "The 2027 Sapporo Snow Festival ended on 11 February. The sculptures are knocked down from the following morning (official FAQ). The next dates will be on the official site (from 2024 to 2027 it ran from 4 to 11 February every year). For Odori Park, the TV Tower and Susukino outside the festival, see the Central Sapporo map."
+     },
+     "from": "2027-02-12",
+     "to": null,
+     "url": "https://www.snowfes.com/"
+    },
+    {
+     "head": {
+      "ja": "寒さと、凍った足もと",
+      "en": "The cold, and ice underfoot"
+     },
+     "text": {
+      "ja": "2月の札幌の平均気温は-2.3℃（公式サイト）。外を長く歩くので、厚手のコートに帽子・手袋・耳当てを。会場の中はとても滑ります。底に溝のある冬用の靴か、靴に付ける滑り止めを。大通会場のオフィシャルショップ（2026年は1・3〜6・8〜11丁目）では、転ばないための杖（ストック）を無料で貸し出していて、滑り止め（1つ1,000円くらい）も売っています。\n\n冷えたら地下へ。札幌駅〜大通は地下のチ・カ・ホ（5:45〜24:30）、大通〜すすきのは地下街（店は10:00〜20:00）でつながっています。",
+      "en": "February in Sapporo averages −2.3 °C (official site). You will be outside for hours, so wear a proper winter coat, hat, gloves and ear muffs. The festival grounds are very slippery: wear winter boots with a deep tread, or clip-on grips. The official shops at the Odori site (blocks 1, 3–6 and 8–11 in 2026) lend walking poles for free and sell grips (about ¥1,000 each).\n\nWhen you get cold, go underground. The Chi-Ka-Ho walkway (5:45–24:30) links Sapporo Station and Odori, and the underground mall (shops 10:00–20:00) links Odori and Susukino."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.snowfes.com/how-to-walk/"
+    },
+    {
+     "head": {
+      "ja": "大きな荷物は預けてから",
+      "en": "Leave big bags first"
+     },
+     "text": {
+      "ja": "2026年は、会期中に地下鉄大通駅の地下1階（東西線の西改札口の近く）に手荷物の一時預かり所があり（2月3日〜12日、9:00〜19:30）、JR札幌駅の西コンコースの観光案内所でも預かっていました（1月20日〜2月28日、9:00〜19:30）。どちらも1個1,000円。テレビ塔では荷物を預かってもらえません。",
+      "en": "In 2026 there was a temporary bag drop on the basement level of Odori subway station, near the Tozai line’s west gates (3–12 February, 9:00–19:30), and another at the tourist information centre in JR Sapporo Station’s west concourse (20 January – 28 February, 9:00–19:30), both ¥1,000 per bag. The TV Tower does not keep bags."
+     },
+     "from": null,
+     "to": "2027-02-11",
+     "url": "https://www.sapporo.travel/?p=115168"
+    },
+    {
+     "head": {
+      "ja": "地下鉄はICカードで。土日祝は1日券",
+      "en": "IC cards on the subway; a day pass at weekends"
+     },
+     "text": {
+      "ja": "札幌の地下鉄は、Kitaca・Suica などの交通系ICカードで乗れます。2027年の会期では、2月6日（土）・7日（日）・11日（木・祝）に「ドニチカキップ」（地下鉄が1日乗り放題、大人520円・現金のみ）が使えます。このマップの朝からのコースで地下鉄に3回乗るなら、こちらが安くなります。つどーむのシャトルバスは別料金で、ICカードは使えません。",
+      "en": "The Sapporo subway takes Kitaca, Suica and the other IC cards. During the 2027 festival, Saturday 6, Sunday 7 and Thursday 11 February (a holiday) are Donichika days: unlimited subway rides for ¥520, cash only. If you ride the subway three times on the all-day course, that is cheaper. The Tsudome shuttle bus is separate and does not take IC cards."
+     },
+     "from": null,
+     "to": "2027-02-11",
+     "url": "https://www.city.sapporo.jp/st/s109/23591.html"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "いつでも見られます（公園）。雪像のライトアップは22:00まで",
+       "en": "Open any time (it is a park). Sculptures lit until 22:00"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "walk",
+      "text": {
+       "ja": "札幌駅からチ・カ・ホ（5:45〜24:30）を歩いて約10分。地下鉄「大通」駅のすぐ上",
+       "en": "About 10 minutes from Sapporo Station through the Chi-Ka-Ho walkway (5:45–24:30). Right above Odori subway station"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "会期・ライトアップ・2026年の会場の中身は、さっぽろ雪まつりの公式サイトと公式の会場マップ（2026年）で確認しました。",
+     "en": "Dates, lighting hours and the 2026 layout are from the official Snow Festival site and its 2026 site map."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "odori1-w2.jpg",
+     "credit": {
+      "author": "Cesar I. Martins",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hellloww%21%21%21_Welcome%21%21_%286960636243%29.jpg"
+     }
+    },
+    {
+     "file": "odori1-w3.jpg",
+     "credit": {
+      "author": "Cesar I. Martins",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Muiito_bem_feito_n%C3%A9%21_%286814515174%29.jpg"
+     }
+    },
+    {
+     "file": "odori1-w4.jpg",
+     "credit": {
+      "author": "Cesar I. Martins",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Animais_marinhos..._%286814340108%29.jpg"
+     }
+    },
+    {
+     "file": "odori1-w1.jpg",
+     "credit": {
+      "author": "Materialscientist",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SapporoFestival8.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "odori4",
+   "name": {
+    "ja": "大通会場 4〜6丁目（大雪像）",
+    "en": "Odori site, blocks 4–6 (the giant sculptures)"
+   },
+   "kind": {
+    "ja": "大雪像",
+    "en": "Giant snow sculptures"
+   },
+   "blurb": {
+    "ja": "駅前通を渡ると、見上げるほどの大雪像。陸上自衛隊と市民が約1か月かけて作ります。",
+    "en": "Cross Ekimae-dori and the giant sculptures begin, built over about a month by the Self-Defense Forces and volunteers."
+   },
+   "lat": 43.05992,
+   "lng": 141.34984,
+   "text": {
+    "ja": "大通会場 4〜6丁目（大雪像）\n\n札幌駅から南へ延びる駅前通（えきまえどおり）を渡った4丁目からが、大雪像の並ぶ区間です。2026年は4丁目と5丁目に大雪像があり、5丁目の大雪像には夜にプロジェクションマッピング（17:30〜21:45）が映されました。\n\n大雪像は、陸上自衛隊のさっぽろ雪まつり協力団と、さっぽろ雪まつり大雪像制作委員会が作ります。1月7日に雪を運びはじめ、積み上げて、寝かせて、削り出して、約1か月で仕上げます（公式サイトのよくある質問）。\n\n6丁目には、運営本部・臨時観光案内所・迷子センター・救急センターがまとまっていました（2026年）。困ったときはここへ。4丁目と5丁目には飲食のブースもありました。\n\nおすすめ訪問時間：10:00〜10:50",
+    "en": "Odori site, blocks 4–6 (the giant sculptures)\n\nThe giant sculptures start at block 4, just across Ekimae-dori, the avenue that runs south from Sapporo Station. In 2026 there were giant sculptures in blocks 4 and 5, and the one in block 5 had projection mapping at night (17:30–21:45).\n\nThe giant sculptures are built by the Self-Defense Forces’ festival unit and the festival’s sculpture committee. Snow starts arriving on 7 January, and it takes about a month of piling, settling and carving (official FAQ).\n\nBlock 6 had the site office, a tourist information desk, the lost-child centre and first aid in 2026: head there if anything goes wrong. Blocks 4 and 5 also had food stalls.\n\nRecommended visit time: 10:00–10:50"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大通公園 西5丁目",
+      "en": "Odori Park, Nishi 5-chome"
+     },
+     "lat": 43.05992,
+     "lng": 141.34984,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF5%E4%B8%81%E7%9B%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり 大通会場（公式）",
+      "en": "Snow Festival, Odori site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/odori/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場のイベントスケジュール（2026年）",
+      "en": "Odori site event schedule (2026, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/news/923.html",
+      "en": "https://www.snowfes.com/news/923.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "5丁目のプロジェクションマッピング 17:30〜21:45（2026年・毎日）",
+       "en": "Projection mapping in block 5: 17:30–21:45 (2026, daily)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "2026年の大雪像の場所とプロジェクションマッピングの時刻は、公式サイトの大通会場のページとイベントスケジュールで確認しました。",
+     "en": "The 2026 locations and projection-mapping times are from the official Odori site page and event schedule."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "odori4-w1.jpg",
+     "credit": {
+      "author": "Cesar I. Martins",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_%286814372896%29.jpg"
+     }
+    },
+    {
+     "file": "odori4-w2.jpg",
+     "credit": {
+      "author": "T DMY",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Snow_fes._of_Sapporo%EF%BC%8F%E6%9C%AD%E5%B9%8C%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%E5%A4%A7%E9%9B%AA%E5%83%8F%EF%BC%92_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "odori4-w3.jpg",
+     "credit": {
+      "author": "MIKI Yoshihito",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_snow_statues_is_building_by_Self_Defense_Force_soldiers._%284290039205%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "odori7",
+   "name": {
+    "ja": "大通会場 7〜8丁目（大雪像と屋台）",
+    "en": "Odori site, blocks 7–8 (giant sculptures and food stalls)"
+   },
+   "kind": {
+    "ja": "大雪像・飲食ブース",
+    "en": "Giant sculptures & food stalls"
+   },
+   "blurb": {
+    "ja": "大雪像が2つ並ぶ区間。2026年は8丁目に屋台がいちばん多く集まっていました。",
+    "en": "Two more giant sculptures. In 2026, block 8 had the biggest cluster of food stalls."
+   },
+   "lat": 43.05937,
+   "lng": 141.346,
+   "text": {
+    "ja": "大通会場 7〜8丁目（大雪像と屋台）\n\n12時前の早めのお昼を、8丁目の屋台で。\n\n2026年は7丁目と8丁目に大雪像があり、8丁目の大雪像には夜にプロジェクションマッピング（17:30〜20:30）が映されました。7丁目には、滑り台つきの中雪像もありました。\n\nお昼は、会場の飲食ブースで。2026年は8丁目に屋台がいちばん多く、7丁目と10丁目にもありました。8丁目の「会津の宝ブース」は毎日10:00〜21:00（最終日は20:00まで）。外で食べるので、手袋を外しても冷えないように、カイロがあると楽です。\n\n7丁目には、大通公園インフォメーションセンターとオフィシャルショップがありました（2026年）。\n\nおすすめ訪問時間：10:50〜11:50（お昼を含む）",
+    "en": "Odori site, blocks 7–8 (giant sculptures and food stalls)\n\nAn early lunch at the block 8 stalls, before noon.\n\nIn 2026 blocks 7 and 8 each had a giant sculpture, and block 8’s had projection mapping at night (17:30–20:30). Block 7 also had mid-sized sculptures with slides built in.\n\nHave lunch at the food stalls. In 2026 block 8 had the most, with more in blocks 7 and 10; the Aizu stall in block 8 was open daily 10:00–21:00 (20:00 on the last day). You eat outdoors, so a pocket warmer helps once your gloves come off.\n\nBlock 7 had the Odori Park information centre and an official shop (2026).\n\nRecommended visit time: 10:50–11:50 (including lunch)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大通公園 西8丁目",
+      "en": "Odori Park, Nishi 8-chome"
+     },
+     "lat": 43.05926,
+     "lng": 141.34523,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF8%E4%B8%81%E7%9B%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり 大通会場（公式）",
+      "en": "Snow Festival, Odori site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/odori/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場のイベントスケジュール（2026年）",
+      "en": "Odori site event schedule (2026, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/news/923.html",
+      "en": "https://www.snowfes.com/news/923.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場マップ（2026年・PDF）",
+      "en": "Odori site map (2026, PDF)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/uploads/sapporo-snow-festival_2026_map-odori.pdf",
+      "en": "https://www.snowfes.com/uploads/sapporo-snow-festival_2026_map-odori.pdf"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "8丁目のプロジェクションマッピング 17:30〜20:30、会津の宝ブース 10:00〜21:00（どちらも2026年）",
+       "en": "Projection mapping in block 8: 17:30–20:30; Aizu stall 10:00–21:00 (both 2026)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "屋台の支払いは店ごとに違います。現金を持っていくと安心です",
+       "en": "Payment varies by stall; bring some cash"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "2026年の大雪像・屋台の場所と時刻は、公式サイトのイベントスケジュールと会場マップ（2026年）で確認しました。",
+     "en": "The 2026 sculptures, stalls and times are from the official event schedule and the 2026 site map."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "odori7-w1.jpg",
+     "credit": {
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SAPPORO_SNOW_FESTIVAL_2010_-_panoramio_-_t-konno.jpg"
+     }
+    },
+    {
+     "file": "odori7-w2.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_Food_Booth.JPG"
+     }
+    },
+    {
+     "file": "odori7-w3.jpg",
+     "credit": {
+      "author": "Cesar I. Martins",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Welcome_to_Snow_Festival%21_%286814546202%29.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "odori9",
+   "name": {
+    "ja": "大通会場 9〜11丁目（市民雪像・国際雪像コンクール）",
+    "en": "Odori site, blocks 9–11 (local and international sculptures)"
+   },
+   "kind": {
+    "ja": "国際雪像コンクール・大雪像",
+    "en": "International contest & giant sculpture"
+   },
+   "blurb": {
+    "ja": "11丁目は世界のチームが雪像を競う国際広場。10丁目には大雪像。",
+    "en": "Block 11 is the international square, where teams from around the world compete. Block 10 has another giant sculpture."
+   },
+   "lat": 43.05883,
+   "lng": 141.34216,
+   "text": {
+    "ja": "大通会場 9〜11丁目（市民雪像・国際雪像コンクール）\n\n12:45ごろ、西11丁目駅から地下鉄でつどーむへ。\n\n9丁目は市民雪像、10丁目は大雪像。2026年は10丁目の大雪像で、来た人が会場のボタンを押すと始まる光と音のショー（18:00〜21:00）がありました。\n\n西の端の11丁目は「国際広場」。世界の国と地域のチームが雪像を作って競う国際雪像コンクールの会場で、2026年は10チームが出ました。2026年の制作は2月3日〜6日で、4日〜6日は作っているところを見られ、7日に表彰。同じ11丁目の雪ミク（初音ミク）の雪像は2010年から毎年デザインが変わり、2026年は18:00〜22:00に音楽にあわせたライトアップがありました。\n\n11丁目のすぐ横が地下鉄東西線の「西11丁目」駅です。\n\nおすすめ訪問時間：11:50〜12:45",
+    "en": "Odori site, blocks 9–11 (local and international sculptures)\n\nAround 12:45, take the subway from Nishi-11-chome to Tsudome.\n\nBlock 9 has more local sculptures and block 10 a giant one. In 2026 block 10’s giant sculpture had a light-and-sound show that visitors start by pressing a button (18:00–21:00).\n\nBlock 11, at the west end, is the international square: the International Snow Sculpture Contest, with teams from countries and regions around the world (10 in 2026). In 2026 the teams carved from 3 to 6 February, you could watch from the 4th to the 6th, and prizes were given on the 7th. The Snow Miku (Hatsune Miku) sculpture in the same block has a new design every year since 2010; in 2026 it was lit to music from 18:00 to 22:00.\n\nNishi-11-chome station on the Tozai subway line is right beside block 11.\n\nRecommended visit time: 11:50–12:45"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大通公園 西11丁目",
+      "en": "Odori Park, Nishi 11-chome"
+     },
+     "lat": 43.05883,
+     "lng": 141.34216,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF11%E4%B8%81%E7%9B%AE"
+    },
+    {
+     "label": {
+      "ja": "地下鉄 西11丁目駅",
+      "en": "Nishi-11-chome Station"
+     },
+     "lat": 43.05872,
+     "lng": 141.34139,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF11%E4%B8%81%E7%9B%AE%E9%A7%85"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり 大通会場（公式）",
+      "en": "Snow Festival, Odori site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/odori/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場のイベントスケジュール（2026年）",
+      "en": "Odori site event schedule (2026, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/news/923.html",
+      "en": "https://www.snowfes.com/news/923.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10丁目の光と音のショー 18:00〜21:00、11丁目の雪ミクのライトアップ 18:00〜22:00（どちらも2026年）",
+       "en": "Block 10 light-and-sound show 18:00–21:00; block 11 Snow Miku lighting 18:00–22:00 (both 2026)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "国際雪像コンクールの日程とライトアップの時刻は、公式サイトの大通会場のページとイベントスケジュール（2026年）で確認しました。",
+     "en": "The contest dates and lighting times are from the official Odori site page and the 2026 event schedule."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "odori9-w1.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Singapore_Snow_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "odori9-w2.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Macao_Snow_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "odori9-w3.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:South_Korean_Snow_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "odori9-w4.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Man_with_Bowl_Hat_Snow_Sculpture.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "tsudome",
+   "name": {
+    "ja": "つどーむ会場（雪の滑り台）",
+    "en": "Tsudome site (snow slides)"
+   },
+   "kind": {
+    "ja": "雪遊び・屋内会場",
+    "en": "Snow play & indoor hall"
+   },
+   "blurb": {
+    "ja": "チューブに乗って長い雪の坂を滑り降りる。屋内には大きな滑り台と温かい食べもの。",
+    "en": "Ride an inner tube down a long snow slope. Indoors, a giant slide and hot food."
+   },
+   "caution": {
+    "ja": "シャトルバスは現金のみ",
+    "en": "Shuttle bus: cash only"
+   },
+   "lat": 43.11576,
+   "lng": 141.37519,
+   "text": {
+    "ja": "つどーむ会場（雪の滑り台）\n\n西11丁目12:51発の東西線で大通へ行き、東豊線に乗り換えて栄町13:15着（土曜は12:50発、同じ13:15着）。栄町駅からシャトルバスで会場へ。帰りは15:20ごろのシャトルバスで栄町へ戻り、15:35発の地下鉄で大通15:48着。\n\n札幌の北東、東区（ひがしく）のスポーツ施設「つどーむ」の外と中が会場です。10:00〜16:00。2026年は、チューブに乗って滑るチューブスライダー（4歳以上・1人乗り）と2人乗りのファミリーチューブスライダー、そりで遊ぶ斜面（そりの貸し出しあり）、雪の迷路、屋内の大きな滑り台と飲食のブースなどがありました。アトラクションには帽子と手袋が要ります。混んでいると、受付が早く終わるアトラクションがあります。\n\n行き方：地下鉄東豊線（とうほうせん）の終点「栄町（さかえまち）」駅から、シャトルバスか、歩いて15分。シャトルバスは2026年、栄町駅発が9:40〜14:30、つどーむ発が12:00〜16:20で、5〜10分おき。片道200円・現金のみ（小学生以下は無料）で、ICカードは使えません。のりばは平日が栄町駅の2番出口前、土日祝が1番出口前でした。駐車場はありません。会場の中に喫煙所はありません。\n\nおすすめ訪問時間：13:30〜15:20",
+    "en": "Tsudome site (snow slides)\n\nTake the 12:51 Tozai line from Nishi-11-chome to Odori and change to the Toho line, reaching Sakaemachi at 13:15 (12:50 on Saturdays, same arrival). Shuttle bus to the site. Come back on a shuttle around 15:20 and the 15:35 subway, reaching Odori at 15:48.\n\nThe site is in and around Tsudome, a sports dome in Higashi ward, north-east Sapporo. Open 10:00–16:00. In 2026 there were tube sliders (age 4 and up, one rider) and two-person family tube sliders, a sledging slope (sledges to borrow), a snow maze, and a giant slide and food stalls indoors. You need a hat and gloves for the rides. When it is busy, some rides stop taking people early.\n\nGetting there: from Sakaemachi, the last station on the Toho subway line, take the shuttle bus or walk 15 minutes. In 2026 shuttles left Sakaemachi from 9:40 to 14:30 and Tsudome from 12:00 to 16:20, every 5–10 minutes. ¥200 one way, cash only (free for primary-school children and younger); IC cards are not accepted. The stop was outside exit 2 on weekdays and exit 1 at weekends and on the holiday. There is no car park, and no smoking area on site.\n\nRecommended visit time: 13:30–15:20"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "つどーむ",
+      "en": "Tsudome"
+     },
+     "lat": 43.11576,
+     "lng": 141.37519,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%A9%E3%83%BC%E3%82%80%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%9D%B1%E5%8C%BA%E6%A0%84%E7%94%BA885-1"
+    },
+    {
+     "label": {
+      "ja": "地下鉄 栄町駅",
+      "en": "Sakaemachi Station"
+     },
+     "lat": 43.113,
+     "lng": 141.36713,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%A0%84%E7%94%BA%E9%A7%85%20%E6%9C%AD%E5%B9%8C"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり つどーむ会場（公式）",
+      "en": "Snow Festival, Tsudome site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/tsudome/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    },
+    {
+     "kind": "timetable",
+     "label": {
+      "ja": "つどーむ会場のシャトルバス（2026年）",
+      "en": "Tsudome shuttle bus (2026, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/news/842.html",
+      "en": "https://www.snowfes.com/news/842.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "札幌市交通局 乗車料金",
+      "en": "Sapporo subway fares (city website)"
+     },
+     "url": {
+      "ja": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html",
+      "en": "https://www.city.sapporo.jp/st/s107/77494.html"
+     }
+    }
+   ],
+   "notices": [
+    {
+     "head": {
+      "ja": "土日祝のチューブスライダーは整理券",
+      "en": "Tube slider: numbered tickets at weekends"
+     },
+     "text": {
+      "ja": "2026年は土日祝、チューブスライダーの整理券が10時から1,500枚、12時から500枚配られました（先着300人は列に並ぶ）。午後に着くと、整理券がなくなっていることがあります。土日祝に滑りたい人は、朝いちばん（栄町駅9:40の最初のシャトルバス）につどーむへ行き、大通会場は「夕方から」のコースで回るのがおすすめです。",
+      "en": "In 2026, numbered tickets for the tube slider were handed out at weekends and on the holiday: 1,500 from 10:00 and 500 from 12:00 (the first 300 people queue instead). Arrive in the afternoon and they may be gone. If you want to ride at a weekend, go to Tsudome first thing (the first shuttle leaves Sakaemachi at 9:40) and see the Odori site later with the “From late afternoon” course."
+     },
+     "from": null,
+     "to": "2027-02-11",
+     "url": "https://www.snowfes.com/sites/tsudome/"
+    }
+   ],
+   "info": {
+    "rows": [
+     {
+      "kind": "train",
+      "text": {
+       "ja": "行き 西11丁目12:51→（大通で乗り換え）→栄町13:15、290円。帰り 栄町15:35→大通15:48、290円",
+       "en": "Out: Nishi-11-chome 12:51 → (change at Odori) → Sakaemachi 13:15, ¥290. Back: Sakaemachi 15:35 → Odori 15:48, ¥290"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "10:00〜16:00",
+       "en": "10:00–16:00"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "bus",
+      "text": {
+       "ja": "シャトルバス 栄町駅発9:40〜14:30、つどーむ発12:00〜16:20、5〜10分おき。片道200円・現金のみ（2026年）",
+       "en": "Shuttle: from Sakaemachi 9:40–14:30, from Tsudome 12:00–16:20, every 5–10 min. ¥200 one way, cash only (2026)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "地下鉄 大通→栄町 13〜14分・290円（東豊線）",
+       "en": "Subway Odori → Sakaemachi, 13–14 min, ¥290 (Toho line)"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": true,
+    "tip": {
+     "ja": "会場とシャトルバスは公式サイト（つどーむ会場・シャトルバスのご案内。どちらも2026年の内容）、地下鉄は乗換案内（2026年12月8日・12日のダイヤ）で確認しました。",
+     "en": "Site and shuttle details are from the official site (2026 information); subway times from a route planner for 8 and 12 December 2026."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "tsudome-w1.jpg",
+     "credit": {
+      "author": "禁樹なずな",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:71th_Sapporo_Snow_Festival_Tube_Sliders.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "tvtower",
+   "name": {
+    "ja": "さっぽろテレビ塔（展望台）",
+    "en": "Sapporo TV Tower (observation deck)"
+   },
+   "kind": {
+    "ja": "展望台",
+    "en": "Observation deck"
+   },
+   "blurb": {
+    "ja": "地上90mから、会場を端から端まで。日の入りの前に上がると、雪像に明かりがつくところまで見られます。",
+    "en": "The whole site end to end from 90 m up. Go up before sunset and watch the sculptures light up."
+   },
+   "lat": 43.06111,
+   "lng": 141.35645,
+   "text": {
+    "ja": "さっぽろテレビ塔（展望台）\n\n大通駅から地上に出て、テレビ塔へ。日の入りの少し前に展望台へ上がります。\n\n大通公園の東の端に立つテレビ塔の展望台（地上90m）からは、西へまっすぐ延びる会場を奥まで見渡せます。9:00〜22:00（最終入場21:50）、大人1,200円・小中学生600円。\n\n2月の日の入りは16:50（4日）〜17:00（11日）。その少し前に上がると、空の色が変わって雪像が照らされていくところを、暖かいガラスの内側から見られます。\n\n昼にも上がるなら、昼と夜に1回ずつ上がれる「昼・夜チケット」（大人1,700円、買った日から3日間有効）が得です。雪まつりの間は、上がるのに待つことがあります（テレビ塔のよくある質問）。荷物は預かってもらえません。\n\nおすすめ訪問時間：16:00〜16:55（日の入り16:50〜17:00）",
+    "en": "Sapporo TV Tower (observation deck)\n\nUp from Odori Station to the TV Tower, and onto the deck a little before sunset.\n\nThe TV Tower stands at the east end of Odori Park. From its observation deck, 90 m up, you can see the whole site stretching west. Open 9:00–22:00 (last entry 21:50); adults ¥1,200, school children ¥600.\n\nSunset in February is 16:50 (on the 4th) to 17:00 (on the 11th). Go up a little before that and watch the sky change and the sculptures light up, from the warm side of the glass.\n\nIf you also want to go up by day, the day-and-night ticket (adults ¥1,700, valid for three days from purchase) lets you go up once each. There can be a wait to go up during the festival (TV Tower FAQ), and the tower does not keep bags.\n\nRecommended visit time: 16:00–16:55 (sunset 16:50–17:00)"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "さっぽろテレビ塔",
+      "en": "Sapporo TV Tower"
+     },
+     "lat": 43.06111,
+     "lng": 141.35645,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろテレビ塔（料金・営業時間）",
+      "en": "Sapporo TV Tower (hours and prices)"
+     },
+     "url": {
+      "ja": "https://www.tv-tower.co.jp/pricetime.html",
+      "en": "https://www.tv-tower.co.jp/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "9:00〜22:00（展望最終入場21:50）",
+       "en": "9:00–22:00 (last entry 21:50)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "大人（高校生以上）1,200円、小中学生600円。昼・夜チケット 大人1,700円・小中学生800円（3日間有効）",
+       "en": "Adults (high school and up) ¥1,200, school children ¥600. Day-and-night ticket ¥1,700 / ¥800 (valid three days)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "walk",
+      "text": {
+       "ja": "地下鉄「大通」駅から地上へ出てすぐ",
+       "en": "Right above Odori subway station"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時間・料金・待ち時間・荷物のことはテレビ塔の公式サイト、日の入りは国立天文台（札幌、2027年2月）で確認しました。",
+     "en": "Hours, prices, waits and bags are from the TV Tower’s website; sunset times from the National Astronomical Observatory of Japan (Sapporo, February 2027)."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "tvtower-w1.jpg",
+     "credit": {
+      "author": "Nkns",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Odori_Park.jpg"
+     }
+    },
+    {
+     "file": "tvtower-w2.jpg",
+     "credit": {
+      "author": "Chiranthi W.",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Winter_Night-_Sapporo_TV_Tower.JPG"
+     }
+    },
+    {
+     "file": "tvtower-w3.jpg",
+     "credit": {
+      "author": "U.S. Navy (Marc Rockwell-Pate)",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy_060209-N-7526R-205_Illuminated_trees_and_ice_sculptures_line_the_streets_leading_up_to_Sapporo%27s_TV_Tower_during_the_Sapporo_Ice_Festival.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "odorinight",
+   "name": {
+    "ja": "夜の大通会場（プロジェクションマッピング）",
+    "en": "Odori site by night (projection mapping)"
+   },
+   "kind": {
+    "ja": "ライトアップ・映像",
+    "en": "Lighting & projection mapping"
+   },
+   "blurb": {
+    "ja": "暗くなると、大雪像が光と映像のスクリーンに。昼に見た雪像が、まるで別のものに見えます。",
+    "en": "After dark the giant sculptures become screens for light and moving images, and look nothing like they did by day."
+   },
+   "lat": 43.0597,
+   "lng": 141.34831,
+   "text": {
+    "ja": "夜の大通会場（プロジェクションマッピング）\n\n17:30の5丁目のプロジェクションマッピング（2026年の時刻）に合わせて、北側の通路を西へ。8丁目でも1回見て、南側の通路で駅前通まで戻ります。\n\n2026年は、5丁目の大雪像のプロジェクションマッピングが17:30〜21:45、8丁目が17:30〜20:30（どちらも毎日）。10丁目の大雪像では18:00〜21:00に来た人がボタンを押すと始まる光と音のショー、11丁目の雪ミクの雪像では18:00〜22:00に音楽にあわせたライトアップがありました。時刻と中身は毎年変わるので、公式サイトのイベントスケジュールで確かめてください。\n\n夜は人が多く、雪像の前は立ち止まって見る人で詰まります。北側の通路を西へ歩いて（2026年は一方通行）、5丁目と8丁目で1回ずつ見て、南側の通路で駅前通まで戻るのが無理のない回り方です。足もとは昼より凍っています。\n\n冷えたら、会場の休憩所か、大通駅の地下で温まって。\n\nおすすめ訪問時間：17:00〜18:30",
+    "en": "Odori site by night (projection mapping)\n\nWalk west along the north path for the 17:30 projection mapping in block 5 (2026 time). Watch block 8 too, then come back along the south path to Ekimae-dori.\n\nIn 2026, projection mapping on the giant sculpture in block 5 ran 17:30–21:45 and in block 8 17:30–20:30, every day. Block 10’s giant sculpture had a light-and-sound show you start with a button (18:00–21:00), and the Snow Miku sculpture in block 11 was lit to music (18:00–22:00). Times and content change every year, so check the official event schedule.\n\nEvenings are crowded, and people stop in front of each sculpture to watch. An easy way round: walk west on the north path (one-way in 2026), watch one show each in blocks 5 and 8, then come back along the south path to Ekimae-dori. The ground is icier than by day.\n\nWhen you get cold, warm up in one of the site’s rest areas or the underground mall beneath Odori Station.\n\nRecommended visit time: 17:00–18:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "大通公園 西5丁目",
+      "en": "Odori Park, Nishi 5-chome"
+     },
+     "lat": 43.05992,
+     "lng": 141.34984,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF5%E4%B8%81%E7%9B%AE"
+    },
+    {
+     "label": {
+      "ja": "大通公園 西8丁目",
+      "en": "Odori Park, Nishi 8-chome"
+     },
+     "lat": 43.05926,
+     "lng": 141.34523,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92%20%E8%A5%BF8%E4%B8%81%E7%9B%AE"
+    }
+   ],
+   "links": [
+    {
+     "kind": "info",
+     "label": {
+      "ja": "大通会場のイベントスケジュール（2026年）",
+      "en": "Odori site event schedule (2026, Japanese)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/news/923.html",
+      "en": "https://www.snowfes.com/news/923.html"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり 大通会場（公式）",
+      "en": "Snow Festival, Odori site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/odori/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "プロジェクションマッピング 5丁目17:30〜21:45、8丁目17:30〜20:30。会場のライトアップは22:00まで（2026年）",
+       "en": "Projection mapping: block 5 17:30–21:45, block 8 17:30–20:30. Site lit until 22:00 (2026)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "時刻は公式サイトのイベントスケジュール（2026年）、一方通行と22時の消灯は公式の会場マップ（2026年）で確認しました。",
+     "en": "Times are from the official 2026 event schedule; the one-way paths and 22:00 lights-out from the official 2026 site map."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "odorinight-w1.jpg",
+     "credit": {
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC67%E5%9B%9E%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%88The_67th_Sapporo_Snow_Festival%EF%BC%89_-_panoramio_%282%29.jpg"
+     }
+    },
+    {
+     "file": "odorinight-w2.jpg",
+     "credit": {
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC65%E5%9B%9E%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%88SAPPORO_SNOW_FESTIVAL_65th%EF%BC%89_-_panoramio_%282%29.jpg"
+     }
+    },
+    {
+     "file": "odorinight-w3.jpg",
+     "credit": {
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC65%E5%9B%9E%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%88SAPPORO_SNOW_FESTIVAL_65th%EF%BC%89_-_panoramio.jpg"
+     }
+    },
+    {
+     "file": "odorinight-w4.jpg",
+     "credit": {
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SAPPORO_SNOW_FESTIVAL_2010_-_panoramio_-_t-konno_%282%29.jpg"
+     }
+    },
+    {
+     "file": "odorinight-w5.jpg",
+     "credit": {
+      "author": "Materialscientist",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SapporoFestival6.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "susukino",
+   "name": {
+    "ja": "すすきの会場（氷像）",
+    "en": "Susukino site (ice sculptures)"
+   },
+   "kind": {
+    "ja": "氷像",
+    "en": "Ice sculptures"
+   },
+   "blurb": {
+    "ja": "繁華街のネオンの下に、透きとおった氷の彫刻。魚を閉じこめた氷も。",
+    "en": "Clear ice carvings under the neon of the nightlife district, including blocks of ice with fish frozen inside."
+   },
+   "lat": 43.0544,
+   "lng": 141.353,
+   "text": {
+    "ja": "すすきの会場（氷像）\n\n駅前通を南へ10分。\n\nすすきのの駅前通、南4条から南6条までが会場です。2026年は「すすきのアイスワールド」として氷像が60基。中に魚を閉じこめた氷や、氷彫刻コンクールの作品が並びました。ライトアップは23:00まで（最終日は22:00まで）。\n\n2026年は、車道が歩行者天国になる時間（平日15:00〜23:00、土日10:00〜23:00、最終日10:00〜22:00）に、氷像のすぐそばまで行けました。それ以外の時間は歩道から見ます。\n\n氷像は、司厨士協会や北海道氷彫刻会に入っている調理師など約200人が、会期前の丸3日間、夜に作ります（公式サイトのよくある質問）。会期前に札幌に着く人は、作っているところを見られます。\n\n大通会場からは、駅前通を南へ歩いて10分ほど。地下鉄南北線「すすきの」駅の上です。\n\nおすすめ訪問時間：18:45〜19:30",
+    "en": "Susukino site (ice sculptures)\n\nTen minutes south along Ekimae-dori.\n\nThe site runs along Ekimae-dori in Susukino, from Minami 4-jo to Minami 6-jo. In 2026 the “Susukino Ice World” had 60 ice sculptures, including blocks with fish frozen inside and pieces from the ice-carving contest. Lit until 23:00 (22:00 on the last day).\n\nIn 2026 the road was closed to traffic at set times (weekdays 15:00–23:00, weekends 10:00–23:00, last day 10:00–22:00), so you could walk right up to the ice. At other times you see them from the pavement.\n\nThe ice sculptures are carved at night over the three full days before opening by about 200 chefs and members of Hokkaido’s ice-carving society (official FAQ). Arrive before the festival and you can watch.\n\nFrom the Odori site, walk south along Ekimae-dori for about 10 minutes. Susukino station on the Namboku subway line is underneath.\n\nRecommended visit time: 18:45–19:30"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "すすきの会場（駅前通 南4〜6条）",
+      "en": "Susukino site (Ekimae-dori, Minami 4–6)"
+     },
+     "lat": 43.0544,
+     "lng": 141.353,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E4%BA%A4%E5%B7%AE%E7%82%B9"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "さっぽろ雪まつり すすきの会場（公式）",
+      "en": "Snow Festival, Susukino site (official)"
+     },
+     "url": {
+      "ja": "https://www.snowfes.com/sites/susukino/",
+      "en": "https://www.snowfes.com/en/"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "season",
+      "text": {
+       "ja": "2027年2月4日（木）〜11日（木・祝）。入場無料",
+       "en": "4–11 February 2027. Free"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ライトアップ 23:00まで（最終日は22:00まで）",
+       "en": "Lit until 23:00 (22:00 on the last day)"
+      },
+      "until": "2027-02-11",
+      "from": null
+     },
+     {
+      "kind": "walk",
+      "text": {
+       "ja": "歩行者天国（2026年）平日15:00〜23:00、土日10:00〜23:00、最終日10:00〜22:00",
+       "en": "Road closed to traffic (2026): weekdays 15:00–23:00, weekends 10:00–23:00, last day 10:00–22:00"
+      },
+      "until": "2027-02-11",
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "会場・氷像の数・歩行者天国は公式サイトのすすきの会場のページ（2026年の内容）、ライトアップと制作のことは公式サイトのよくある質問で確認しました。",
+     "en": "Site, number of sculptures and road-closure times are from the official Susukino site page (2026 information); lighting and carving from the official FAQ."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "susukino-w1.jpg",
+     "credit": {
+      "author": "David McKelvey",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC30%E5%9B%9E_%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE_%E6%B0%B7%E3%81%AE%E7%A5%AD%E5%85%B8_%284449683054%29.jpg"
+     }
+    },
+    {
+     "file": "susukino-w2.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Phoenix_Ice_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "susukino-w3.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blue_Dragon_Ice_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "susukino-w4.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sushizanmai_Ice_Block_Sculpture.JPG"
+     }
+    },
+    {
+     "file": "susukino-w5.jpg",
+     "credit": {
+      "author": "Ominae",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Monkey_%26_Ramen_Ice_Sculpture.JPG"
+     }
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "id": "yuhan",
+   "name": {
+    "ja": "すすきので晩ごはん",
+    "en": "Dinner in Susukino"
+   },
+   "kind": {
+    "ja": "晩ごはん",
+    "en": "Dinner"
+   },
+   "blurb": {
+    "ja": "味噌ラーメン、ジンギスカン、海鮮。雪まつりの夜は混みやすいので、行きたい店は予約を。",
+    "en": "Miso ramen, grilled lamb, seafood. Festival nights get busy, so book the place you want."
+   },
+   "caution": {
+    "ja": "現金だけの店があります",
+    "en": "Some places take cash only"
+   },
+   "lat": 43.05513,
+   "lng": 141.35262,
+   "text": {
+    "ja": "すすきので晩ごはん\n\n氷像を見たら、そのまますすきので晩ごはん。雪まつりの夜は混みやすいので、行きたい店があるなら予約を。\n\n会場の北の端、南4条西4丁目の「ココノ ススキノ」は、3階（フード＆アミューズメント）が11:00〜23:00、4階（ダイニング＆バー）が11:00〜24:00。地下の食料品とスーパーは21:00まで。\n\n味噌ラーメンなら、南5条西3丁目の「元祖さっぽろラーメン横丁」。細い路地に小さな店が並びます。店ごとの時間は店で確かめてください。ジンギスカン（羊肉の焼き肉）やスープカレーの店も、この一帯にそろいます。\n\n帰りは、地下鉄南北線「すすきの」駅から「大通」駅まで2分、札幌駅のある「さっぽろ」駅まで4分（どちらも210円）。さっぽろ行きの最終は0:14発です。\n\nおすすめ訪問時間：19:30〜21:00",
+    "en": "Dinner in Susukino\n\nAfter the ice, stay in Susukino for dinner. Festival nights get busy, so book if you have somewhere in mind.\n\nAt the north end of the site, at Minami 4-jo Nishi 4-chome, the Cocono Susukino building has restaurants on the 3rd floor (food and amusement, 11:00–23:00) and 4th floor (dining and bars, 11:00–24:00). The basement food floor and supermarket close at 21:00.\n\nFor miso ramen, try Ganso Sapporo Ramen Yokocho at Minami 5-jo Nishi 3-chome, a narrow alley of small shops; hours vary by shop. Jingisukan (grilled lamb) and soup curry are all around these blocks too.\n\nTo get back, Susukino station on the Namboku line is 2 minutes from Odori and 4 from Sapporo (both ¥210). The last train to Sapporo leaves at 0:14.\n\nRecommended visit time: 19:30–21:00"
+   },
+   "gmaps": [
+    {
+     "label": {
+      "ja": "ココノ ススキノ",
+      "en": "Cocono Susukino"
+     },
+     "lat": 43.05513,
+     "lng": 141.35262,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%82%B3%E3%83%8E%20%E3%82%B9%E3%82%B9%E3%82%AD%E3%83%8E"
+    },
+    {
+     "label": {
+      "ja": "元祖さっぽろラーメン横丁",
+      "en": "Ganso Sapporo Ramen Yokocho"
+     },
+     "lat": 43.05463,
+     "lng": 141.35433,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81"
+    }
+   ],
+   "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "ココノ ススキノ（営業時間）",
+      "en": "Cocono Susukino (hours, Japanese)"
+     },
+     "url": {
+      "ja": "https://cocono-susukino.jp/facility/detail/2",
+      "en": "https://cocono-susukino.jp/facility/detail/2"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "札幌市交通局 乗車料金",
+      "en": "Sapporo subway fares (city website)"
+     },
+     "url": {
+      "ja": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html",
+      "en": "https://www.city.sapporo.jp/st/s107/77494.html"
+     }
+    }
+   ],
+   "notices": [],
+   "info": {
+    "rows": [
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "ココノ ススキノ 3階11:00〜23:00、4階11:00〜24:00（店によって違います）",
+       "en": "Cocono Susukino: 3F 11:00–23:00, 4F 11:00–24:00 (varies by shop)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "すすきの→さっぽろ 4分・210円（地下鉄南北線）。最終0:14発",
+       "en": "Susukino → Sapporo, 4 min, ¥210 (Namboku line). Last train 0:14"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "横丁の小さな店は現金だけのことがあります",
+       "en": "Small shops in the alley may take cash only"
+      },
+      "until": null,
+      "from": null
+     }
+    ],
+    "cash": false,
+    "tip": {
+     "ja": "ココノ ススキノの時間は公式サイト、地下鉄は乗換案内（2026年12月8日のダイヤ）で確認しました。ラーメン横丁の店の時間は、店で確かめてください。",
+     "en": "Cocono Susukino hours are from its website; subway times from a route planner for 8 December 2026. Check the ramen shops’ hours at the door."
+    },
+    "checked": "2026-12-05"
+   },
+   "photos": [
+    {
+     "file": "yuhan-w1.jpg",
+     "credit": {
+      "author": "lumoplank",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_-_Sapporo7197.jpg"
+     }
+    },
+    {
+     "file": "yuhan-w2.jpg",
+     "credit": {
+      "author": "Chatama",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Spectaculars_of_Susukino-Sapporo.jpg"
+     }
+    },
+    {
+     "file": "yuhan-w3.jpg",
+     "credit": {
+      "author": "アルトクール",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Ramen-Yokocho_North_exit.JPG"
+     }
+    },
+    {
+     "file": "yuhan-w4.jpg",
+     "credit": {
+      "author": "Yamaguchi Yoshiaki from Japan",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%91%B3%E5%99%8C%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3_%282309860931%29.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "focus": {
+  "first": 1,
+  "last": 9,
+  "skip": [
+   5
+  ]
+ }
+}

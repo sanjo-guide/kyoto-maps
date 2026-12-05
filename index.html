@@ -90,9 +90,9 @@
   .season-note { color: var(--muted); font-size: 14px; margin: 18px 0 0; }
   .panel .group:first-of-type { padding-top: 22px; }
   .tag.s { left: auto; right: 12px; color: #fff; }
-  .tag.sp { background: #B24A72; } .tag.su { background: #2F7A58; } .tag.au { background: #B5561F; }
-  .group.seas.sp .en { color: #B24A72; } .group.seas.su .en { color: #2F7A58; } .group.seas.au .en { color: #B5561F; }
-  @media (prefers-color-scheme: dark) { .tag.s { color: #fff; } .group.seas.sp .en { color: #E59AB8; } .group.seas.su .en { color: #7FCDA6; } .group.seas.au .en { color: #EBA06E; } }
+  .tag.sp { background: #B24A72; } .tag.su { background: #2F7A58; } .tag.au { background: #B5561F; } .tag.wi { background: #3B6A96; }
+  .group.seas.sp .en { color: #B24A72; } .group.seas.su .en { color: #2F7A58; } .group.seas.au .en { color: #B5561F; } .group.seas.wi .en { color: #3B6A96; }
+  @media (prefers-color-scheme: dark) { .tag.s { color: #fff; } .group.seas.sp .en { color: #E59AB8; } .group.seas.su .en { color: #7FCDA6; } .group.seas.au .en { color: #EBA06E; } .group.seas.wi .en { color: #8FB8DE; } }
   .card p.when { margin: 6px 0 0; font-size: 13.5px; font-weight: 700; color: var(--ink); }
 
   /* 地域（季節）のボタン。押すと、その地域のマップだけを出す */
@@ -203,7 +203,7 @@
 
   <div class="tabs" role="tablist" aria-label="マップの種類 / Map type">
     <button type="button" role="tab" id="tab-year" aria-controls="panel-year" aria-selected="true" data-tab="year"><span data-ja="いつでも行ける" data-en="Any time of year">いつでも行ける</span><b>93</b></button>
-    <button type="button" role="tab" id="tab-season" aria-controls="panel-season" aria-selected="false" data-tab="season"><span data-ja="季節限定（桜・紅葉など）" data-en="Seasonal (cherry, maples…)">季節限定（桜・紅葉など）</span><b>13</b></button>
+    <button type="button" role="tab" id="tab-season" aria-controls="panel-season" aria-selected="false" data-tab="season"><span data-ja="季節限定（桜・紅葉・雪など）" data-en="Seasonal (cherry, maples, snow…)">季節限定（桜・紅葉・雪など）</span><b>14</b></button>
   </div>
   <p class="now" id="now" hidden><a href="#season"></a></p>
 
@@ -747,6 +747,7 @@
         </a>
       </li>
     </ul>
+    <p class="seas-links"><span data-ja="この地域の季節限定マップ" data-en="Seasonal maps here">この地域の季節限定マップ</span><a href="yukimatsuri/" data-ja="さっぽろ雪まつり（2月）" data-en="Sapporo Snow Festival (Feb)">さっぽろ雪まつり（2月）</a></p>
     <p class="seas-links pass-links"><span data-ja="JRのパスで行くなら" data-en="By rail pass">JRのパスで行くなら</span><a href="passes/#hokkaido-rail" data-ja="北海道レールパス" data-en="Hokkaido Rail Pass">北海道レールパス</a><a href="passes/#sapporo-furano" data-ja="札幌・富良野エリアパス" data-en="Sapporo-Furano Area Pass">札幌・富良野エリアパス</a><a href="passes/#sapporo-noboribetsu" data-ja="札幌・登別エリアパス" data-en="Sapporo-Noboribetsu Area Pass">札幌・登別エリアパス</a><a href="passes/#east-south-hokkaido" data-ja="JR東日本・南北海道レールパス" data-en="JR East-South Hokkaido Rail Pass">JR東日本・南北海道レールパス</a></p>
   </section>
   <section class="group region" id="r-hokuriku" aria-labelledby="h-hokuriku">
@@ -1369,6 +1370,7 @@
     <a href="#h-spring" data-ja="春・桜" data-en="Spring">春・桜</a>
     <a href="#h-summer" data-ja="夏・高原" data-en="Summer">夏・高原</a>
     <a href="#h-autumn" data-ja="秋・紅葉" data-en="Autumn">秋・紅葉</a>
+    <a href="#h-winter" data-ja="冬・雪" data-en="Winter">冬・雪</a>
   </nav>
     <p class="season-note" data-ja="行く時期が決まっているマップです。見ごろやライトアップの日程は年によって変わるので、お出かけ前に確かめてください。" data-en="These maps are for one season only. Peak dates and illumination schedules change every year, so check before you go.">行く時期が決まっているマップです。見ごろやライトアップの日程は年によって変わるので、お出かけ前に確かめてください。</p>
   <section class="group route seas sp" aria-labelledby="h-spring">
@@ -1552,6 +1554,27 @@
       </li>
     </ul>
   </section>
+  <section class="group route seas wi" aria-labelledby="h-winter">
+    <div class="group-head">
+      <h2 id="h-winter" data-ja="冬・雪のマップ" data-en="Winter: snow">冬・雪のマップ</h2>
+      <span class="en">Winter</span>
+    </div>
+    <p class="group-note" data-ja="雪まつりなど、冬の決まった時期だけおすすめするマップです。" data-en="Recommended only for a set time in winter, such as the Snow Festival.">雪まつりなど、冬の決まった時期だけおすすめするマップです。</p>
+    <ul class="cards">
+      <li>
+        <a class="card" href="yukimatsuri/">
+          <figure><img src="images/yukimatsuri/odorinight-w1.jpg" alt="" width="1600" height="1067" decoding="async"><span class="tag" data-ja="1日ルート" data-en="1-day route">1日ルート</span><span class="tag s wi" data-ja="冬・雪" data-en="Winter">冬・雪</span></figure>
+          <div class="card-body">
+            <h3 data-ja="さっぽろ雪まつり" data-en="Sapporo Snow Festival">さっぽろ雪まつり</h3>
+            <span class="alt" data-ja="Sapporo Snow Festival" data-en="さっぽろ雪まつり">Sapporo Snow Festival</span>
+            <p data-ja="大通公園に並ぶ大雪像を昼に、プロジェクションマッピングを夜に。テレビ塔から明かりのつく会場を見下ろして、すすきのの氷像と晩ごはんまで。" data-en="The giant snow sculptures of Odori Park by day and lit with projection mapping after dark. Watch the site light up from the TV Tower, then finish with the Susukino ice sculptures and dinner.">大通公園に並ぶ大雪像を昼に、プロジェクションマッピングを夜に。テレビ塔から明かりのつく会場を見下ろして、すすきのの氷像と晩ごはんまで。</p>
+            <p class="when" data-ja="会期中だけ（2027年は2/4〜2/11）" data-en="Festival days only (4–11 Feb in 2027)">会期中だけ（2027年は2/4〜2/11）</p>
+            <p class="meta"><span data-ja="9か所（2コース）" data-en="9 spots (2 courses)">9か所（2コース）</span><span class="go">VIEW →</span></p>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </section>
   </div>
 
   <footer class="foot">
@@ -1607,6 +1630,6 @@
 
 <div class="regbar" id="regbar" hidden><button type="button" id="regopen"><span class="lbl" id="reglbl"></span><span class="chg" id="regchg"></span></button></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-h"><div class="sheet-in"><p class="sheet-h" id="sheet-h"></p><div id="sheet-list"></div><button type="button" class="sheet-close" id="sheet-close" data-ja="閉じる" data-en="Close">閉じる</button></div></div>
-<script src="assets/top.js?v=3"></script>
+<script src="assets/top.js?v=4"></script>
 </body>
 </html>

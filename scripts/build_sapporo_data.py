@@ -222,19 +222,19 @@ def susukino_spot(photos, time, ja_first, en_first):
             "大通の南、南4条から南7条あたりに広がる繁華街です。交差点のニッカウヰスキーの看板が目印で、夜はこの一帯が明るくなります。\n\n"
             "札幌の味噌ラーメンは、この近くの「元祖さっぽろラーメン横丁」（南5条西3丁目）に17軒ほどが並んでいます。路地の幅は人がすれ違うくらいで、どの店も数席から十数席。ジンギスカン（羊肉の焼き肉）、スープカレー、海鮮、北海道の日本酒とワインも、この一帯にそろいます。\n\n"
             "このマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針で、横丁の多くの店に公式サイトがないため）。横丁は入口から見て、空いている店に入るのがふつうです。\n\n"
-            "地下鉄南北線「すすきの」駅から札幌駅までは11分・210円、終電は0時すぎまであります。大通までは歩いて10分ほど。冬は地下街を通って帰れます。\n\n"
+            "地下鉄南北線「すすきの」駅から札幌駅（さっぽろ駅）までは4分・210円、終電は0時すぎまであります。大通までは歩いて10分ほど。冬は地下街を通って帰れます。\n\n"
             "2月4日〜11日の雪まつりのときは、駅前通に氷像が並ぶ「すすきの会場」になり、とても混みます。",
             en_first + "\n\n"
             "The nightlife district spreads south of Odori, roughly between Minami 4-jo and Minami 7-jo. The Nikka whisky sign at the crossing is the landmark, and the whole area lights up after dark.\n\n"
             "Sapporo’s miso ramen has its own lane here: Ganso Sapporo Ramen Yokocho at Minami 5-jo Nishi 3-chome, with some seventeen shops. The alley is barely wide enough for two people to pass, and each shop seats a handful. Jingisukan (grilled lamb), soup curry, seafood and Hokkaido sake and wine are all in these blocks.\n\n"
             "No individual restaurants are named on this map: it only names places whose hours could be checked on an official site, and most of the shops in the alley have none. In the alley, people simply look in and take whichever shop has a seat.\n\n"
-            "From Susukino station on the Namboku subway line, Sapporo Station is 11 minutes and ¥210, with the last trains after midnight. Odori is about a ten-minute walk, or underground in winter.\n\n"
+            "From Susukino station on the Namboku subway line, Sapporo Station is 4 minutes and ¥210, with the last trains after midnight. Odori is about a ten-minute walk, or underground in winter.\n\n"
             "During the Snow Festival, 4–11 February, the Ekimae-dori avenue here becomes the Susukino site, lined with ice sculptures, and gets very crowded."),
         gmaps=[gm("すすきの交差点", "Susukino crossing", 43.05533, 141.35322, "すすきの交差点"),
                gm("元祖さっぽろラーメン横丁", "Ganso Sapporo Ramen Yokocho", 43.05472, 141.35250, "元祖さっぽろラーメン横丁")],
         links=[L_SUBWAY, link("info", "さっぽろ雪まつり すすきの会場", "Snow Festival, Susukino site", U["snowfes"])],
         notices=[N_SNOWFES, N_IC],
-        rows=[row("train", "すすきの 21:36 → 札幌 21:47（地下鉄南北線、11分・210円）", "Susukino 21:36 → Sapporo 21:47 (Namboku line, 11 min, ¥210)"),
+        rows=[row("train", "すすきの 21:36 → さっぽろ 21:40（地下鉄南北線、4分・210円）", "Susukino 21:36 → Sapporo 21:40 (Namboku line, 4 min, ¥210)"),
               row("walk", "大通まで徒歩約10分（冬は地下街が使えます）", "About 10 minutes’ walk to Odori, or underground in winter"),
               row("pay", "横丁の小さな店は現金だけのことがあります", "The small shops in the alley may take cash only"),
               row("season", "すすきの会場（氷像）2027年2月4日〜11日", "Susukino site (ice sculptures): 4–11 February 2027", until="2027-02-11")],
@@ -260,7 +260,7 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
      "本日のライトアップ 16:00〜24:00。2026年12月23日〜25日は営業時間延長のお知らせ。時計台との共通入場券の案内あり（金額はこのページには出ていない）"),
     ("2026 さっぽろホワイトイルミネーション 公式ガイドブック（札幌市の観光サイト）", U["illum_pdf"],
      "開催期間 2026年11月20日〜2027年3月14日。大通会場は12月25日（金）まで、点灯16:30〜22:00（12月23日〜25日は24時まで）。駅前通会場は2月11日まで、赤れんがエリア会場・札幌北3条広場（アカプラ）会場は3月14日まで。入場無料。ミュンヘン・クリスマス市 in Sapporo は大通公園（大通西2丁目）、2026年11月20日〜12月25日、11:00〜21:00"),
-    ("第78回さっぽろ雪まつり 公式サイト", U["snowfes"],
+    ("第77回さっぽろ雪まつり 公式サイト", U["snowfes"],
      "2027年の開催期間は大通会場・つどーむ会場・すすきの会場いずれも2027年2月4日（木）〜2月11日（木・祝）。詳しい情報は順次更新予定"),
     ("札幌二条市場 店舗情報（公式）", U["nijo_about"],
      "営業時間（店舗により異なります）朝7時頃〜夜17時頃、年中無休。所在地 中央区南3条東1〜2丁目。狸小路商店街（1丁目）から徒歩約1分。「125年以上の歴史を持つ、札幌市民の台所」「朝は8時から夕方6時ころまで」という紹介文もある"),
@@ -281,7 +281,7 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("中島公園 → 大通 平日", q("中島公園", "大通", "2026/12/03", "15:25"),
      "地下鉄南北線で2駅（すすきのの次）。210円"),
     ("すすきの → 札幌 夜", q("すすきの", "札幌", "2026/12/03", "21:30"),
-     "21:36→21:47（11分、210円）、21:44→21:55"),
+     "地下鉄 すすきの21:36→さっぽろ21:40（4分、210円）。前は JR札幌駅までの乗り換え・歩きを含む21:47着を書いていたので直した（2026-12-06）"),
     ("赤れんがイルミネーション2026-2027（公式のお知らせ）", U["akarenga_illum"],
      "期間 2026年11月20日（金）〜2027年2月28日（日）。点灯時間 16:30〜22:00（期間中、日没時間等に合わせて点灯時刻を変更する場合あり）。イルミネーションの観覧は無料"),
     ("北海道庁旧本庁舎 施設案内（公式）", U["akarenga_guide"],

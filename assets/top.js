@@ -40,7 +40,8 @@
   var m = new Date().getMonth() + 1, d = new Date().getDate();
   var cur = (m === 3 || (m === 4 && d <= 20)) ? ['h-spring', '今は桜の季節です。桜のマップを見る →', 'It’s cherry-blossom season. See the spring maps →']
           : (m >= 6 && m <= 10) ? ['h-summer', '夏は高原へ。白馬のマップを見る →', 'Summer is for the highlands. See the Hakuba map →']
-          : (m === 11 || (m === 12 && d <= 10)) ? ['h-autumn', '今は紅葉の季節です。紅葉のマップを見る →', 'It’s maple season. See the autumn maps →'] : null;
+          : (m === 11 || (m === 12 && d <= 10)) ? ['h-autumn', '今は紅葉の季節です。紅葉のマップを見る →', 'It’s maple season. See the autumn maps →']
+          : (m === 1 || (m === 2 && d <= 11)) ? ['h-winter', '冬は雪まつりへ。さっぽろ雪まつりのマップを見る →', 'Winter is Snow Festival time. See the Sapporo Snow Festival map →'] : null;
   var now = document.getElementById('now'), link = now.querySelector('a');
   if (cur) {
     now.dataset.on = '1'; link.setAttribute('data-ja', cur[1]); link.setAttribute('data-en', cur[2]);
