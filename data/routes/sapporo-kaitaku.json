@@ -1,7 +1,7 @@
 {
  "id": "sapporo-kaitaku",
  "course": "late",
- "_note": "札幌 北海道開拓の村と北海道博物館（sapporo-kaitaku/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。開拓の村（村の食堂でお昼）→北海道博物館→すすきの。写真はすべて Wikimedia Commons（一覧は scripts/sapporo_kaitaku_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_kaitaku_data.py で作る（直接直さない）。",
+ "_note": "札幌 北海道開拓の村と北海道博物館（sapporo-kaitaku/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。開拓の村（村の食堂でお昼）→北海道博物館→すすきの。写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（一覧は scripts/sapporo_kaitaku_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_kaitaku_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -371,12 +371,13 @@
     "checked": "2026-11-29"
    },
    "photos": [
+    "eki-1.jpg",
     {
-     "file": "eki-w1.jpg",
+     "file": "eki-w3.jpg",
      "credit": {
-      "author": "Yo Hibino from Lafayette IN, United States",
-      "license": "CC BY 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
      }
     },
     {
@@ -387,20 +388,14 @@
       "page": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta04n3200.jpg"
      }
     },
+    "eki-2.jpg",
+    "eki-3.jpg",
     {
-     "file": "eki-w3.jpg",
+     "file": "eki-w1.jpg",
      "credit": {
-      "author": "掬茶",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
-     }
-    },
-    {
-     "file": "eki-w4.jpg",
-     "credit": {
-      "author": "t-konno",
-      "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E9%A7%85%EF%BC%88Sapporo_Station_-_Hokkaido_Railway_company%EF%BC%89_-_panoramio.jpg"
+      "author": "Yo Hibino from Lafayette IN, United States",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
      }
     }
    ]
@@ -933,8 +928,8 @@
       "en": "Sapporo White Illumination (20 November – 14 March)"
      },
      "text": {
-      "ja": "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。そのあとも駅前通が2月11日まで、赤れんが庁舎のまわりと札幌北3条広場（アカプラ）は3月14日まで続きます。どこも無料です。\n\n大通西2丁目では、11月20日から12月25日まで「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）。ホットワインとソーセージの小屋が並びます。",
-      "en": "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). After that the Ekimae-dori avenue stays lit until 11 February, and the Red Brick Office grounds and Akapura square until 14 March. All free.\n\nAt Odori Nishi 2-chome, the Munich Christmas Market in Sapporo runs from 20 November to 25 December, 11:00–21:00, with huts selling mulled wine and sausages."
+      "ja": "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。札幌駅から南へ伸びる駅前通は11月20日から2月11日まで、赤れんが庁舎の前の札幌北3条広場（アカプラ）は3月14日まで光っています。どこも無料です。赤れんが庁舎の建物と前庭のライトアップは、庁舎の催しで2月28日までです。\n\n大通西2丁目では、11月20日から12月25日まで「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）。ホットワインとソーセージの小屋が並びます。",
+      "en": "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). Ekimae-dori, the avenue running south from Sapporo Station, is lit from 20 November to 11 February, and Akapura, the square in front of the Red Brick Office, until 14 March. All free. The floodlighting of the Red Brick Office building and its front garden is the building’s own event and runs until 28 February.\n\nAt Odori Nishi 2-chome, the Munich Christmas Market in Sapporo runs from 20 November to 25 December, 11:00–21:00, with huts selling mulled wine and sausages."
      },
      "from": null,
      "to": "2027-03-14",

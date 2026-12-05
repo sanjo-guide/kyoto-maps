@@ -1,7 +1,7 @@
 {
  "id": "sapporo-maruyama",
  "course": "late",
- "_note": "札幌 円山・大倉山と藻岩山の夜景（sapporo-maruyama/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。北海道神宮→円山動物園→大倉山→藻岩山の夜景→すすきの。白い恋人パークは大倉山の代わりに選ぶ場所。写真はすべて Wikimedia Commons（一覧は scripts/sapporo_maruyama_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_maruyama_data.py で作る（直接直さない）。",
+ "_note": "札幌 円山・大倉山と藻岩山の夜景（sapporo-maruyama/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。北海道神宮→円山動物園→大倉山→藻岩山の夜景→すすきの。白い恋人パークは大倉山の代わりに選ぶ場所。写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（一覧は scripts/sapporo_maruyama_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_maruyama_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -481,12 +481,13 @@
     "checked": "2026-11-29"
    },
    "photos": [
+    "eki-1.jpg",
     {
-     "file": "eki-w1.jpg",
+     "file": "eki-w3.jpg",
      "credit": {
-      "author": "Yo Hibino from Lafayette IN, United States",
-      "license": "CC BY 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
      }
     },
     {
@@ -497,20 +498,14 @@
       "page": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta04n3200.jpg"
      }
     },
+    "eki-2.jpg",
+    "eki-3.jpg",
     {
-     "file": "eki-w3.jpg",
+     "file": "eki-w1.jpg",
      "credit": {
-      "author": "掬茶",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
-     }
-    },
-    {
-     "file": "eki-w4.jpg",
-     "credit": {
-      "author": "t-konno",
-      "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E9%A7%85%EF%BC%88Sapporo_Station_-_Hokkaido_Railway_company%EF%BC%89_-_panoramio.jpg"
+      "author": "Yo Hibino from Lafayette IN, United States",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
      }
     }
    ]
@@ -1049,8 +1044,8 @@
       "en": "No lift rides on competition and official practice days"
      },
      "text": {
-      "ja": "大倉山ではジャンプの大会と公式練習がある日は、展望台リフトが動きません（オリンピックミュージアムは開いています）。悪天候で止まる日もあります。行く日の朝に、公式サイトの「運行状況」を見てください。\n\n2026年12月5日（土）は「大倉山冬花火」のため、リフトとミュージアムは15:00まで（券売は14:30まで）。12月31日〜1月3日は休業です。",
-      "en": "When there is a ski-jump competition or official practice, the lift to the viewing lounge does not run (the Olympic Museum stays open). It can also stop in bad weather, so check the “operating status” page on the official site on the morning you go.\n\nOn Saturday 5 December 2026 the lift and museum close at 15:00 (tickets until 14:30) for a fireworks event, and everything is closed from 31 December to 3 January."
+      "ja": "大倉山ではジャンプの大会と公式練習がある日は、展望台リフトが動きません（オリンピックミュージアムは開いています）。悪天候で止まる日もあります。行く日の朝に、公式サイトの「運行状況」を見てください。\n\n12月31日〜1月3日は休業です。",
+      "en": "When there is a ski-jump competition or official practice, the lift to the viewing lounge does not run (the Olympic Museum stays open). It can also stop in bad weather, so check the “operating status” page on the official site on the morning you go.\n\nEverything is closed from 31 December to 3 January."
      },
      "from": null,
      "to": null,

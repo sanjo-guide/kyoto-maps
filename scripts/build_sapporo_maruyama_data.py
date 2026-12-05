@@ -10,7 +10,7 @@
 - 共通の部品（T・gm・row・notice・spot、冬・ICカード・日の入りのお知らせ、すすきの）は scripts/build_sapporo_data.py から import
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
 - 冬（12〜3月）と雪のない季節の両方で使える。季節で変わるところは notices（from / to）と rows（until / from）で出す
-- 写真はすべて Wikimedia Commons。一覧とクレジットは scripts/sapporo_maruyama_web_photos.json（images/sapporo-maruyama/）
+- 写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（2026-12-05 から。並びは build_sapporo_data.py の OWN）。一覧とクレジットは scripts/sapporo_maruyama_web_photos.json（images/sapporo-maruyama/）
 - 行っていない場所なので文章は中立に
 """
 import json, os
@@ -121,9 +121,9 @@ N_ZOO_WINTER = notice(
 N_OKURA_EVENT = notice(
     "ジャンプ大会と公式練習の日は、リフトに乗れません", "No lift rides on competition and official practice days",
     "大倉山ではジャンプの大会と公式練習がある日は、展望台リフトが動きません（オリンピックミュージアムは開いています）。悪天候で止まる日もあります。行く日の朝に、公式サイトの「運行状況」を見てください。\n\n"
-    "2026年12月5日（土）は「大倉山冬花火」のため、リフトとミュージアムは15:00まで（券売は14:30まで）。12月31日〜1月3日は休業です。",
+    "12月31日〜1月3日は休業です。",
     "When there is a ski-jump competition or official practice, the lift to the viewing lounge does not run (the Olympic Museum stays open). It can also stop in bad weather, so check the “operating status” page on the official site on the morning you go.\n\n"
-    "On Saturday 5 December 2026 the lift and museum close at 15:00 (tickets until 14:30) for a fireworks event, and everything is closed from 31 December to 3 January.",
+    "Everything is closed from 31 December to 3 January.",
     U["okura_status"])
 N_SELECT = notice(
     "藻岩山と大倉山は「さっぽろセレクト」で安くなります", "The Sapporo Select ticket makes Mt. Moiwa and Okurayama cheaper",
@@ -390,7 +390,7 @@ def build():
         "id": ID, "course": "late",
         "_note": "札幌 円山・大倉山と藻岩山の夜景（sapporo-maruyama/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。"
                  "北海道神宮→円山動物園→大倉山→藻岩山の夜景→すすきの。白い恋人パークは大倉山の代わりに選ぶ場所。"
-                 "写真はすべて Wikimedia Commons（一覧は scripts/sapporo_maruyama_web_photos.json）。info.checked と sources.checked は確認した日、"
+                 "写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（一覧は scripts/sapporo_maruyama_web_photos.json）。info.checked と sources.checked は確認した日、"
                  "sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。"
                  "このファイルは scripts/build_sapporo_maruyama_data.py で作る（直接直さない）。",
         "sections": sections,

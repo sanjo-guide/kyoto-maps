@@ -11,7 +11,7 @@
 - 共通の部品は scripts/build_sapporo_data.py から import
 - モエレ沼公園行きのバスの時刻は、公園の公式サイトの時刻表PDF（2026年4月1日改正）。乗換案内には［東69］［東79］が
   出なかったので、乗車時間は要確認（verified=false）
-- 写真はすべて Wikimedia Commons。一覧とクレジットは scripts/sapporo_moerenuma_web_photos.json（images/sapporo-moerenuma/）
+- 写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（2026-12-05 から。並びは build_sapporo_data.py の OWN）。一覧とクレジットは scripts/sapporo_moerenuma_web_photos.json（images/sapporo-moerenuma/）
 - 行っていない場所なので文章は中立に。店名は、公式サイトで時間を確かめたところ（サッポロビール園）だけ
 """
 import json
@@ -264,7 +264,7 @@ def build():
         "id": ID, "course": "late",
         "_note": "札幌 モエレ沼公園とサッポロビール（sapporo-moerenuma/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。"
                  "モエレ沼公園→サッポロファクトリーでお昼→サッポロビール博物館→サッポロビール園でジンギスカン。"
-                 "写真はすべて Wikimedia Commons（一覧は scripts/sapporo_moerenuma_web_photos.json）。info.checked と sources.checked は確認した日、"
+                 "写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（一覧は scripts/sapporo_moerenuma_web_photos.json）。info.checked と sources.checked は確認した日、"
                  "sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。"
                  "このファイルは scripts/build_sapporo_moerenuma_data.py で作る（直接直さない）。",
         "sections": sections,

@@ -21,8 +21,8 @@
 - 起点は札幌駅〜大通〜すすきののホテル。夜はすすきので21時ごろまで
 - 文章・料金・時刻・出典（SOURCES）はこのファイルに書いてある。直したらこのスクリプトを実行し直す（データを直接直さない）
 - 冬（12〜3月）と雪のない季節の両方で使える。季節で変わるところは notices（from / to）と rows（until / from）で出す
-- 写真はすべて Wikimedia Commons（オーナーはまだ北海道の写真を持っていない）。一覧とクレジットは scripts/sapporo_web_photos.json。
-  オーナーの写真はあとで images/sapporo/<スポットのid>-<番号>.jpg として足す（ネットの写真は -w<番号>）
+- 写真は Wikimedia Commons（一覧とクレジットは scripts/sapporo_web_photos.json、ファイルは -w<番号>）と、
+  オーナーの写真（images/sapporo/<スポットのid>-<番号>.jpg。2026-12-05 から。どこに入れるかは下の OWN）
 - 行っていない場所なので文章は中立に。店名は、公式サイトで時間を確かめたところだけ
 """
 import json, os, urllib.parse
@@ -73,10 +73,34 @@ def cc(x):
             "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(x["title"].replace(" ", "_"))}}
 
 
+# オーナーの写真（images/<マップ>/<スポットのid>-<番号>.jpg）を入れるスポットと、Commons の写真（-w<番号>）との並び。
+# "w3" は Commons の <id>-w3.jpg、"1" はオーナーの <id>-1.jpg。ここにないスポットは Commons の写真だけ。
+# 2026-12-05：オーナーが 2026-12-01・03 に撮った写真（札幌駅南口の夜、駅前通のイルミネーション、狸小路）。
+# 紹介ページの写真の番号（i18n.js の [id, 番号]）がずれないように、odori と tanukikoji は前の並びを崩さず足している
+OWN = {
+    "eki": ["1", "w3", "w2", "2", "3", "w1"],
+    "odori": ["w1", "w2", "w3", "w4", "w5", "w6", "1", "2"],
+    "tanukikoji": ["w1", "1", "w2", "2", "w3", "w4"],
+}
+
+
 def web_photos(name):
-    """scripts/<name> のクレジット一覧を読み、スポットの id → 写真の並びを返す関数を作る"""
+    """scripts/<name> のクレジット一覧を読み、スポットの id → 写真の並びを返す関数を作る（OWN のスポットはオーナーの写真も入れる）"""
     web = json.load(open(f"{R}/scripts/{name}", encoding="utf-8"))
-    return lambda sid: [cc(x) for x in web.get(sid, [])]
+
+    def f(sid):
+        ws = {x["file"]: cc(x) for x in web.get(sid, [])}
+        if sid not in OWN:
+            return list(ws.values())
+        out = []
+        for k in OWN[sid]:
+            if k.startswith("w"):
+                if f"{sid}-{k}.jpg" in ws:
+                    out.append(ws[f"{sid}-{k}.jpg"])
+            else:
+                out.append(f"{sid}-{k}.jpg")
+        return out
+    return f
 
 
 def spot(no, b, img):
@@ -171,9 +195,9 @@ N_IC = notice(
     U["donichika"])
 N_ILLUM = notice(
     "さっぽろホワイトイルミネーション（11月20日〜3月14日）", "Sapporo White Illumination (20 November – 14 March)",
-    "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。そのあとも駅前通が2月11日まで、赤れんが庁舎のまわりと札幌北3条広場（アカプラ）は3月14日まで続きます。どこも無料です。\n\n"
+    "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。札幌駅から南へ伸びる駅前通は11月20日から2月11日まで、赤れんが庁舎の前の札幌北3条広場（アカプラ）は3月14日まで光っています。どこも無料です。赤れんが庁舎の建物と前庭のライトアップは、庁舎の催しで2月28日までです。\n\n"
     "大通西2丁目では、11月20日から12月25日まで「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）。ホットワインとソーセージの小屋が並びます。",
-    "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). After that the Ekimae-dori avenue stays lit until 11 February, and the Red Brick Office grounds and Akapura square until 14 March. All free.\n\n"
+    "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). Ekimae-dori, the avenue running south from Sapporo Station, is lit from 20 November to 11 February, and Akapura, the square in front of the Red Brick Office, until 14 March. All free. The floodlighting of the Red Brick Office building and its front garden is the building’s own event and runs until 28 February.\n\n"
     "At Odori Nishi 2-chome, the Munich Christmas Market in Sapporo runs from 20 November to 25 December, 11:00–21:00, with huts selling mulled wine and sausages.",
     U["illum"], to="2027-03-14")
 N_SNOWFES = notice(
@@ -602,11 +626,11 @@ def spots(c):
         body=T(
             "1.5kmの細長い公園が、街を東西に貫いています。東の端に立つのがさっぽろテレビ塔（1957年）。展望台は地上90mで、エレベーターで60秒。9:00から22:00まで開いています（展望最終入場21:50）。入場は大人1,200円、小中学生600円。\n\n"
             "このマップでは、日の入りの少し前に上がります。12月の日の入りは16時ごろ。西へまっすぐ伸びる公園の向こうに空の色が変わっていき、街の明かりが一つずつ点いていくのを、ガラス越しに暖かいところで見られます。1月は20分ほど、2月は1時間ほど遅く着く回り方に。夏は日の入りが19時ごろなので、晩ごはんのあとに上がるほうが夜景になります。\n\n"
-            "下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。12月26日からは駅前通（2月11日まで）と赤れんが庁舎のまわり（3月14日まで）が光ります。2月4日〜11日は雪まつりの雪像が並びます。\n\n"
+            "下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。公園の西側を南北に横切る駅前通の並木も、大通会場と同じ11月20日から光っていて、こちらは2月11日まで。赤れんが庁舎の前の北3条広場（アカプラ）は3月14日までです。2月4日〜11日は雪まつりの雪像が並びます。\n\n"
             "地下では「チカホ」（札幌駅前通地下歩行空間）が札幌駅まで、さっぽろ地下街がすすきのまで続いています。時計台との共通入場券もあります（金額は公式サイトで確かめてください）。",
             "A ribbon of park 1.5 km long cuts the city from east to west, with the Sapporo TV Tower (1957) at its eastern end. The observatory is 90 m up, 60 seconds by lift, and open 9:00–22:00 (last entry 21:50). Adults ¥1,200, school students ¥600.\n\n"
             "This map has you go up shortly before sunset, which in December is around 16:00. The sky changes colour beyond the long straight park and the city lights come on one by one, all seen from behind glass in the warm. In January arrive about 20 minutes later, in February about an hour later. In summer the sun sets around 19:00, so go up after dinner for the night view.\n\n"
-            "Then step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. From 26 December the lights move to Ekimae-dori (until 11 February) and the Red Brick Office grounds (until 14 March). From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\n"
+            "Then step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. The trees along Ekimae-dori, the avenue that crosses the park’s western end on its way south from the station, are lit from the same day, 20 November, and stay lit until 11 February; Akapura, the square in front of the Red Brick Office, until 14 March. From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\n"
             "Underground, the Chi-Ka-Ho walkway runs to Sapporo Station and the Aurora Town arcade to Susukino. There is also a combined ticket with the Clock Tower; check the price on the official pages."),
         gmaps=[gm("さっぽろテレビ塔", "Sapporo TV Tower", 43.06100, 141.35650, "さっぽろテレビ塔"),
                gm("大通公園 西2丁目", "Odori Park, Nishi 2-chome", 43.06000, 141.35360, "大通公園 西2丁目")],
@@ -705,7 +729,7 @@ def build(c):
     data = {
         "id": "sapporo", "course": c,
         "_note": "札幌の街なかで1日（sapporo/ のページ専用。形は eizan-line.json と同じ）。" + note
-                 + "写真はすべて Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）。info.checked と sources.checked は確認した日、"
+                 + "写真は Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）と、オーナーの写真（<id>-<番号>.jpg、2026-12-05 から）。info.checked と sources.checked は確認した日、"
                    "sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。"
                    "このファイルは scripts/build_sapporo_data.py で作る（直接直さない）。",
         "sections": sections,

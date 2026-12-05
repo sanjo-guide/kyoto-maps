@@ -1,7 +1,7 @@
 {
  "id": "sapporo",
  "course": "late",
- "_note": "札幌の街なかで1日（sapporo/ のページ専用。形は eizan-line.json と同じ）。9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→二条市場でお昼→狸小路→中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。写真はすべて Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_data.py で作る（直接直さない）。",
+ "_note": "札幌の街なかで1日（sapporo/ のページ専用。形は eizan-line.json と同じ）。9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→二条市場でお昼→狸小路→中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。写真は Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）と、オーナーの写真（<id>-<番号>.jpg、2026-12-05 から）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -462,12 +462,13 @@
     "checked": "2026-11-29"
    },
    "photos": [
+    "eki-1.jpg",
     {
-     "file": "eki-w1.jpg",
+     "file": "eki-w3.jpg",
      "credit": {
-      "author": "Yo Hibino from Lafayette IN, United States",
-      "license": "CC BY 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
      }
     },
     {
@@ -478,20 +479,14 @@
       "page": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta04n3200.jpg"
      }
     },
+    "eki-2.jpg",
+    "eki-3.jpg",
     {
-     "file": "eki-w3.jpg",
+     "file": "eki-w1.jpg",
      "credit": {
-      "author": "掬茶",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Station_at_night_202507.jpg"
-     }
-    },
-    {
-     "file": "eki-w4.jpg",
-     "credit": {
-      "author": "t-konno",
-      "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E9%A7%85%EF%BC%88Sapporo_Station_-_Hokkaido_Railway_company%EF%BC%89_-_panoramio.jpg"
+      "author": "Yo Hibino from Lafayette IN, United States",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sapporo_station.jpg"
      }
     }
    ]
@@ -1498,6 +1493,7 @@
       "page": "https://commons.wikimedia.org/wiki/File:Tanukikoji_Shopping_Arcade_-_Jul_21%2C_2023.jpg"
      }
     },
+    "tanukikoji-1.jpg",
     {
      "file": "tanukikoji-w2.jpg",
      "credit": {
@@ -1506,6 +1502,7 @@
       "page": "https://commons.wikimedia.org/wiki/File:%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%88Tanuki_Koji_Shopping_Arcade%EF%BC%89_-_panoramio.jpg"
      }
     },
+    "tanukikoji-2.jpg",
     {
      "file": "tanukikoji-w3.jpg",
      "credit": {
@@ -1749,8 +1746,8 @@
    "lat": 43.061,
    "lng": 141.3565,
    "text": {
-    "ja": "大通公園（おおどおりこうえん）・さっぽろテレビ塔\n\n1.5kmの細長い公園が、街を東西に貫いています。東の端に立つのがさっぽろテレビ塔（1957年）。展望台は地上90mで、エレベーターで60秒。9:00から22:00まで開いています（展望最終入場21:50）。入場は大人1,200円、小中学生600円。\n\nこのマップでは、日の入りの少し前に上がります。12月の日の入りは16時ごろ。西へまっすぐ伸びる公園の向こうに空の色が変わっていき、街の明かりが一つずつ点いていくのを、ガラス越しに暖かいところで見られます。1月は20分ほど、2月は1時間ほど遅く着く回り方に。夏は日の入りが19時ごろなので、晩ごはんのあとに上がるほうが夜景になります。\n\n下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。12月26日からは駅前通（2月11日まで）と赤れんが庁舎のまわり（3月14日まで）が光ります。2月4日〜11日は雪まつりの雪像が並びます。\n\n地下では「チカホ」（札幌駅前通地下歩行空間）が札幌駅まで、さっぽろ地下街がすすきのまで続いています。時計台との共通入場券もあります（金額は公式サイトで確かめてください）。\n\nおすすめ訪問時間：15:40〜17:30（日の入りとイルミネーション）",
-    "en": "Odori Park & the Sapporo TV Tower\n\nA ribbon of park 1.5 km long cuts the city from east to west, with the Sapporo TV Tower (1957) at its eastern end. The observatory is 90 m up, 60 seconds by lift, and open 9:00–22:00 (last entry 21:50). Adults ¥1,200, school students ¥600.\n\nThis map has you go up shortly before sunset, which in December is around 16:00. The sky changes colour beyond the long straight park and the city lights come on one by one, all seen from behind glass in the warm. In January arrive about 20 minutes later, in February about an hour later. In summer the sun sets around 19:00, so go up after dinner for the night view.\n\nThen step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. From 26 December the lights move to Ekimae-dori (until 11 February) and the Red Brick Office grounds (until 14 March). From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\nUnderground, the Chi-Ka-Ho walkway runs to Sapporo Station and the Aurora Town arcade to Susukino. There is also a combined ticket with the Clock Tower; check the price on the official pages.\n\nRecommended visit time: 15:40–17:30 (sunset and the illumination)"
+    "ja": "大通公園（おおどおりこうえん）・さっぽろテレビ塔\n\n1.5kmの細長い公園が、街を東西に貫いています。東の端に立つのがさっぽろテレビ塔（1957年）。展望台は地上90mで、エレベーターで60秒。9:00から22:00まで開いています（展望最終入場21:50）。入場は大人1,200円、小中学生600円。\n\nこのマップでは、日の入りの少し前に上がります。12月の日の入りは16時ごろ。西へまっすぐ伸びる公園の向こうに空の色が変わっていき、街の明かりが一つずつ点いていくのを、ガラス越しに暖かいところで見られます。1月は20分ほど、2月は1時間ほど遅く着く回り方に。夏は日の入りが19時ごろなので、晩ごはんのあとに上がるほうが夜景になります。\n\n下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。公園の西側を南北に横切る駅前通の並木も、大通会場と同じ11月20日から光っていて、こちらは2月11日まで。赤れんが庁舎の前の北3条広場（アカプラ）は3月14日までです。2月4日〜11日は雪まつりの雪像が並びます。\n\n地下では「チカホ」（札幌駅前通地下歩行空間）が札幌駅まで、さっぽろ地下街がすすきのまで続いています。時計台との共通入場券もあります（金額は公式サイトで確かめてください）。\n\nおすすめ訪問時間：15:40〜17:30（日の入りとイルミネーション）",
+    "en": "Odori Park & the Sapporo TV Tower\n\nA ribbon of park 1.5 km long cuts the city from east to west, with the Sapporo TV Tower (1957) at its eastern end. The observatory is 90 m up, 60 seconds by lift, and open 9:00–22:00 (last entry 21:50). Adults ¥1,200, school students ¥600.\n\nThis map has you go up shortly before sunset, which in December is around 16:00. The sky changes colour beyond the long straight park and the city lights come on one by one, all seen from behind glass in the warm. In January arrive about 20 minutes later, in February about an hour later. In summer the sun sets around 19:00, so go up after dinner for the night view.\n\nThen step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. The trees along Ekimae-dori, the avenue that crosses the park’s western end on its way south from the station, are lit from the same day, 20 November, and stay lit until 11 February; Akapura, the square in front of the Red Brick Office, until 14 March. From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\nUnderground, the Chi-Ka-Ho walkway runs to Sapporo Station and the Aurora Town arcade to Susukino. There is also a combined ticket with the Clock Tower; check the price on the official pages.\n\nRecommended visit time: 15:40–17:30 (sunset and the illumination)"
    },
    "gmaps": [
     {
@@ -1825,8 +1822,8 @@
       "en": "Sapporo White Illumination (20 November – 14 March)"
      },
      "text": {
-      "ja": "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。そのあとも駅前通が2月11日まで、赤れんが庁舎のまわりと札幌北3条広場（アカプラ）は3月14日まで続きます。どこも無料です。\n\n大通西2丁目では、11月20日から12月25日まで「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）。ホットワインとソーセージの小屋が並びます。",
-      "en": "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). After that the Ekimae-dori avenue stays lit until 11 February, and the Red Brick Office grounds and Akapura square until 14 March. All free.\n\nAt Odori Nishi 2-chome, the Munich Christmas Market in Sapporo runs from 20 November to 25 December, 11:00–21:00, with huts selling mulled wine and sausages."
+      "ja": "大通会場は12月25日まで、点灯は16:30〜22:00（12月23日〜25日は24時まで）。札幌駅から南へ伸びる駅前通は11月20日から2月11日まで、赤れんが庁舎の前の札幌北3条広場（アカプラ）は3月14日まで光っています。どこも無料です。赤れんが庁舎の建物と前庭のライトアップは、庁舎の催しで2月28日までです。\n\n大通西2丁目では、11月20日から12月25日まで「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）。ホットワインとソーセージの小屋が並びます。",
+      "en": "The Odori Park section runs until 25 December, lit from 16:30 to 22:00 (until midnight on 23–25 December). Ekimae-dori, the avenue running south from Sapporo Station, is lit from 20 November to 11 February, and Akapura, the square in front of the Red Brick Office, until 14 March. All free. The floodlighting of the Red Brick Office building and its front garden is the building’s own event and runs until 28 February.\n\nAt Odori Nishi 2-chome, the Munich Christmas Market in Sapporo runs from 20 November to 25 December, 11:00–21:00, with huts selling mulled wine and sausages."
      },
      "from": null,
      "to": "2027-03-14",
@@ -1993,7 +1990,9 @@
       "license": "CC BY 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Sapporo_White_Illumination_2016_%28184517189%29.jpeg"
      }
-    }
+    },
+    "odori-1.jpg",
+    "odori-2.jpg"
    ]
   },
   {

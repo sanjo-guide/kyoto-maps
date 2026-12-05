@@ -1,6 +1,6 @@
 /* Page texts in Japanese and English.
    Toshi 個人のマップ。札幌 円山・大倉山と藻岩山の夜景（起点は札幌駅〜大通〜すすきののホテル、9:15に出る）。コースは1つ（data/routes/sapporo-maruyama.json）。
-   紹介ページの写真は [スポットの id, 写真の番号]。写真はすべて Wikimedia Commons（オーナーはまだ北海道の写真を持っていない。行った・食べたと書かない）。
+   紹介ページの写真は [スポットの id, 写真の番号]。写真は Wikimedia Commons と、2026-12-05 からオーナーの写真（<id>-<番号>.jpg。並びは scripts/build_sapporo_data.py の OWN）。行った・食べたと書かない。
    時刻・料金は2026年11月29日に確認（出典は data/routes/sapporo-maruyama*.json の sources）。
    このファイルは直接直してよい。直したら scripts/sync_sapporo_maruyama.py の bump を上げてから sync を実行する */
 window.SAPPORO_MARUYAMA_I18N = {
@@ -30,7 +30,7 @@ window.SAPPORO_MARUYAMA_I18N = {
     "copy": "このスポットのリンクをコピー",
     "copied": "コピーしました",
     "spot1Howto": "このマップの使い方を見る",
-    "credit": "文章：Toshi<br>写真：Wikimedia Commons（撮影者とライセンスを各写真に表示しています）<br>地図：OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
+    "credit": "文章：Toshi<br>写真：Toshi、Wikimedia Commons（Commons の写真は撮影者とライセンスを各写真に表示しています）<br>地図：OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "photoBy": "写真：",
     "loadError": "地図データを読み込めませんでした。再読み込みしてください。",
     "hours": "時間",
@@ -88,7 +88,7 @@ window.SAPPORO_MARUYAMA_I18N = {
       "dealsNote": "大人1人の金額です。2026年11月29日に、各施設の公式サイト、札幌市交通局のページ、乗換案内（12月3日・5日のダイヤ）で確認しました。食事代は別です。",
       "howHead": "このマップの使い方",
       "cta": "地図を見る",
-      "footer1": "Toshiが作った、オリジナルマップです（公式サイトなどの情報と、Wikimedia Commons の写真で紹介しています）。",
+      "footer1": "Toshiが作った、オリジナルマップです（公式サイトなどの情報と、Toshi と Wikimedia Commons の写真で紹介しています）。",
       "how": [
         {
           "title": "行き先を選ぶ",
@@ -256,7 +256,7 @@ window.SAPPORO_MARUYAMA_I18N = {
     "copy": "Copy link to this spot",
     "copied": "Link copied",
     "spot1Howto": "How to use this map",
-    "credit": "Text: Toshi<br>Photos: Wikimedia Commons (the photographer and licence are shown on each photo)<br>Map: OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
+    "credit": "Text: Toshi<br>Photos: Toshi and Wikimedia Commons (for Commons photos the photographer and licence are shown on each photo)<br>Map: OpenFreeMap / © OpenMapTiles / © OpenStreetMap contributors",
     "photoBy": "Photo: ",
     "loadError": "Could not load the map data. Please reload.",
     "hours": "Hours",
@@ -314,7 +314,7 @@ window.SAPPORO_MARUYAMA_I18N = {
       "dealsNote": "Prices are for one adult. Checked on 29 November 2026 against each place’s official website, the Sapporo transport bureau’s pages and a route planner (the 3 and 5 December timetable). Meals are extra.",
       "howHead": "How to use this map",
       "cta": "Open the map",
-      "footer1": "An original map by Toshi, put together from official websites and other sources, with photos from Wikimedia Commons.",
+      "footer1": "An original map by Toshi, put together from official websites and other sources, with photos by Toshi and from Wikimedia Commons.",
       "how": [
         {
           "title": "Choose your stops",

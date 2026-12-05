@@ -10,7 +10,7 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='sapporo-kaitaku', i18n='SAPPORO_KAITAKU_I18N', count=4, data_v=1, bump=100,
+    id='sapporo-kaitaku', i18n='SAPPORO_KAITAKU_I18N', count=4, data_v=2, bump=101,
     head='札幌 北海道開拓の村と北海道博物館',
     title='札幌 北海道開拓の村と北海道博物館｜明治の村と北海道の歴史 Historical Village of Hokkaido MAP',
     desc='札幌駅〜大通〜すすきののホテルから1日。明治・大正の建物52棟が並ぶ北海道開拓の村を雪の中で歩いて、村の食堂でお昼。午後は北海道博物館でアイヌの文化と北海道の成り立ち。夜は街へ戻ってすすきの。バスの時刻、冬の月曜休み、共通入場券つき。A day east of Sapporo from a hotel by the station, Odori or Susukino: the Historical Village of Hokkaido, fifty-two Meiji and Taisho buildings in the snow, lunch in the village, the Hokkaido Museum on Ainu culture and the island’s history, and dinner back in Susukino, with bus times, winter Monday closures and the joint ticket.',

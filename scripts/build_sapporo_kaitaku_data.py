@@ -8,7 +8,7 @@
 - 2026-11-29 に札幌市内を4つのマップに分けたうちの1つ（街の東の森、厚別区）。新しく作った
 - 共通の部品は scripts/build_sapporo_data.py から import
 - 冬（10月〜4月）は開拓の村も博物館も月曜休み。夏（5〜9月）の開拓の村は無休で、博物館だけ月曜休み
-- 写真はすべて Wikimedia Commons。一覧とクレジットは scripts/sapporo_kaitaku_web_photos.json（images/sapporo-kaitaku/）
+- 写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（2026-12-05 から。並びは build_sapporo_data.py の OWN）。一覧とクレジットは scripts/sapporo_kaitaku_web_photos.json（images/sapporo-kaitaku/）
 - 行っていない場所なので文章は中立に。店名は、公式サイトで時間を確かめたところ（開拓の村食堂）だけ
 """
 import json
@@ -211,7 +211,7 @@ def build():
         "id": ID, "course": "late",
         "_note": "札幌 北海道開拓の村と北海道博物館（sapporo-kaitaku/ のページ専用。形は eizan-line.json と同じ）。9:15にホテルを出る。"
                  "開拓の村（村の食堂でお昼）→北海道博物館→すすきの。"
-                 "写真はすべて Wikimedia Commons（一覧は scripts/sapporo_kaitaku_web_photos.json）。info.checked と sources.checked は確認した日、"
+                 "写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（一覧は scripts/sapporo_kaitaku_web_photos.json）。info.checked と sources.checked は確認した日、"
                  "sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。"
                  "このファイルは scripts/build_sapporo_kaitaku_data.py で作る（直接直さない）。",
         "sections": sections,
