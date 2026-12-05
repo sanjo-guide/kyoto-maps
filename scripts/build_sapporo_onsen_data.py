@@ -134,6 +134,7 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("地下鉄＋12番バス 平日", q("札幌", "定山渓湯の町", D1, "09:20"), "さっぽろ9:52→真駒内10:10、真駒内駅10:20発12H→定山渓湯の町11:01、290円＋750円"),
     ("地下鉄＋12番バス 土曜", q("札幌", "定山渓湯の町", D2, "09:20"), "さっぽろ9:51→真駒内10:09、10:20発12H→定山渓湯の町11:03"),
     ("かっぱライナー号（冬ダイヤ）", U["kappa_winter"], "2026/10/1〜2027/3/31、11往復。札幌駅9:35→定山渓湯の町10:31。帰りは湯の町17:15→札幌駅18:19（豊平峡温泉17:00発）が最終"),
+    ("じょうてつバス 運賃改定", "https://www.jotetsu.co.jp/bus/news/ash96e0000003gwh.html", "2027年4月1日から運賃改定（特殊区間240→270円・270→300円、対キロ区間制は後日発表）。12月のダイヤ改正はなし（2026-11-16のお知らせ、2026-12-05確認）"),
     ("かっぱライナー号（予約・運賃）", U["kappa"], "全便予約制、1か月前〜前日17:00、空席があれば予約なしでも乗車可。札幌駅〜豊平峡温泉・定山渓車庫前1,700円（ネット割1,460円）。車内は現金（千円札・硬貨）"),
     ("札幌駅のじょうてつバス時刻表", U["jt_sapporo"], "札幌駅から定山渓への快速は朝と9:00の1本だけ。「予約制かっぱライナー号または地下鉄南北線真駒内駅より12J・12Hを」"),
     ("12月のダイヤ改正", U["jt_dec"], "2026年12月はダイヤ改正の予定なし"),
@@ -164,7 +165,7 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("食堂こんの", U["konno"], "11:30〜14:00、18:00〜0:00、不定休"),
     ("居酒屋北のかっぱ", U["kappa_izakaya"], "18:00〜24:00、水・日曜休み"),
     ("豊平峡温泉", U["hoheikyo"], "入浴10:00〜22:30（最終受付21:45）、インド料理11:00〜21:00（L.O.）、和食11:00〜14:00・17:00〜20:00（L.O.）、年中無休、現金・カード・QR決済"),
-    ("豊平峡温泉（温泉）", U["hoheikyo_onsen"], "大人1,300円・子ども600円、タオル220円・バスタオル500円（販売）、ボディソープ・リンスインシャンプーあり、家族風呂なし、露天は日替わりで男女入れ替え。タトゥーの記載なし"),
+    ("豊平峡温泉（温泉）", U["hoheikyo_onsen"], "大人1,300円・子ども600円、タオル220円・バスタオル500円（販売）、ボディソープ・リンスインシャンプーあり、家族風呂なし、露天は日替わりで男女入れ替え。タトゥーの記載なし（2026-12-05 再確認）"),
     ("豊平峡温泉の料理", U["hoheikyo_food"], "チキンカリー1,200円、ラムカリー1,400円など"),
     ("豊平峡ダム", U["hoheikyo_dam"], "期間5/2〜11/3、8:45〜16:00、大人1,000円（電気バス）"),
     ("新・雪灯路2027", U["yukitouro"], "2027/1/20〜2/28、18:00〜21:30（最終入場21:15）、無料。定山渓神社は宿泊者限定。中止は当日14:00ごろ告知"),
@@ -203,10 +204,10 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("のぼりべつクマ牧場", U["bear"], "大人3,200円（ロープウェイ往復込み）、10/21〜4/20は9:30〜16:30（最終入園15:50）、4/21〜10/20は9:00〜17:00（16:20）、見学60〜90分、ロッカー300円・200円、カード・交通系IC・QR可、雪の日も入園可"),
     ("クマ牧場の休み", U["bear_top"], "2027/4/5〜4/23はロープウェイ点検で休園"),
     ("夢元さぎり湯", U["sagiri"], "9:00〜21:00（最終受付20:30）、大人500円・子ども180円、1日710円。フェイスタオルなしは入浴不可（2025/12/16）"),
-    ("夢元さぎり湯 ご利用案内", U["sagiri_rule"], "タオル・シャンプーは持参が前提。さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円。タトゥーの記載なし"),
+    ("夢元さぎり湯 ご利用案内", U["sagiri_rule"], "タオル・シャンプーは持参が前提。さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円。タトゥーの記載なし（2026-12-05 再確認）"),
     ("夢元さぎり湯（観光協会）", U["sagiri_nb"], "大人550円・子ども180円、露天風呂・貸切風呂なし"),
     ("第一滝本館 日帰り入浴", U["taki"], "9:00〜18:00（最終退館21:00）、大人2,500円・子ども1,500円、バスタオル・フェイスタオル込み、温水プール込み、2027/4/5〜15休み"),
-    ("第一滝本館 よくある質問", U["taki_faq"], "予約不要、基本無休、各種カード・PayPayなど可。タトゥーの記載なし"),
+    ("第一滝本館 よくある質問", U["taki_faq"], "予約不要、基本無休、各種カード・PayPayなど可。タトゥーの記載なし（2026-12-05 再確認、英語版も）。代表電話 0143-84-2111（日帰り入浴のページ）"),
     ("登別万世閣 日帰り入浴", U["mansei"], "入れ墨・タトゥー・疑似シール・ペインティングは入場・入浴お断り"),
     ("日帰り入浴の一覧（登別）", U["nb_oneday"], "第一滝本館・グランドホテル・石水亭・万世閣・ゆもと登別・はなや・さぎり湯ほか"),
     ("日の入り（札幌）", U["sun"], "12月1日16:01、12月15日16:00、12月21日16:03、12月31日16:09"),
@@ -255,7 +256,8 @@ JOZANKEI = [
         links=[KAPPA, link("official", "かっぱライナー号 予約サイト", "Kappa Liner booking site", U["kappa_book"]), JT],
         rows=[row("train", "地下鉄 さっぽろ9:52 → 真駒内10:10（土曜は9:51 → 10:09）、290円", "Subway Sapporo 9:52 → Makomanai 10:10 (Sat 9:51 → 10:09), ¥290"),
               row("bus", "12番 真駒内駅10:20 → 定山渓湯の町11:01（土日祝11:03）、750円。交通系IC可", "No. 12 Makomanai 10:20 → Jozankei Yunomachi 11:01 (11:03 weekends/holidays), ¥750. IC cards OK"),
-              row("bus", "かっぱライナー号 札幌駅9:35 → 定山渓湯の町10:31（予約制。2026年10月1日〜2027年3月31日の冬ダイヤ）", "Kappa Liner Sapporo Station 9:35 → Jozankei Yunomachi 10:31 (reservation; winter timetable 1 Oct 2026–31 Mar 2027)", until="2027-03-31")],
+              row("bus", "かっぱライナー号 札幌駅9:35 → 定山渓湯の町10:31（予約制。2026年10月1日〜2027年3月31日の冬ダイヤ）", "Kappa Liner Sapporo Station 9:35 → Jozankei Yunomachi 10:31 (reservation; winter timetable 1 Oct 2026–31 Mar 2027)", until="2027-03-31"),
+              row("fee", "じょうてつバスは2027年4月1日から運賃が上がります（真駒内〜定山渓の新しい運賃は後日発表）", "Jotetsu Bus fares go up on 1 April 2027 (new fares for Makomanai–Jozankei to be announced)", until="2027-04-30")],
         notices=N_ICE,
         tip=T("時刻と運賃は乗換案内（2026年12月3日・5日）と、じょうてつバスの公式の時刻表（2026年4月1日改正、かっぱライナー号は10月1日改正）。12月のダイヤ改正はないとの案内です。",
               "Times and fares from a route planner (3 and 5 December 2026) and Jotetsu Bus’s timetables (revised 1 April 2026; Kappa Liner 1 October 2026). Jotetsu says there is no timetable change in December."),
@@ -429,8 +431,8 @@ JOZANKEI = [
 # ---------------------------------------------------------------------------
 N_TATTOO_N = notice(
     "タトゥーがある人へ", "If you have tattoos",
-    "登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。夢元さぎり湯と第一滝本館は、公式サイトにタトゥーの決まりが書かれていません（要確認）。行く前に電話で確かめてください（さぎり湯 0143-84-2050）。大湯沼川の天然足湯は無料で、入る条件の記載はありません。",
-    "Noboribetsu Manseikaku refuses bathers with tattoos (tattoo stickers and body paint included) on its website. Sagiriyu and Dai-ichi Takimotokan say nothing about tattoos on their websites, so phone before you go (Sagiriyu 0143-84-2050). The natural foot bath on the Oyunuma river is free and lists no conditions.",
+    "登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。夢元さぎり湯と第一滝本館は、公式サイトにタトゥーの決まりが書かれていません（要確認）。行く前に電話で確かめてください（さぎり湯 0143-84-2050、第一滝本館 0143-84-2111）。大湯沼川の天然足湯は無料で、入る条件の記載はありません。",
+    "Noboribetsu Manseikaku refuses bathers with tattoos (tattoo stickers and body paint included) on its website. Sagiriyu and Dai-ichi Takimotokan say nothing about tattoos on their websites, so phone before you go (Sagiriyu 0143-84-2050, Takimotokan 0143-84-2111). The natural foot bath on the Oyunuma river is free and lists no conditions.",
     U["mansei"])
 
 NOBORIBETSU = [
@@ -579,10 +581,10 @@ NOBORIBETSU = [
                 "A local hot-spring bathhouse, or the big baths of a large inn below Jigokudani. Neither states a tattoo rule."),
         caution=T("タトゥー：どちらも公式に記載なし（要確認）。登別万世閣は不可", "Tattoos: not stated at either (please check); Manseikaku refuses"),
         lat=42.49223, lng=141.14301,
-        text=T("タトゥー：夢元さぎり湯・第一滝本館とも、公式サイトにタトゥーの決まりは書かれていません。行く前に電話で確かめてください（さぎり湯 0143-84-2050）。登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。入れないときは、大湯沼川の天然足湯（無料）へ。\n\n"
+        text=T("タトゥー：夢元さぎり湯・第一滝本館とも、公式サイトにタトゥーの決まりは書かれていません。行く前に電話で確かめてください（さぎり湯 0143-84-2050、第一滝本館 0143-84-2111）。登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。入れないときは、大湯沼川の天然足湯（無料）へ。\n\n"
                "・夢元さぎり湯：温泉街のまん中の温泉銭湯で、硫黄泉と鉄泉の2種類。9:00〜21:00（最終受付20:30）、大人500円・子ども180円（公式サイト。観光協会のページは550円なので、変わっているかもしれません）。休憩室も使える1日券は710円。銭湯なので、タオル・シャンプー・ボディソープは持っていくのが前提です。中でも買えます（さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円）。フェイスタオルがないと入れません。露天風呂・貸切風呂はありません。\n\n"
                "・第一滝本館：地獄谷のすぐ下の大きな旅館の大浴場。日帰りは9:00〜18:00に入って、21:00までに出ます。大人2,500円・子ども1,500円で、バスタオルとフェイスタオルが入っています。温水プールも使えます（水着は有料で貸し出し）。予約はいりません。カード・PayPayなどが使えます。2027年4月5日〜15日は日帰り入浴が休み。",
-               "Tattoos: neither Sagiriyu nor Dai-ichi Takimotokan says anything about tattoos on its website, so phone before you go (Sagiriyu 0143-84-2050). Noboribetsu Manseikaku refuses tattoos (tattoo stickers and body paint included) on its website. If you cannot bathe, use the free natural foot bath on the Oyunuma river.\n\n"
+               "Tattoos: neither Sagiriyu nor Dai-ichi Takimotokan says anything about tattoos on its website, so phone before you go (Sagiriyu 0143-84-2050, Takimotokan 0143-84-2111). Noboribetsu Manseikaku refuses tattoos (tattoo stickers and body paint included) on its website. If you cannot bathe, use the free natural foot bath on the Oyunuma river.\n\n"
                "• Sagiriyu: a hot-spring bathhouse in the middle of town with two kinds of water, sulphur and iron. 9:00–21:00 (last entry 20:30), adults ¥500, children ¥180 (per its website; the tourism association lists ¥550, so the price may have changed). A day ticket with the rest room is ¥710. As a public bathhouse it expects you to bring a towel, shampoo and soap; you can also buy them there (Sagiriyu towel ¥400, bath towel rental ¥200, shampoo or body soap ¥80 each). You will not be let in without a small towel. No outdoor or private baths.\n\n"
                "• Dai-ichi Takimotokan: the big baths of a large inn just below Jigokudani. Day visitors enter 9:00–18:00 and leave by 21:00. Adults ¥2,500, children ¥1,500, bath and face towels included. The heated pool is included too (swimsuit rental extra). No booking needed. Cards, PayPay and more accepted. No day bathing 5–15 April 2027."),
         gmaps=[gm("夢元さぎり湯", "Sagiriyu", 42.49223, 141.14301, "夢元さぎり湯"),

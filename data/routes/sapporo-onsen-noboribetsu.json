@@ -136,6 +136,12 @@
    "checked": "2026-11-26"
   },
   {
+   "what": "じょうてつバス 運賃改定",
+   "url": "https://www.jotetsu.co.jp/bus/news/ash96e0000003gwh.html",
+   "saw": "2027年4月1日から運賃改定（特殊区間240→270円・270→300円、対キロ区間制は後日発表）。12月のダイヤ改正はなし（2026-11-16のお知らせ、2026-12-05確認）",
+   "checked": "2026-11-26"
+  },
+  {
    "what": "かっぱライナー号（予約・運賃）",
    "url": "https://www.jotetsu.co.jp/bus/kappa_liner/index.html",
    "saw": "全便予約制、1か月前〜前日17:00、空席があれば予約なしでも乗車可。札幌駅〜豊平峡温泉・定山渓車庫前1,700円（ネット割1,460円）。車内は現金（千円札・硬貨）",
@@ -318,7 +324,7 @@
   {
    "what": "豊平峡温泉（温泉）",
    "url": "https://hoheikyo.co.jp/onsen/",
-   "saw": "大人1,300円・子ども600円、タオル220円・バスタオル500円（販売）、ボディソープ・リンスインシャンプーあり、家族風呂なし、露天は日替わりで男女入れ替え。タトゥーの記載なし",
+   "saw": "大人1,300円・子ども600円、タオル220円・バスタオル500円（販売）、ボディソープ・リンスインシャンプーあり、家族風呂なし、露天は日替わりで男女入れ替え。タトゥーの記載なし（2026-12-05 再確認）",
    "checked": "2026-11-26"
   },
   {
@@ -552,7 +558,7 @@
   {
    "what": "夢元さぎり湯 ご利用案内",
    "url": "https://sagiriyu-noboribetsu.com/goriyou/",
-   "saw": "タオル・シャンプーは持参が前提。さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円。タトゥーの記載なし",
+   "saw": "タオル・シャンプーは持参が前提。さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円。タトゥーの記載なし（2026-12-05 再確認）",
    "checked": "2026-11-26"
   },
   {
@@ -570,7 +576,7 @@
   {
    "what": "第一滝本館 よくある質問",
    "url": "https://takimotokan.co.jp/ja/faq/",
-   "saw": "予約不要、基本無休、各種カード・PayPayなど可。タトゥーの記載なし",
+   "saw": "予約不要、基本無休、各種カード・PayPayなど可。タトゥーの記載なし（2026-12-05 再確認、英語版も）。代表電話 0143-84-2111（日帰り入浴のページ）",
    "checked": "2026-11-26"
   },
   {
@@ -1545,8 +1551,8 @@
    "lat": 42.49223,
    "lng": 141.14301,
    "text": {
-    "ja": "夢元さぎり湯・第一滝本館\n\nタトゥー：夢元さぎり湯・第一滝本館とも、公式サイトにタトゥーの決まりは書かれていません。行く前に電話で確かめてください（さぎり湯 0143-84-2050）。登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。入れないときは、大湯沼川の天然足湯（無料）へ。\n\n・夢元さぎり湯：温泉街のまん中の温泉銭湯で、硫黄泉と鉄泉の2種類。9:00〜21:00（最終受付20:30）、大人500円・子ども180円（公式サイト。観光協会のページは550円なので、変わっているかもしれません）。休憩室も使える1日券は710円。銭湯なので、タオル・シャンプー・ボディソープは持っていくのが前提です。中でも買えます（さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円）。フェイスタオルがないと入れません。露天風呂・貸切風呂はありません。\n\n・第一滝本館：地獄谷のすぐ下の大きな旅館の大浴場。日帰りは9:00〜18:00に入って、21:00までに出ます。大人2,500円・子ども1,500円で、バスタオルとフェイスタオルが入っています。温水プールも使えます（水着は有料で貸し出し）。予約はいりません。カード・PayPayなどが使えます。2027年4月5日〜15日は日帰り入浴が休み。\n\nおすすめ訪問時間：15:40〜17:30",
-    "en": "Sagiriyu or Takimotokan\n\nTattoos: neither Sagiriyu nor Dai-ichi Takimotokan says anything about tattoos on its website, so phone before you go (Sagiriyu 0143-84-2050). Noboribetsu Manseikaku refuses tattoos (tattoo stickers and body paint included) on its website. If you cannot bathe, use the free natural foot bath on the Oyunuma river.\n\n• Sagiriyu: a hot-spring bathhouse in the middle of town with two kinds of water, sulphur and iron. 9:00–21:00 (last entry 20:30), adults ¥500, children ¥180 (per its website; the tourism association lists ¥550, so the price may have changed). A day ticket with the rest room is ¥710. As a public bathhouse it expects you to bring a towel, shampoo and soap; you can also buy them there (Sagiriyu towel ¥400, bath towel rental ¥200, shampoo or body soap ¥80 each). You will not be let in without a small towel. No outdoor or private baths.\n\n• Dai-ichi Takimotokan: the big baths of a large inn just below Jigokudani. Day visitors enter 9:00–18:00 and leave by 21:00. Adults ¥2,500, children ¥1,500, bath and face towels included. The heated pool is included too (swimsuit rental extra). No booking needed. Cards, PayPay and more accepted. No day bathing 5–15 April 2027.\n\nRecommended visit time: 15:40–17:30"
+    "ja": "夢元さぎり湯・第一滝本館\n\nタトゥー：夢元さぎり湯・第一滝本館とも、公式サイトにタトゥーの決まりは書かれていません。行く前に電話で確かめてください（さぎり湯 0143-84-2050、第一滝本館 0143-84-2111）。登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。入れないときは、大湯沼川の天然足湯（無料）へ。\n\n・夢元さぎり湯：温泉街のまん中の温泉銭湯で、硫黄泉と鉄泉の2種類。9:00〜21:00（最終受付20:30）、大人500円・子ども180円（公式サイト。観光協会のページは550円なので、変わっているかもしれません）。休憩室も使える1日券は710円。銭湯なので、タオル・シャンプー・ボディソープは持っていくのが前提です。中でも買えます（さぎり湯タオル400円、貸しバスタオル200円、シャンプー・ボディソープ各80円）。フェイスタオルがないと入れません。露天風呂・貸切風呂はありません。\n\n・第一滝本館：地獄谷のすぐ下の大きな旅館の大浴場。日帰りは9:00〜18:00に入って、21:00までに出ます。大人2,500円・子ども1,500円で、バスタオルとフェイスタオルが入っています。温水プールも使えます（水着は有料で貸し出し）。予約はいりません。カード・PayPayなどが使えます。2027年4月5日〜15日は日帰り入浴が休み。\n\nおすすめ訪問時間：15:40〜17:30",
+    "en": "Sagiriyu or Takimotokan\n\nTattoos: neither Sagiriyu nor Dai-ichi Takimotokan says anything about tattoos on its website, so phone before you go (Sagiriyu 0143-84-2050, Takimotokan 0143-84-2111). Noboribetsu Manseikaku refuses tattoos (tattoo stickers and body paint included) on its website. If you cannot bathe, use the free natural foot bath on the Oyunuma river.\n\n• Sagiriyu: a hot-spring bathhouse in the middle of town with two kinds of water, sulphur and iron. 9:00–21:00 (last entry 20:30), adults ¥500, children ¥180 (per its website; the tourism association lists ¥550, so the price may have changed). A day ticket with the rest room is ¥710. As a public bathhouse it expects you to bring a towel, shampoo and soap; you can also buy them there (Sagiriyu towel ¥400, bath towel rental ¥200, shampoo or body soap ¥80 each). You will not be let in without a small towel. No outdoor or private baths.\n\n• Dai-ichi Takimotokan: the big baths of a large inn just below Jigokudani. Day visitors enter 9:00–18:00 and leave by 21:00. Adults ¥2,500, children ¥1,500, bath and face towels included. The heated pool is included too (swimsuit rental extra). No booking needed. Cards, PayPay and more accepted. No day bathing 5–15 April 2027.\n\nRecommended visit time: 15:40–17:30"
    },
    "gmaps": [
     {
@@ -1610,8 +1616,8 @@
       "en": "If you have tattoos"
      },
      "text": {
-      "ja": "登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。夢元さぎり湯と第一滝本館は、公式サイトにタトゥーの決まりが書かれていません（要確認）。行く前に電話で確かめてください（さぎり湯 0143-84-2050）。大湯沼川の天然足湯は無料で、入る条件の記載はありません。",
-      "en": "Noboribetsu Manseikaku refuses bathers with tattoos (tattoo stickers and body paint included) on its website. Sagiriyu and Dai-ichi Takimotokan say nothing about tattoos on their websites, so phone before you go (Sagiriyu 0143-84-2050). The natural foot bath on the Oyunuma river is free and lists no conditions."
+      "ja": "登別万世閣は、公式サイトでタトゥー（タトゥーシールやペイントも）の入浴を断っています。夢元さぎり湯と第一滝本館は、公式サイトにタトゥーの決まりが書かれていません（要確認）。行く前に電話で確かめてください（さぎり湯 0143-84-2050、第一滝本館 0143-84-2111）。大湯沼川の天然足湯は無料で、入る条件の記載はありません。",
+      "en": "Noboribetsu Manseikaku refuses bathers with tattoos (tattoo stickers and body paint included) on its website. Sagiriyu and Dai-ichi Takimotokan say nothing about tattoos on their websites, so phone before you go (Sagiriyu 0143-84-2050, Takimotokan 0143-84-2111). The natural foot bath on the Oyunuma river is free and lists no conditions."
      },
      "from": null,
      "to": null,
