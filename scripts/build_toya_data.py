@@ -20,7 +20,8 @@
   道南バスは公式の時刻表（洞爺湖温泉地区 2026-10-01改正、札幌洞爺湖線 2026-12-01から）。毎日同じ時刻（曜日の区別なし）
 - 日の入りは洞爺湖温泉の緯度・経度から計算した目安（国立天文台の一覧に洞爺湖がないため。札幌で計算すると一覧と1分以内で一致）
 - タトゥー：日帰り入浴は公式サイトの決まりを書いた。書いていない施設は「要確認」。足湯・手湯は受付がない
-- 店名は、洞爺湖温泉観光協会の店の紹介ページと有珠山ロープウェイの公式サイトで時間を確かめた店だけ。定休日は書かれていないので要確認
+- 店名は、洞爺湖温泉観光協会の店の紹介ページと有珠山ロープウェイの公式サイト（と店のサイト）で時間を確かめた店だけ。定休日は書かれていないので要確認（望羊蹄・HLAHAL は店側の案内あり）。
+  2026-12-06 に、その土地の店・評判（食べログの点数と口コミの傾向）・値段・時間割の時刻に開いているかで選び直した（点数はページに書かない）
 - 写真：札幌駅の1枚（sapporo-1.jpg）はオーナーの写真（images/sapporo/eki-1.jpg と同じもの）。ほかは Wikimedia Commons（一覧は scripts/toya_web_photos.json）。
   あとでオーナーの写真を <スポットのid>-<番号>.jpg で入れるときは、OWN に足す
 - 文章は中立に（だれかが行った・食べたとは書かない）
@@ -90,6 +91,8 @@ U = dict(
     bath="https://www.laketoya.com/news/%e6%b4%9e%e7%88%ba%e6%b9%96%e6%b8%a9%e6%b3%89%e6%97%a5%e5%b8%b0%e3%82%8a%e5%85%a5%e6%b5%b4%e4%b8%80%e8%a6%a7%e8%a1%a8/",
     bath_pdf="https://www.laketoya.com/toyawp/wp-content/uploads/2026/04/2ad364799ce75c4b718ab0d1ed427786.pdf",
     knowledge="https://www.laketoya.com/knowledge/", leisure="https://www.laketoya.com/leisure/", rest="https://www.laketoya.com/restaurant/",
+    boyotei="http://boyotei.sakura.ne.jp/announce.html", boyotei_about="http://boyotei.sakura.ne.jp/about.html",
+    hlahal="https://www.toyamanseikaku.jp/archives/4673",
     lt="https://www.laketoya.com/", lt_en="https://www.laketoya.com/en/",
     doryu="https://www.laketoya.com/news/%e6%b4%9e%e9%be%8d%e3%81%ae%e6%b9%af%e9%96%89%e9%8e%96%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
     konpira="https://www.toya-usu-geopark.org/trail/konpira", nishiyama="https://www.toya-usu-geopark.org/trail/nishiyama",
@@ -173,7 +176,13 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("洞爺湖ビジターセンター・火山科学館", U["vc"], "金比羅山麓ルートと西山山麓ルートが10月31日から閉鎖。10月から開館10:00〜16:00。毎週月曜日（祝日の場合は翌平日）休館。年末年始 12月29日（火）〜1月4日（月）休館、1月5日から通常開館"),
     ("ビジターセンターの開館時間", U["vc_about"], "9:00〜17:00（4〜9月）／10:00〜16:00（10〜3月）、休館：12月29日〜1月3日、毎週月曜日（祝日の場合は次の平日）"),
     ("火山科学館の協力金", U["vc_fee"], "令和7年4月1日から 一般大人600円→800円、小人300円→400円。大人は16歳以上"),
-    ("洞爺湖温泉の店", U["rest"], "レストラン望羊蹄 11:00〜14:30・17:00〜19:30（ハンバーグセット1,700円）、めしどころ松前屋 12:00〜15:00・17:30〜21:00（ホタテ丼1,650円）、和食レストラン仙堂庵 11:00〜19:00（L.O.18:00、季節により変動）。定休日の記載なし"),
+    ("洞爺湖温泉の店", U["rest"], "レストラン望羊蹄（羊蹄山を望む、昭和レトロな雰囲気の老舗洋食店）11:00〜14:30・17:00〜19:30、ハンバーグセット1,700円。めしどころ松前屋（旬の魚介を気軽に、地元で人気のお食事処）12:00〜15:00・17:30〜21:00、ホタテ丼1,650円。"
+     "和食レストラン仙堂庵（旬の素材と洞爺湖の景色）11:00〜19:00（L.O.18:00、季節により変動）、噴火湾ホタテ茶碗蒸し御膳1,298円。Soup Curry HLAHAL（湖を望む大きな窓）、北の海鮮と野菜1,800円。"
+     "でめきん（パラパラチャーハン、盛りがよい）11:00〜14:00（材料がなくなり次第終了）、チャーハン750円。定休日の記載なし（2026-12-06 確認）"),
+    ("望羊蹄（店のサイトのお報せ）", U["boyotei"], "営業時間 11:00〜15:30（14:30オーダーストップ）・17:00〜20:30（19:30オーダーストップ）。休業予定 12月2日（水）・9日（水）・16日（水）・21日（月）・31日（木）・1月1日（金）。"
+     "来店が少ない場合は19時ごろを目途に閉めることがある。来店予約は土日と12月19日〜1月末は休止。各種クレジットカード可（2026-12-06 確認）"),
+    ("望羊蹄について（店のサイト）", U["boyotei_about"], "昭和21年（1946年）7月に小さな喫茶店として開店。裏山の白樺で柱・椅子・テーブルを作った。昭和27年に改装したが、開店当時のテーブル・椅子・天井をできる限り残している"),
+    ("SoupCurry HLAHAL 営業時間（洞爺湖万世閣のお知らせ、2026-06-01）", U["hlahal"], "営業時間 11:00〜15:00（L.O.14:00）、定休日なし（2026-12-06 確認）"),
     ("函館山ロープウェイ（立ち寄りのあと函館の夜景へ）", U["hk_rw"], "10月1日〜4月19日 上り最終20:30・下り最終21:00"),
     ("日の入り・日の出（計算）", U["lt"], "洞爺湖温泉（北緯42.566度・東経140.818度）で計算：日の入り 12/1 16:06、12/21 16:06、1/15 16:27、2/15 17:07、3/15 17:42、4/15 18:17、6/21 19:17、9/15 17:49、10/15 16:56、11/15 16:16。日の出 12/21 7:03、1/1 7:06"),
 ]]
@@ -452,25 +461,36 @@ S = dict(
 
     machi=dict(
         name=T("洞爺湖温泉の町で食べる", "Eating in Toyako Onsen"), kind=T("お昼・晩ごはん", "Lunch, dinner"),
-        blurb=T("バスターミナルのまわりに洋食・海鮮・和食の店。夜は閉まる時間に気をつけて。",
-                "Western-style, seafood and Japanese restaurants near the bus terminal. Watch the closing times in the evening."),
+        blurb=T("1946年創業の洋食店のハンバーグか、魚介の食事処のホタテ丼。お昼は湖を見ながら。",
+                "Hamburg steak at a Western-style restaurant open since 1946, or a scallop bowl at a seafood diner. Lunch with a lake view."),
         lat=42.565045, lng=140.819057,
-        body=T("洞爺湖温泉観光協会の店の紹介で時間を確かめた店：\n\n"
-               "・レストラン望羊蹄（ぼうようてい）：昭和レトロな洋食店。11:00〜14:30、17:00〜19:30。名物はハンバーグセット（1,700円）。\n"
-               "・めしどころ松前屋（まつまえや）：魚介の食事処。12:00〜15:00、17:30〜21:00。名物はホタテ丼（1,650円）。\n"
-               "・和食レストラン仙堂庵（せんどうあん）：湖を見ながら食べられる店。11:00〜19:00（L.O.18:00、季節により変わります）。\n\n"
-               "定休日は書かれていません（要確認）。泊まる人は、宿の夕食つきで予約するのが楽です。",
-               "Restaurants whose hours we checked on the tourism association’s listings:\n\n"
-               "· Restaurant Boyotei: a retro Western-style diner. 11:00–14:30 and 17:00–19:30. Known for its hamburg steak set (¥1,700).\n"
-               "· Meshidokoro Matsumaeya: a seafood restaurant. 12:00–15:00 and 17:30–21:00. Known for its scallop bowl (¥1,650).\n"
-               "· Sendoan: Japanese food with a view of the lake. 11:00–19:00 (last order 18:00; varies by season).\n\n"
-               "Closing days are not listed. If you are staying the night, booking a room with dinner is the easy option."),
+        body=T("晩ごはん（洞爺湖温泉観光協会の店の紹介と、店のサイトで時間を確かめた店）：\n\n"
+               "・レストラン望羊蹄（ぼうようてい）：1946年に開いた洋食店。開店のころに裏山の白樺で作った椅子やテーブルを、今も残しています。頼むなら名物のハンバーグセット（1,700円）。11:00〜15:30（ラストオーダー14:30）、17:00〜20:30（ラストオーダー19:30）。休みはおもに水曜で、店のサイトの「お報せ」に休業予定が出ます。お客が少ない夜は19時ごろに閉めることがあるので、晩ごはんは早めに。土日と12月19日〜1月末は予約を受けていません。クレジットカードが使えます。\n"
+               "・めしどころ松前屋（まつまえや）：旬の魚介を気軽に食べられる食事処。名物はホタテ丼（1,650円）。12:00〜15:00、17:30〜21:00。\n\n"
+               "お昼なら：\n\n"
+               "・和食レストラン仙堂庵（せんどうあん）：洞爺湖のお菓子「わかさいも」の本店の2階。湖を見ながら、噴火湾ホタテ茶碗蒸し御膳（1,298円）を。11:00〜19:00（ラストオーダー18:00、季節で変わります）。\n"
+               "・Soup Curry HLAHAL（ハラハル）：湖を望む大きな窓の、スープカレーの店。名物は北の海鮮と野菜（1,800円）。11:00〜15:00（ラストオーダー14:00）、定休日なし。\n"
+               "・でめきん：盛りのいいパラパラのチャーハン（750円）が名物の、町の食堂。11:00〜14:00（材料がなくなりしだい終わり）。\n\n"
+               "定休日と支払い方法は、書いていない店は要確認です。泊まる人は、宿の夕食つきで予約するのが楽です。",
+               "Dinner (hours checked on the tourism association’s listings and the restaurants’ own sites):\n\n"
+               "· Restaurant Boyotei: a Western-style restaurant opened in 1946, still using chairs and tables made from birch on the hill behind it when it opened. Order the signature hamburg steak set (¥1,700). 11:00–15:30 (last order 14:30) and 17:00–20:30 (last order 19:30). It closes mainly on Wednesdays; planned closing days are posted on its website. On quiet nights it may close around 19:00, so eat early. No table bookings at weekends or from 19 December to the end of January. Credit cards accepted.\n"
+               "· Meshidokoro Matsumaeya: a casual seafood restaurant. Known for its scallop bowl (¥1,650). 12:00–15:00 and 17:30–21:00.\n\n"
+               "For lunch:\n\n"
+               "· Sendoan: Japanese food above the main shop of Wakasaimo, the lake’s best-known sweet. Look out over the lake over a set with scallop chawanmushi (¥1,298). 11:00–19:00 (last order 18:00; varies by season).\n"
+               "· Soup Curry HLAHAL: soup curry by big windows facing the lake. The signature bowl is seafood and vegetables (¥1,800). 11:00–15:00 (last order 14:00), open every day.\n"
+               "· Demekin: a town diner known for generous, fluffy fried rice (¥750). 11:00–14:00 (until ingredients run out).\n\n"
+               "Where closing days and payment are not given, they are not confirmed. If you are staying the night, booking a room with dinner is the easy option."),
         gmaps=[gm("レストラン望羊蹄", "Restaurant Boyotei", 42.565045, 140.819057, "望羊蹄 洞爺湖温泉"),
-               gm("めしどころ松前屋", "Meshidokoro Matsumaeya", 42.564893, 140.821836, "めしどころ松前屋 洞爺湖")],
-        links=[link("info", "洞爺湖温泉の飲食店（観光協会）", "Restaurants (tourism association)", U["rest"])],
-        rows=[row("hours", "望羊蹄 11:00〜14:30・17:00〜19:30／松前屋 12:00〜15:00・17:30〜21:00", "Boyotei 11:00–14:30, 17:00–19:30 / Matsumaeya 12:00–15:00, 17:30–21:00")],
-        tip=T("店の時間と名物の値段は洞爺湖温泉観光協会の飲食のページで確認しました。定休日と支払い方法は書かれていないので、要確認です。",
-              "Hours and signature-dish prices from the tourism association’s restaurant page. Closing days and payment methods are not listed."),
+               gm("めしどころ松前屋", "Meshidokoro Matsumaeya", 42.564893, 140.821836, "めしどころ松前屋 洞爺湖"),
+               gm("和食レストラン仙堂庵", "Sendoan", 42.5660, 140.8190, "仙堂庵 わかさいも本舗 洞爺湖本店"),
+               gm("Soup Curry HLAHAL", "Soup Curry HLAHAL", 42.5650, 140.8170, "SoupCurry HLAHAL 洞爺湖")],
+        links=[link("info", "望羊蹄 お報せ（営業時間・休業予定）", "Boyotei: hours and closing days (Japanese)", U["boyotei"]),
+               link("info", "洞爺湖温泉の飲食店（観光協会）", "Restaurants (tourism association)", U["rest"]),
+               link("official", "Soup Curry HLAHAL 営業時間", "Soup Curry HLAHAL hours (Japanese)", U["hlahal"])],
+        rows=[row("hours", "望羊蹄 11:00〜15:30・17:00〜20:30（L.O.19:30、おもに水曜休み）／松前屋 12:00〜15:00・17:30〜21:00", "Boyotei 11:00–15:30, 17:00–20:30 (LO 19:30; closed mainly Wednesdays) / Matsumaeya 12:00–15:00, 17:30–21:00"),
+              row("hours", "お昼：仙堂庵 11:00〜（L.O.18:00）／HLAHAL 11:00〜15:00（L.O.14:00）／でめきん 11:00〜14:00", "Lunch: Sendoan from 11:00 (LO 18:00) / HLAHAL 11:00–15:00 (LO 14:00) / Demekin 11:00–14:00")],
+        tip=T("店の時間と名物の値段は洞爺湖温泉観光協会の飲食のページ、望羊蹄は店のサイトの「お報せ」、HLAHAL は洞爺湖万世閣のお知らせで、2026年12月6日に確認しました。望羊蹄とHLAHAL のほかは、定休日と支払い方法が書かれていないので要確認です。",
+              "Hours and signature-dish prices from the tourism association’s restaurant page; Boyotei from its own website, HLAHAL from Toyako Manseikaku’s notice, checked on 6 December 2026. Apart from Boyotei and HLAHAL, closing days and payment methods are not listed."),
         verified=False),
 
     nishiyama=dict(
@@ -497,12 +517,12 @@ S = dict(
                 "Hot-spring hotels line the lake. In a lake-view room you can watch the summer fireworks from your window."),
         lat=42.5662, lng=140.8215,
         body=T("・湖側の部屋を選ぶと、朝の湖と、春〜秋の20:45からの花火が部屋から見られます。\n\n"
-               "・町の店は遅くても21時ごろまで（観光協会で時間を確かめた店）。宿の夕食つきで予約するのが楽です。\n\n"
+               "・町のレストランや食堂は、20〜21時ごろに閉まる店がほとんどです（観光協会と店のサイトで時間を確かめた店）。宿の夕食つきで予約するのが楽です。\n\n"
                "・タトゥー：大浴場の決まりは宿ごとに違います。洞爺湖万世閣と洞爺サンパレスは公式サイトでお断りと書いています。気になる人は、部屋に温泉のお風呂がある部屋を選ぶと、気にせず入れます。\n\n"
                "・宿泊料金とは別に、宿泊税と入湯税がかかります（宿の案内）。\n\n"
                "・12〜1月の日の出は7:00ごろ（計算した目安）。",
                "· Choose a lake-view room for the morning lake and, from spring to autumn, the 20:45 fireworks from your window.\n\n"
-               "· Restaurants in town close by about 21:00 at the latest (those we checked with the tourism association), so booking a room with dinner is easiest.\n\n"
+               "· Most restaurants in town close by 20:00–21:00 (those we checked with the tourism association and their own sites), so booking a room with dinner is easiest.\n\n"
                "· Tattoos: each hotel has its own rule for the large baths. Toyako Manseikaku and Toya Sun Palace say no on their sites. A room with its own hot-spring bath takes the worry away.\n\n"
                "· Accommodation tax and bathing tax are charged on top of the room rate (as the hotels note).\n\n"
                "· Sunrise is around 7:00 in December and January (calculated)."),

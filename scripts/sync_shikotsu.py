@@ -22,7 +22,7 @@ import os, re, runpy
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HYOTO_FROM, HYOTO_TO = 130, 223   # 月×100＋日（2027年の氷濤まつり 1/30〜2/23）
 CFG = dict(
-    id='shikotsu', i18n='SHIKOTSU_I18N', count=8, data_v=1, bump=101,
+    id='shikotsu', i18n='SHIKOTSU_I18N', count=8, data_v=2, bump=102,
     head='支笏湖と千歳（札幌から日帰り・飛行機の日）',
     title='支笏湖と千歳｜札幌から日帰り・飛行機の日 支笏湖ブルーと氷濤まつり Lake Shikotsu MAP',
     desc='札幌から日帰りの支笏湖と千歳。千歳水族館で川の中のサケを見て、1日4往復のバスで支笏湖へ。山線鉄橋と支笏湖ブルー、ビジターセンター、湖畔の日帰り温泉。新千歳空港に荷物を預けて寄る「飛行機の日」のコースと、千歳・支笏湖氷濤まつり（2027年1月30日〜2月23日）の夜までのコースつき。バスの時刻、冬の歩き方、タトゥーや支払いの注意も。A day out from Sapporo to Lake Shikotsu and Chitose: salmon in the river at Chitose Aquarium, the bus to the lake, the red Yamasen Bridge and the clear blue water, the visitor centre and a lakeside hot spring, with a flight-day course that stores your bags at New Chitose Airport and an evening course for the 2027 ice festival.',

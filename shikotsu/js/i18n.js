@@ -172,7 +172,7 @@ window.SHIKOTSU_I18N = {
           {
             "time": "12:35",
             "area": "支笏湖温泉",
-            "title": "ヒメマスの魚醤ラーメンか味噌ラーメン",
+            "title": "ヒメマス（チップ）の定食か、魚醤のラーメン",
             "text": "バス停のすぐ前の商店街で。（写真：MIKI Yoshihito / CC BY 2.0）",
             "photo": [
               "onsengai",
@@ -282,7 +282,7 @@ window.SHIKOTSU_I18N = {
           {
             "time": "12:35",
             "area": "支笏湖温泉",
-            "title": "ヒメマスの魚醤ラーメンか味噌ラーメン",
+            "title": "ヒメマス（チップ）の定食か、魚醤のラーメン",
             "text": "バス停のすぐ前の商店街で。（写真：MIKI Yoshihito / CC BY 2.0）",
             "photo": [
               "onsengai",
@@ -645,7 +645,7 @@ window.SHIKOTSU_I18N = {
           {
             "time": "12:35",
             "area": "Shikotsuko",
-            "title": "Kokanee-sauce or miso ramen",
+            "title": "Kokanee set meal or kokanee-sauce ramen",
             "text": "In the row of shops by the bus stop.(Photo: MIKI Yoshihito / CC BY 2.0)",
             "photo": [
               "onsengai",
@@ -755,7 +755,7 @@ window.SHIKOTSU_I18N = {
           {
             "time": "12:35",
             "area": "Shikotsuko",
-            "title": "Kokanee-sauce or miso ramen",
+            "title": "Kokanee set meal or kokanee-sauce ramen",
             "text": "In the row of shops by the bus stop.(Photo: MIKI Yoshihito / CC BY 2.0)",
             "photo": [
               "onsengai",

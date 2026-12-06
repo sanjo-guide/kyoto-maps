@@ -11,7 +11,9 @@
 - 時刻：JR は乗換案内の2026年12月3日（木）・5日（土）。JR北海道は2027年3月にダイヤ改正があるので、そのあと確かめ直す。
   バスはじょうてつバス（2026-04-01改正、かっぱライナー号は2026-10-01改正）と道南バス（2026-10-01改正）の公式の時刻表
 - タトゥー：お風呂ごとに公式サイトの決まりを書いた。書いていない施設は「要確認」。足湯はどこも無料で、入る条件の記載はない
-- 店名は、定山渓観光協会・登別国際観光コンベンション協会の店の紹介ページで時間を確かめた店だけ
+- 店名は、定山渓観光協会・登別国際観光コンベンション協会の店の紹介ページ（と店の公式サイト）で時間を確かめた店だけ。
+  2026-12-06 に、その土地にしかない店・評判（食べログの点数と口コミの傾向）・値段で選び直した。全国・道内チェーンの支店
+  （松尾ジンギスカン）と、口コミの少ない・評判の低い店（ラーメン天鳳、adex BAKERY&CAFE）は外した。点数はページに書かない
 - 写真はまだ Wikimedia Commons だけ（scripts/sapporo_onsen_web_photos.json）。オーナーの写真はあとで <スポットのid>-<番号>.jpg で入る
 - 文章は中立に（だれかが行った・食べたとは書かない）
 """
@@ -99,7 +101,7 @@ U = dict(
     bussankan="https://jozankei.jp/store/bussankan/",
     ichi="https://jozankei.jp/store/ichi/", koyotei="https://jozankei.jp/store/koyotei/",
     karaku="https://jozankei.jp/store/karaku/", france="https://jozankei.jp/store/france/",
-    matsuo="https://jozankei.jp/store/matsuo-jingisukan/", konno="https://jozankei.jp/store/konno/",
+    siumai="https://jozankei.jp/store/siumai-yama/", konno="https://jozankei.jp/store/konno/",
     kappa_izakaya="https://jozankei.jp/store/kita-no-kappa/",
     hoheikyo="https://hoheikyo.co.jp/", hoheikyo_onsen="https://hoheikyo.co.jp/onsen/",
     hoheikyo_food="https://jozankei.jp/store/hoheikyo-onsen/",
@@ -118,9 +120,9 @@ U = dict(
     oyu_course="https://noboribetsu-spa.jp/modelcourse/120min/%e5%9c%b0%e7%8d%84%e6%ba%80%e5%96%ab%e3%82%b3%e3%83%bc%e3%82%b9/",
     ashiyu_winter="https://www.visit-hokkaido.jp/spot/detail_11428.html",
     sengen="https://noboribetsu-spa.jp/spot/spot0079/", enma="https://noboribetsu-spa.jp/spot/spot0103/",
-    daio="https://noboribetsu-spa.jp/spot/spot0189/", tenho="https://noboribetsu-spa.jp/spot/spot0206/",
-    ichiba="https://noboribetsu-spa.jp/spot/spot0169/", adex="https://noboribetsu-spa.jp/spot/spot0228/",
-    isekura="https://noboribetsu-spa.jp/spot/spot0190/",
+    daio="https://noboribetsu-spa.jp/spot/spot0189/", astra="https://noboribetsu-spa.jp/spot/spot0212/",
+    ichiba="https://noboribetsu-spa.jp/spot/spot0169/", ichiba_web="http://www.onsenichiba.com/",
+    isekura="https://noboribetsu-spa.jp/spot/spot0190/", nobojin="https://nobojin.com/",
     bear="https://bearpark.jp/information/", bear_top="https://bearpark.jp/",
     sagiri="https://sagiriyu-noboribetsu.com/", sagiri_rule="https://sagiriyu-noboribetsu.com/goriyou/",
     sagiri_nb="https://noboribetsu-spa.jp/oneday/oneday020/",
@@ -129,8 +131,9 @@ U = dict(
     sun="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s0012.html",
 )
 
-# 出典。what＝何を確かめたか、saw＝そのページで見た内容
-SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
+# 出典。what＝何を確かめたか、saw＝そのページで見た内容。4つ目の値があれば、それが確かめた日（なければ CHECKED）
+SHOPS = "2026-12-06"   # お店を選び直して確かめた日
+SOURCES = [dict(what=s[0], url=s[1], saw=s[2], checked=s[3] if len(s) > 3 else CHECKED) for s in [
     ("地下鉄＋12番バス 平日", q("札幌", "定山渓湯の町", D1, "09:20"), "さっぽろ9:52→真駒内10:10、真駒内駅10:20発12H→定山渓湯の町11:01、290円＋750円"),
     ("地下鉄＋12番バス 土曜", q("札幌", "定山渓湯の町", D2, "09:20"), "さっぽろ9:51→真駒内10:09、10:20発12H→定山渓湯の町11:03"),
     ("かっぱライナー号（冬ダイヤ）", U["kappa_winter"], "2026/10/1〜2027/3/31、11往復。札幌駅9:35→定山渓湯の町10:31。帰りは湯の町17:15→札幌駅18:19（豊平峡温泉17:00発）が最終"),
@@ -157,13 +160,13 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("定山源泉公園", U["gensen"], "通年 7:00〜21:00、無料、月見橋のたもと"),
     ("おんたまの湯", U["ontama"], "約20分で温泉卵。卵は対岸の定山渓物産館で3個＋ネット180円。カラスに注意"),
     ("定山渓物産館", U["bussankan"], "8:00〜21:00、不定休、湯の町バス停すぐ、温泉卵セット180円"),
-    ("食堂いち", U["ichi"], "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）、定食7種類、定山渓大橋バス停から徒歩5分"),
-    ("生そば紅葉亭", U["koyotei"], "11:00〜17:00（そばがなくなり次第終了）、水・木曜休み"),
-    ("ラーメン可楽", U["karaku"], "昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、水曜・第2第4火曜休み"),
-    ("喫茶＆軽食フランセ", U["france"], "10:30〜17:00（L.O.16:30）、カツカレー"),
-    ("松尾ジンギスカン", U["matsuo"], "17:00〜22:00（L.O.21:30）、昼は土日だけ11:30〜15:00、不定休"),
-    ("食堂こんの", U["konno"], "11:30〜14:00、18:00〜0:00、不定休"),
-    ("居酒屋北のかっぱ", U["kappa_izakaya"], "18:00〜24:00、水・日曜休み"),
+    ("食堂いち", U["ichi"], "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）。炭火焼の焼き場、「ゆる焼き鮭定食」「炭焼き鶏定食」など定食7種類、蘭越町の契約農家米。定山渓大橋バス停から徒歩5分", SHOPS),
+    ("生そば紅葉亭", U["koyotei"], "創業昭和2年。毎朝店主が打つ石臼挽きのそば。夏秋はイワナ・ヤマベ、冬はワカサギ、春は山菜の天ぷら。11:00〜17:00（そばがなくなり次第終了）、毎週水・木曜休み", SHOPS),
+    ("ラーメン可楽", U["karaku"], "懐かしい建物と昔ながらのラーメン、チャーハン。昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、毎週水曜・第2第4火曜休み", SHOPS),
+    ("シウマイハヤマデタベルモノ", U["siumai"], "手作りシュウマイ専門店。道産小麦の薄皮、黒胡椒。ジンジャー・ペッパー・ミックス各6個950円。10時〜17時（売り切れ次第閉店）、水曜休み。イートイン・テイクアウト。湯の町バス停から徒歩1分", SHOPS),
+    ("喫茶＆軽食フランセ", U["france"], "レトロな喫茶店。サイフォンのコーヒー、名物は揚げたてのカツのカツカレー、カツサンド。10:30〜17:00（L.O.16:30）", SHOPS),
+    ("食堂こんの", U["konno"], "和風ベースの具だくさんの醤油ラーメン（塩・味噌も）、チャーハン・餃子。11:30〜14:00、18:00〜0:00、不定休", SHOPS),
+    ("居酒屋北のかっぱ", U["kappa_izakaya"], "全国の地酒、鹿児島の芋焼酎・黒糖焼酎。お刺身3点盛1,500円、にぎり8貫1,500円。18:00〜24:00、水曜と日曜休み", SHOPS),
     ("豊平峡温泉", U["hoheikyo"], "入浴10:00〜22:30（最終受付21:45）、インド料理11:00〜21:00（L.O.）、和食11:00〜14:00・17:00〜20:00（L.O.）、年中無休、現金・カード・QR決済"),
     ("豊平峡温泉（温泉）", U["hoheikyo_onsen"], "大人1,300円・子ども600円、タオル220円・バスタオル500円（販売）、ボディソープ・リンスインシャンプーあり、家族風呂なし、露天は日替わりで男女入れ替え。タトゥーの記載なし（2026-12-05 再確認）"),
     ("豊平峡温泉の料理", U["hoheikyo_food"], "チキンカリー1,200円、ラムカリー1,400円など"),
@@ -196,11 +199,12 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("大湯沼川天然足湯（冬）", U["ashiyu_winter"], "冬季は遊歩道の通行止めあり"),
     ("泉源公園の間欠泉", U["sengen"], "約3時間の間隔、無料"),
     ("閻魔堂", U["enma"], "からくり山車 10:00・11:00・13:00・15:00・17:00・20:00・21:00、無料、天候により閉めることあり"),
-    ("味の大王 登別温泉店", U["daio"], "11:30〜15:00、火曜休み、地獄ラーメン"),
-    ("ラーメン天鳳", U["tenho"], "11:30〜14:00／18:00〜23:00、不定休"),
-    ("温泉市場", U["ichiba"], "10:30〜21:00（お食事コーナー11:00〜21:00）、不定休"),
-    ("adex BAKERY&CAFE", U["adex"], "8:00〜22:00、定休日なし"),
-    ("炭火焼＆ラーメンいせくら", U["isekura"], "18:00〜1:00、不定休"),
+    ("味の大王 登別温泉店", U["daio"], "辛さの地獄にチャレンジ、挑戦者は店内に掲載。玉ねぎトッピングの地獄ラーメン。11:30〜15:00、火曜休み", SHOPS),
+    ("温泉市場（登別国際観光コンベンション協会）", U["ichiba"], "登別漁港や周辺の魚介。大型水槽の活エビ・活貝・活魚・活カニを刺身や炭焼きで。10:30〜21:00（お食事コーナー11:00〜21:00）、不定休", SHOPS),
+    ("温泉市場（公式サイト）", U["ichiba_web"], "買い物10:30〜、お食事11:30〜、ラストオーダー19:30、閉店20:00（品切れで早まることあり）。テーブルが少ないため予約は受けていない", SHOPS),
+    ("ピッツェリア・アストラ", U["astra"], "登別石の薪窯で焼くピッツァ。登別温泉の本わさび、北海道産のチーズなど地元の食材。11:00〜16:00（L.O.15:00）／17:00〜21:00（L.O.20:00）、火・水曜休み", SHOPS),
+    ("北海道BBQ ノボジン（公式サイト）", U["nobojin"], "登別温泉町76。生ラムのジンギスカン（生ラム極上肩ロース 税込1,738円など）、和牛。11:30〜21:00（L.O.20:30）、不定休。団体予約を受け付け", SHOPS),
+    ("炭火焼＆ラーメンいせくら", U["isekura"], "塩ダレのホルモン焼きからジンギスカンまで。名物「ロシアンタコ焼き」。18:00〜1:00、不定休", SHOPS),
     ("のぼりべつクマ牧場", U["bear"], "大人3,200円（ロープウェイ往復込み）、10/21〜4/20は9:30〜16:30（最終入園15:50）、4/21〜10/20は9:00〜17:00（16:20）、見学60〜90分、ロッカー300円・200円、カード・交通系IC・QR可、雪の日も入園可"),
     ("クマ牧場の休み", U["bear_top"], "2027/4/5〜4/23はロープウェイ点検で休園"),
     ("夢元さぎり湯", U["sagiri"], "9:00〜21:00（最終受付20:30）、大人500円・子ども180円、1日710円。フェイスタオルなしは入浴不可（2025/12/16）"),
@@ -308,32 +312,36 @@ JOZANKEI = [
 
     dict(
         id="lunch", name=T("温泉街でお昼", "Lunch in the town"), kind=T("お昼", "Lunch"),
-        blurb=T("定食、手打ちのそば、昔ながらのラーメン、喫茶店のカツカレー。お店ごとに休みの曜日が違います。",
-                "Set meals, handmade soba, old-style ramen or a café’s katsu curry. Each place closes on a different day."),
-        caution=T("休みの曜日：いち＝火、紅葉亭＝水・木、可楽＝水", "Closed: Ichi Tue, 紅葉亭 Wed–Thu, 可楽 Wed"),
+        blurb=T("炭火焼きの定食、昭和2年創業のそば屋、昔ながらのラーメン、手作りシュウマイ。どれも定山渓だけの店です。",
+                "Charcoal-grilled set meals, a soba house founded in 1927, old-style ramen or handmade shumai, all found only in Jozankei."),
+        caution=T("休みの曜日：いち＝火、紅葉亭＝水・木、可楽＝水、シウマイ＝水", "Closed: Ichi Tue, 紅葉亭 Wed–Thu, 可楽 Wed, shumai shop Wed"),
         lat=42.96880, lng=141.16560,
-        text=T("お昼の例です。どの店も、支払い方法と英語のメニューの有無は要確認。\n\n"
-               "・食堂いち：焼き鮭や炭焼き鶏など7種類の定食。11:00〜15:00、火曜休み（祝日・お盆・GW・正月は営業）。定山渓大橋のバス停から歩いて5分、風マチビルヂングの2階。\n"
-               "・生そば紅葉亭：石臼で挽いた粉の手打ちそば。11:00〜17:00（そばがなくなりしだい終わり）、水・木曜休み。\n"
-               "・ラーメン可楽：昔ながらのラーメンとチャーハン。昼11:00〜15:00・夜18:00〜23:00（火曜は夜なし）。水曜と第2・第4火曜休み。\n"
-               "・喫茶＆軽食フランセ：サイフォンで淹れるコーヒーと、揚げたてのカツカレー。10:30〜17:00（ラストオーダー16:30）。\n\n"
-               "食べたら、温泉街を通って定山源泉公園へ（10〜15分）。",
-               "Some lunch options. For all of them, payment methods and English menus are not confirmed.\n\n"
-               "• Shokudo Ichi: seven set meals, such as grilled salmon or charcoal-grilled chicken. 11:00–15:00, closed Tuesdays (open on holidays and in the Obon, Golden Week and New Year periods). 5 minutes’ walk from the Jozankei Ohashi bus stop, 2nd floor of the Kazemachi Building.\n"
-               "• 紅葉亭 (soba): handmade soba from stone-ground flour. 11:00–17:00 (until the soba runs out), closed Wednesdays and Thursdays.\n"
-               "• Ramen 可楽: old-style ramen and fried rice. 11:00–15:00 and 18:00–23:00 (no evening service on Tuesdays). Closed Wednesdays and the 2nd and 4th Tuesdays.\n"
-               "• Café France: siphon coffee and freshly fried katsu curry. 10:30–17:00 (last order 16:30).\n\n"
-               "Afterwards, walk through the town to Jozan Gensen Park (10–15 minutes)."),
+        text=T("お昼は、温泉街の地元の店で。\n\n"
+               "・食堂いち：入ってすぐの炭火の焼き場で焼く定食の店。「ゆる焼き鮭定食」「炭焼き鶏定食」など7種類から選びます。ご飯は蘭越町の契約農家の米。11:00〜15:00、火曜休み（祝日・お盆・GW・正月は営業）。定山渓大橋のバス停から歩いて5分、風マチビルヂングの2階。\n"
+               "・生そば紅葉亭（こうようてい）：昭和2年創業のそば屋。毎朝打つ石臼挽きのそばに、季節の天ぷらを合わせるのがおすすめです（冬はワカサギ、夏〜秋は店主が釣ったイワナ・ヤマベ、春は山菜）。11:00〜17:00（そばがなくなりしだい終わり）、水・木曜休み。\n"
+               "・ラーメン可楽（からく）：懐かしい建物の、昔ながらのラーメン屋。ラーメンと、店の自慢のチャーハンを。昼11:00〜15:00、水曜と第2・第4火曜休み。\n"
+               "・シウマイハヤマデタベルモノ：湯の町のバス停から歩いて1分の、手作りシュウマイの店。道産小麦のもちもちの皮に、黒胡椒がピリッと効いています（6個950円）。店で食べても、持ち帰って足湯のあとに食べても。10:00〜17:00（売り切れたら終わり）、水曜休み。\n"
+               "・喫茶＆軽食フランセ：昭和の雰囲気が残る喫茶店。サイフォンで淹れるコーヒーと、揚げたてのカツをのせたカツカレー。10:30〜17:00（ラストオーダー16:30）。\n\n"
+               "支払い方法と英語のメニューの有無は、どの店も要確認。食べたら、温泉街を通って定山源泉公園へ（10〜15分）。",
+               "Lunch at the town’s own local places.\n\n"
+               "• Shokudo Ichi: a set-meal restaurant built around the charcoal grill you see as you walk in. Choose from seven sets, such as gently grilled salmon or charcoal-grilled chicken; the rice comes from a contract farm in Rankoshi. 11:00–15:00, closed Tuesdays (open on holidays and in the Obon, Golden Week and New Year periods). 5 minutes’ walk from the Jozankei Ohashi bus stop, 2nd floor of the Kazemachi Building.\n"
+               "• 紅葉亭 (soba, founded 1927): soba made every morning from stone-ground flour. Order it with the seasonal tempura (smelt in winter, char and trout the owner catches in summer and autumn, wild mountain greens in spring). 11:00–17:00 (until the soba runs out), closed Wednesdays and Thursdays.\n"
+               "• Ramen 可楽 (Karaku): an old-style ramen shop in a nostalgic building. Have ramen and the house fried rice. 11:00–15:00, closed Wednesdays and the 2nd and 4th Tuesdays.\n"
+               "• シウマイハヤマデタベルモノ (shumai shop): handmade shumai a minute from the Yunomachi bus stop, with chewy Hokkaido-wheat wrappers and plenty of black pepper (6 for ¥950). Eat in, or take them away for after the foot bath. 10:00–17:00 (until sold out), closed Wednesdays.\n"
+               "• Café France: a café with a Showa-era feel, siphon coffee and katsu curry topped with a freshly fried cutlet. 10:30–17:00 (last order 16:30).\n\n"
+               "Payment methods and English menus are not confirmed for any of them. Afterwards, walk through the town to Jozan Gensen Park (10–15 minutes)."),
         gmaps=[gm("食堂いち", "Shokudo Ichi", 42.96880, 141.16560, "食堂いち 定山渓"),
                gm("生そば紅葉亭", "紅葉亭 (soba)", 42.96600, 141.16400, "生そば紅葉亭 定山渓"),
                gm("ラーメン可楽", "Ramen 可楽", 42.96800, 141.16300, "ラーメン可楽 定山渓"),
-               gm("喫茶＆軽食フランセ", "Café France", 42.96500, 141.16000, "喫茶フランセ 定山渓")],
+               gm("シウマイハヤマデタベルモノ", "Shumai shop", 42.96560, 141.16230, "シウマイハヤマデタベルモノ 定山渓")],
         links=[link("info", "食堂いち", "Shokudo Ichi (Japanese)", U["ichi"]), link("info", "生そば紅葉亭", "紅葉亭 (soba, Japanese)", U["koyotei"]),
-               link("info", "ラーメン可楽", "Ramen 可楽 (Japanese)", U["karaku"]), link("info", "喫茶＆軽食フランセ", "Café France (Japanese)", U["france"])],
-        rows=[row("food", "いち 11:00〜15:00（火休）／紅葉亭 11:00〜17:00（水・木休）／可楽 11:00〜15:00（水・第2第4火休）／フランセ 10:30〜17:00",
-                  "Ichi 11:00–15:00 (closed Tue) / 紅葉亭 11:00–17:00 (closed Wed–Thu) / 可楽 11:00–15:00 (closed Wed, 2nd & 4th Tue) / France 10:30–17:00")],
-        tip=T("お店の時間と休みは、定山渓観光協会の店の紹介ページで2026年11月26日に確認しました。臨時の休みは店に確かめてください。",
-              "Hours and closing days from the Jozankei Tourist Association’s shop pages, checked on 26 November 2026. Ask the shop about irregular closures."),
+               link("info", "ラーメン可楽", "Ramen 可楽 (Japanese)", U["karaku"]),
+               link("info", "シウマイハヤマデタベルモノ", "Shumai shop (Japanese)", U["siumai"]),
+               link("info", "喫茶＆軽食フランセ", "Café France (Japanese)", U["france"])],
+        rows=[row("food", "いち 11:00〜15:00（火休）／紅葉亭 11:00〜17:00（水・木休）／可楽 11:00〜15:00（水・第2第4火休）／シウマイ 10:00〜17:00（水休）／フランセ 10:30〜17:00",
+                  "Ichi 11:00–15:00 (closed Tue) / 紅葉亭 11:00–17:00 (closed Wed–Thu) / 可楽 11:00–15:00 (closed Wed, 2nd & 4th Tue) / shumai 10:00–17:00 (closed Wed) / France 10:30–17:00")],
+        tip=T("お店の時間・休み・名物は、定山渓観光協会の店の紹介ページで2026年12月6日に確認しました。臨時の休みは店に確かめてください。",
+              "Hours, closing days and signature dishes from the Jozankei Tourist Association’s shop pages, checked on 6 December 2026. Ask the shop about irregular closures."),
         time=(VIS, "12:25〜13:20", "12:25–13:20")),
 
     dict(
@@ -394,35 +402,36 @@ JOZANKEI = [
         blurb=T("温泉街で食べて、20:53（土日祝20:45）の札幌駅行きで帰る。1月20日〜2月28日は雪灯路も。",
                 "Eat in town and ride the 20:53 (20:45 weekends) back to Sapporo Station. Snow lanterns 20 January–28 February."),
         lat=42.96543, lng=141.16199,
-        text=T("豊平峡温泉に行かない日か、豊平峡温泉18:30発のバスで温泉街へ戻った日（湯の町18:41着、200円）に。晩ごはんの例です（支払い方法は要確認）。\n\n"
-               "・松尾ジンギスカン：17:00〜22:00（ラストオーダー21:30）、不定休。\n"
-               "・ラーメン可楽：夜は18:00〜23:00（火曜は夜なし、水曜と第2・第4火曜休み）。\n"
-               "・食堂こんの：しょうゆ・しお・みそのラーメン。18:00〜0:00、不定休。\n"
-               "・居酒屋北のかっぱ：18:00〜24:00、水・日曜休み。\n\n"
+        text=T("豊平峡温泉に行かない日か、豊平峡温泉18:30発のバスで温泉街へ戻った日（湯の町18:41着、200円）に。豊平峡温泉でゆっくりする日は、晩ごはんもそこの食堂のインドカレーがおすすめです（6番）。\n\n"
+               "温泉街は泊まる人の多くが宿で食べるので、夜に開いている店は多くありません。地元の店の例です。\n\n"
+               "・食堂こんの：温泉街で長く続く食堂。和風ベースの、具だくさんの醤油ラーメンが自慢で、塩・味噌もあります。チャーハン・餃子も。夜は18:00〜0:00、不定休。電話011-598-2759。\n"
+               "・居酒屋北のかっぱ：全国の地酒と、鹿児島の芋焼酎・黒糖焼酎がそろう居酒屋。刺身3点盛り1,500円、にぎり8貫1,500円。18:00〜24:00、水・日曜休み。電話011-598-5151。\n\n"
+               "どちらも、店の紹介ページとは違う時間・休みの情報もあります（要確認）。行く前に電話で確かめてください。支払い方法も要確認です。\n\n"
                "雪灯路（ゆきとうろ）：2027年1月20日〜2月28日の18:00〜21:30（最終入場21:15）は、温泉街に雪の灯りが並びます。無料。定山渓神社の会場は、泊まる人だけの招待制です。天気で中止や短縮のときは、当日の14:00ごろに定山渓観光協会のサイトとSNSで案内があります。\n\n"
                "帰り：定山渓湯の町20:53発（土日祝は20:45発）の快速8番が札幌駅まで乗り換えなしで、札幌駅のJRの駅まで22:13ごろ（土日祝22:04ごろ）、1,000円。交通系ICカードが使えます。これを逃したら、最後は21:50発の12番で真駒内へ、地下鉄に乗り換えてすすきの22:58着（1,040円）。土日祝の20:45と21:50は、12月31日〜1月3日は運休です。",
-               "For a day without Hoheikyo, or after taking the 18:30 bus back from Hoheikyo Onsen (Yunomachi 18:41, ¥200). Some dinner options (payment methods not confirmed):\n\n"
-               "• Matsuo Jingisukan (lamb barbecue): 17:00–22:00 (last order 21:30), irregular closures.\n"
-               "• Ramen 可楽: evenings 18:00–23:00 (none on Tuesdays; closed Wednesdays and the 2nd and 4th Tuesdays).\n"
-               "• Shokudo Konno: soy, salt or miso ramen. 18:00–0:00, irregular closures.\n"
-               "• Izakaya Kita no Kappa: 18:00–24:00, closed Wednesdays and Sundays.\n\n"
+               "For a day without Hoheikyo, or after taking the 18:30 bus back from Hoheikyo Onsen (Yunomachi 18:41, ¥200). If you are spending the evening at Hoheikyo Onsen, its Indian curry is the dinner to have (stop 6).\n\n"
+               "Most people staying in Jozankei eat at their hotel, so few places open in the evening. Two local ones:\n\n"
+               "• Shokudo Konno: a long-running diner in the onsen town, proud of its soy-sauce ramen with a Japanese-style broth and plenty of toppings (salt and miso too), plus fried rice and gyoza. Evenings 18:00–0:00, irregular closures. Tel. 011-598-2759.\n"
+               "• Izakaya Kita no Kappa: sake from all over Japan and shochu from Kagoshima. Three kinds of sashimi ¥1,500, eight pieces of nigiri ¥1,500. 18:00–24:00, closed Wednesdays and Sundays. Tel. 011-598-5151.\n\n"
+               "Other listings give different hours and closing days for both, so phone before you go. Payment methods are not confirmed.\n\n"
                "Yukitouro snow lanterns: 20 January–28 February 2027, 18:00–21:30 (last entry 21:15), lanterns line the town. Free. The Jozankei Shrine venue is by invitation for hotel guests only. If weather cancels or shortens it, the tourist association posts a notice on its website and social media at about 14:00 that day.\n\n"
                "Back: the rapid No. 8 from Jozankei Yunomachi at 20:53 (20:45 at weekends and on holidays) goes straight to Sapporo Station; you are at the JR station by about 22:13 (22:04 at weekends). ¥1,000, IC cards OK. Missed it? The last option is the No. 12 at 21:50 to Makomanai, then the subway to Susukino (22:58, ¥1,040). At weekends and on holidays the 20:45 and 21:50 do not run on 31 December–3 January."),
         gmaps=[gm("定山渓湯の町（バス停）", "Jozankei Yunomachi bus stop", 42.96543, 141.16199, "定山渓湯の町 バス停"),
-               gm("松尾ジンギスカン 定山渓店", "Matsuo Jingisukan Jozankei", 42.96600, 141.16450, "松尾ジンギスカン 定山渓")],
-        links=[link("info", "松尾ジンギスカン", "Matsuo Jingisukan (Japanese)", U["matsuo"]), link("info", "食堂こんの", "Shokudo Konno (Japanese)", U["konno"]),
+               gm("食堂こんの", "Shokudo Konno", 42.96600, 141.16050, "食堂こんの 定山渓"),
+               gm("居酒屋北のかっぱ", "Izakaya Kita no Kappa", 42.96550, 141.16300, "居酒屋 北のかっぱ 定山渓")],
+        links=[link("info", "食堂こんの", "Shokudo Konno (Japanese)", U["konno"]),
                link("info", "居酒屋北のかっぱ", "Kita no Kappa (Japanese)", U["kappa_izakaya"]),
                link("info", "新・雪灯路2027", "Yukitouro 2027 snow lanterns (Japanese)", U["yukitouro"]),
                link("timetable", "定山渓湯の町のバス時刻表（PDF）", "Jozankei Yunomachi bus timetable (PDF)", U["jt_yunomachi"])],
-        rows=[row("food", "松尾ジンギスカン 17:00〜22:00（L.O.21:30）／可楽 18:00〜23:00／こんの 18:00〜0:00／北のかっぱ 18:00〜24:00（水・日休）",
-                  "Matsuo 17:00–22:00 (LO 21:30) / 可楽 18:00–23:00 / Konno 18:00–0:00 / Kita no Kappa 18:00–24:00 (closed Wed, Sun)"),
+        rows=[row("food", "こんの 18:00〜0:00（不定休）／北のかっぱ 18:00〜24:00（水・日休）。どちらも時間は要確認",
+                  "Konno 18:00–0:00 (irregular closures) / Kita no Kappa 18:00–24:00 (closed Wed, Sun). Hours for both not confirmed"),
               row("bus", "湯の町20:53（土日祝20:45）→ 札幌駅、1,000円。最後は21:50発の12番（すすきの22:58着）", "Yunomachi 20:53 (20:45 weekends) → Sapporo Station, ¥1,000. Last: No. 12 at 21:50 (Susukino 22:58)")],
         notices=[notice("雪灯路（1月20日〜2月28日）", "Yukitouro snow lanterns (20 Jan–28 Feb)",
                         "18:00〜21:30（最終入場21:15）、無料。定山渓神社の会場は泊まる人だけ。中止・短縮は当日14:00ごろに定山渓観光協会のサイトで。",
                         "18:00–21:30 (last entry 21:15), free. The shrine venue is for hotel guests only. Cancellations are posted on the tourist association’s website at about 14:00 that day.",
                         U["yukitouro"], start="2026-12-01", to="2027-02-28")] + N_ICE,
-        tip=T("お店の時間は定山渓観光協会の店の紹介ページ、雪灯路は定山渓観光協会、バスはじょうてつバスの時刻表と乗換案内（2026年12月3日・5日）で、2026年11月26日に確認しました。",
-              "Shop hours from the Jozankei Tourist Association’s pages, Yukitouro from the association, buses from Jotetsu’s timetables and a route planner (3 and 5 December 2026), all checked on 26 November 2026."),
+        tip=T("お店の時間と名物は定山渓観光協会の店の紹介ページ（2026年12月6日）、雪灯路は定山渓観光協会、バスはじょうてつバスの時刻表と乗換案内（2026年12月3日・5日）で確認しました。",
+              "Shop hours and dishes from the Jozankei Tourist Association’s pages (6 December 2026); Yukitouro from the association; buses from Jotetsu’s timetables and a route planner (3 and 5 December 2026)."),
         time=(VIS, "18:00〜20:50（晩ごはん）", "18:00–20:50 (dinner)")),
 ]
 
@@ -470,30 +479,30 @@ NOBORIBETSU = [
         blurb=T("温泉街のまん中の坂道でお昼。食べたら、閻魔堂の閻魔大王のからくりを13:00の回で。",
                 "Lunch on the main street, then the mechanical King of Hell at Enma-do at 13:00."),
         lat=42.49300, lng=141.14350,
-        text=T("バスを降りたら、温泉街のまん中の坂道「極楽通り」を地獄谷のほうへ上ります。お昼の例です（支払い方法・英語のメニューは要確認）。\n\n"
-               "・味の大王 登別温泉店：辛さに挑戦する「地獄ラーメン」。11:30〜15:00、火曜休み。\n"
-               "・ラーメン天鳳：長く煮たみそのスープのラーメン。シカ肉・クマ肉の煮込みも。11:30〜14:00、不定休。\n"
-               "・温泉市場：登別の近海の魚介を刺身や炭焼きで。食事は11:00〜21:00、不定休。\n"
-               "・adex BAKERY&CAFE：毎日焼くパンのカフェ。8:00〜22:00、無休。\n\n"
+        text=T("バスを降りたら、温泉街のまん中の坂道「極楽通り」を地獄谷のほうへ上ります。お昼は登別温泉の地元の店で。\n\n"
+               "・味の大王 登別温泉店：登別温泉の名物「地獄ラーメン」の店。辛さを「丁目」で選んで頼みます。辛いものが苦手なら、いちばん下の0丁目から。高い丁目を食べきると、挑戦者として店内に名前が貼られます。11:30〜15:00、火曜休み。\n"
+               "・温泉市場：登別漁港やそのまわりでとれた魚介の店。店の水槽の活ホタテや牡蠣、エビを、刺身か炭焼きで。食事は11:30から（ラストオーダー19:30）、不定休。予約は受けていません。\n"
+               "・ピッツェリア・アストラ：登別の石で組んだ薪窯で焼くピッツァの店。登別温泉の本わさびをのせた一枚は、ここでしか食べられません。11:00〜16:00（ラストオーダー15:00）、火・水曜休み。\n\n"
+               "支払い方法と英語のメニューの有無は、どの店も要確認。\n\n"
                "閻魔堂（えんまどう）：極楽通りの上のほうにあるお堂で、中の「閻魔大王からくり山車」が10:00・11:00・13:00・15:00・17:00・20:00・21:00に動きます。無料。天気によってお堂を閉めることがあります。食べ終わったら13:00の回へ。",
-               "From the bus, walk up Gokuraku-dori, the sloping main street, towards Jigokudani. Some lunch options (payment methods and English menus not confirmed):\n\n"
-               "• Aji no Daio: “hell ramen” with a heat level you choose. 11:30–15:00, closed Tuesdays.\n"
-               "• Ramen 天鳳: ramen in a long-simmered miso broth, plus venison and bear stew. 11:30–14:00, irregular closures.\n"
-               "• Onsen Ichiba: local seafood as sashimi or charcoal-grilled. Meals 11:00–21:00, irregular closures.\n"
-               "• adex Bakery & Café: bread baked daily. 8:00–22:00, open every day.\n\n"
+               "From the bus, walk up Gokuraku-dori, the sloping main street, towards Jigokudani. Have lunch at one of the town’s own places.\n\n"
+               "• Aji no Daio: home of Noboribetsu Onsen’s “hell ramen”. You order a heat level by number (“chome”); if you don’t like chilli, start at 0. Finish one of the high levels and your name goes up on the wall. 11:30–15:00, closed Tuesdays.\n"
+               "• Onsen Ichiba: seafood from Noboribetsu harbour and nearby. Pick live scallops, oysters or prawns from the tanks and have them as sashimi or grilled over charcoal. Meals from 11:30 (last order 19:30), irregular closures. No reservations.\n"
+               "• Pizzeria Astra: pizza from a wood-fired oven built of Noboribetsu stone. The one topped with fresh wasabi grown in Noboribetsu Onsen is found nowhere else. 11:00–16:00 (last order 15:00), closed Tuesdays and Wednesdays.\n\n"
+               "Payment methods and English menus are not confirmed for any of them.\n\n"
                "Enma-do: a small hall near the top of Gokuraku-dori. The mechanical float of Enma, King of Hell, inside performs at 10:00, 11:00, 13:00, 15:00, 17:00, 20:00 and 21:00. Free. The hall may close in bad weather. After lunch, catch the 13:00 show."),
         gmaps=[gm("味の大王 登別温泉店", "Aji no Daio Noboribetsu Onsen", 42.49300, 141.14320, "味の大王 登別温泉店"),
-               gm("ラーメン天鳳", "Ramen 天鳳", 42.49300, 141.14350, "ラーメン天鳳 登別温泉"),
                gm("温泉市場", "Onsen Ichiba", 42.49320, 141.14350, "温泉市場 登別温泉"),
-               gm("adex BAKERY&CAFE", "adex Bakery & Café", 42.49250, 141.14300, "adex BAKERY&CAFE 登別"),
+               gm("ピッツェリア・アストラ", "Pizzeria Astra", 42.49280, 141.14330, "ピッツェリア アストラ 登別温泉"),
                gm("閻魔堂", "Enma-do", 42.49414, 141.14389, "閻魔堂 登別温泉")],
-        links=[link("info", "閻魔堂", "Enma-do (Japanese)", U["enma"]), link("info", "味の大王 登別温泉店", "Aji no Daio (Japanese)", U["daio"]), link("info", "ラーメン天鳳", "Ramen 天鳳 (Japanese)", U["tenho"]),
-               link("info", "温泉市場", "Onsen Ichiba (Japanese)", U["ichiba"]), link("info", "adex BAKERY&CAFE", "adex Bakery & Café (Japanese)", U["adex"])],
-        rows=[row("food", "味の大王 11:30〜15:00（火休）／天鳳 11:30〜14:00／温泉市場 11:00〜21:00／adex 8:00〜22:00",
-                  "Aji no Daio 11:30–15:00 (closed Tue) / 天鳳 11:30–14:00 / Onsen Ichiba 11:00–21:00 / adex 8:00–22:00"),
+        links=[link("info", "閻魔堂", "Enma-do (Japanese)", U["enma"]), link("info", "味の大王 登別温泉店", "Aji no Daio (Japanese)", U["daio"]),
+               link("official", "温泉市場 公式サイト", "Onsen Ichiba (official, Japanese)", U["ichiba_web"]),
+               link("info", "ピッツェリア・アストラ", "Pizzeria Astra (Japanese)", U["astra"])],
+        rows=[row("food", "味の大王 11:30〜15:00（火休）／温泉市場 食事11:30〜（L.O.19:30）／アストラ 11:00〜16:00（火・水休）",
+                  "Aji no Daio 11:30–15:00 (closed Tue) / Onsen Ichiba meals from 11:30 (LO 19:30) / Astra 11:00–16:00 (closed Tue–Wed)"),
               row("hours", "閻魔堂のからくり：10:00・11:00・13:00・15:00・17:00・20:00・21:00（無料）", "Enma-do shows: 10:00, 11:00, 13:00, 15:00, 17:00, 20:00, 21:00 (free)")],
-        tip=T("お店の時間と閻魔堂は、登別国際観光コンベンション協会の紹介ページで2026年11月26日に確認しました。臨時の休みは店に確かめてください。",
-              "Shop hours and Enma-do from the Noboribetsu tourism association’s pages, checked on 26 November 2026. Ask shops about irregular closures."),
+        tip=T("お店の時間と名物は、登別国際観光コンベンション協会の紹介ページと温泉市場の公式サイトで2026年12月6日に確認しました（温泉市場の食事の時間は公式サイトのほう）。閻魔堂は2026年11月26日に確認。臨時の休みは店に確かめてください。",
+              "Shop hours and dishes from the Noboribetsu tourism association’s pages and Onsen Ichiba’s own website, checked on 6 December 2026 (Onsen Ichiba’s meal hours follow its own site). Enma-do checked on 26 November 2026. Ask shops about irregular closures."),
         time=(VIS, "11:35〜13:05（閻魔堂は13:00の回）", "11:35–13:05 (Enma-do at 13:00)")),
 
     dict(
@@ -607,29 +616,35 @@ NOBORIBETSU = [
                 "Eat in town, then the 19:10 bus and 20:26 train reach Sapporo at 21:41. Last: the 20:35 bus and 21:21 train."),
         caution=T("登別温泉発の最終バスは20:35", "Last bus from the onsen: 20:35"),
         lat=42.49141, lng=141.14321,
-        text=T("晩ごはんの例です（支払い方法は要確認）。\n\n"
-               "・ラーメン天鳳：夜は18:00〜23:00、不定休。\n"
-               "・温泉市場：食事は21:00まで、不定休。\n"
-               "・炭火焼＆ラーメンいせくら：ホルモン焼きやジンギスカン。18:00〜1:00、不定休。\n"
-               "・adex BAKERY&CAFE：22:00まで、無休。\n\n"
+        text=T("晩ごはんは、登別温泉の地元の店で。\n\n"
+               "・温泉市場：活ホタテや牡蠣の炭焼きと刺身。食事のラストオーダーは19:30、閉店20:00。予約は受けていないので、混む時期は早めに。カニは値段が上がるので、値段を見てから頼んでください。\n"
+               "・北海道BBQ ノボジン：ジンギスカンの店。やわらかい生ラムの肩ロース（1,738円）から頼むのがおすすめです。11:30〜21:00（ラストオーダー20:30）、不定休。\n"
+               "・炭火焼＆ラーメンいせくら：値段が手ごろな、炭火焼きとラーメンの店。塩ダレのホルモン焼きやジンギスカンを焼いて、しめにラーメン。名物は「ロシアンたこ焼き」。18:00〜1:00、不定休。\n"
+               "・ピッツェリア・アストラ：夜は17:00〜21:00（ラストオーダー20:00）、火・水曜休み（お昼の店の説明は2番）。\n\n"
+               "支払い方法と予約の要否は、温泉市場（予約なし）のほかは要確認。\n\n"
                "帰り：登別温泉ターミナル19:10発のバスで登別駅前19:22着。特急北斗19号 登別20:26発 → 札幌21:41着（平日・土日とも）。駅で1時間ほど待つので、温泉街でゆっくりして最終のバス20:35発（登別駅前20:47着）→ 特急北斗21号 21:21発 → 札幌22:41着でも。札幌で晩ごはんにするなら、18:00発のバス（18:15着）→ 特急すずらん11号 18:40発 → 札幌19:58着。\n\n"
                "帰りの特急も指定席を先にとっておくと安心です。冬は雪で遅れることがあります。",
-               "Some dinner options (payment methods not confirmed):\n\n"
-               "• Ramen 天鳳: evenings 18:00–23:00, irregular closures.\n"
-               "• Onsen Ichiba: meals until 21:00, irregular closures.\n"
-               "• Isekura: charcoal-grilled offal and lamb. 18:00–1:00, irregular closures.\n"
-               "• adex Bakery & Café: until 22:00, open every day.\n\n"
+               "Dinner at the town’s own places.\n\n"
+               "• Onsen Ichiba: live scallops and oysters grilled over charcoal, and sashimi. Last order for meals 19:30, closing 20:00. No reservations, so go early in busy seasons. Crab costs much more, so check the price before you order.\n"
+               "• Hokkaido BBQ Nobojin: a jingisukan (grilled lamb) restaurant. Start with the tender fresh-lamb shoulder loin (¥1,738). 11:30–21:00 (last order 20:30), irregular closures.\n"
+               "• Isekura: a reasonably priced charcoal-grill and ramen place. Grill salt-marinated offal or lamb, then finish with ramen. The house novelty is “Russian roulette takoyaki”. 18:00–1:00, irregular closures.\n"
+               "• Pizzeria Astra: evenings 17:00–21:00 (last order 20:00), closed Tuesdays and Wednesdays (see stop 2).\n\n"
+               "Payment methods and whether to book are not confirmed, except that Onsen Ichiba takes no bookings.\n\n"
                "Back: the 19:10 bus from Noboribetsu Onsen Terminal reaches Noboribetsu Station at 19:22. The limited express Hokuto 19 leaves at 20:26 and arrives in Sapporo at 21:41 (every day). That leaves an hour at the station, so you could stay in town for the last bus at 20:35 (station 20:47) and the Hokuto 21 at 21:21 (Sapporo 22:41). For dinner in Sapporo instead: the 18:00 bus (18:15), then the Suzuran 11 at 18:40 (Sapporo 19:58).\n\n"
                "Reserve your seat for the return train early. Snow can cause delays in winter."),
         gmaps=[gm("登別温泉ターミナル（バス）", "Noboribetsu Onsen bus terminal", 42.49141, 141.14321, "登別温泉 バスターミナル 道南バス"),
-               gm("ラーメン天鳳", "Ramen 天鳳", 42.49300, 141.14350, "ラーメン天鳳 登別温泉")],
-        links=[DONAN, JR, link("info", "炭火焼＆ラーメンいせくら", "Isekura (Japanese)", U["isekura"]), link("info", "ラーメン天鳳", "Ramen 天鳳 (Japanese)", U["tenho"])],
+               gm("北海道BBQ ノボジン", "Hokkaido BBQ Nobojin", 42.49250, 141.14300, "北海道BBQ ノボジン 登別温泉"),
+               gm("炭火焼＆ラーメンいせくら", "Isekura", 42.49280, 141.14310, "いせくら 登別温泉")],
+        links=[DONAN, JR, link("official", "北海道BBQ ノボジン 公式サイト", "Hokkaido BBQ Nobojin (official)", U["nobojin"]),
+               link("info", "炭火焼＆ラーメンいせくら", "Isekura (Japanese)", U["isekura"]),
+               link("official", "温泉市場 公式サイト", "Onsen Ichiba (official, Japanese)", U["ichiba_web"])],
         rows=[row("bus", "登別温泉19:10 → 登別駅前19:22／最終20:35 → 20:47、450円・現金", "Onsen 19:10 → station 19:22 / last 20:35 → 20:47, ¥450 cash"),
               row("train", "登別20:26（北斗19号）→ 札幌21:41／最終の特急21:21（北斗21号）→ 22:41", "Noboribetsu 20:26 (Hokuto 19) → Sapporo 21:41 / last limited express 21:21 (Hokuto 21) → 22:41"),
-              row("food", "天鳳 18:00〜23:00／温泉市場 〜21:00／いせくら 18:00〜1:00／adex 〜22:00", "天鳳 18:00–23:00 / Onsen Ichiba to 21:00 / Isekura 18:00–1:00 / adex to 22:00")],
+              row("food", "温泉市場 L.O.19:30／ノボジン 〜21:00（L.O.20:30）／いせくら 18:00〜1:00／アストラ 17:00〜21:00（火・水休）",
+                  "Onsen Ichiba LO 19:30 / Nobojin to 21:00 (LO 20:30) / Isekura 18:00–1:00 / Astra 17:00–21:00 (closed Tue–Wed)")],
         cash=True,
-        tip=T("バスは道南バスの時刻表（2026年10月1日改正）、列車は乗換案内（2026年12月3日・5日）、お店は登別国際観光コンベンション協会のページで確認しました。",
-              "Buses from Donan Bus’s timetable (revised 1 October 2026), trains from a route planner (3 and 5 December 2026), shops from the tourism association’s pages."),
+        tip=T("バスは道南バスの時刻表（2026年10月1日改正）、列車は乗換案内（2026年12月3日・5日）、お店は登別国際観光コンベンション協会のページと店の公式サイト（温泉市場・ノボジン）で2026年12月6日に確認しました。",
+              "Buses from Donan Bus’s timetable (revised 1 October 2026), trains from a route planner (3 and 5 December 2026), shops from the tourism association’s pages and the shops’ own sites (Onsen Ichiba, Nobojin), checked on 6 December 2026."),
         time=(VIS, "17:45〜20:35（晩ごはん・帰り）", "17:45–20:35 (dinner and the ride back)")),
 ]
 
@@ -647,8 +662,8 @@ COURSES = [
                  "豊平峡温泉のあと温泉街で食べるなら、豊平峡温泉18:30発のバスで湯の町へ戻ります（18:41着、200円）。帰りは20:53発（土日祝20:45発）の札幌駅行き。",
                  "To eat in town after Hoheikyo, take the 18:30 bus back to Yunomachi (18:41, ¥200), then the 20:53 (20:45 weekends) to Sapporo Station."),
                 ("yoru", [], ["hoheikyo"],
-                 "豊平峡温泉に行かない日は、源泉公園のあとに定山渓神社や、足のふれあい太郎の湯へ。晩ごはんは17:00から開く松尾ジンギスカンなど。",
-                 "Skipping Hoheikyo? After the park, visit Jozankei Shrine or the Taro-no-yu foot bath. Matsuo Jingisukan opens at 17:00 for dinner.")]),
+                 "豊平峡温泉に行かない日は、源泉公園のあとに定山渓神社や、足のふれあい太郎の湯へ。17:00まで開いている喫茶フランセでひと休みも。晩ごはんは18:00から開く食堂こんのか、居酒屋北のかっぱで。",
+                 "Skipping Hoheikyo? After the park, visit Jozankei Shrine or the Taro-no-yu foot bath, or rest at Café France (open until 17:00). For dinner, Shokudo Konno and Kita no Kappa open at 18:00.")]),
     dict(file=f"{ID}-noboribetsu.json", course="noboribetsu", spots=NOBORIBETSU,
          note="登別。特急北斗→道南バス→極楽通りでお昼と閻魔堂→泉源公園→地獄谷→大湯沼と天然足湯（冬はクマ牧場）→日帰り入浴→晩ごはん→札幌。",
          sections=[(1, 1, T("札幌から", "From Sapporo"), T("特急で1時間14分、バスで19分", "74 minutes by train, 19 by bus")),

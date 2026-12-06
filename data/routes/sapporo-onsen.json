@@ -94,8 +94,8 @@
      ]
     },
     "text": {
-     "ja": "豊平峡温泉に行かない日は、源泉公園のあとに定山渓神社や、足のふれあい太郎の湯へ。晩ごはんは17:00から開く松尾ジンギスカンなど。",
-     "en": "Skipping Hoheikyo? After the park, visit Jozankei Shrine or the Taro-no-yu foot bath. Matsuo Jingisukan opens at 17:00 for dinner."
+     "ja": "豊平峡温泉に行かない日は、源泉公園のあとに定山渓神社や、足のふれあい太郎の湯へ。17:00まで開いている喫茶フランセでひと休みも。晩ごはんは18:00から開く食堂こんのか、居酒屋北のかっぱで。",
+     "en": "Skipping Hoheikyo? After the park, visit Jozankei Shrine or the Taro-no-yu foot bath, or rest at Café France (open until 17:00). For dinner, Shokudo Konno and Kita no Kappa open at 18:00."
     }
    }
   ]
@@ -261,44 +261,44 @@
   {
    "what": "食堂いち",
    "url": "https://jozankei.jp/store/ichi/",
-   "saw": "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）、定食7種類、定山渓大橋バス停から徒歩5分",
-   "checked": "2026-11-26"
+   "saw": "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）。炭火焼の焼き場、「ゆる焼き鮭定食」「炭焼き鶏定食」など定食7種類、蘭越町の契約農家米。定山渓大橋バス停から徒歩5分",
+   "checked": "2026-12-06"
   },
   {
    "what": "生そば紅葉亭",
    "url": "https://jozankei.jp/store/koyotei/",
-   "saw": "11:00〜17:00（そばがなくなり次第終了）、水・木曜休み",
-   "checked": "2026-11-26"
+   "saw": "創業昭和2年。毎朝店主が打つ石臼挽きのそば。夏秋はイワナ・ヤマベ、冬はワカサギ、春は山菜の天ぷら。11:00〜17:00（そばがなくなり次第終了）、毎週水・木曜休み",
+   "checked": "2026-12-06"
   },
   {
    "what": "ラーメン可楽",
    "url": "https://jozankei.jp/store/karaku/",
-   "saw": "昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、水曜・第2第4火曜休み",
-   "checked": "2026-11-26"
+   "saw": "懐かしい建物と昔ながらのラーメン、チャーハン。昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、毎週水曜・第2第4火曜休み",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "シウマイハヤマデタベルモノ",
+   "url": "https://jozankei.jp/store/siumai-yama/",
+   "saw": "手作りシュウマイ専門店。道産小麦の薄皮、黒胡椒。ジンジャー・ペッパー・ミックス各6個950円。10時〜17時（売り切れ次第閉店）、水曜休み。イートイン・テイクアウト。湯の町バス停から徒歩1分",
+   "checked": "2026-12-06"
   },
   {
    "what": "喫茶＆軽食フランセ",
    "url": "https://jozankei.jp/store/france/",
-   "saw": "10:30〜17:00（L.O.16:30）、カツカレー",
-   "checked": "2026-11-26"
-  },
-  {
-   "what": "松尾ジンギスカン",
-   "url": "https://jozankei.jp/store/matsuo-jingisukan/",
-   "saw": "17:00〜22:00（L.O.21:30）、昼は土日だけ11:30〜15:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "レトロな喫茶店。サイフォンのコーヒー、名物は揚げたてのカツのカツカレー、カツサンド。10:30〜17:00（L.O.16:30）",
+   "checked": "2026-12-06"
   },
   {
    "what": "食堂こんの",
    "url": "https://jozankei.jp/store/konno/",
-   "saw": "11:30〜14:00、18:00〜0:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "和風ベースの具だくさんの醤油ラーメン（塩・味噌も）、チャーハン・餃子。11:30〜14:00、18:00〜0:00、不定休",
+   "checked": "2026-12-06"
   },
   {
    "what": "居酒屋北のかっぱ",
    "url": "https://jozankei.jp/store/kita-no-kappa/",
-   "saw": "18:00〜24:00、水・日曜休み",
-   "checked": "2026-11-26"
+   "saw": "全国の地酒、鹿児島の芋焼酎・黒糖焼酎。お刺身3点盛1,500円、にぎり8貫1,500円。18:00〜24:00、水曜と日曜休み",
+   "checked": "2026-12-06"
   },
   {
    "what": "豊平峡温泉",
@@ -495,32 +495,38 @@
   {
    "what": "味の大王 登別温泉店",
    "url": "https://noboribetsu-spa.jp/spot/spot0189/",
-   "saw": "11:30〜15:00、火曜休み、地獄ラーメン",
-   "checked": "2026-11-26"
+   "saw": "辛さの地獄にチャレンジ、挑戦者は店内に掲載。玉ねぎトッピングの地獄ラーメン。11:30〜15:00、火曜休み",
+   "checked": "2026-12-06"
   },
   {
-   "what": "ラーメン天鳳",
-   "url": "https://noboribetsu-spa.jp/spot/spot0206/",
-   "saw": "11:30〜14:00／18:00〜23:00、不定休",
-   "checked": "2026-11-26"
-  },
-  {
-   "what": "温泉市場",
+   "what": "温泉市場（登別国際観光コンベンション協会）",
    "url": "https://noboribetsu-spa.jp/spot/spot0169/",
-   "saw": "10:30〜21:00（お食事コーナー11:00〜21:00）、不定休",
-   "checked": "2026-11-26"
+   "saw": "登別漁港や周辺の魚介。大型水槽の活エビ・活貝・活魚・活カニを刺身や炭焼きで。10:30〜21:00（お食事コーナー11:00〜21:00）、不定休",
+   "checked": "2026-12-06"
   },
   {
-   "what": "adex BAKERY&CAFE",
-   "url": "https://noboribetsu-spa.jp/spot/spot0228/",
-   "saw": "8:00〜22:00、定休日なし",
-   "checked": "2026-11-26"
+   "what": "温泉市場（公式サイト）",
+   "url": "http://www.onsenichiba.com/",
+   "saw": "買い物10:30〜、お食事11:30〜、ラストオーダー19:30、閉店20:00（品切れで早まることあり）。テーブルが少ないため予約は受けていない",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "ピッツェリア・アストラ",
+   "url": "https://noboribetsu-spa.jp/spot/spot0212/",
+   "saw": "登別石の薪窯で焼くピッツァ。登別温泉の本わさび、北海道産のチーズなど地元の食材。11:00〜16:00（L.O.15:00）／17:00〜21:00（L.O.20:00）、火・水曜休み",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "北海道BBQ ノボジン（公式サイト）",
+   "url": "https://nobojin.com/",
+   "saw": "登別温泉町76。生ラムのジンギスカン（生ラム極上肩ロース 税込1,738円など）、和牛。11:30〜21:00（L.O.20:30）、不定休。団体予約を受け付け",
+   "checked": "2026-12-06"
   },
   {
    "what": "炭火焼＆ラーメンいせくら",
    "url": "https://noboribetsu-spa.jp/spot/spot0190/",
-   "saw": "18:00〜1:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "塩ダレのホルモン焼きからジンギスカンまで。名物「ロシアンタコ焼き」。18:00〜1:00、不定休",
+   "checked": "2026-12-06"
   },
   {
    "what": "のぼりべつクマ牧場",
@@ -1062,18 +1068,18 @@
     "en": "Lunch"
    },
    "blurb": {
-    "ja": "定食、手打ちのそば、昔ながらのラーメン、喫茶店のカツカレー。お店ごとに休みの曜日が違います。",
-    "en": "Set meals, handmade soba, old-style ramen or a café’s katsu curry. Each place closes on a different day."
+    "ja": "炭火焼きの定食、昭和2年創業のそば屋、昔ながらのラーメン、手作りシュウマイ。どれも定山渓だけの店です。",
+    "en": "Charcoal-grilled set meals, a soba house founded in 1927, old-style ramen or handmade shumai, all found only in Jozankei."
    },
    "caution": {
-    "ja": "休みの曜日：いち＝火、紅葉亭＝水・木、可楽＝水",
-    "en": "Closed: Ichi Tue, 紅葉亭 Wed–Thu, 可楽 Wed"
+    "ja": "休みの曜日：いち＝火、紅葉亭＝水・木、可楽＝水、シウマイ＝水",
+    "en": "Closed: Ichi Tue, 紅葉亭 Wed–Thu, 可楽 Wed, shumai shop Wed"
    },
    "lat": 42.9688,
    "lng": 141.1656,
    "text": {
-    "ja": "温泉街でお昼\n\nお昼の例です。どの店も、支払い方法と英語のメニューの有無は要確認。\n\n・食堂いち：焼き鮭や炭焼き鶏など7種類の定食。11:00〜15:00、火曜休み（祝日・お盆・GW・正月は営業）。定山渓大橋のバス停から歩いて5分、風マチビルヂングの2階。\n・生そば紅葉亭：石臼で挽いた粉の手打ちそば。11:00〜17:00（そばがなくなりしだい終わり）、水・木曜休み。\n・ラーメン可楽：昔ながらのラーメンとチャーハン。昼11:00〜15:00・夜18:00〜23:00（火曜は夜なし）。水曜と第2・第4火曜休み。\n・喫茶＆軽食フランセ：サイフォンで淹れるコーヒーと、揚げたてのカツカレー。10:30〜17:00（ラストオーダー16:30）。\n\n食べたら、温泉街を通って定山源泉公園へ（10〜15分）。\n\nおすすめ訪問時間：12:25〜13:20",
-    "en": "Lunch in the town\n\nSome lunch options. For all of them, payment methods and English menus are not confirmed.\n\n• Shokudo Ichi: seven set meals, such as grilled salmon or charcoal-grilled chicken. 11:00–15:00, closed Tuesdays (open on holidays and in the Obon, Golden Week and New Year periods). 5 minutes’ walk from the Jozankei Ohashi bus stop, 2nd floor of the Kazemachi Building.\n• 紅葉亭 (soba): handmade soba from stone-ground flour. 11:00–17:00 (until the soba runs out), closed Wednesdays and Thursdays.\n• Ramen 可楽: old-style ramen and fried rice. 11:00–15:00 and 18:00–23:00 (no evening service on Tuesdays). Closed Wednesdays and the 2nd and 4th Tuesdays.\n• Café France: siphon coffee and freshly fried katsu curry. 10:30–17:00 (last order 16:30).\n\nAfterwards, walk through the town to Jozan Gensen Park (10–15 minutes).\n\nRecommended visit time: 12:25–13:20"
+    "ja": "温泉街でお昼\n\nお昼は、温泉街の地元の店で。\n\n・食堂いち：入ってすぐの炭火の焼き場で焼く定食の店。「ゆる焼き鮭定食」「炭焼き鶏定食」など7種類から選びます。ご飯は蘭越町の契約農家の米。11:00〜15:00、火曜休み（祝日・お盆・GW・正月は営業）。定山渓大橋のバス停から歩いて5分、風マチビルヂングの2階。\n・生そば紅葉亭（こうようてい）：昭和2年創業のそば屋。毎朝打つ石臼挽きのそばに、季節の天ぷらを合わせるのがおすすめです（冬はワカサギ、夏〜秋は店主が釣ったイワナ・ヤマベ、春は山菜）。11:00〜17:00（そばがなくなりしだい終わり）、水・木曜休み。\n・ラーメン可楽（からく）：懐かしい建物の、昔ながらのラーメン屋。ラーメンと、店の自慢のチャーハンを。昼11:00〜15:00、水曜と第2・第4火曜休み。\n・シウマイハヤマデタベルモノ：湯の町のバス停から歩いて1分の、手作りシュウマイの店。道産小麦のもちもちの皮に、黒胡椒がピリッと効いています（6個950円）。店で食べても、持ち帰って足湯のあとに食べても。10:00〜17:00（売り切れたら終わり）、水曜休み。\n・喫茶＆軽食フランセ：昭和の雰囲気が残る喫茶店。サイフォンで淹れるコーヒーと、揚げたてのカツをのせたカツカレー。10:30〜17:00（ラストオーダー16:30）。\n\n支払い方法と英語のメニューの有無は、どの店も要確認。食べたら、温泉街を通って定山源泉公園へ（10〜15分）。\n\nおすすめ訪問時間：12:25〜13:20",
+    "en": "Lunch in the town\n\nLunch at the town’s own local places.\n\n• Shokudo Ichi: a set-meal restaurant built around the charcoal grill you see as you walk in. Choose from seven sets, such as gently grilled salmon or charcoal-grilled chicken; the rice comes from a contract farm in Rankoshi. 11:00–15:00, closed Tuesdays (open on holidays and in the Obon, Golden Week and New Year periods). 5 minutes’ walk from the Jozankei Ohashi bus stop, 2nd floor of the Kazemachi Building.\n• 紅葉亭 (soba, founded 1927): soba made every morning from stone-ground flour. Order it with the seasonal tempura (smelt in winter, char and trout the owner catches in summer and autumn, wild mountain greens in spring). 11:00–17:00 (until the soba runs out), closed Wednesdays and Thursdays.\n• Ramen 可楽 (Karaku): an old-style ramen shop in a nostalgic building. Have ramen and the house fried rice. 11:00–15:00, closed Wednesdays and the 2nd and 4th Tuesdays.\n• シウマイハヤマデタベルモノ (shumai shop): handmade shumai a minute from the Yunomachi bus stop, with chewy Hokkaido-wheat wrappers and plenty of black pepper (6 for ¥950). Eat in, or take them away for after the foot bath. 10:00–17:00 (until sold out), closed Wednesdays.\n• Café France: a café with a Showa-era feel, siphon coffee and katsu curry topped with a freshly fried cutlet. 10:30–17:00 (last order 16:30).\n\nPayment methods and English menus are not confirmed for any of them. Afterwards, walk through the town to Jozan Gensen Park (10–15 minutes).\n\nRecommended visit time: 12:25–13:20"
    },
    "gmaps": [
     {
@@ -1105,12 +1111,12 @@
     },
     {
      "label": {
-      "ja": "喫茶＆軽食フランセ",
-      "en": "Café France"
+      "ja": "シウマイハヤマデタベルモノ",
+      "en": "Shumai shop"
      },
-     "lat": 42.965,
-     "lng": 141.16,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BB%20%E5%AE%9A%E5%B1%B1%E6%B8%93"
+     "lat": 42.9656,
+     "lng": 141.1623,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%82%A6%E3%83%9E%E3%82%A4%E3%83%8F%E3%83%A4%E3%83%9E%E3%83%87%E3%82%BF%E3%83%99%E3%83%AB%E3%83%A2%E3%83%8E%20%E5%AE%9A%E5%B1%B1%E6%B8%93"
     }
    ],
    "links": [
@@ -1150,6 +1156,17 @@
     {
      "kind": "info",
      "label": {
+      "ja": "シウマイハヤマデタベルモノ",
+      "en": "Shumai shop (Japanese)"
+     },
+     "url": {
+      "ja": "https://jozankei.jp/store/siumai-yama/",
+      "en": "https://jozankei.jp/store/siumai-yama/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
       "ja": "喫茶＆軽食フランセ",
       "en": "Café France (Japanese)"
      },
@@ -1165,8 +1182,8 @@
      {
       "kind": "food",
       "text": {
-       "ja": "いち 11:00〜15:00（火休）／紅葉亭 11:00〜17:00（水・木休）／可楽 11:00〜15:00（水・第2第4火休）／フランセ 10:30〜17:00",
-       "en": "Ichi 11:00–15:00 (closed Tue) / 紅葉亭 11:00–17:00 (closed Wed–Thu) / 可楽 11:00–15:00 (closed Wed, 2nd & 4th Tue) / France 10:30–17:00"
+       "ja": "いち 11:00〜15:00（火休）／紅葉亭 11:00〜17:00（水・木休）／可楽 11:00〜15:00（水・第2第4火休）／シウマイ 10:00〜17:00（水休）／フランセ 10:30〜17:00",
+       "en": "Ichi 11:00–15:00 (closed Tue) / 紅葉亭 11:00–17:00 (closed Wed–Thu) / 可楽 11:00–15:00 (closed Wed, 2nd & 4th Tue) / shumai 10:00–17:00 (closed Wed) / France 10:30–17:00"
       },
       "until": null,
       "from": null
@@ -1174,8 +1191,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "お店の時間と休みは、定山渓観光協会の店の紹介ページで2026年11月26日に確認しました。臨時の休みは店に確かめてください。",
-     "en": "Hours and closing days from the Jozankei Tourist Association’s shop pages, checked on 26 November 2026. Ask the shop about irregular closures."
+     "ja": "お店の時間・休み・名物は、定山渓観光協会の店の紹介ページで2026年12月6日に確認しました。臨時の休みは店に確かめてください。",
+     "en": "Hours, closing days and signature dishes from the Jozankei Tourist Association’s shop pages, checked on 6 December 2026. Ask the shop about irregular closures."
     },
     "checked": "2026-11-26"
    },
@@ -1500,8 +1517,8 @@
    "lat": 42.96543,
    "lng": 141.16199,
    "text": {
-    "ja": "夜の温泉街で晩ごはん\n\n豊平峡温泉に行かない日か、豊平峡温泉18:30発のバスで温泉街へ戻った日（湯の町18:41着、200円）に。晩ごはんの例です（支払い方法は要確認）。\n\n・松尾ジンギスカン：17:00〜22:00（ラストオーダー21:30）、不定休。\n・ラーメン可楽：夜は18:00〜23:00（火曜は夜なし、水曜と第2・第4火曜休み）。\n・食堂こんの：しょうゆ・しお・みそのラーメン。18:00〜0:00、不定休。\n・居酒屋北のかっぱ：18:00〜24:00、水・日曜休み。\n\n雪灯路（ゆきとうろ）：2027年1月20日〜2月28日の18:00〜21:30（最終入場21:15）は、温泉街に雪の灯りが並びます。無料。定山渓神社の会場は、泊まる人だけの招待制です。天気で中止や短縮のときは、当日の14:00ごろに定山渓観光協会のサイトとSNSで案内があります。\n\n帰り：定山渓湯の町20:53発（土日祝は20:45発）の快速8番が札幌駅まで乗り換えなしで、札幌駅のJRの駅まで22:13ごろ（土日祝22:04ごろ）、1,000円。交通系ICカードが使えます。これを逃したら、最後は21:50発の12番で真駒内へ、地下鉄に乗り換えてすすきの22:58着（1,040円）。土日祝の20:45と21:50は、12月31日〜1月3日は運休です。\n\nおすすめ訪問時間：18:00〜20:50（晩ごはん）",
-    "en": "Dinner in town\n\nFor a day without Hoheikyo, or after taking the 18:30 bus back from Hoheikyo Onsen (Yunomachi 18:41, ¥200). Some dinner options (payment methods not confirmed):\n\n• Matsuo Jingisukan (lamb barbecue): 17:00–22:00 (last order 21:30), irregular closures.\n• Ramen 可楽: evenings 18:00–23:00 (none on Tuesdays; closed Wednesdays and the 2nd and 4th Tuesdays).\n• Shokudo Konno: soy, salt or miso ramen. 18:00–0:00, irregular closures.\n• Izakaya Kita no Kappa: 18:00–24:00, closed Wednesdays and Sundays.\n\nYukitouro snow lanterns: 20 January–28 February 2027, 18:00–21:30 (last entry 21:15), lanterns line the town. Free. The Jozankei Shrine venue is by invitation for hotel guests only. If weather cancels or shortens it, the tourist association posts a notice on its website and social media at about 14:00 that day.\n\nBack: the rapid No. 8 from Jozankei Yunomachi at 20:53 (20:45 at weekends and on holidays) goes straight to Sapporo Station; you are at the JR station by about 22:13 (22:04 at weekends). ¥1,000, IC cards OK. Missed it? The last option is the No. 12 at 21:50 to Makomanai, then the subway to Susukino (22:58, ¥1,040). At weekends and on holidays the 20:45 and 21:50 do not run on 31 December–3 January.\n\nRecommended visit time: 18:00–20:50 (dinner)"
+    "ja": "夜の温泉街で晩ごはん\n\n豊平峡温泉に行かない日か、豊平峡温泉18:30発のバスで温泉街へ戻った日（湯の町18:41着、200円）に。豊平峡温泉でゆっくりする日は、晩ごはんもそこの食堂のインドカレーがおすすめです（6番）。\n\n温泉街は泊まる人の多くが宿で食べるので、夜に開いている店は多くありません。地元の店の例です。\n\n・食堂こんの：温泉街で長く続く食堂。和風ベースの、具だくさんの醤油ラーメンが自慢で、塩・味噌もあります。チャーハン・餃子も。夜は18:00〜0:00、不定休。電話011-598-2759。\n・居酒屋北のかっぱ：全国の地酒と、鹿児島の芋焼酎・黒糖焼酎がそろう居酒屋。刺身3点盛り1,500円、にぎり8貫1,500円。18:00〜24:00、水・日曜休み。電話011-598-5151。\n\nどちらも、店の紹介ページとは違う時間・休みの情報もあります（要確認）。行く前に電話で確かめてください。支払い方法も要確認です。\n\n雪灯路（ゆきとうろ）：2027年1月20日〜2月28日の18:00〜21:30（最終入場21:15）は、温泉街に雪の灯りが並びます。無料。定山渓神社の会場は、泊まる人だけの招待制です。天気で中止や短縮のときは、当日の14:00ごろに定山渓観光協会のサイトとSNSで案内があります。\n\n帰り：定山渓湯の町20:53発（土日祝は20:45発）の快速8番が札幌駅まで乗り換えなしで、札幌駅のJRの駅まで22:13ごろ（土日祝22:04ごろ）、1,000円。交通系ICカードが使えます。これを逃したら、最後は21:50発の12番で真駒内へ、地下鉄に乗り換えてすすきの22:58着（1,040円）。土日祝の20:45と21:50は、12月31日〜1月3日は運休です。\n\nおすすめ訪問時間：18:00〜20:50（晩ごはん）",
+    "en": "Dinner in town\n\nFor a day without Hoheikyo, or after taking the 18:30 bus back from Hoheikyo Onsen (Yunomachi 18:41, ¥200). If you are spending the evening at Hoheikyo Onsen, its Indian curry is the dinner to have (stop 6).\n\nMost people staying in Jozankei eat at their hotel, so few places open in the evening. Two local ones:\n\n• Shokudo Konno: a long-running diner in the onsen town, proud of its soy-sauce ramen with a Japanese-style broth and plenty of toppings (salt and miso too), plus fried rice and gyoza. Evenings 18:00–0:00, irregular closures. Tel. 011-598-2759.\n• Izakaya Kita no Kappa: sake from all over Japan and shochu from Kagoshima. Three kinds of sashimi ¥1,500, eight pieces of nigiri ¥1,500. 18:00–24:00, closed Wednesdays and Sundays. Tel. 011-598-5151.\n\nOther listings give different hours and closing days for both, so phone before you go. Payment methods are not confirmed.\n\nYukitouro snow lanterns: 20 January–28 February 2027, 18:00–21:30 (last entry 21:15), lanterns line the town. Free. The Jozankei Shrine venue is by invitation for hotel guests only. If weather cancels or shortens it, the tourist association posts a notice on its website and social media at about 14:00 that day.\n\nBack: the rapid No. 8 from Jozankei Yunomachi at 20:53 (20:45 at weekends and on holidays) goes straight to Sapporo Station; you are at the JR station by about 22:13 (22:04 at weekends). ¥1,000, IC cards OK. Missed it? The last option is the No. 12 at 21:50 to Makomanai, then the subway to Susukino (22:58, ¥1,040). At weekends and on holidays the 20:45 and 21:50 do not run on 31 December–3 January.\n\nRecommended visit time: 18:00–20:50 (dinner)"
    },
    "gmaps": [
     {
@@ -1515,26 +1532,24 @@
     },
     {
      "label": {
-      "ja": "松尾ジンギスカン 定山渓店",
-      "en": "Matsuo Jingisukan Jozankei"
+      "ja": "食堂こんの",
+      "en": "Shokudo Konno"
      },
      "lat": 42.966,
-     "lng": 141.1645,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B0%BE%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3%20%E5%AE%9A%E5%B1%B1%E6%B8%93"
+     "lng": 141.1605,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9F%E5%A0%82%E3%81%93%E3%82%93%E3%81%AE%20%E5%AE%9A%E5%B1%B1%E6%B8%93"
+    },
+    {
+     "label": {
+      "ja": "居酒屋北のかっぱ",
+      "en": "Izakaya Kita no Kappa"
+     },
+     "lat": 42.9655,
+     "lng": 141.163,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E5%8C%97%E3%81%AE%E3%81%8B%E3%81%A3%E3%81%B1%20%E5%AE%9A%E5%B1%B1%E6%B8%93"
     }
    ],
    "links": [
-    {
-     "kind": "info",
-     "label": {
-      "ja": "松尾ジンギスカン",
-      "en": "Matsuo Jingisukan (Japanese)"
-     },
-     "url": {
-      "ja": "https://jozankei.jp/store/matsuo-jingisukan/",
-      "en": "https://jozankei.jp/store/matsuo-jingisukan/"
-     }
-    },
     {
      "kind": "info",
      "label": {
@@ -1639,8 +1654,8 @@
      {
       "kind": "food",
       "text": {
-       "ja": "松尾ジンギスカン 17:00〜22:00（L.O.21:30）／可楽 18:00〜23:00／こんの 18:00〜0:00／北のかっぱ 18:00〜24:00（水・日休）",
-       "en": "Matsuo 17:00–22:00 (LO 21:30) / 可楽 18:00–23:00 / Konno 18:00–0:00 / Kita no Kappa 18:00–24:00 (closed Wed, Sun)"
+       "ja": "こんの 18:00〜0:00（不定休）／北のかっぱ 18:00〜24:00（水・日休）。どちらも時間は要確認",
+       "en": "Konno 18:00–0:00 (irregular closures) / Kita no Kappa 18:00–24:00 (closed Wed, Sun). Hours for both not confirmed"
       },
       "until": null,
       "from": null
@@ -1657,8 +1672,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "お店の時間は定山渓観光協会の店の紹介ページ、雪灯路は定山渓観光協会、バスはじょうてつバスの時刻表と乗換案内（2026年12月3日・5日）で、2026年11月26日に確認しました。",
-     "en": "Shop hours from the Jozankei Tourist Association’s pages, Yukitouro from the association, buses from Jotetsu’s timetables and a route planner (3 and 5 December 2026), all checked on 26 November 2026."
+     "ja": "お店の時間と名物は定山渓観光協会の店の紹介ページ（2026年12月6日）、雪灯路は定山渓観光協会、バスはじょうてつバスの時刻表と乗換案内（2026年12月3日・5日）で確認しました。",
+     "en": "Shop hours and dishes from the Jozankei Tourist Association’s pages (6 December 2026); Yukitouro from the association; buses from Jotetsu’s timetables and a route planner (3 and 5 December 2026)."
     },
     "checked": "2026-11-26"
    },

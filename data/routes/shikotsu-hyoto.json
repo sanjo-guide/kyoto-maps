@@ -295,31 +295,37 @@
   {
    "what": "民宿・食事 支笏荘",
    "url": "https://lake-shikotsu.jp/archives/info/249.html",
-   "saw": "自家製の味噌を使った味噌ラーメン。11:00〜15:00（LO14:30）、不定休、0123-25-2718",
+   "saw": "先代から受け継ぐ自家製の味噌を使った味噌ラーメン。11:00〜15:00（LO14:30）、不定休、0123-25-2718",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "支笏湖チップを楽しむ（支笏湖観光情報サイト）",
+   "url": "https://lake-shikotsu.jp/enjoy04.html",
+   "saw": "チップ（ヒメマス）料理の店：お食事処 支笏荘＝創業60年以上の老舗、チップ定食（姿焼きと刺身）、半身のチップをフライで食べるひめますランチ。御食事処 寿＝チップ寿司、1日10食限定の姫ます焼きセット（姿焼き・寿司4貫・マリネ・チップとそばの磯部巻きなど6品）。ポロピナイ食堂・レイクサイドキッチントントンも掲載",
    "checked": "2026-12-06"
   },
   {
    "what": "昭和物産",
    "url": "https://lake-shikotsu.jp/archives/info/220.html",
-   "saw": "ヒメマス魚醤を使ったラーメン。11:00〜、不定休",
+   "saw": "ヒメマス魚醤を使用した昔ながらのラーメン。11:00〜、不定休、080-6074-7873",
    "checked": "2026-12-06"
   },
   {
    "what": "memere",
    "url": "https://lake-shikotsu.jp/archives/info/272.html",
-   "saw": "レストランとテイクアウトの店。10:00〜17:30（LO17:00）、テイクアウト9:00〜17:30、不定休",
+   "saw": "レストランとテイクアウトショップに分かれた店。10:00〜17:30（LO17:00）、テイクアウト9:00〜17:30、不定休、0123-25-2731",
    "checked": "2026-12-06"
   },
   {
    "what": "LOG BEAR",
    "url": "https://lake-shikotsu.jp/archives/info/211.html",
-   "saw": "丸太小屋の自家焙煎珈琲館。9:00〜22:00（LO21:30）、不定休",
+   "saw": "丸太小屋の自家焙煎珈琲館（2階は宿の客室）。9:00〜22:00（LO21:30）、不定休",
    "checked": "2026-12-06"
   },
   {
    "what": "お食事処 寿",
    "url": "https://lake-shikotsu.jp/archives/info/279.html",
-   "saw": "10:30〜17:00。定休 12月〜4月中旬（氷濤祭り期間中は営業）",
+   "saw": "口に入れた瞬間にとけるチップ寿司。チップの刺身・塩焼き・丼もの・そばも。10:30〜17:00。定休 12月〜4月中旬（氷濤祭り期間中は営業）、0123-25-2642",
    "checked": "2026-12-06"
   },
   {
@@ -886,14 +892,14 @@
     "en": "Lakeside village, lunch"
    },
    "blurb": {
-    "ja": "バスを降りると、湖の手前に小さな商店街。支笏湖のヒメマス（チップ）の魚醤を使ったラーメンや、味噌ラーメンの店があります。",
-    "en": "The bus stops beside a small row of shops near the shore, with ramen made with fish sauce from the lake’s kokanee salmon, or with house-made miso."
+    "ja": "バスを降りると、湖の手前に小さな商店街。お昼は支笏湖のヒメマス「チップ」の定食か、チップの魚醤で味をつけたラーメンを。",
+    "en": "The bus stops beside a small row of shops near the shore. For lunch, have the lake’s own kokanee salmon (“chippu”) as a set meal, or ramen seasoned with its fish sauce."
    },
    "lat": 42.7725,
    "lng": 141.405,
    "text": {
-    "ja": "支笏湖温泉の商店街（お昼）\n\nバスを降りてすぐ。まつりの期間は、ふだん冬休みのお食事処 寿も開きます。\n\n・お昼の店（どれも不定休。冬は休むこともあるので、確実に食べたい日は電話で）：\n　民宿・食事 支笏荘：自家製の味噌を使った味噌ラーメン。11:00〜15:00（ラストオーダー14:30）、0123-25-2718。\n　昭和物産：ヒメマスの魚醤を使ったラーメン。11:00〜。\n　memere：レストランとテイクアウトの店。10:00〜17:30（ラストオーダー17:00）。\n　お食事処 寿：12月〜4月中旬は休み（氷濤まつりの期間は営業、10:30〜17:00）。\n・支払い方法は、どの店も公式に書かれていません（要確認）。現金を用意しておくと安心です。\n・支笏湖のヒメマスは「チップ」と呼ばれる名物です。\n・商店街の中に千歳観光連盟の支笏湖案内所（10:00〜18:00、年末年始休み）があり、手荷物を預けられます（料金は要確認）。\n・コーヒーと休憩は、丸太小屋の自家焙煎の店 LOG BEAR（9:00〜22:00、ラストオーダー21:30）。帰りのバスを待つ間にも。\n\nおすすめ訪問時間：12:35〜13:15",
-    "en": "Shikotsuko Onsen village (lunch)\n\nRight by the bus stop. During the festival, Kotobuki (normally closed in winter) is open too.\n\n• Lunch (all close on irregular days, and some may close in winter; phone ahead if it matters):\n　Shikotsuso: miso ramen made with house-made miso. 11:00–15:00 (last order 14:30), tel. 0123-25-2718.\n　Showa Bussan: ramen seasoned with kokanee fish sauce. From 11:00.\n　memere: a restaurant with a takeaway counter. 10:00–17:30 (last order 17:00).\n　Kotobuki: closed December to mid-April except during the ice festival (10:30–17:00).\n• None of them lists payment methods, so bring cash.\n• The lake’s kokanee salmon, called “chippu”, is the local speciality.\n• The tourist information office in the row of shops (10:00–18:00, closed over New Year) can hold your luggage (fee not published).\n• For coffee, LOG BEAR roasts its own beans in a log cabin (9:00–22:00, last order 21:30), also a warm place to wait for the bus.\n\nRecommended visit time: 12:35–13:15"
+    "ja": "支笏湖温泉の商店街（お昼）\n\nバスを降りてすぐ。まつりの期間は、ふだん冬休みのお食事処 寿も開きます。\n\n・支笏湖の名物は、ヒメマス（北海道では「チップ」）。海へ下らず一生を湖で過ごすベニザケで、冷たい湖で育つので身が締まり、臭みがありません。\n・民宿・食事 支笏荘：創業60年以上の老舗。チップの姿焼きと刺身がつく「チップ定食」か、半身のチップをフライにした「ひめますランチ」を。先代から受け継ぐ自家製の味噌で作る味噌ラーメンも名物です。11:00〜15:00（ラストオーダー14:30）、不定休、0123-25-2718。\n・お食事処 寿（ことぶき）：チップ料理の店。口の中でとけるようなチップ寿司と、姿焼きや寿司など6品の「姫ます焼きセット」（1日10食）。12月〜4月中旬は休み（氷濤まつりの期間は営業）、10:30〜17:00、0123-25-2642。水曜休みとする案内もあるので、行く前に電話で。\n・昭和物産：ヒメマスの魚醤で味をつけた、昔ながらのラーメン。11:00〜、不定休。\n・memere：洋食のレストランとテイクアウトの店。スープカレーや鹿肉のハンバーグ、持ち帰りのソフトクリーム。10:00〜17:30（ラストオーダー17:00）、不定休。\n・どの店も不定休で、冬は休む日もあります。確実に食べたい日は電話で。支払い方法はどの店も公式に書かれていない（要確認）ので、現金を用意しておくと安心です。\n・商店街の中に千歳観光連盟の支笏湖案内所（10:00〜18:00、年末年始休み）があり、手荷物を預けられます（料金は要確認）。\n・コーヒーは、丸太小屋の自家焙煎の珈琲館 LOG BEAR（9:00〜22:00、ラストオーダー21:30）で。帰りのバスを待つ間にも。\n\nおすすめ訪問時間：12:35〜13:15",
+    "en": "Shikotsuko Onsen village (lunch)\n\nRight by the bus stop. During the festival, Kotobuki (normally closed in winter) is open too.\n\n• The lake’s speciality is kokanee salmon, called “chippu” in Hokkaido: a sockeye that never goes to sea and spends its whole life in the lake. The cold water gives it firm flesh with no muddy taste.\n• Shikotsuso: a family-run restaurant (and inn) going for more than 60 years. Order the chippu set (whole grilled fish plus sashimi) or the kokanee lunch (half a fish, fried). The miso ramen, made with miso brewed in-house to the previous owner’s recipe, is the other favourite. 11:00–15:00 (last order 14:30), irregular closures, tel. 0123-25-2718.\n• Kotobuki: a kokanee specialist. Try the chippu sushi, which melts in the mouth, or the six-dish grilled-kokanee set (10 a day). Closed from December to mid-April except during the ice festival; 10:30–17:00, tel. 0123-25-2642. Some listings say it closes on Wednesdays, so phone first.\n• Showa Bussan: old-style ramen seasoned with kokanee fish sauce. From 11:00, irregular closures.\n• memere: a Western-style restaurant with a takeaway counter: soup curry, venison hamburg steak, and soft-serve to go. 10:00–17:30 (last order 17:00), irregular closures.\n• All of them close on irregular days, and some days in winter; phone ahead if it matters. None lists payment methods, so bring cash.\n• The tourist information office in the row of shops (10:00–18:00, closed over New Year) can hold your luggage (fee not published).\n• For coffee, LOG BEAR roasts its own beans in a log cabin (9:00–22:00, last order 21:30), also a warm place to wait for the bus.\n\nRecommended visit time: 12:35–13:15"
    },
    "gmaps": [
     {
@@ -916,6 +922,15 @@
     },
     {
      "label": {
+      "ja": "お食事処 寿",
+      "en": "Kotobuki"
+     },
+     "lat": 42.7725,
+     "lng": 141.405,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%20%E5%AF%BF%20%E6%94%AF%E7%AC%8F%E6%B9%96"
+    },
+    {
+     "label": {
       "ja": "LOG BEAR",
       "en": "LOG BEAR"
      },
@@ -934,6 +949,28 @@
      "url": {
       "ja": "https://lake-shikotsu.jp/archives/info/249.html",
       "en": "https://lake-shikotsu.jp/archives/info/249.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "支笏湖チップを楽しむ（チップ料理の店）",
+      "en": "Kokanee dishes and where to eat them (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/enjoy04.html",
+      "en": "https://lake-shikotsu.jp/enjoy04.html"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "お食事処 寿",
+      "en": "Kotobuki (Japanese)"
+     },
+     "url": {
+      "ja": "https://lake-shikotsu.jp/archives/info/279.html",
+      "en": "https://lake-shikotsu.jp/archives/info/279.html"
      }
     },
     {
@@ -996,8 +1033,8 @@
      {
       "kind": "closed",
       "text": {
-       "ja": "どの店も不定休",
-       "en": "All close on irregular days"
+       "ja": "どの店も不定休。寿は12月〜4月中旬休み（氷濤まつりの期間は営業）",
+       "en": "All close on irregular days. Kotobuki closed December to mid-April (open during the ice festival)"
       },
       "until": null,
       "from": null
@@ -1014,8 +1051,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "店の時間は支笏湖観光情報サイト（国立公園支笏湖運営協議会）、案内所はビジターセンターの商店街MAP（2026年7月）で確認しました。",
-     "en": "Shop hours from the Lake Shikotsu tourism site run by the national park council; the information office from the visitor centre’s village map (July 2026)."
+     "ja": "店の時間・休み・名物は支笏湖観光情報サイト（国立公園支笏湖運営協議会）の店のページと「支笏湖チップを楽しむ」で2026年12月6日に、案内所はビジターセンターの商店街MAP（2026年7月）で確認しました。",
+     "en": "Shop hours, closing days and dishes from the Lake Shikotsu tourism site run by the national park council (shop pages and its kokanee page), checked on 6 December 2026; the information office from the visitor centre’s village map (July 2026)."
     },
     "checked": "2026-12-06"
    },

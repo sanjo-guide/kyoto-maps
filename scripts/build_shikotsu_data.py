@@ -15,7 +15,9 @@
 - 写真：札幌駅（快速エアポート、2026-12-01。駅前の夜の2枚は札幌市内のマップと同じ 2026-12-03）と新千歳空港はオーナーの写真（2026-12-01 撮影。<スポットのid>-<番号>.jpg）。
   ほかは Wikimedia Commons（images/shikotsu/<スポットのid>-w<番号>.jpg、一覧は scripts/shikotsu_web_photos.json）。
   休暇村支笏湖の写真は Commons になく、温泉のスポットは冬の湖畔の写真を使っている（本文にそう書いた）
-- 文章は中立に（だれかが行った・食べたとは書かない）。店名は、支笏湖の運営協議会（支笏湖観光情報サイト）と新千歳空港の公式サイトで時間を確かめた店だけ
+- 文章は中立に（だれかが行った・食べたとは書かない）。店名は、支笏湖の運営協議会（支笏湖観光情報サイト）と新千歳空港の公式サイトで時間を確かめた店だけ。
+  2026-12-06 に、支笏湖ならではの料理（ヒメマス＝チップ）・評判（食べログの点数と口コミの傾向）・値段で選び直した（点数はページに書かない）。
+  レイクサイドキッチン トントンは公式サイトのドメインが売りに出ていて、食べログも「休業中」なので入れていない
 """
 import json, os, urllib.parse
 
@@ -101,6 +103,7 @@ U = dict(
     vc="https://shikotsukovc.sakura.ne.jp/", vc_map="https://shikotsukovc.sakura.ne.jp/img/shikotsuko_map2026.pdf",
     vc_ls=ls(167), yamasen=ls(177), kohan_eki=ls(162),
     shikotsuso=ls(249), showa=ls(220), memere=ls(272), logbear=ls(211), kotobuki=ls(279), boat=ls(607),
+    chip="https://lake-shikotsu.jp/enjoy04.html",
     ls_top="https://lake-shikotsu.jp/",
     qk="https://www.qkamura.or.jp/shikotsu/oneday/", qk_faq="https://www.qkamura.or.jp/shikotsu/faq/",
     qk_en="https://hotel.qkamura.or.jp/en/shikotsuko/",
@@ -153,11 +156,12 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("支笏湖温泉散策マップ・商店街MAP（ビジターセンター、2026年7月）", U["vc_map"], "ゆっくり散策コース 周回約1時間（ビジターセンター→山線鉄橋→親水広場→休暇村広場→湖畔橋→山線鉄橋）。山線鉄橋は北海道現役最古の鉄橋。日帰り入浴：休暇村支笏湖・水の謌・丸駒温泉旅館。千歳観光連盟 支笏湖支所（案内所）10:00〜18:00（年末年始休業）、手荷物預かりあり"),
     ("山線鉄橋（支笏湖観光情報サイト）", U["yamasen"], "明治32年に空知川の「第一空知川橋梁」として架けられ、大正12年に王子製紙の軽便鉄道用に移設された英国製ダブルワーレントラス橋。軽便鉄道は明治41年〜昭和26年"),
     ("王子軽便鉄道ミュージアム 山線湖畔驛", U["kohan_eki"], "9:00〜17:00（4〜11月）、9:30〜16:00（12〜3月）。12〜3月は火曜休み（祝日なら翌日）、12/29〜1/3休み。無料"),
-    ("民宿・食事 支笏荘", U["shikotsuso"], "自家製の味噌を使った味噌ラーメン。11:00〜15:00（LO14:30）、不定休、0123-25-2718"),
-    ("昭和物産", U["showa"], "ヒメマス魚醤を使ったラーメン。11:00〜、不定休"),
-    ("memere", U["memere"], "レストランとテイクアウトの店。10:00〜17:30（LO17:00）、テイクアウト9:00〜17:30、不定休"),
-    ("LOG BEAR", U["logbear"], "丸太小屋の自家焙煎珈琲館。9:00〜22:00（LO21:30）、不定休"),
-    ("お食事処 寿", U["kotobuki"], "10:30〜17:00。定休 12月〜4月中旬（氷濤祭り期間中は営業）"),
+    ("民宿・食事 支笏荘", U["shikotsuso"], "先代から受け継ぐ自家製の味噌を使った味噌ラーメン。11:00〜15:00（LO14:30）、不定休、0123-25-2718"),
+    ("支笏湖チップを楽しむ（支笏湖観光情報サイト）", U["chip"], "チップ（ヒメマス）料理の店：お食事処 支笏荘＝創業60年以上の老舗、チップ定食（姿焼きと刺身）、半身のチップをフライで食べるひめますランチ。御食事処 寿＝チップ寿司、1日10食限定の姫ます焼きセット（姿焼き・寿司4貫・マリネ・チップとそばの磯部巻きなど6品）。ポロピナイ食堂・レイクサイドキッチントントンも掲載"),
+    ("昭和物産", U["showa"], "ヒメマス魚醤を使用した昔ながらのラーメン。11:00〜、不定休、080-6074-7873"),
+    ("memere", U["memere"], "レストランとテイクアウトショップに分かれた店。10:00〜17:30（LO17:00）、テイクアウト9:00〜17:30、不定休、0123-25-2731"),
+    ("LOG BEAR", U["logbear"], "丸太小屋の自家焙煎珈琲館（2階は宿の客室）。9:00〜22:00（LO21:30）、不定休"),
+    ("お食事処 寿", U["kotobuki"], "口に入れた瞬間にとけるチップ寿司。チップの刺身・塩焼き・丼もの・そばも。10:30〜17:00。定休 12月〜4月中旬（氷濤祭り期間中は営業）、0123-25-2642"),
     ("水中観光船（支笏湖観光情報サイト）", U["boat"], "4月中旬〜11月上旬、9:00〜17:00（30分間隔、季節で変動）、大人2,000円・小学生1,000円"),
     ("支笏湖観光船（公式）", U["ship"], "2026年度は営業終了。2026年10月16日〜11月3日は9:00〜最終15:30発。水中観光船は約30分"),
     ("休暇村支笏湖 日帰り入浴", U["qk"], "受付11:00〜14:30（15:00まで）、毎週火曜・水曜休業。大人800円、小学生400円。シャンプー・ボディソープ・コンディショナーあり、タオルは持参。日帰りのレストラン・喫茶はなし。入浴着の貸し出しあり（傷あとなどのある人向け）。タトゥーの記載なし"),
@@ -325,40 +329,41 @@ S = dict(
 
     onsengai=dict(
         name=T("支笏湖温泉の商店街（お昼）", "Shikotsuko Onsen village (lunch)"), kind=T("温泉街・食事", "Lakeside village, lunch"),
-        blurb=T("バスを降りると、湖の手前に小さな商店街。支笏湖のヒメマス（チップ）の魚醤を使ったラーメンや、味噌ラーメンの店があります。",
-                "The bus stops beside a small row of shops near the shore, with ramen made with fish sauce from the lake’s kokanee salmon, or with house-made miso."),
+        blurb=T("バスを降りると、湖の手前に小さな商店街。お昼は支笏湖のヒメマス「チップ」の定食か、チップの魚醤で味をつけたラーメンを。",
+                "The bus stops beside a small row of shops near the shore. For lunch, have the lake’s own kokanee salmon (“chippu”) as a set meal, or ramen seasoned with its fish sauce."),
         lat=42.77250, lng=141.40500,
-        body=T("・お昼の店（どれも不定休。冬は休むこともあるので、確実に食べたい日は電話で）：\n"
-               "　民宿・食事 支笏荘：自家製の味噌を使った味噌ラーメン。11:00〜15:00（ラストオーダー14:30）、0123-25-2718。\n"
-               "　昭和物産：ヒメマスの魚醤を使ったラーメン。11:00〜。\n"
-               "　memere：レストランとテイクアウトの店。10:00〜17:30（ラストオーダー17:00）。\n"
-               "　お食事処 寿：12月〜4月中旬は休み（氷濤まつりの期間は営業、10:30〜17:00）。\n"
-               "・支払い方法は、どの店も公式に書かれていません（要確認）。現金を用意しておくと安心です。\n"
-               "・支笏湖のヒメマスは「チップ」と呼ばれる名物です。\n"
+        body=T("・支笏湖の名物は、ヒメマス（北海道では「チップ」）。海へ下らず一生を湖で過ごすベニザケで、冷たい湖で育つので身が締まり、臭みがありません。\n"
+               "・民宿・食事 支笏荘：創業60年以上の老舗。チップの姿焼きと刺身がつく「チップ定食」か、半身のチップをフライにした「ひめますランチ」を。先代から受け継ぐ自家製の味噌で作る味噌ラーメンも名物です。11:00〜15:00（ラストオーダー14:30）、不定休、0123-25-2718。\n"
+               "・お食事処 寿（ことぶき）：チップ料理の店。口の中でとけるようなチップ寿司と、姿焼きや寿司など6品の「姫ます焼きセット」（1日10食）。12月〜4月中旬は休み（氷濤まつりの期間は営業）、10:30〜17:00、0123-25-2642。水曜休みとする案内もあるので、行く前に電話で。\n"
+               "・昭和物産：ヒメマスの魚醤で味をつけた、昔ながらのラーメン。11:00〜、不定休。\n"
+               "・memere：洋食のレストランとテイクアウトの店。スープカレーや鹿肉のハンバーグ、持ち帰りのソフトクリーム。10:00〜17:30（ラストオーダー17:00）、不定休。\n"
+               "・どの店も不定休で、冬は休む日もあります。確実に食べたい日は電話で。支払い方法はどの店も公式に書かれていない（要確認）ので、現金を用意しておくと安心です。\n"
                "・商店街の中に千歳観光連盟の支笏湖案内所（10:00〜18:00、年末年始休み）があり、手荷物を預けられます（料金は要確認）。\n"
-               "・コーヒーと休憩は、丸太小屋の自家焙煎の店 LOG BEAR（9:00〜22:00、ラストオーダー21:30）。帰りのバスを待つ間にも。",
-               "• Lunch (all close on irregular days, and some may close in winter; phone ahead if it matters):\n"
-               "　Shikotsuso: miso ramen made with house-made miso. 11:00–15:00 (last order 14:30), tel. 0123-25-2718.\n"
-               "　Showa Bussan: ramen seasoned with kokanee fish sauce. From 11:00.\n"
-               "　memere: a restaurant with a takeaway counter. 10:00–17:30 (last order 17:00).\n"
-               "　Kotobuki: closed December to mid-April except during the ice festival (10:30–17:00).\n"
-               "• None of them lists payment methods, so bring cash.\n"
-               "• The lake’s kokanee salmon, called “chippu”, is the local speciality.\n"
+               "・コーヒーは、丸太小屋の自家焙煎の珈琲館 LOG BEAR（9:00〜22:00、ラストオーダー21:30）で。帰りのバスを待つ間にも。",
+               "• The lake’s speciality is kokanee salmon, called “chippu” in Hokkaido: a sockeye that never goes to sea and spends its whole life in the lake. The cold water gives it firm flesh with no muddy taste.\n"
+               "• Shikotsuso: a family-run restaurant (and inn) going for more than 60 years. Order the chippu set (whole grilled fish plus sashimi) or the kokanee lunch (half a fish, fried). The miso ramen, made with miso brewed in-house to the previous owner’s recipe, is the other favourite. 11:00–15:00 (last order 14:30), irregular closures, tel. 0123-25-2718.\n"
+               "• Kotobuki: a kokanee specialist. Try the chippu sushi, which melts in the mouth, or the six-dish grilled-kokanee set (10 a day). Closed from December to mid-April except during the ice festival; 10:30–17:00, tel. 0123-25-2642. Some listings say it closes on Wednesdays, so phone first.\n"
+               "• Showa Bussan: old-style ramen seasoned with kokanee fish sauce. From 11:00, irregular closures.\n"
+               "• memere: a Western-style restaurant with a takeaway counter: soup curry, venison hamburg steak, and soft-serve to go. 10:00–17:30 (last order 17:00), irregular closures.\n"
+               "• All of them close on irregular days, and some days in winter; phone ahead if it matters. None lists payment methods, so bring cash.\n"
                "• The tourist information office in the row of shops (10:00–18:00, closed over New Year) can hold your luggage (fee not published).\n"
                "• For coffee, LOG BEAR roasts its own beans in a log cabin (9:00–22:00, last order 21:30), also a warm place to wait for the bus."),
         gmaps=[gm("支笏湖（バス停）", "Shikotsuko bus stop", 42.77250, 141.40500, "支笏湖 バス停 中央バス"),
                gm("支笏荘", "Shikotsuso", 42.77250, 141.40500, "支笏荘 支笏湖温泉"),
+               gm("お食事処 寿", "Kotobuki", 42.77250, 141.40500, "お食事処 寿 支笏湖"),
                gm("LOG BEAR", "LOG BEAR", 42.77250, 141.40500, "LOG BEAR 支笏湖")],
         links=[link("info", "支笏荘（支笏湖観光情報サイト）", "Shikotsuso (Lake Shikotsu tourism site, Japanese)", U["shikotsuso"]),
+               link("info", "支笏湖チップを楽しむ（チップ料理の店）", "Kokanee dishes and where to eat them (Japanese)", U["chip"]),
+               link("info", "お食事処 寿", "Kotobuki (Japanese)", U["kotobuki"]),
                link("info", "昭和物産", "Showa Bussan (Japanese)", U["showa"]),
                link("info", "memere", "memere (Japanese)", U["memere"]),
                link("info", "LOG BEAR", "LOG BEAR (Japanese)", U["logbear"]),
                link("info", "散策マップ・商店街MAP（PDF）", "Village and walking map (PDF, Japanese)", U["vc_map"])],
         rows=[row("hours", "支笏荘 11:00〜15:00（LO14:30）、memere 10:00〜17:30（LO17:00）、LOG BEAR 9:00〜22:00（LO21:30）", "Shikotsuso 11:00–15:00 (LO 14:30); memere 10:00–17:30 (LO 17:00); LOG BEAR 9:00–22:00 (LO 21:30)"),
-              row("closed", "どの店も不定休", "All close on irregular days"),
+              row("closed", "どの店も不定休。寿は12月〜4月中旬休み（氷濤まつりの期間は営業）", "All close on irregular days. Kotobuki closed December to mid-April (open during the ice festival)"),
               row("pay", "公式に記載なし（現金を用意）", "Not stated (bring cash)")],
-        tip=T("店の時間は支笏湖観光情報サイト（国立公園支笏湖運営協議会）、案内所はビジターセンターの商店街MAP（2026年7月）で確認しました。",
-              "Shop hours from the Lake Shikotsu tourism site run by the national park council; the information office from the visitor centre’s village map (July 2026).")),
+        tip=T("店の時間・休み・名物は支笏湖観光情報サイト（国立公園支笏湖運営協議会）の店のページと「支笏湖チップを楽しむ」で2026年12月6日に、案内所はビジターセンターの商店街MAP（2026年7月）で確認しました。",
+              "Shop hours, closing days and dishes from the Lake Shikotsu tourism site run by the national park council (shop pages and its kokanee page), checked on 6 December 2026; the information office from the visitor centre’s village map (July 2026).")),
 
     vc=dict(
         name=T("支笏湖ビジターセンター", "Shikotsuko Visitor Center"), kind=T("ビジターセンター（無料）", "Visitor centre (free)"),

@@ -276,44 +276,44 @@
   {
    "what": "食堂いち",
    "url": "https://jozankei.jp/store/ichi/",
-   "saw": "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）、定食7種類、定山渓大橋バス停から徒歩5分",
-   "checked": "2026-11-26"
+   "saw": "11:00〜15:00、火曜休み（祝日・お盆・GW・正月は除く）。炭火焼の焼き場、「ゆる焼き鮭定食」「炭焼き鶏定食」など定食7種類、蘭越町の契約農家米。定山渓大橋バス停から徒歩5分",
+   "checked": "2026-12-06"
   },
   {
    "what": "生そば紅葉亭",
    "url": "https://jozankei.jp/store/koyotei/",
-   "saw": "11:00〜17:00（そばがなくなり次第終了）、水・木曜休み",
-   "checked": "2026-11-26"
+   "saw": "創業昭和2年。毎朝店主が打つ石臼挽きのそば。夏秋はイワナ・ヤマベ、冬はワカサギ、春は山菜の天ぷら。11:00〜17:00（そばがなくなり次第終了）、毎週水・木曜休み",
+   "checked": "2026-12-06"
   },
   {
    "what": "ラーメン可楽",
    "url": "https://jozankei.jp/store/karaku/",
-   "saw": "昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、水曜・第2第4火曜休み",
-   "checked": "2026-11-26"
+   "saw": "懐かしい建物と昔ながらのラーメン、チャーハン。昼11:00〜15:00、夜18:00〜23:00（火曜は夜なし）、毎週水曜・第2第4火曜休み",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "シウマイハヤマデタベルモノ",
+   "url": "https://jozankei.jp/store/siumai-yama/",
+   "saw": "手作りシュウマイ専門店。道産小麦の薄皮、黒胡椒。ジンジャー・ペッパー・ミックス各6個950円。10時〜17時（売り切れ次第閉店）、水曜休み。イートイン・テイクアウト。湯の町バス停から徒歩1分",
+   "checked": "2026-12-06"
   },
   {
    "what": "喫茶＆軽食フランセ",
    "url": "https://jozankei.jp/store/france/",
-   "saw": "10:30〜17:00（L.O.16:30）、カツカレー",
-   "checked": "2026-11-26"
-  },
-  {
-   "what": "松尾ジンギスカン",
-   "url": "https://jozankei.jp/store/matsuo-jingisukan/",
-   "saw": "17:00〜22:00（L.O.21:30）、昼は土日だけ11:30〜15:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "レトロな喫茶店。サイフォンのコーヒー、名物は揚げたてのカツのカツカレー、カツサンド。10:30〜17:00（L.O.16:30）",
+   "checked": "2026-12-06"
   },
   {
    "what": "食堂こんの",
    "url": "https://jozankei.jp/store/konno/",
-   "saw": "11:30〜14:00、18:00〜0:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "和風ベースの具だくさんの醤油ラーメン（塩・味噌も）、チャーハン・餃子。11:30〜14:00、18:00〜0:00、不定休",
+   "checked": "2026-12-06"
   },
   {
    "what": "居酒屋北のかっぱ",
    "url": "https://jozankei.jp/store/kita-no-kappa/",
-   "saw": "18:00〜24:00、水・日曜休み",
-   "checked": "2026-11-26"
+   "saw": "全国の地酒、鹿児島の芋焼酎・黒糖焼酎。お刺身3点盛1,500円、にぎり8貫1,500円。18:00〜24:00、水曜と日曜休み",
+   "checked": "2026-12-06"
   },
   {
    "what": "豊平峡温泉",
@@ -510,32 +510,38 @@
   {
    "what": "味の大王 登別温泉店",
    "url": "https://noboribetsu-spa.jp/spot/spot0189/",
-   "saw": "11:30〜15:00、火曜休み、地獄ラーメン",
-   "checked": "2026-11-26"
+   "saw": "辛さの地獄にチャレンジ、挑戦者は店内に掲載。玉ねぎトッピングの地獄ラーメン。11:30〜15:00、火曜休み",
+   "checked": "2026-12-06"
   },
   {
-   "what": "ラーメン天鳳",
-   "url": "https://noboribetsu-spa.jp/spot/spot0206/",
-   "saw": "11:30〜14:00／18:00〜23:00、不定休",
-   "checked": "2026-11-26"
-  },
-  {
-   "what": "温泉市場",
+   "what": "温泉市場（登別国際観光コンベンション協会）",
    "url": "https://noboribetsu-spa.jp/spot/spot0169/",
-   "saw": "10:30〜21:00（お食事コーナー11:00〜21:00）、不定休",
-   "checked": "2026-11-26"
+   "saw": "登別漁港や周辺の魚介。大型水槽の活エビ・活貝・活魚・活カニを刺身や炭焼きで。10:30〜21:00（お食事コーナー11:00〜21:00）、不定休",
+   "checked": "2026-12-06"
   },
   {
-   "what": "adex BAKERY&CAFE",
-   "url": "https://noboribetsu-spa.jp/spot/spot0228/",
-   "saw": "8:00〜22:00、定休日なし",
-   "checked": "2026-11-26"
+   "what": "温泉市場（公式サイト）",
+   "url": "http://www.onsenichiba.com/",
+   "saw": "買い物10:30〜、お食事11:30〜、ラストオーダー19:30、閉店20:00（品切れで早まることあり）。テーブルが少ないため予約は受けていない",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "ピッツェリア・アストラ",
+   "url": "https://noboribetsu-spa.jp/spot/spot0212/",
+   "saw": "登別石の薪窯で焼くピッツァ。登別温泉の本わさび、北海道産のチーズなど地元の食材。11:00〜16:00（L.O.15:00）／17:00〜21:00（L.O.20:00）、火・水曜休み",
+   "checked": "2026-12-06"
+  },
+  {
+   "what": "北海道BBQ ノボジン（公式サイト）",
+   "url": "https://nobojin.com/",
+   "saw": "登別温泉町76。生ラムのジンギスカン（生ラム極上肩ロース 税込1,738円など）、和牛。11:30〜21:00（L.O.20:30）、不定休。団体予約を受け付け",
+   "checked": "2026-12-06"
   },
   {
    "what": "炭火焼＆ラーメンいせくら",
    "url": "https://noboribetsu-spa.jp/spot/spot0190/",
-   "saw": "18:00〜1:00、不定休",
-   "checked": "2026-11-26"
+   "saw": "塩ダレのホルモン焼きからジンギスカンまで。名物「ロシアンタコ焼き」。18:00〜1:00、不定休",
+   "checked": "2026-12-06"
   },
   {
    "what": "のぼりべつクマ牧場",
@@ -805,8 +811,8 @@
    "lat": 42.493,
    "lng": 141.1435,
    "text": {
-    "ja": "極楽通りと閻魔堂\n\nバスを降りたら、温泉街のまん中の坂道「極楽通り」を地獄谷のほうへ上ります。お昼の例です（支払い方法・英語のメニューは要確認）。\n\n・味の大王 登別温泉店：辛さに挑戦する「地獄ラーメン」。11:30〜15:00、火曜休み。\n・ラーメン天鳳：長く煮たみそのスープのラーメン。シカ肉・クマ肉の煮込みも。11:30〜14:00、不定休。\n・温泉市場：登別の近海の魚介を刺身や炭焼きで。食事は11:00〜21:00、不定休。\n・adex BAKERY&CAFE：毎日焼くパンのカフェ。8:00〜22:00、無休。\n\n閻魔堂（えんまどう）：極楽通りの上のほうにあるお堂で、中の「閻魔大王からくり山車」が10:00・11:00・13:00・15:00・17:00・20:00・21:00に動きます。無料。天気によってお堂を閉めることがあります。食べ終わったら13:00の回へ。\n\nおすすめ訪問時間：11:35〜13:05（閻魔堂は13:00の回）",
-    "en": "Gokuraku-dori & Enma-do\n\nFrom the bus, walk up Gokuraku-dori, the sloping main street, towards Jigokudani. Some lunch options (payment methods and English menus not confirmed):\n\n• Aji no Daio: “hell ramen” with a heat level you choose. 11:30–15:00, closed Tuesdays.\n• Ramen 天鳳: ramen in a long-simmered miso broth, plus venison and bear stew. 11:30–14:00, irregular closures.\n• Onsen Ichiba: local seafood as sashimi or charcoal-grilled. Meals 11:00–21:00, irregular closures.\n• adex Bakery & Café: bread baked daily. 8:00–22:00, open every day.\n\nEnma-do: a small hall near the top of Gokuraku-dori. The mechanical float of Enma, King of Hell, inside performs at 10:00, 11:00, 13:00, 15:00, 17:00, 20:00 and 21:00. Free. The hall may close in bad weather. After lunch, catch the 13:00 show.\n\nRecommended visit time: 11:35–13:05 (Enma-do at 13:00)"
+    "ja": "極楽通りと閻魔堂\n\nバスを降りたら、温泉街のまん中の坂道「極楽通り」を地獄谷のほうへ上ります。お昼は登別温泉の地元の店で。\n\n・味の大王 登別温泉店：登別温泉の名物「地獄ラーメン」の店。辛さを「丁目」で選んで頼みます。辛いものが苦手なら、いちばん下の0丁目から。高い丁目を食べきると、挑戦者として店内に名前が貼られます。11:30〜15:00、火曜休み。\n・温泉市場：登別漁港やそのまわりでとれた魚介の店。店の水槽の活ホタテや牡蠣、エビを、刺身か炭焼きで。食事は11:30から（ラストオーダー19:30）、不定休。予約は受けていません。\n・ピッツェリア・アストラ：登別の石で組んだ薪窯で焼くピッツァの店。登別温泉の本わさびをのせた一枚は、ここでしか食べられません。11:00〜16:00（ラストオーダー15:00）、火・水曜休み。\n\n支払い方法と英語のメニューの有無は、どの店も要確認。\n\n閻魔堂（えんまどう）：極楽通りの上のほうにあるお堂で、中の「閻魔大王からくり山車」が10:00・11:00・13:00・15:00・17:00・20:00・21:00に動きます。無料。天気によってお堂を閉めることがあります。食べ終わったら13:00の回へ。\n\nおすすめ訪問時間：11:35〜13:05（閻魔堂は13:00の回）",
+    "en": "Gokuraku-dori & Enma-do\n\nFrom the bus, walk up Gokuraku-dori, the sloping main street, towards Jigokudani. Have lunch at one of the town’s own places.\n\n• Aji no Daio: home of Noboribetsu Onsen’s “hell ramen”. You order a heat level by number (“chome”); if you don’t like chilli, start at 0. Finish one of the high levels and your name goes up on the wall. 11:30–15:00, closed Tuesdays.\n• Onsen Ichiba: seafood from Noboribetsu harbour and nearby. Pick live scallops, oysters or prawns from the tanks and have them as sashimi or grilled over charcoal. Meals from 11:30 (last order 19:30), irregular closures. No reservations.\n• Pizzeria Astra: pizza from a wood-fired oven built of Noboribetsu stone. The one topped with fresh wasabi grown in Noboribetsu Onsen is found nowhere else. 11:00–16:00 (last order 15:00), closed Tuesdays and Wednesdays.\n\nPayment methods and English menus are not confirmed for any of them.\n\nEnma-do: a small hall near the top of Gokuraku-dori. The mechanical float of Enma, King of Hell, inside performs at 10:00, 11:00, 13:00, 15:00, 17:00, 20:00 and 21:00. Free. The hall may close in bad weather. After lunch, catch the 13:00 show.\n\nRecommended visit time: 11:35–13:05 (Enma-do at 13:00)"
    },
    "gmaps": [
     {
@@ -820,15 +826,6 @@
     },
     {
      "label": {
-      "ja": "ラーメン天鳳",
-      "en": "Ramen 天鳳"
-     },
-     "lat": 42.493,
-     "lng": 141.1435,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%A4%A9%E9%B3%B3%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89"
-    },
-    {
-     "label": {
       "ja": "温泉市場",
       "en": "Onsen Ichiba"
      },
@@ -838,12 +835,12 @@
     },
     {
      "label": {
-      "ja": "adex BAKERY&CAFE",
-      "en": "adex Bakery & Café"
+      "ja": "ピッツェリア・アストラ",
+      "en": "Pizzeria Astra"
      },
-     "lat": 42.4925,
-     "lng": 141.143,
-     "url": "https://www.google.com/maps/search/?api=1&query=adex%20BAKERY%26CAFE%20%E7%99%BB%E5%88%A5"
+     "lat": 42.4928,
+     "lng": 141.1433,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%94%E3%83%83%E3%83%84%E3%82%A7%E3%83%AA%E3%82%A2%20%E3%82%A2%E3%82%B9%E3%83%88%E3%83%A9%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89"
     },
     {
      "label": {
@@ -879,36 +876,25 @@
      }
     },
     {
-     "kind": "info",
+     "kind": "official",
      "label": {
-      "ja": "ラーメン天鳳",
-      "en": "Ramen 天鳳 (Japanese)"
+      "ja": "温泉市場 公式サイト",
+      "en": "Onsen Ichiba (official, Japanese)"
      },
      "url": {
-      "ja": "https://noboribetsu-spa.jp/spot/spot0206/",
-      "en": "https://noboribetsu-spa.jp/spot/spot0206/"
+      "ja": "http://www.onsenichiba.com/",
+      "en": "http://www.onsenichiba.com/"
      }
     },
     {
      "kind": "info",
      "label": {
-      "ja": "温泉市場",
-      "en": "Onsen Ichiba (Japanese)"
+      "ja": "ピッツェリア・アストラ",
+      "en": "Pizzeria Astra (Japanese)"
      },
      "url": {
-      "ja": "https://noboribetsu-spa.jp/spot/spot0169/",
-      "en": "https://noboribetsu-spa.jp/spot/spot0169/"
-     }
-    },
-    {
-     "kind": "info",
-     "label": {
-      "ja": "adex BAKERY&CAFE",
-      "en": "adex Bakery & Café (Japanese)"
-     },
-     "url": {
-      "ja": "https://noboribetsu-spa.jp/spot/spot0228/",
-      "en": "https://noboribetsu-spa.jp/spot/spot0228/"
+      "ja": "https://noboribetsu-spa.jp/spot/spot0212/",
+      "en": "https://noboribetsu-spa.jp/spot/spot0212/"
      }
     }
    ],
@@ -918,8 +904,8 @@
      {
       "kind": "food",
       "text": {
-       "ja": "味の大王 11:30〜15:00（火休）／天鳳 11:30〜14:00／温泉市場 11:00〜21:00／adex 8:00〜22:00",
-       "en": "Aji no Daio 11:30–15:00 (closed Tue) / 天鳳 11:30–14:00 / Onsen Ichiba 11:00–21:00 / adex 8:00–22:00"
+       "ja": "味の大王 11:30〜15:00（火休）／温泉市場 食事11:30〜（L.O.19:30）／アストラ 11:00〜16:00（火・水休）",
+       "en": "Aji no Daio 11:30–15:00 (closed Tue) / Onsen Ichiba meals from 11:30 (LO 19:30) / Astra 11:00–16:00 (closed Tue–Wed)"
       },
       "until": null,
       "from": null
@@ -936,8 +922,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "お店の時間と閻魔堂は、登別国際観光コンベンション協会の紹介ページで2026年11月26日に確認しました。臨時の休みは店に確かめてください。",
-     "en": "Shop hours and Enma-do from the Noboribetsu tourism association’s pages, checked on 26 November 2026. Ask shops about irregular closures."
+     "ja": "お店の時間と名物は、登別国際観光コンベンション協会の紹介ページと温泉市場の公式サイトで2026年12月6日に確認しました（温泉市場の食事の時間は公式サイトのほう）。閻魔堂は2026年11月26日に確認。臨時の休みは店に確かめてください。",
+     "en": "Shop hours and dishes from the Noboribetsu tourism association’s pages and Onsen Ichiba’s own website, checked on 6 December 2026 (Onsen Ichiba’s meal hours follow its own site). Enma-do checked on 26 November 2026. Ask shops about irregular closures."
     },
     "checked": "2026-11-26"
    },
@@ -1711,8 +1697,8 @@
    "lat": 42.49141,
    "lng": 141.14321,
    "text": {
-    "ja": "晩ごはんと帰りのバス\n\n晩ごはんの例です（支払い方法は要確認）。\n\n・ラーメン天鳳：夜は18:00〜23:00、不定休。\n・温泉市場：食事は21:00まで、不定休。\n・炭火焼＆ラーメンいせくら：ホルモン焼きやジンギスカン。18:00〜1:00、不定休。\n・adex BAKERY&CAFE：22:00まで、無休。\n\n帰り：登別温泉ターミナル19:10発のバスで登別駅前19:22着。特急北斗19号 登別20:26発 → 札幌21:41着（平日・土日とも）。駅で1時間ほど待つので、温泉街でゆっくりして最終のバス20:35発（登別駅前20:47着）→ 特急北斗21号 21:21発 → 札幌22:41着でも。札幌で晩ごはんにするなら、18:00発のバス（18:15着）→ 特急すずらん11号 18:40発 → 札幌19:58着。\n\n帰りの特急も指定席を先にとっておくと安心です。冬は雪で遅れることがあります。\n\nおすすめ訪問時間：17:45〜20:35（晩ごはん・帰り）",
-    "en": "Dinner & ride back\n\nSome dinner options (payment methods not confirmed):\n\n• Ramen 天鳳: evenings 18:00–23:00, irregular closures.\n• Onsen Ichiba: meals until 21:00, irregular closures.\n• Isekura: charcoal-grilled offal and lamb. 18:00–1:00, irregular closures.\n• adex Bakery & Café: until 22:00, open every day.\n\nBack: the 19:10 bus from Noboribetsu Onsen Terminal reaches Noboribetsu Station at 19:22. The limited express Hokuto 19 leaves at 20:26 and arrives in Sapporo at 21:41 (every day). That leaves an hour at the station, so you could stay in town for the last bus at 20:35 (station 20:47) and the Hokuto 21 at 21:21 (Sapporo 22:41). For dinner in Sapporo instead: the 18:00 bus (18:15), then the Suzuran 11 at 18:40 (Sapporo 19:58).\n\nReserve your seat for the return train early. Snow can cause delays in winter.\n\nRecommended visit time: 17:45–20:35 (dinner and the ride back)"
+    "ja": "晩ごはんと帰りのバス\n\n晩ごはんは、登別温泉の地元の店で。\n\n・温泉市場：活ホタテや牡蠣の炭焼きと刺身。食事のラストオーダーは19:30、閉店20:00。予約は受けていないので、混む時期は早めに。カニは値段が上がるので、値段を見てから頼んでください。\n・北海道BBQ ノボジン：ジンギスカンの店。やわらかい生ラムの肩ロース（1,738円）から頼むのがおすすめです。11:30〜21:00（ラストオーダー20:30）、不定休。\n・炭火焼＆ラーメンいせくら：値段が手ごろな、炭火焼きとラーメンの店。塩ダレのホルモン焼きやジンギスカンを焼いて、しめにラーメン。名物は「ロシアンたこ焼き」。18:00〜1:00、不定休。\n・ピッツェリア・アストラ：夜は17:00〜21:00（ラストオーダー20:00）、火・水曜休み（お昼の店の説明は2番）。\n\n支払い方法と予約の要否は、温泉市場（予約なし）のほかは要確認。\n\n帰り：登別温泉ターミナル19:10発のバスで登別駅前19:22着。特急北斗19号 登別20:26発 → 札幌21:41着（平日・土日とも）。駅で1時間ほど待つので、温泉街でゆっくりして最終のバス20:35発（登別駅前20:47着）→ 特急北斗21号 21:21発 → 札幌22:41着でも。札幌で晩ごはんにするなら、18:00発のバス（18:15着）→ 特急すずらん11号 18:40発 → 札幌19:58着。\n\n帰りの特急も指定席を先にとっておくと安心です。冬は雪で遅れることがあります。\n\nおすすめ訪問時間：17:45〜20:35（晩ごはん・帰り）",
+    "en": "Dinner & ride back\n\nDinner at the town’s own places.\n\n• Onsen Ichiba: live scallops and oysters grilled over charcoal, and sashimi. Last order for meals 19:30, closing 20:00. No reservations, so go early in busy seasons. Crab costs much more, so check the price before you order.\n• Hokkaido BBQ Nobojin: a jingisukan (grilled lamb) restaurant. Start with the tender fresh-lamb shoulder loin (¥1,738). 11:30–21:00 (last order 20:30), irregular closures.\n• Isekura: a reasonably priced charcoal-grill and ramen place. Grill salt-marinated offal or lamb, then finish with ramen. The house novelty is “Russian roulette takoyaki”. 18:00–1:00, irregular closures.\n• Pizzeria Astra: evenings 17:00–21:00 (last order 20:00), closed Tuesdays and Wednesdays (see stop 2).\n\nPayment methods and whether to book are not confirmed, except that Onsen Ichiba takes no bookings.\n\nBack: the 19:10 bus from Noboribetsu Onsen Terminal reaches Noboribetsu Station at 19:22. The limited express Hokuto 19 leaves at 20:26 and arrives in Sapporo at 21:41 (every day). That leaves an hour at the station, so you could stay in town for the last bus at 20:35 (station 20:47) and the Hokuto 21 at 21:21 (Sapporo 22:41). For dinner in Sapporo instead: the 18:00 bus (18:15), then the Suzuran 11 at 18:40 (Sapporo 19:58).\n\nReserve your seat for the return train early. Snow can cause delays in winter.\n\nRecommended visit time: 17:45–20:35 (dinner and the ride back)"
    },
    "gmaps": [
     {
@@ -1726,12 +1712,21 @@
     },
     {
      "label": {
-      "ja": "ラーメン天鳳",
-      "en": "Ramen 天鳳"
+      "ja": "北海道BBQ ノボジン",
+      "en": "Hokkaido BBQ Nobojin"
      },
-     "lat": 42.493,
-     "lng": 141.1435,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%A4%A9%E9%B3%B3%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89"
+     "lat": 42.4925,
+     "lng": 141.143,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93BBQ%20%E3%83%8E%E3%83%9C%E3%82%B8%E3%83%B3%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89"
+    },
+    {
+     "label": {
+      "ja": "炭火焼＆ラーメンいせくら",
+      "en": "Isekura"
+     },
+     "lat": 42.4928,
+     "lng": 141.1431,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%84%E3%81%9B%E3%81%8F%E3%82%89%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89"
     }
    ],
    "links": [
@@ -1758,6 +1753,17 @@
      }
     },
     {
+     "kind": "official",
+     "label": {
+      "ja": "北海道BBQ ノボジン 公式サイト",
+      "en": "Hokkaido BBQ Nobojin (official)"
+     },
+     "url": {
+      "ja": "https://nobojin.com/",
+      "en": "https://nobojin.com/"
+     }
+    },
+    {
      "kind": "info",
      "label": {
       "ja": "炭火焼＆ラーメンいせくら",
@@ -1769,14 +1775,14 @@
      }
     },
     {
-     "kind": "info",
+     "kind": "official",
      "label": {
-      "ja": "ラーメン天鳳",
-      "en": "Ramen 天鳳 (Japanese)"
+      "ja": "温泉市場 公式サイト",
+      "en": "Onsen Ichiba (official, Japanese)"
      },
      "url": {
-      "ja": "https://noboribetsu-spa.jp/spot/spot0206/",
-      "en": "https://noboribetsu-spa.jp/spot/spot0206/"
+      "ja": "http://www.onsenichiba.com/",
+      "en": "http://www.onsenichiba.com/"
      }
     }
    ],
@@ -1804,8 +1810,8 @@
      {
       "kind": "food",
       "text": {
-       "ja": "天鳳 18:00〜23:00／温泉市場 〜21:00／いせくら 18:00〜1:00／adex 〜22:00",
-       "en": "天鳳 18:00–23:00 / Onsen Ichiba to 21:00 / Isekura 18:00–1:00 / adex to 22:00"
+       "ja": "温泉市場 L.O.19:30／ノボジン 〜21:00（L.O.20:30）／いせくら 18:00〜1:00／アストラ 17:00〜21:00（火・水休）",
+       "en": "Onsen Ichiba LO 19:30 / Nobojin to 21:00 (LO 20:30) / Isekura 18:00–1:00 / Astra 17:00–21:00 (closed Tue–Wed)"
       },
       "until": null,
       "from": null
@@ -1813,8 +1819,8 @@
     ],
     "cash": true,
     "tip": {
-     "ja": "バスは道南バスの時刻表（2026年10月1日改正）、列車は乗換案内（2026年12月3日・5日）、お店は登別国際観光コンベンション協会のページで確認しました。",
-     "en": "Buses from Donan Bus’s timetable (revised 1 October 2026), trains from a route planner (3 and 5 December 2026), shops from the tourism association’s pages."
+     "ja": "バスは道南バスの時刻表（2026年10月1日改正）、列車は乗換案内（2026年12月3日・5日）、お店は登別国際観光コンベンション協会のページと店の公式サイト（温泉市場・ノボジン）で2026年12月6日に確認しました。",
+     "en": "Buses from Donan Bus’s timetable (revised 1 October 2026), trains from a route planner (3 and 5 December 2026), shops from the tourism association’s pages and the shops’ own sites (Onsen Ichiba, Nobojin), checked on 6 December 2026."
     },
     "checked": "2026-11-26"
    },

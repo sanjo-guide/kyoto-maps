@@ -19,7 +19,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='toya', i18n='TOYA_I18N', count=12, data_v=1, bump=101,
+    id='toya', i18n='TOYA_I18N', count=12, data_v=2, bump=102,
     head='洞爺湖',
     title='洞爺湖｜有珠山ロープウェイ・昭和新山・遊覧船・洞爺湖温泉 Lake Toya MAP',
     desc='札幌から特急で約2時間の洞爺湖。有珠山ロープウェイで山の上へ、昭和新山、中島をめぐる遊覧船、2000年の噴火を伝える火山科学館、湖ぞいの足湯と日の入り、ホテルの日帰り入浴、冬の光のトンネルと春〜秋の毎晩の花火。札幌から日帰り、札幌〜函館の途中に寄る、洞爺湖温泉に1泊の3つのコース。バスの時刻、冬の休み、タトゥーのことつき。Lake Toya, about two hours from Sapporo by express: the Mt. Usu Ropeway, Showa-shinzan, the cruise around Nakajima, the volcano museum, the lakeside foot bath at sunset, hotel day baths, the winter light tunnel and nightly fireworks from spring to autumn. Three courses: a day trip from Sapporo, a stopover between Sapporo and Hakodate, and a night at Toyako Onsen, with bus times, winter closures and tattoo notes.',
