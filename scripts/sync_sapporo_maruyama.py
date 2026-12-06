@@ -14,7 +14,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MARUYAMA = dict(
-    id='sapporo-maruyama', i18n='SAPPORO_MARUYAMA_I18N', count=7, data_v=3, bump=102,
+    id='sapporo-maruyama', i18n='SAPPORO_MARUYAMA_I18N', count=7, data_v=4, bump=103,
     head='札幌 円山・大倉山と藻岩山の夜景',
     title='札幌 円山・大倉山と藻岩山の夜景｜北海道神宮・円山動物園・ジャンプ台 Sapporo Maruyama MAP',
     desc='札幌駅〜大通〜すすきののホテルから1日。雪の参道の北海道神宮、円山動物園でお昼、オリンピックのジャンプ台の上から街を見下ろす大倉山、日の入りに合わせて藻岩山の夜景、夜はすすきの。白い恋人パークのイルミネーションも選べる。バスの時刻、冬の閉門・閉園、さっぽろセレクトの共通券つき。A day in west and south Sapporo from a hotel by the station, Odori or Susukino: Hokkaido Jingu in the snow, lunch at Maruyama Zoo, the city seen from the top of the Olympic ski jump at Okurayama, the night view from Mt. Moiwa at sunset and dinner in Susukino, with Shiroi Koibito Park as an option, bus times and winter hours.',

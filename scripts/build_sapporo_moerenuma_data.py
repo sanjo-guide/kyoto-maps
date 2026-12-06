@@ -4,7 +4,7 @@
 使い方: python3 scripts/build_sapporo_moerenuma_data.py   （そのあと python3 scripts/sync_sapporo_moerenuma.py）
 - data/routes/sapporo-moerenuma.json … 9:15に出る。4か所
     地下鉄東豊線で環状通東→中央バス［東79］でモエレ沼公園（イサム・ノグチの公園、ガラスのピラミッド）→
-    サッポロファクトリーでお昼（11月〜12月25日はジャンボクリスマスツリー）→サッポロビール博物館→
+    大通で味の三平（味噌ラーメン発祥の店）のお昼→サッポロファクトリー（11月〜12月25日はジャンボクリスマスツリー）→サッポロビール博物館→
     となりのサッポロビール園でジンギスカンの晩ごはん→街へ戻る
 - 2026-11-29 に札幌市内を4つのマップに分けたうちの1つ（街の東と北東）。ビール博物館は sapporo の定番コースから、
   モエレ沼公園は sapporo の円山コースから移した
@@ -12,7 +12,8 @@
 - モエレ沼公園行きのバスの時刻は、公園の公式サイトの時刻表PDF（2026年4月1日改正）。乗換案内には［東69］［東79］が
   出なかったので、乗車時間は要確認（verified=false）
 - 写真は Wikimedia Commons と、出発（eki）だけオーナーの写真（2026-12-05 から。並びは build_sapporo_data.py の OWN）。一覧とクレジットは scripts/sapporo_moerenuma_web_photos.json（images/sapporo-moerenuma/）
-- 行っていない場所なので文章は中立に。店名は、公式サイトで時間を確かめたところ（サッポロビール園）だけ
+- 行っていない場所なので文章は中立に。店名は、公式サイトで時間を確かめたところ（サッポロビール園、味の三平）だけ。
+  2026-12-06 オーナーの基準（地元にしかない店）で、お昼をサッポロファクトリー（モールの中）から大通の味の三平に替えた
 """
 import json
 from build_sapporo_data import (R, CHECKED, DEP, VIS, T, gm, link, row, notice, q, web_photos, spot,
@@ -29,6 +30,8 @@ U = dict(
     moere_rest="https://moerenumapark.jp/restaurant_shop/",
     factory="https://sapporofactory.jp/",
     factory_hours="https://sapporofactory.jp/service/",
+    sanpei="http://www.ajino-sanpei.com/", sanpei_menu="http://www.ajino-sanpei.com/01.html", sanpei_news="http://www.ajino-sanpei.com/?page_id=37/",
+    sanpei_travel="https://www.sapporo.travel/gourmet/shop/shop_130-2/",
     factory_tree="https://sapporofactory.jp/event/detail/679",
     factory_renga="https://sapporofactory.jp/information/detail/3",
     beer="https://www.sapporobeer.jp/brewery/s_museum/",
@@ -39,6 +42,10 @@ U = dict(
 )
 
 SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
+    ("味の三平 公式サイト（お知らせ）", U["sanpei_news"], "2026-11-30：12月は毎週月曜と第2・第4火曜が休み（7・8日、21・22日は連休）、12/31〜1/4休み、12/30は16時ごろ閉店。営業時間は11:00〜15:30、17:00〜18:20（2026年10月のお知らせ）。9月から味噌・醤油・塩ラーメン・鉄火麺は1,200円"),
+    ("味の三平 公式サイト（お品書き）", U["sanpei_menu"], "札幌市中央区南1条西3丁目 大丸藤井セントラルビル4F、011-231-0377。お品書きの値段は値上げ前（1,000円）のまま"),
+    ("味の三平（札幌観光協会 ようこそさっぽろ）", U["sanpei_travel"], "みそラーメン発祥の店。11:00〜15:30、17:00〜18:20。月曜日、第2・第4火曜日休み（時期によって不定休）。地下鉄大通駅徒歩5分"),
+    ("環状通東 → 大通 平日", q("環状通東", "大通", "2026/12/08", "12:35"), "12:40→12:48（東豊線 福住行、8分、250円）"),
     ("モエレ沼公園 各施設の営業時間（トップページ）", U["moere"],
      "モエレ沼公園 7:00〜22:00 無休（園内各施設は定休日あり）。東口ゲート 7:00〜22:00（入園は21:00まで）、西口ゲート・南口ゲート 7:00〜19:00。ガラスのピラミッド 9:00〜17:00、休館日 毎週月曜日。ウィンタースポーツ用品レンタル 2027年1月5日〜3月7日 10:00〜16:00 毎週月曜休。海の噴水は2026年度の運転は終了。11月4日より冬季営業期間。2026年12月19日・20日「モエレのホワイトクリスマス2026」"),
     ("モエレ沼公園 アクセス", U["moere_access"],
@@ -147,11 +154,11 @@ def spots():
             "彫刻家イサム・ノグチが「公園全体を一つの彫刻作品に」と設計した、札幌の北東にある大きな公園です。ゴミ処理場の跡地を公園にしたもので、1982年に工事が始まり、2005年にグランドオープンしました。\n\n"
             "ガラスのピラミッド「HIDAMARI」（9:00〜17:00、月曜休館）、人工の山「モエレ山」（標高62m）、「海の噴水」、三角形のプレイマウンテンなどが広い敷地に置かれています。ピラミッドの中は暖かく、ノグチの作品の展示とショップがあります。\n\n"
             "冬は一面の雪原になり、幾何学の形が雪で浮かび上がります。2027年1月5日〜3月7日は、そりなど冬の遊び道具を借りられます（10:00〜16:00、月曜休）。夏は噴水と、浅い水辺「モエレビーチ」がある公園です。\n\n"
-            "10:00の［東79］で「モエレ沼公園東口」に着いたら、ピラミッドまで歩いて15分。帰りは12:14の［東79］で環状通東へ戻ります。冬はレストランが休みなので、お昼は次のサッポロファクトリーで。",
+            "10:00の［東79］で「モエレ沼公園東口」に着いたら、ピラミッドまで歩いて15分。帰りは12:14の［東79］で環状通東へ戻ります。冬はレストランが休みなので、お昼は街へ戻って、乗り換えの大通で。",
             "A large park in the north-east of Sapporo, designed by the sculptor Isamu Noguchi on the principle that the whole park would be a single sculpture. Built over a former waste site, it was begun in 1982 and fully opened in 2005.\n\n"
             "Spread across the grounds are the Glass Pyramid “Hidamari” (9:00–17:00, closed Mondays), the man-made hill Moere-yama (62 m), the Sea Fountain and the triangular Play Mountain. The Pyramid is warm inside, with an exhibition on Noguchi and a shop.\n\n"
             "In winter it becomes one big snowfield, the geometry picked out in white; from 5 January to 7 March 2027 you can borrow sledges and other winter gear (10:00–16:00, closed Mondays). In summer there are the fountain and the shallow paddling area, Moere Beach.\n\n"
-            "From the East Gate stop it is a fifteen-minute walk to the Pyramid. Head back on the 12:14 route 79 to Kanjo-dori-higashi. The restaurant is closed in winter, so lunch is at Sapporo Factory, the next stop."),
+            "From the East Gate stop it is a fifteen-minute walk to the Pyramid. Head back on the 12:14 route 79 to Kanjo-dori-higashi. The restaurant is closed in winter, so lunch is back in town, at Odori, where you change trains."),
         gmaps=[gm("ガラスのピラミッド", "Glass Pyramid", 43.12255, 141.43072, "モエレ沼公園 ガラスのピラミッド"),
                gm("モエレ山", "Moere-yama", 43.12210, 141.42603, "モエレ山"),
                gm("バス停 モエレ沼公園東口", "Moerenuma-koen Higashiguchi bus stop", 43.11654, 141.43206, "モエレ沼公園東口 バス停")],
@@ -172,32 +179,36 @@ def spots():
 
     S_FACTORY = dict(
         id="factory", name=T("サッポロファクトリー", "Sapporo Factory"),
-        kind=T("ショッピングモール・お昼", "Shopping mall & lunch"),
-        blurb=T("ガラス屋根のアトリウムでお昼。冬は15mのツリー。", "Lunch under a glass-roofed atrium; a 15 m tree in winter."),
+        kind=T("お昼は大通で・アトリウムとツリー", "Lunch in Odori, then the atrium"),
+        blurb=T("お昼は乗り換えの大通で、味噌ラーメン発祥の「味の三平」へ。そのあとガラス屋根のアトリウムと、冬は15mのツリー。", "Lunch in Odori at Aji no Sanpei, where miso ramen began; then the glass-roofed atrium and, in winter, a 15 m tree."),
         caution=T("赤れんがの「レンガ館」は休館中", "The red-brick Renga-kan is closed"),
         lat=43.06417, lng=141.36205,
         body=T(
-            "1993年に開業した、ガラス屋根のアトリウムを中心にしたショッピングモールです。モエレ沼公園から戻ったら、環状通東から地下鉄で大通へ出て、東西線で1駅の「バスセンター前」へ（約20分・250円。環状通東12:40発→13:01着など）。駅から歩いて5分ほどです。\n\n"
-            "お昼はここで。レストランは11:00〜22:00（店によって違います）、お店は10:00〜20:00。寒い日でもアトリウムの中は暖かく、ゆっくり休めます。\n\n"
+            "お昼は、モエレ沼公園から戻る途中、乗り換えの大通で。環状通東12:40発の地下鉄東豊線で大通12:48着（250円）。そこから歩いて5分、大丸藤井セントラルビルの4階にある「味の三平（あじのさんぺい）」は、札幌の味噌ラーメンが生まれた店です。おすすめは味噌ラーメン（1,200円）。チャーシューの代わりにひき肉と野菜をたっぷりのせた、昔からの一杯です。営業は11:00〜15:30と17:00〜18:20、月曜と第2・第4火曜が休み（年末年始は12月31日〜1月4日）。支払いの方法は要確認。休みの日は、このあとのサッポロファクトリーのレストラン（11:00〜22:00）でお昼にしてください。\n\n"
+            "サッポロファクトリーは、1993年に開業した、ガラス屋根のアトリウムを中心にしたショッピングモールです。大通から東西線で1駅の「バスセンター前」へ（210円）、駅から歩いて5分ほど。お店は10:00〜20:00。寒い日でもアトリウムの中は暖かく、ゆっくり休めます。\n\n"
             "11月3日から12月25日までは、アトリウムに高さ約15mのトドマツのジャンボクリスマスツリーが立ちます。約5万個のLEDで飾られ、16時から22時まで毎時00分に約5分間、音楽と光のショーがあります。\n\n"
             "赤れんがの「レンガ館」は2021年から耐震工事で休館中で、再開は決まっていません。ビール博物館までは北東へ歩いて20分ほど。雪の日は中央バス［環88］（サッポロファクトリー→サッポロビール園）が楽です。",
-            "A shopping mall built round a glass-roofed atrium, opened in 1993. Back from Moerenuma, ride the subway from Kanjo-dori-higashi to Odori and one stop on the Tozai line to Bus Center-mae (about 20 minutes, ¥250; for example Kanjo-dori-higashi 12:40 → 13:01); it is about five minutes on foot from there.\n\n"
-            "Have lunch here: the restaurants are open 11:00–22:00 (it varies by restaurant) and the shops 10:00–20:00. On a cold day the atrium is a warm place to sit for a while.\n\n"
+            "Have lunch on the way back from Moerenuma, at Odori, where you change trains: the Toho line from Kanjo-dori-higashi at 12:40 reaches Odori at 12:48 (¥250). Five minutes’ walk away, on the 4th floor of the Daimaru Fujii Central building, is Aji no Sanpei, the shop where Sapporo miso ramen was born. Order the miso ramen (¥1,200), topped the old way with minced pork and plenty of vegetables instead of sliced pork. Open 11:00–15:30 and 17:00–18:20, closed Mondays and the 2nd and 4th Tuesdays (and 31 December–4 January). Payment methods not confirmed. On its closing days, have lunch at the Sapporo Factory restaurants instead (11:00–22:00).\n\n"
+            "Sapporo Factory is a shopping mall built round a glass-roofed atrium, opened in 1993. From Odori it is one stop on the Tozai line to Bus Center-mae (¥210), then about five minutes on foot. Shops are open 10:00–20:00. On a cold day the atrium is a warm place to sit for a while.\n\n"
             "From 3 November to 25 December a real Sakhalin fir about 15 m tall stands in the atrium as a Christmas tree, hung with some 50,000 LEDs, with a five-minute music-and-light show every hour on the hour from 16:00 to 22:00.\n\n"
             "The red-brick Renga-kan has been closed for earthquake-proofing since 2021, with no reopening date. The Beer Museum is about twenty minutes’ walk to the north-east; on a snowy day take Chuo Bus route 88 (Sapporo Factory → Sapporo Beer Garten)."),
-        gmaps=[gm("サッポロファクトリー", "Sapporo Factory", 43.06417, 141.36205, "サッポロファクトリー"),
+        gmaps=[gm("味の三平（大丸藤井セントラル4階）", "Aji no Sanpei (4F, Daimaru Fujii Central)", 43.05896, 141.35361, "味の三平 札幌"),
+               gm("サッポロファクトリー", "Sapporo Factory", 43.06417, 141.36205, "サッポロファクトリー"),
                gm("地下鉄 バスセンター前駅", "Bus Center-mae Station", 43.06139, 141.36083, "札幌市営地下鉄 バスセンター前駅")],
-        links=[link("official", "サッポロファクトリー 公式サイト", "Sapporo Factory official site", U["factory"]),
+        links=[link("official", "味の三平 公式サイト", "Aji no Sanpei (official, Japanese)", U["sanpei"]),
+               link("official", "サッポロファクトリー 公式サイト", "Sapporo Factory official site", U["factory"]),
                link("info", "営業時間", "Opening hours", U["factory_hours"]),
                link("info", "ジャンボクリスマスツリー", "The giant Christmas tree", U["factory_tree"])],
         notices=[N_FACTORY_TREE, N_FACTORY_RENGA, N_WINTER],
-        rows=[row("hours", "ショッピング 10:00〜20:00、レストラン 11:00〜22:00（店によって違います）", "Shops 10:00–20:00, restaurants 11:00–22:00 (varies by shop)"),
+        rows=[row("hours", "味の三平 11:00〜15:30・17:00〜18:20。月曜と第2・第4火曜休み、12月31日〜1月4日休み", "Aji no Sanpei 11:00–15:30 and 17:00–18:20; closed Mondays, 2nd and 4th Tuesdays, and 31 Dec–4 Jan"),
+              row("fee", "味の三平 味噌ラーメン1,200円（支払いの方法は要確認）", "Aji no Sanpei: miso ramen ¥1,200 (payment methods not confirmed)"),
+              row("hours", "サッポロファクトリー ショッピング 10:00〜20:00、レストラン 11:00〜22:00（店によって違います）", "Sapporo Factory: shops 10:00–20:00, restaurants 11:00–22:00 (varies by shop)"),
               row("season", "ジャンボクリスマスツリー 11月3日〜12月25日。ショーは16時〜22時の毎時00分から約5分", "Giant Christmas tree 3 Nov – 25 Dec; shows on the hour, 16:00–22:00, about 5 minutes", until="2026-12-25"),
-              row("train", "環状通東 → バスセンター前（東豊線・東西線、大通で乗り換え、約20分・250円）。12:40発→13:01着、12:48発→13:08着など", "Kanjo-dori-higashi → Bus Center-mae (Toho and Tozai lines, change at Odori, about 20 min, ¥250); e.g. 12:40 → 13:01, 12:48 → 13:08"),
+              row("train", "環状通東12:40 → 大通12:48（東豊線、250円）。お昼のあと、大通 → バスセンター前（東西線で1駅、210円）", "Kanjo-dori-higashi 12:40 → Odori 12:48 (Toho line, ¥250). After lunch, Odori → Bus Center-mae (one stop on the Tozai line, ¥210)"),
               row("bus", "ビール博物館へ：サッポロファクトリー 14:53 → 北8条東8丁目 15:00（中央バス［環88］、240円）。歩いても約20分", "To the Beer Museum: Sapporo Factory 14:53 → Kita 8 Higashi 8 at 15:00 (Chuo Bus route 88, ¥240), or about 20 minutes on foot")],
-        tip=T("営業時間・ツリーの期間・レンガ館の休館は公式サイト、地下鉄とバスの時刻は乗換案内（2026年12月3日・5日）で確認しました。",
-              "Opening hours, the tree dates and the Renga-kan closure are from the official site; subway and bus times from a route planner for 3 and 5 December 2026."),
-        time=(VIS, "13:10ごろ〜14:45（お昼）", "about 13:10–14:45 (lunch)"),
+        tip=T("味の三平の時間・休み・値段は店の公式サイト（2026年11月30日と8月のお知らせ、お品書き）、サッポロファクトリーの営業時間・ツリーの期間・レンガ館の休館は公式サイト、地下鉄とバスの時刻は乗換案内（2026年12月3日・5日・8日）で確認しました。",
+              "Aji no Sanpei’s hours, closing days and prices are from its official site (notices of 30 November and August 2026, and its menu); Sapporo Factory’s hours, the tree dates and the Renga-kan closure from its official site; subway and bus times from a route planner for 3, 5 and 8 December 2026."),
+        time=(VIS, "12:55〜13:40 お昼（大通）、14:00〜14:45 ファクトリー", "12:55–13:40 lunch (Odori), 14:00–14:45 Factory"),
         photos=W("factory"))
 
     S_BEER = dict(
@@ -245,8 +256,8 @@ def build():
     h = lambda sid, rule, ja, en: {"spot": N[sid], "rule": rule, "text": T(ja, en)}
     hints = [
         h("moerenuma", {"none": ns("moerenuma")},
-          "モエレ沼公園に行かない日は、ゆっくり出てサッポロファクトリーでお昼から。ビール博物館の試飲付きガイドツアー（約55分・要予約）に入る時間もとれます。",
-          "Without Moerenuma Park, start late with lunch at Sapporo Factory; there is then time for the museum’s tasting tour (about 55 minutes, booking required)."),
+          "モエレ沼公園に行かない日は、ゆっくり出て大通の味の三平でお昼から。ビール博物館の試飲付きガイドツアー（約55分・要予約）に入る時間もとれます。",
+          "Without Moerenuma Park, start late with lunch at Aji no Sanpei in Odori; there is then time for the museum’s tasting tour (about 55 minutes, booking required)."),
         h("moerenuma", {"any": ns("moerenuma")},
           "月曜はガラスのピラミッドが休館です（公園は歩けます）。冬の月曜は、外の雪原を歩くだけになります。",
           "The Glass Pyramid is closed on Mondays (the park itself is open). On a winter Monday that leaves only the snowfield outside."),

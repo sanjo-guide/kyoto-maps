@@ -109,7 +109,7 @@ window.SAPPORO_MOERENUMA_I18N = {
       ],
       "kicker": "札幌の東へ1日（9:15にホテルを出る）",
       "h1": "雪原に置かれたガラスのピラミッド。夜は赤れんがのビール園でジンギスカン。",
-      "lead": "彫刻家イサム・ノグチが「公園全体を一つの彫刻に」と設計したモエレ沼公園。冬は一面の雪原に、ガラスのピラミッドと山の形だけが浮かびます。街へ戻ってサッポロファクトリーのアトリウムでお昼（11月〜12月25日は高さ15mのツリー）。午後は明治の赤れんがのサッポロビール博物館で、開拓使から始まったビールの歴史と試飲。晩ごはんは、となりのサッポロビール園で生ビールとジンギスカン。札幌駅・大通・すすきののホテルを9:15に出て、地下鉄とバスで回る1日です。",
+      "lead": "彫刻家イサム・ノグチが「公園全体を一つの彫刻に」と設計したモエレ沼公園。冬は一面の雪原に、ガラスのピラミッドと山の形だけが浮かびます。街へ戻って、乗り換えの大通で味噌ラーメン発祥の店「味の三平」のお昼。サッポロファクトリーのガラス屋根のアトリウムでひと休み（11月〜12月25日は高さ15mのツリー）。午後は明治の赤れんがのサッポロビール博物館で、開拓使から始まったビールの歴史と試飲。晩ごはんは、となりのサッポロビール園で生ビールとジンギスカン。札幌駅・大通・すすきののホテルを9:15に出て、地下鉄とバスで回る1日です。",
       "favName": "雪原のガラスのピラミッド",
       "favText": "モエレ沼公園の「HIDAMARI」。中は暖かく、冬は外の雪原を見ながら休めます。9:00〜17:00、月曜休館、入館無料。",
       "favPhoto": [
@@ -118,7 +118,7 @@ window.SAPPORO_MOERENUMA_I18N = {
       ],
       "who": [
         "モエレ沼公園行きのバス（中央バス［東79］［東69］）は1時間に1〜2本。この日は環状通東駅10:00発で行って、12:14発で戻ります",
-        "ガラスのピラミッドは9:00〜17:00、月曜休館。冬は中のレストランが休みなので、お昼はサッポロファクトリーで",
+        "ガラスのピラミッドは9:00〜17:00、月曜休館。冬は中のレストランが休みなので、お昼は大通の味の三平で（月曜と第2・第4火曜は休み。その日はサッポロファクトリーで）",
         "サッポロビール博物館は11:00〜18:00（最終入館17:30）、自由見学1,000円。英語などの音声ガイドあり。試飲付きガイドツアーは要予約・日本語のみ・月曜休止",
         "サッポロビール園は11:30〜21:00（L.O.20:40）、12月31日休み。夕方から混むので予約がおすすめ。ポプラ館は2027年1月中旬ごろまで休館",
         "サッポロファクトリーのジャンボクリスマスツリーは11月3日〜12月25日。赤れんがの「レンガ館」は休館中です",
@@ -149,10 +149,10 @@ window.SAPPORO_MOERENUMA_I18N = {
           ]
         },
         {
-          "time": "13:10",
-          "area": "サッポロファクトリー",
-          "title": "ガラス屋根のアトリウムでお昼",
-          "text": "12月25日までは高さ15mのツリー。16時からは毎時00分に光のショー。",
+          "time": "12:55",
+          "area": "大通・サッポロファクトリー",
+          "title": "味噌ラーメン発祥の店でお昼、そしてアトリウムへ",
+          "text": "大通の味の三平で味噌ラーメン。14時ごろからファクトリーのアトリウム、12月25日までは高さ15mのツリー。",
           "photo": [
             "factory",
             0
@@ -313,7 +313,7 @@ window.SAPPORO_MOERENUMA_I18N = {
       ],
       "kicker": "A day in east Sapporo (leave your hotel at 9:15)",
       "h1": "A glass pyramid on a field of snow, then grilled lamb in a red-brick beer hall.",
-      "lead": "The sculptor Isamu Noguchi designed Moerenuma Park as a single sculpture; in winter only the glass pyramid and the shapes of the hills stand out of a white field. Back in town, lunch in the glass-roofed atrium of Sapporo Factory (with a 15 m Christmas tree until 25 December). In the afternoon, the Meiji red brick of the Sapporo Beer Museum for the story of the beer the Development Commission started, and a tasting. Dinner is draught beer and grilled lamb at the Sapporo Beer Garten next door. Leave your hotel by the station, Odori or Susukino at 9:15 and get round by subway and bus.",
+      "lead": "The sculptor Isamu Noguchi designed Moerenuma Park as a single sculpture; in winter only the glass pyramid and the shapes of the hills stand out of a white field. Back in town, lunch at Odori at Aji no Sanpei, where Sapporo miso ramen began, then a break under the glass roof of Sapporo Factory (with a 15 m Christmas tree until 25 December). In the afternoon, the Meiji red brick of the Sapporo Beer Museum for the story of the beer the Development Commission started, and a tasting. Dinner is draught beer and grilled lamb at the Sapporo Beer Garten next door. Leave your hotel by the station, Odori or Susukino at 9:15 and get round by subway and bus.",
       "favName": "The Glass Pyramid on the snowfield",
       "favText": "“Hidamari”, at the heart of Moerenuma Park. It is warm inside, a place to sit and look out over the snow. 9:00–17:00, closed Mondays, free.",
       "favPhoto": [
@@ -322,7 +322,7 @@ window.SAPPORO_MOERENUMA_I18N = {
       ],
       "who": [
         "Buses to Moerenuma Park (Chuo Bus routes 79 and 69) run once or twice an hour. This day takes the 10:00 from Kanjo-dori-higashi and the 12:14 back",
-        "The Glass Pyramid is open 9:00–17:00 and closed on Mondays. Its restaurant is closed in winter, so lunch is at Sapporo Factory",
+        "The Glass Pyramid is open 9:00–17:00 and closed on Mondays. Its restaurant is closed in winter, so lunch is at Aji no Sanpei in Odori (closed Mondays and the 2nd and 4th Tuesdays; on those days eat at Sapporo Factory)",
         "The Sapporo Beer Museum is open 11:00–18:00 (last entry 17:30); the self-guided visit is ¥1,000 with an English audio guide. The tasting tour needs booking, is in Japanese only and does not run on Mondays",
         "The Sapporo Beer Garten is open 11:30–21:00 (last orders 20:40), closed 31 December; book, as it fills up in the evening. Its Poplar Hall is closed until about mid-January 2027",
         "Sapporo Factory’s giant Christmas tree is up from 3 November to 25 December. Its red-brick Renga-kan is closed",
@@ -353,10 +353,10 @@ window.SAPPORO_MOERENUMA_I18N = {
           ]
         },
         {
-          "time": "13:10",
-          "area": "Sapporo Factory",
-          "title": "Lunch under a glass-roofed atrium",
-          "text": "A 15 m tree until 25 December, with a light show on the hour from 16:00.",
+          "time": "12:55",
+          "area": "Odori & Sapporo Factory",
+          "title": "Lunch where miso ramen began, then the atrium",
+          "text": "Miso ramen at Aji no Sanpei in Odori, then from about 14:00 the Factory atrium, with a 15 m tree until 25 December.",
           "photo": [
             "factory",
             0

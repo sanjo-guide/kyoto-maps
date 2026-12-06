@@ -59,8 +59,8 @@
      ]
     },
     "text": {
-     "ja": "モエレ沼公園に行かない日は、ゆっくり出てサッポロファクトリーでお昼から。ビール博物館の試飲付きガイドツアー（約55分・要予約）に入る時間もとれます。",
-     "en": "Without Moerenuma Park, start late with lunch at Sapporo Factory; there is then time for the museum’s tasting tour (about 55 minutes, booking required)."
+     "ja": "モエレ沼公園に行かない日は、ゆっくり出て大通の味の三平でお昼から。ビール博物館の試飲付きガイドツアー（約55分・要予約）に入る時間もとれます。",
+     "en": "Without Moerenuma Park, start late with lunch at Aji no Sanpei in Odori; there is then time for the museum’s tasting tour (about 55 minutes, booking required)."
     }
    },
    {
@@ -91,6 +91,30 @@
  },
  "photoBase": "../images/sapporo-moerenuma/",
  "sources": [
+  {
+   "what": "味の三平 公式サイト（お知らせ）",
+   "url": "http://www.ajino-sanpei.com/?page_id=37/",
+   "saw": "2026-11-30：12月は毎週月曜と第2・第4火曜が休み（7・8日、21・22日は連休）、12/31〜1/4休み、12/30は16時ごろ閉店。営業時間は11:00〜15:30、17:00〜18:20（2026年10月のお知らせ）。9月から味噌・醤油・塩ラーメン・鉄火麺は1,200円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "味の三平 公式サイト（お品書き）",
+   "url": "http://www.ajino-sanpei.com/01.html",
+   "saw": "札幌市中央区南1条西3丁目 大丸藤井セントラルビル4F、011-231-0377。お品書きの値段は値上げ前（1,000円）のまま",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "味の三平（札幌観光協会 ようこそさっぽろ）",
+   "url": "https://www.sapporo.travel/gourmet/shop/shop_130-2/",
+   "saw": "みそラーメン発祥の店。11:00〜15:30、17:00〜18:20。月曜日、第2・第4火曜日休み（時期によって不定休）。地下鉄大通駅徒歩5分",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "環状通東 → 大通 平日",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=08&hh=12&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E7%92%B0%E7%8A%B6%E9%80%9A%E6%9D%B1",
+   "saw": "12:40→12:48（東豊線 福住行、8分、250円）",
+   "checked": "2026-11-29"
+  },
   {
    "what": "モエレ沼公園 各施設の営業時間（トップページ）",
    "url": "https://moerenumapark.jp/",
@@ -447,8 +471,8 @@
    "lat": 43.12255,
    "lng": 141.43072,
    "text": {
-    "ja": "モエレ沼（もえれぬま）公園\n\n彫刻家イサム・ノグチが「公園全体を一つの彫刻作品に」と設計した、札幌の北東にある大きな公園です。ゴミ処理場の跡地を公園にしたもので、1982年に工事が始まり、2005年にグランドオープンしました。\n\nガラスのピラミッド「HIDAMARI」（9:00〜17:00、月曜休館）、人工の山「モエレ山」（標高62m）、「海の噴水」、三角形のプレイマウンテンなどが広い敷地に置かれています。ピラミッドの中は暖かく、ノグチの作品の展示とショップがあります。\n\n冬は一面の雪原になり、幾何学の形が雪で浮かび上がります。2027年1月5日〜3月7日は、そりなど冬の遊び道具を借りられます（10:00〜16:00、月曜休）。夏は噴水と、浅い水辺「モエレビーチ」がある公園です。\n\n10:00の［東79］で「モエレ沼公園東口」に着いたら、ピラミッドまで歩いて15分。帰りは12:14の［東79］で環状通東へ戻ります。冬はレストランが休みなので、お昼は次のサッポロファクトリーで。\n\nおすすめ訪問時間：10:30ごろ〜12:10（バスの乗車時間は要確認）",
-    "en": "Moerenuma Park\n\nA large park in the north-east of Sapporo, designed by the sculptor Isamu Noguchi on the principle that the whole park would be a single sculpture. Built over a former waste site, it was begun in 1982 and fully opened in 2005.\n\nSpread across the grounds are the Glass Pyramid “Hidamari” (9:00–17:00, closed Mondays), the man-made hill Moere-yama (62 m), the Sea Fountain and the triangular Play Mountain. The Pyramid is warm inside, with an exhibition on Noguchi and a shop.\n\nIn winter it becomes one big snowfield, the geometry picked out in white; from 5 January to 7 March 2027 you can borrow sledges and other winter gear (10:00–16:00, closed Mondays). In summer there are the fountain and the shallow paddling area, Moere Beach.\n\nFrom the East Gate stop it is a fifteen-minute walk to the Pyramid. Head back on the 12:14 route 79 to Kanjo-dori-higashi. The restaurant is closed in winter, so lunch is at Sapporo Factory, the next stop.\n\nRecommended visit time: about 10:30–12:10 (bus journey time to be checked)"
+    "ja": "モエレ沼（もえれぬま）公園\n\n彫刻家イサム・ノグチが「公園全体を一つの彫刻作品に」と設計した、札幌の北東にある大きな公園です。ゴミ処理場の跡地を公園にしたもので、1982年に工事が始まり、2005年にグランドオープンしました。\n\nガラスのピラミッド「HIDAMARI」（9:00〜17:00、月曜休館）、人工の山「モエレ山」（標高62m）、「海の噴水」、三角形のプレイマウンテンなどが広い敷地に置かれています。ピラミッドの中は暖かく、ノグチの作品の展示とショップがあります。\n\n冬は一面の雪原になり、幾何学の形が雪で浮かび上がります。2027年1月5日〜3月7日は、そりなど冬の遊び道具を借りられます（10:00〜16:00、月曜休）。夏は噴水と、浅い水辺「モエレビーチ」がある公園です。\n\n10:00の［東79］で「モエレ沼公園東口」に着いたら、ピラミッドまで歩いて15分。帰りは12:14の［東79］で環状通東へ戻ります。冬はレストランが休みなので、お昼は街へ戻って、乗り換えの大通で。\n\nおすすめ訪問時間：10:30ごろ〜12:10（バスの乗車時間は要確認）",
+    "en": "Moerenuma Park\n\nA large park in the north-east of Sapporo, designed by the sculptor Isamu Noguchi on the principle that the whole park would be a single sculpture. Built over a former waste site, it was begun in 1982 and fully opened in 2005.\n\nSpread across the grounds are the Glass Pyramid “Hidamari” (9:00–17:00, closed Mondays), the man-made hill Moere-yama (62 m), the Sea Fountain and the triangular Play Mountain. The Pyramid is warm inside, with an exhibition on Noguchi and a shop.\n\nIn winter it becomes one big snowfield, the geometry picked out in white; from 5 January to 7 March 2027 you can borrow sledges and other winter gear (10:00–16:00, closed Mondays). In summer there are the fountain and the shallow paddling area, Moere Beach.\n\nFrom the East Gate stop it is a fifteen-minute walk to the Pyramid. Head back on the 12:14 route 79 to Kanjo-dori-higashi. The restaurant is closed in winter, so lunch is back in town, at Odori, where you change trains.\n\nRecommended visit time: about 10:30–12:10 (bus journey time to be checked)"
    },
    "gmaps": [
     {
@@ -670,12 +694,12 @@
     "en": "Sapporo Factory"
    },
    "kind": {
-    "ja": "ショッピングモール・お昼",
-    "en": "Shopping mall & lunch"
+    "ja": "お昼は大通で・アトリウムとツリー",
+    "en": "Lunch in Odori, then the atrium"
    },
    "blurb": {
-    "ja": "ガラス屋根のアトリウムでお昼。冬は15mのツリー。",
-    "en": "Lunch under a glass-roofed atrium; a 15 m tree in winter."
+    "ja": "お昼は乗り換えの大通で、味噌ラーメン発祥の「味の三平」へ。そのあとガラス屋根のアトリウムと、冬は15mのツリー。",
+    "en": "Lunch in Odori at Aji no Sanpei, where miso ramen began; then the glass-roofed atrium and, in winter, a 15 m tree."
    },
    "caution": {
     "ja": "赤れんがの「レンガ館」は休館中",
@@ -684,10 +708,19 @@
    "lat": 43.06417,
    "lng": 141.36205,
    "text": {
-    "ja": "サッポロファクトリー\n\n1993年に開業した、ガラス屋根のアトリウムを中心にしたショッピングモールです。モエレ沼公園から戻ったら、環状通東から地下鉄で大通へ出て、東西線で1駅の「バスセンター前」へ（約20分・250円。環状通東12:40発→13:01着など）。駅から歩いて5分ほどです。\n\nお昼はここで。レストランは11:00〜22:00（店によって違います）、お店は10:00〜20:00。寒い日でもアトリウムの中は暖かく、ゆっくり休めます。\n\n11月3日から12月25日までは、アトリウムに高さ約15mのトドマツのジャンボクリスマスツリーが立ちます。約5万個のLEDで飾られ、16時から22時まで毎時00分に約5分間、音楽と光のショーがあります。\n\n赤れんがの「レンガ館」は2021年から耐震工事で休館中で、再開は決まっていません。ビール博物館までは北東へ歩いて20分ほど。雪の日は中央バス［環88］（サッポロファクトリー→サッポロビール園）が楽です。\n\nおすすめ訪問時間：13:10ごろ〜14:45（お昼）",
-    "en": "Sapporo Factory\n\nA shopping mall built round a glass-roofed atrium, opened in 1993. Back from Moerenuma, ride the subway from Kanjo-dori-higashi to Odori and one stop on the Tozai line to Bus Center-mae (about 20 minutes, ¥250; for example Kanjo-dori-higashi 12:40 → 13:01); it is about five minutes on foot from there.\n\nHave lunch here: the restaurants are open 11:00–22:00 (it varies by restaurant) and the shops 10:00–20:00. On a cold day the atrium is a warm place to sit for a while.\n\nFrom 3 November to 25 December a real Sakhalin fir about 15 m tall stands in the atrium as a Christmas tree, hung with some 50,000 LEDs, with a five-minute music-and-light show every hour on the hour from 16:00 to 22:00.\n\nThe red-brick Renga-kan has been closed for earthquake-proofing since 2021, with no reopening date. The Beer Museum is about twenty minutes’ walk to the north-east; on a snowy day take Chuo Bus route 88 (Sapporo Factory → Sapporo Beer Garten).\n\nRecommended visit time: about 13:10–14:45 (lunch)"
+    "ja": "サッポロファクトリー\n\nお昼は、モエレ沼公園から戻る途中、乗り換えの大通で。環状通東12:40発の地下鉄東豊線で大通12:48着（250円）。そこから歩いて5分、大丸藤井セントラルビルの4階にある「味の三平（あじのさんぺい）」は、札幌の味噌ラーメンが生まれた店です。おすすめは味噌ラーメン（1,200円）。チャーシューの代わりにひき肉と野菜をたっぷりのせた、昔からの一杯です。営業は11:00〜15:30と17:00〜18:20、月曜と第2・第4火曜が休み（年末年始は12月31日〜1月4日）。支払いの方法は要確認。休みの日は、このあとのサッポロファクトリーのレストラン（11:00〜22:00）でお昼にしてください。\n\nサッポロファクトリーは、1993年に開業した、ガラス屋根のアトリウムを中心にしたショッピングモールです。大通から東西線で1駅の「バスセンター前」へ（210円）、駅から歩いて5分ほど。お店は10:00〜20:00。寒い日でもアトリウムの中は暖かく、ゆっくり休めます。\n\n11月3日から12月25日までは、アトリウムに高さ約15mのトドマツのジャンボクリスマスツリーが立ちます。約5万個のLEDで飾られ、16時から22時まで毎時00分に約5分間、音楽と光のショーがあります。\n\n赤れんがの「レンガ館」は2021年から耐震工事で休館中で、再開は決まっていません。ビール博物館までは北東へ歩いて20分ほど。雪の日は中央バス［環88］（サッポロファクトリー→サッポロビール園）が楽です。\n\nおすすめ訪問時間：12:55〜13:40 お昼（大通）、14:00〜14:45 ファクトリー",
+    "en": "Sapporo Factory\n\nHave lunch on the way back from Moerenuma, at Odori, where you change trains: the Toho line from Kanjo-dori-higashi at 12:40 reaches Odori at 12:48 (¥250). Five minutes’ walk away, on the 4th floor of the Daimaru Fujii Central building, is Aji no Sanpei, the shop where Sapporo miso ramen was born. Order the miso ramen (¥1,200), topped the old way with minced pork and plenty of vegetables instead of sliced pork. Open 11:00–15:30 and 17:00–18:20, closed Mondays and the 2nd and 4th Tuesdays (and 31 December–4 January). Payment methods not confirmed. On its closing days, have lunch at the Sapporo Factory restaurants instead (11:00–22:00).\n\nSapporo Factory is a shopping mall built round a glass-roofed atrium, opened in 1993. From Odori it is one stop on the Tozai line to Bus Center-mae (¥210), then about five minutes on foot. Shops are open 10:00–20:00. On a cold day the atrium is a warm place to sit for a while.\n\nFrom 3 November to 25 December a real Sakhalin fir about 15 m tall stands in the atrium as a Christmas tree, hung with some 50,000 LEDs, with a five-minute music-and-light show every hour on the hour from 16:00 to 22:00.\n\nThe red-brick Renga-kan has been closed for earthquake-proofing since 2021, with no reopening date. The Beer Museum is about twenty minutes’ walk to the north-east; on a snowy day take Chuo Bus route 88 (Sapporo Factory → Sapporo Beer Garten).\n\nRecommended visit time: 12:55–13:40 lunch (Odori), 14:00–14:45 Factory"
    },
    "gmaps": [
+    {
+     "label": {
+      "ja": "味の三平（大丸藤井セントラル4階）",
+      "en": "Aji no Sanpei (4F, Daimaru Fujii Central)"
+     },
+     "lat": 43.05896,
+     "lng": 141.35361,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E3%81%AE%E4%B8%89%E5%B9%B3%20%E6%9C%AD%E5%B9%8C"
+    },
     {
      "label": {
       "ja": "サッポロファクトリー",
@@ -708,6 +741,17 @@
     }
    ],
    "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "味の三平 公式サイト",
+      "en": "Aji no Sanpei (official, Japanese)"
+     },
+     "url": {
+      "ja": "http://www.ajino-sanpei.com/",
+      "en": "http://www.ajino-sanpei.com/"
+     }
+    },
     {
      "kind": "official",
      "label": {
@@ -787,8 +831,26 @@
      {
       "kind": "hours",
       "text": {
-       "ja": "ショッピング 10:00〜20:00、レストラン 11:00〜22:00（店によって違います）",
-       "en": "Shops 10:00–20:00, restaurants 11:00–22:00 (varies by shop)"
+       "ja": "味の三平 11:00〜15:30・17:00〜18:20。月曜と第2・第4火曜休み、12月31日〜1月4日休み",
+       "en": "Aji no Sanpei 11:00–15:30 and 17:00–18:20; closed Mondays, 2nd and 4th Tuesdays, and 31 Dec–4 Jan"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "fee",
+      "text": {
+       "ja": "味の三平 味噌ラーメン1,200円（支払いの方法は要確認）",
+       "en": "Aji no Sanpei: miso ramen ¥1,200 (payment methods not confirmed)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "サッポロファクトリー ショッピング 10:00〜20:00、レストラン 11:00〜22:00（店によって違います）",
+       "en": "Sapporo Factory: shops 10:00–20:00, restaurants 11:00–22:00 (varies by shop)"
       },
       "until": null,
       "from": null
@@ -805,8 +867,8 @@
      {
       "kind": "train",
       "text": {
-       "ja": "環状通東 → バスセンター前（東豊線・東西線、大通で乗り換え、約20分・250円）。12:40発→13:01着、12:48発→13:08着など",
-       "en": "Kanjo-dori-higashi → Bus Center-mae (Toho and Tozai lines, change at Odori, about 20 min, ¥250); e.g. 12:40 → 13:01, 12:48 → 13:08"
+       "ja": "環状通東12:40 → 大通12:48（東豊線、250円）。お昼のあと、大通 → バスセンター前（東西線で1駅、210円）",
+       "en": "Kanjo-dori-higashi 12:40 → Odori 12:48 (Toho line, ¥250). After lunch, Odori → Bus Center-mae (one stop on the Tozai line, ¥210)"
       },
       "until": null,
       "from": null
@@ -823,8 +885,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "営業時間・ツリーの期間・レンガ館の休館は公式サイト、地下鉄とバスの時刻は乗換案内（2026年12月3日・5日）で確認しました。",
-     "en": "Opening hours, the tree dates and the Renga-kan closure are from the official site; subway and bus times from a route planner for 3 and 5 December 2026."
+     "ja": "味の三平の時間・休み・値段は店の公式サイト（2026年11月30日と8月のお知らせ、お品書き）、サッポロファクトリーの営業時間・ツリーの期間・レンガ館の休館は公式サイト、地下鉄とバスの時刻は乗換案内（2026年12月3日・5日・8日）で確認しました。",
+     "en": "Aji no Sanpei’s hours, closing days and prices are from its official site (notices of 30 November and August 2026, and its menu); Sapporo Factory’s hours, the tree dates and the Renga-kan closure from its official site; subway and bus times from a route planner for 3, 5 and 8 December 2026."
     },
     "checked": "2026-11-29"
    },

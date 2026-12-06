@@ -73,6 +73,8 @@ WEB = json.load(open(f"{R}/scripts/yukimatsuri_web_photos.json", encoding="utf-8
 W = lambda sid: [cc(x) for x in WEB.get(sid, [])]
 # オーナーの写真が入ったら、ここで W(...) の前にファイル名を足す（例: "susukino": ["susukino-1.jpg"] + W("susukino")）
 PHOTOS = {k: W(k) for k in ("odori1", "odori4", "odori7", "odori9", "tsudome", "tvtower", "odorinight", "susukino", "yuhan")}
+# すすきのの晩ごはん：1枚目は夜のすすきの（Commons）、2〜4枚目は瑠玖＆魚平（Toshi、2026-12-01）
+PHOTOS["yuhan"] = PHOTOS["yuhan"][:1] + ["yuhan-1.jpg", "yuhan-2.jpg", "yuhan-3.jpg"] + PHOTOS["yuhan"][1:]
 
 D1, D2 = "2026-12-08", "2026-12-12"     # 乗換案内で確かめた日：火曜と土曜（地下鉄のダイヤは2月も同じ前提。行く前に確かめる）
 U = dict(
@@ -86,6 +88,7 @@ U = dict(
     luggage="https://www.sapporo.travel/?p=115168",
     chikaho="https://www.sapporo.travel/find/shops/chikaho/", chikagai="https://www.sapporo-chikagai.jp/",
     cocono="https://cocono-susukino.jp/facility/detail/2",
+    ruku="https://r.gnavi.co.jp/ha12200/", ruku_hp="https://www.hotpepper.jp/strJ000028091/",
     subway="https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html",
     donichika="https://www.city.sapporo.jp/st/s109/23591.html", fare_en="https://www.city.sapporo.jp/st/s107/77494.html",
     sun2="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0002.html",
@@ -93,6 +96,8 @@ U = dict(
 
 # 出典。what＝何を確かめたか、saw＝そのページで見た内容
 SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
+    ("居酒屋 瑠玖＆魚平（ぐるなび・店の掲載ページ）", U["ruku"], "札幌市中央区南2条西6丁目（狸小路6丁目西角）、011-261-5188。土日祝11:30〜22:30、平日ランチ11:30〜14:30・ディナー16:00〜22:30（L.O.21:45）。12/31〜1/3休み。平均2,500円、チャージ350円。VISA・JCB・PayPay ほか。英語・中国語メニュー"),
+    ("居酒屋 瑠玖＆魚平（ホットペッパー・店の掲載ページ）", U["ruku_hp"], "同じ時間。お酒を頼むとお通し350円。活つぶ貝焼き850円。店頭のメニュー（Toshi の写真 2026-12-01）：刺身3点1,680円、生ほっけフライ950円"),
     ("さっぽろ雪まつり 公式サイト トップ（開催期間）", U["snowfes"],
      "開催期間 大通会場［大通公園］・つどーむ会場・すすきの会場 いずれも2027年2月4日（木）〜2月11日（木・祝）。「2027さっぽろ雪まつりの情報は、順次更新予定です」"),
     ("公式 大通会場", U["odori"],
@@ -397,26 +402,31 @@ S = dict(
     yuhan=dict(
         name=T("すすきので晩ごはん", "Dinner in Susukino"),
         kind=T("晩ごはん", "Dinner"),
-        blurb=T("味噌ラーメン、ジンギスカン、海鮮。雪まつりの夜は混みやすいので、行きたい店は予約を。",
-                "Miso ramen, grilled lamb, seafood. Festival nights get busy, so book the place you want."),
+        blurb=T("おすすめは狸小路6丁目の海鮮居酒屋「瑠玖＆魚平」。雪まつりの夜は混むので予約を。",
+                "Our pick: the seafood izakaya Ruku & Uohei on Tanukikoji. Festival nights get busy, so book ahead."),
         caution=T("現金だけの店があります", "Some places take cash only"),
         lat=43.05513, lng=141.35262,
         body=T("氷像を見たら、そのまますすきので晩ごはん。雪まつりの夜は混みやすいので、行きたい店があるなら予約を。\n\n"
+               "おすすめは、狸小路（たぬきこうじ）6丁目の西の角にある海鮮居酒屋「瑠玖＆魚平（るっくアンドうおへい）」。札幌にしかない店で、市場から入れる刺身を大きめに切って出します。その日の刺身から3点を選ぶ盛り合わせ（1,680円）に、生ほっけのフライ（950円）や活つぶ貝焼き（850円）など北海道の魚を足して、ひとり2,500円前後。英語と中国語のメニューがあり、カード・PayPayが使えます。お酒を頼むとお通し350円。料理と飲み物のラストオーダーは21:45。雪まつりの週は混むので、ネット予約（ぐるなび・ホットペッパー）か電話（011-261-5188）で席を取っておきましょう。すすきの会場から北西へ歩いて8分ほどです。\n\n"
                "会場の北の端、南4条西4丁目の「ココノ ススキノ」は、3階（フード＆アミューズメント）が11:00〜23:00、4階（ダイニング＆バー）が11:00〜24:00。地下の食料品とスーパーは21:00まで。\n\n"
                "味噌ラーメンなら、南5条西3丁目の「元祖さっぽろラーメン横丁」。細い路地に小さな店が並びます。店ごとの時間は店で確かめてください。ジンギスカン（羊肉の焼き肉）やスープカレーの店も、この一帯にそろいます。\n\n"
                "帰りは、地下鉄南北線「すすきの」駅から「大通」駅まで2分、札幌駅のある「さっぽろ」駅まで4分（どちらも210円）。さっぽろ行きの最終は0:14発です。",
                "After the ice, stay in Susukino for dinner. Festival nights get busy, so book if you have somewhere in mind.\n\n"
+               "We recommend Ruku & Uohei, a seafood izakaya on the west corner of Tanukikoji 6-chome. It is a Sapporo-only place that cuts its market-fresh sashimi in generous slices. Pick three kinds from the day’s sashimi (¥1,680), add Hokkaido fish such as fried fresh hokke (¥950) or grilled whelk (¥850), and expect around ¥2,500 a head. There are English and Chinese menus, and cards and PayPay are accepted. If you order alcohol there is a ¥350 table charge (otoshi). Last orders for food and drinks are at 21:45. Festival week is busy, so book online (Gurunavi or Hot Pepper) or by phone (011-261-5188). It is about eight minutes’ walk north-west of the Susukino site.\n\n"
                "At the north end of the site, at Minami 4-jo Nishi 4-chome, the Cocono Susukino building has restaurants on the 3rd floor (food and amusement, 11:00–23:00) and 4th floor (dining and bars, 11:00–24:00). The basement food floor and supermarket close at 21:00.\n\n"
                "For miso ramen, try Ganso Sapporo Ramen Yokocho at Minami 5-jo Nishi 3-chome, a narrow alley of small shops; hours vary by shop. Jingisukan (grilled lamb) and soup curry are all around these blocks too.\n\n"
                "To get back, Susukino station on the Namboku line is 2 minutes from Odori and 4 from Sapporo (both ¥210). The last train to Sapporo leaves at 0:14."),
-        gmaps=[gm("ココノ ススキノ", "Cocono Susukino", 43.05513, 141.35262, "ココノ ススキノ"),
+        gmaps=[gm("居酒屋 瑠玖＆魚平", "Ruku & Uohei (izakaya)", 43.05685, 141.34835, "居酒屋 瑠玖＆魚平 札幌"),
+               gm("ココノ ススキノ", "Cocono Susukino", 43.05513, 141.35262, "ココノ ススキノ"),
                gm("元祖さっぽろラーメン横丁", "Ganso Sapporo Ramen Yokocho", 43.05463, 141.35433, "元祖さっぽろラーメン横丁")],
-        links=[link("official", "ココノ ススキノ（営業時間）", "Cocono Susukino (hours, Japanese)", U["cocono"]), L_SUBWAY],
-        rows=[row("hours", "ココノ ススキノ 3階11:00〜23:00、4階11:00〜24:00（店によって違います）", "Cocono Susukino: 3F 11:00–23:00, 4F 11:00–24:00 (varies by shop)"),
+        links=[link("info", "瑠玖＆魚平（店のページ・予約）", "Ruku & Uohei (shop page, booking; Japanese)", U["ruku"]),
+               link("official", "ココノ ススキノ（営業時間）", "Cocono Susukino (hours, Japanese)", U["cocono"]), L_SUBWAY],
+        rows=[row("hours", "瑠玖＆魚平：平日16:00〜22:30、土日祝11:30〜22:30（L.O.21:45）", "Ruku & Uohei: weekdays 16:00–22:30, weekends and holidays 11:30–22:30 (last orders 21:45)"),
+              row("hours", "ココノ ススキノ 3階11:00〜23:00、4階11:00〜24:00（店によって違います）", "Cocono Susukino: 3F 11:00–23:00, 4F 11:00–24:00 (varies by shop)"),
               row("train", "すすきの→さっぽろ 4分・210円（地下鉄南北線）。最終0:14発", "Susukino → Sapporo, 4 min, ¥210 (Namboku line). Last train 0:14"),
-              row("pay", "横丁の小さな店は現金だけのことがあります", "Small shops in the alley may take cash only")],
-        tip=T("ココノ ススキノの時間は公式サイト、地下鉄は乗換案内（2026年12月8日のダイヤ）で確認しました。ラーメン横丁の店の時間は、店で確かめてください。",
-              "Cocono Susukino hours are from its website; subway times from a route planner for 8 December 2026. Check the ramen shops’ hours at the door.")),
+              row("pay", "瑠玖＆魚平はカード・PayPay可（お酒を頼むとお通し350円）。横丁の小さな店は現金だけのことがあります", "Ruku & Uohei takes cards and PayPay (¥350 table charge with alcohol). Small shops in the ramen alley may take cash only")],
+        tip=T("瑠玖＆魚平の時間・支払い・値段は店が載せているぐるなび・ホットペッパーのページと店頭のメニュー（2026年12月）、ココノ ススキノの時間は公式サイト、地下鉄は乗換案内（2026年12月8日のダイヤ）で確認しました。ラーメン横丁の店の時間は、店で確かめてください。",
+              "Ruku & Uohei’s hours, payment and prices are from the shop’s own Gurunavi and Hot Pepper pages and its menu (December 2026); Cocono Susukino hours are from its website; subway times from a route planner for 8 December 2026. Check the ramen shops’ hours at the door.")),
 )
 
 # ---------------------------------------------------------------------------

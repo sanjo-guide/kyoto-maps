@@ -20,7 +20,7 @@ import os, re, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='yukimatsuri', i18n='YUKIMATSURI_I18N', count=9, data_v=1, bump=101,
+    id='yukimatsuri', i18n='YUKIMATSURI_I18N', count=9, data_v=2, bump=102,
     head='さっぽろ雪まつり（大通・すすきの・つどーむ）',
     title='さっぽろ雪まつり｜大通の雪像・プロジェクションマッピング・すすきのの氷像 Sapporo Snow Festival MAP',
     desc='2027年2月4日〜11日のさっぽろ雪まつりを、札幌駅〜大通〜すすきののホテルから1日で。昼の大通会場の大雪像と国際雪像コンクール、つどーむの雪の滑り台、テレビ塔から見る日の入り、夜のプロジェクションマッピング、すすきのの氷像と晩ごはん。夕方から回るコースも。寒さと足もと、荷物の預け先、地下鉄とシャトルバスの時刻つき。The Sapporo Snow Festival (4–11 February 2027) in one day from a hotel by Sapporo Station, Odori or Susukino: the giant sculptures and the international contest by day, the snow slides at Tsudome, sunset from the TV Tower, projection mapping after dark, and the Susukino ice sculptures with dinner, plus a late-afternoon course, cold-weather tips, bag drops and subway and shuttle times.',
