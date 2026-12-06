@@ -182,15 +182,19 @@ BASE = dict(
         body=T("京都御苑は、京都御所を囲む東西約700m・南北約1.3kmの公園。江戸時代まで約200の公家屋敷が並んでいた場所で、今は玉砂利の広い道と松林です。毎日24時間、無料で入れます。\n\n"
                "西側の南から順に、出水（でみず）の小川のそばに御苑でも早く咲くしだれ桜（写真1枚目は2015年3月25日）。その北が約70本の桃林（見ごろは3月中旬〜4月上旬）、続いて約130本の梅林（2月中旬〜3月中旬）。梅の写真は2016年2月22日と2019年3月2日、花の色が混ざった4月の写真は2023年4月10日です。花のない季節は、松と大きなクスノキの下の静かな道です。\n\n"
                "梅林のすぐ北が蛤御門（はまぐりごもん）。1864年の「禁門の変」で長州藩と会津・薩摩藩が戦った場所で、門の柱や梁に、そのときのものと伝わる弾の跡が残っています。\n\n"
-               "玉砂利は思ったより足が疲れます。自転車が通ってできた細いわだち（砂利のない筋）の上を歩くと楽です。",
+               "玉砂利は思ったより足が疲れます。自転車が通ってできた細いわだち（砂利のない筋）の上を歩くと楽です。\n\n"
+               "ひと休みには、地下鉄 丸太町駅のそばの日本茶のカフェ「YUGEN（ゆうげん）」がおすすめです。京都にしかないお店で、会席料理の店や和菓子屋で修業した人が作るお菓子を、お茶と合わせていただけます。2階は茶室です。丸太町駅から歩いて2〜3分。時間と休みは公式の案内が見つからず要確認です（食べログ・ひとさらの掲載では11:00〜18:00、不定休で、休みは Instagram で知らせています。2026年12月に確認）。",
                "Kyoto Gyoen is the park around the Imperial Palace, about 700 m east to west and 1.3 km north to south. Until the end of the Edo period some 200 court nobles’ houses stood here; now it is wide gravel avenues and pines. It’s open 24 hours a day and free.\n\n"
                "On the west side, from the south: by the Demizu stream is a weeping cherry that flowers early (photo 1: 25 March 2015). North of it is the peach grove, about 70 trees (best mid-March to early April), then the plum grove, about 130 trees (mid-February to mid-March). The plum photos are from 22 February 2016 and 2 March 2019; the April photos with mixed colours are from 10 April 2023. Out of season it is a quiet path under pines and big camphor trees.\n\n"
                "Just north of the plums is the Hamaguri gate. In 1864 Choshu troops fought the Aizu and Satsuma domains here (the Kinmon incident), and the gate’s posts and beams still carry what are said to be bullet marks from that day.\n\n"
-               "The gravel is more tiring than it looks. Walk along the narrow tracks worn clear by bicycles."),
+               "The gravel is more tiring than it looks. Walk along the narrow tracks worn clear by bicycles.\n\n"
+               "For a break, YUGEN, a Japanese tea café 2–3 minutes from Marutamachi subway station, is a good choice: a Kyoto-only place serving sweets made by people trained at kaiseki restaurants and confectioners, paired with tea, with a tea room upstairs. Hours are to be confirmed: listings (Tabelog, Hitosara) give 11:00–18:00 with irregular closing days announced on Instagram (checked December 2026)."),
         gmaps=[gm("出水の小川（しだれ桜）", "Demizu stream (weeping cherry)", 35.02011, 135.7607, "京都御苑 出水の小川"),
                gm("蛤御門", "Hamaguri gate", 35.02315, 135.7596, "蛤御門 京都御苑"),
-               gm("地下鉄 丸太町駅", "Marutamachi subway station", 35.01741, 135.75955, "丸太町駅 京都市営地下鉄")],
+               gm("地下鉄 丸太町駅", "Marutamachi subway station", 35.01741, 135.75955, "丸太町駅 京都市営地下鉄"),
+               gm("YUGEN（日本茶のカフェ）", "YUGEN (Japanese tea café)", 35.01621, 135.75862, "YUGEN 京都 亀屋町")],
         links=[link("official", "京都御苑（国民公園協会）", "Kyoto Gyoen (National Parks Foundation, Japanese)", GYOEN),
+               link("info", "YUGEN（食べログ）", "YUGEN (Tabelog, Japanese)", "https://tabelog.com/kyoto/A2601/A260202/26037176/"),
                link("info", "京都御苑（環境省）", "Kyoto Gyoen (Ministry of the Environment)", "https://www.env.go.jp/garden/kyotogyoen/"), SUBWAY],
         rows=[row("hours", "24時間入れます", "Open 24 hours"), row("fee", "無料", "Free"),
               row("train", "地下鉄烏丸線 丸太町駅の1番出口から、御苑の南西の角まで歩いて約5分。二条城前〜丸太町は烏丸御池で乗り換えて10〜12分・220円",
@@ -352,17 +356,23 @@ BASE = dict(
                "営業時間は店ごとにちがいます。商店街の公式サイトのお店紹介を見ると、17:00〜18:00に閉まる店が多く、もっと早く閉まる店もあります。17時までに着くと安心です。水曜休みの店が多く、1月1〜3日は閉まっている店が多いです。昼どきはとても混みます。\n\n"
                "東の端は錦天満宮（にしきてんまんぐう）。繁華街の真ん中の小さな神社で、20:00まで開いています。\n\n"
                "ここから夜の街なかへ。新京極を抜けて東へ7分歩くと、鴨川と先斗町（ぽんとちょう）です。先斗町は四条通から三条通まで南北に続く、人がすれちがうのがやっとの細い路地。両側に料理屋や居酒屋、バーが並び、北へ歩けばそのまま三条に出ます。1本西の木屋町通（きやまちどおり）は高瀬川ぞいの飲み屋街で、気軽な店はこちらに多いです。晩ごはんを食べて、もう1軒寄って、21〜22時ごろまで過ごせます。閉まる時間とラストオーダーは店ごとにちがうので、入る前に表の案内で確かめてください。席料（お通し）がつく店もあります。\n\n"
+               "晩ごはんのおすすめは、京都にしかない、値段が手ごろな居酒屋です。三条通の堺町の「アポロプラス（Apollo PLUS）」（錦市場から北へ歩いて約6分）と、烏丸通に近い「隠れ酒場 ともしび」（錦市場の西の入口から歩いて約4分）。どちらも時間と休みは公式の案内が見つからず要確認です（ぐるなびの掲載では、アポロプラスは17:00〜24:00で火曜休み、ともしびは16:00ごろから深夜まで。2026年12月に確認）。\n\n"
                "写真1枚目は2025年11月。",
                "Nishiki Market is a covered arcade running 390 m east to west from Takakura-dori to Teramachi-dori: fishmongers, pickle shops, rolled omelette, yuba, grilled fish and tempura on skewers. Buying a little here and there is the fun of it, but the market association asks people not to eat while walking. Eat what you buy in front of the shop or inside it; many shops have a few seats.\n\n"
                "Hours differ from shop to shop. Going by the shop pages on the market’s website, many close between 17:00 and 18:00 and some earlier. Arrive by 17:00 to be safe. Many shops close on Wednesdays, and many are closed on 1–3 January. It gets very crowded around lunchtime.\n\n"
                "At the east end is Nishiki Tenmangu, a small shrine in the middle of the shopping streets, open until 20:00.\n\n"
                "From here, the evening. Go through Shinkyogoku and 7 minutes east you reach the Kamo river and Pontocho, a lane barely wide enough for two people to pass, running north from Shijo-dori to Sanjo-dori. It is lined with restaurants, izakaya and bars, and if you walk north you come out at Sanjo. One street west, Kiyamachi-dori follows the Takase canal and has more casual places. Have dinner, stop somewhere for one more drink, and you can easily stay out until 21:00 or 22:00. Closing times and last orders differ, so check the sign outside before you go in. Some places add a small seating charge (otoshi).\n\n"
+               "For dinner, two reasonably priced izakaya you will only find in Kyoto: Apollo PLUS on Sanjo-dori at Sakaimachi (about 6 minutes’ walk north of Nishiki Market) and Kakure Sakaba Tomoshibi near Karasuma-dori (about 4 minutes from the market’s west entrance). Hours for both are to be confirmed, as neither has official listings: Gurunavi gives Apollo PLUS as 17:00–24:00, closed Tuesdays, and Tomoshibi as from about 16:00 until late (checked December 2026).\n\n"
                "Photo 1 is from November 2025."),
         gmaps=[gm("錦市場（西の入口・高倉通）", "Nishiki Market (west end, Takakura-dori)", 35.00505, 135.7617, "錦市場 高倉通"),
                gm("錦天満宮（東の端）", "Nishiki Tenmangu (east end)", 35.00506, 135.76742, "錦天満宮"),
                gm("先斗町", "Pontocho", 35.0052, 135.7708, "先斗町 京都"),
-               gm("木屋町通（三条）", "Kiyamachi-dori (at Sanjo)", 35.00885, 135.77035, "三条木屋町")],
+               gm("木屋町通（三条）", "Kiyamachi-dori (at Sanjo)", 35.00885, 135.77035, "三条木屋町"),
+               gm("アポロプラス（居酒屋）", "Apollo PLUS (izakaya)", 35.00856, 135.7634, "アポロプラス 京都 三条"),
+               gm("隠れ酒場 ともしび（居酒屋）", "Kakure Sakaba Tomoshibi (izakaya)", 35.00653, 135.75924, "隠れ酒場 ともしび 京都")],
         links=[link("official", "錦市場商店街 公式サイト", "Nishiki Market (official, Japanese)", "https://www.kyoto-nishiki.or.jp/"),
+               link("info", "アポロプラス（ぐるなび）", "Apollo PLUS (Gurunavi, Japanese)", "https://r.gnavi.co.jp/k364201/"),
+               link("info", "隠れ酒場 ともしび（ぐるなび）", "Kakure Sakaba Tomoshibi (Gurunavi, Japanese)", "https://r.gnavi.co.jp/ke6f801/"),
                link("info", "お願いとご案内（食べ歩きについて）", "Requests to visitors (about eating while walking, Japanese)", "https://www.kyoto-nishiki.or.jp/manner/"),
                link("info", "錦市場マップ（店ごとの時間）", "Nishiki Market map (hours of each shop, Japanese)", "https://www.kyoto-nishiki.or.jp/map/"),
                link("info", "錦天満宮 公式サイト", "Nishiki Tenmangu (official, Japanese)", "https://nishikitenmangu.or.jp/")],

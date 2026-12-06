@@ -662,6 +662,15 @@
      "lat": 35.01741,
      "lng": 135.75955,
      "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E5%A4%AA%E7%94%BA%E9%A7%85%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%96%B6%E5%9C%B0%E4%B8%8B%E9%89%84"
+    },
+    {
+     "label": {
+      "ja": "YUGEN（日本茶のカフェ）",
+      "en": "YUGEN (Japanese tea café)"
+     },
+     "lat": 35.01621,
+     "lng": 135.75862,
+     "url": "https://www.google.com/maps/search/?api=1&query=YUGEN%20%E4%BA%AC%E9%83%BD%20%E4%BA%80%E5%B1%8B%E7%94%BA"
     }
    ],
    "links": [
@@ -674,6 +683,17 @@
      "url": {
       "ja": "https://fng.or.jp/kyoto/",
       "en": "https://fng.or.jp/kyoto/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "YUGEN（食べログ）",
+      "en": "YUGEN (Tabelog, Japanese)"
+     },
+     "url": {
+      "ja": "https://tabelog.com/kyoto/A2601/A260202/26037176/",
+      "en": "https://tabelog.com/kyoto/A2601/A260202/26037176/"
      }
     },
     {
@@ -747,8 +767,8 @@
     "source": "環境省と国民公園協会の京都御苑のサイト、乗換案内（2026年11月28日のダイヤ）"
    },
    "text": {
-    "ja": "京都御苑（きょうとぎょえん）\n\n丸太町駅の1番出口から北へ歩いて約5分で、御苑の南西の角です。出水の小川、桃林、梅林と、西側を北へ歩いて蛤御門へ。門を見たら、北東へ約6分で京都御所の入口・清所門です。\n\n京都御苑は、京都御所を囲む東西約700m・南北約1.3kmの公園。江戸時代まで約200の公家屋敷が並んでいた場所で、今は玉砂利の広い道と松林です。毎日24時間、無料で入れます。\n\n西側の南から順に、出水（でみず）の小川のそばに御苑でも早く咲くしだれ桜（写真1枚目は2015年3月25日）。その北が約70本の桃林（見ごろは3月中旬〜4月上旬）、続いて約130本の梅林（2月中旬〜3月中旬）。梅の写真は2016年2月22日と2019年3月2日、花の色が混ざった4月の写真は2023年4月10日です。花のない季節は、松と大きなクスノキの下の静かな道です。\n\n梅林のすぐ北が蛤御門（はまぐりごもん）。1864年の「禁門の変」で長州藩と会津・薩摩藩が戦った場所で、門の柱や梁に、そのときのものと伝わる弾の跡が残っています。\n\n玉砂利は思ったより足が疲れます。自転車が通ってできた細いわだち（砂利のない筋）の上を歩くと楽です。\n\nおすすめ訪問時間：11:20〜11:50",
-    "en": "Kyoto Imperial Palace Park (Kyoto Gyoen)\n\nFrom exit 1 of Marutamachi station it’s about 5 minutes’ walk north to the south-west corner of the park. Walk up the west side: Demizu stream, peach grove, plum grove, then the Hamaguri gate. From the gate it’s about 6 minutes north-east to Seishomon, the entrance to the Palace.\n\nKyoto Gyoen is the park around the Imperial Palace, about 700 m east to west and 1.3 km north to south. Until the end of the Edo period some 200 court nobles’ houses stood here; now it is wide gravel avenues and pines. It’s open 24 hours a day and free.\n\nOn the west side, from the south: by the Demizu stream is a weeping cherry that flowers early (photo 1: 25 March 2015). North of it is the peach grove, about 70 trees (best mid-March to early April), then the plum grove, about 130 trees (mid-February to mid-March). The plum photos are from 22 February 2016 and 2 March 2019; the April photos with mixed colours are from 10 April 2023. Out of season it is a quiet path under pines and big camphor trees.\n\nJust north of the plums is the Hamaguri gate. In 1864 Choshu troops fought the Aizu and Satsuma domains here (the Kinmon incident), and the gate’s posts and beams still carry what are said to be bullet marks from that day.\n\nThe gravel is more tiring than it looks. Walk along the narrow tracks worn clear by bicycles.\n\nRecommended visit time: 11:20–11:50"
+    "ja": "京都御苑（きょうとぎょえん）\n\n丸太町駅の1番出口から北へ歩いて約5分で、御苑の南西の角です。出水の小川、桃林、梅林と、西側を北へ歩いて蛤御門へ。門を見たら、北東へ約6分で京都御所の入口・清所門です。\n\n京都御苑は、京都御所を囲む東西約700m・南北約1.3kmの公園。江戸時代まで約200の公家屋敷が並んでいた場所で、今は玉砂利の広い道と松林です。毎日24時間、無料で入れます。\n\n西側の南から順に、出水（でみず）の小川のそばに御苑でも早く咲くしだれ桜（写真1枚目は2015年3月25日）。その北が約70本の桃林（見ごろは3月中旬〜4月上旬）、続いて約130本の梅林（2月中旬〜3月中旬）。梅の写真は2016年2月22日と2019年3月2日、花の色が混ざった4月の写真は2023年4月10日です。花のない季節は、松と大きなクスノキの下の静かな道です。\n\n梅林のすぐ北が蛤御門（はまぐりごもん）。1864年の「禁門の変」で長州藩と会津・薩摩藩が戦った場所で、門の柱や梁に、そのときのものと伝わる弾の跡が残っています。\n\n玉砂利は思ったより足が疲れます。自転車が通ってできた細いわだち（砂利のない筋）の上を歩くと楽です。\n\nひと休みには、地下鉄 丸太町駅のそばの日本茶のカフェ「YUGEN（ゆうげん）」がおすすめです。京都にしかないお店で、会席料理の店や和菓子屋で修業した人が作るお菓子を、お茶と合わせていただけます。2階は茶室です。丸太町駅から歩いて2〜3分。時間と休みは公式の案内が見つからず要確認です（食べログ・ひとさらの掲載では11:00〜18:00、不定休で、休みは Instagram で知らせています。2026年12月に確認）。\n\nおすすめ訪問時間：11:20〜11:50",
+    "en": "Kyoto Imperial Palace Park (Kyoto Gyoen)\n\nFrom exit 1 of Marutamachi station it’s about 5 minutes’ walk north to the south-west corner of the park. Walk up the west side: Demizu stream, peach grove, plum grove, then the Hamaguri gate. From the gate it’s about 6 minutes north-east to Seishomon, the entrance to the Palace.\n\nKyoto Gyoen is the park around the Imperial Palace, about 700 m east to west and 1.3 km north to south. Until the end of the Edo period some 200 court nobles’ houses stood here; now it is wide gravel avenues and pines. It’s open 24 hours a day and free.\n\nOn the west side, from the south: by the Demizu stream is a weeping cherry that flowers early (photo 1: 25 March 2015). North of it is the peach grove, about 70 trees (best mid-March to early April), then the plum grove, about 130 trees (mid-February to mid-March). The plum photos are from 22 February 2016 and 2 March 2019; the April photos with mixed colours are from 10 April 2023. Out of season it is a quiet path under pines and big camphor trees.\n\nJust north of the plums is the Hamaguri gate. In 1864 Choshu troops fought the Aizu and Satsuma domains here (the Kinmon incident), and the gate’s posts and beams still carry what are said to be bullet marks from that day.\n\nThe gravel is more tiring than it looks. Walk along the narrow tracks worn clear by bicycles.\n\nFor a break, YUGEN, a Japanese tea café 2–3 minutes from Marutamachi subway station, is a good choice: a Kyoto-only place serving sweets made by people trained at kaiseki restaurants and confectioners, paired with tea, with a tea room upstairs. Hours are to be confirmed: listings (Tabelog, Hitosara) give 11:00–18:00 with irregular closing days announced on Instagram (checked December 2026).\n\nRecommended visit time: 11:20–11:50"
    },
    "photos": [
     "gyoen-1.jpg",
@@ -1571,6 +1591,24 @@
      "lat": 35.00885,
      "lng": 135.77035,
      "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E6%9D%A1%E6%9C%A8%E5%B1%8B%E7%94%BA"
+    },
+    {
+     "label": {
+      "ja": "アポロプラス（居酒屋）",
+      "en": "Apollo PLUS (izakaya)"
+     },
+     "lat": 35.00856,
+     "lng": 135.7634,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%97%E3%83%A9%E3%82%B9%20%E4%BA%AC%E9%83%BD%20%E4%B8%89%E6%9D%A1"
+    },
+    {
+     "label": {
+      "ja": "隠れ酒場 ともしび（居酒屋）",
+      "en": "Kakure Sakaba Tomoshibi (izakaya)"
+     },
+     "lat": 35.00653,
+     "lng": 135.75924,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%9A%A0%E3%82%8C%E9%85%92%E5%A0%B4%20%E3%81%A8%E3%82%82%E3%81%97%E3%81%B3%20%E4%BA%AC%E9%83%BD"
     }
    ],
    "links": [
@@ -1583,6 +1621,28 @@
      "url": {
       "ja": "https://www.kyoto-nishiki.or.jp/",
       "en": "https://www.kyoto-nishiki.or.jp/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "アポロプラス（ぐるなび）",
+      "en": "Apollo PLUS (Gurunavi, Japanese)"
+     },
+     "url": {
+      "ja": "https://r.gnavi.co.jp/k364201/",
+      "en": "https://r.gnavi.co.jp/k364201/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "隠れ酒場 ともしび（ぐるなび）",
+      "en": "Kakure Sakaba Tomoshibi (Gurunavi, Japanese)"
+     },
+     "url": {
+      "ja": "https://r.gnavi.co.jp/ke6f801/",
+      "en": "https://r.gnavi.co.jp/ke6f801/"
      }
     },
     {
@@ -1682,8 +1742,8 @@
     "source": "錦市場商店街の公式サイト（長さ390m、食べ歩きについてのお願い。店ごとの営業時間は錦市場マップ https://www.kyoto-nishiki.or.jp/map/ からたどれる各店のページ、休みの傾向は https://www.kyoto-nishiki.or.jp/contact/ のよくある質問、2026-11-24）、錦天満宮の公式サイト（https://nishikitenmangu.or.jp/ 、開門8時・閉門20時、2026-11-24）"
    },
    "text": {
-    "ja": "錦市場（にしきいちば）と夜の街なか\n\n一保堂から寺町通をそのまま南へ。御池通を渡るとアーケードになり、三条通を過ぎて約20分で、錦天満宮と錦市場の東の端に着きます。市場を西へ歩いて、気になる店で少しずつ。17時ごろ、東の端の錦天満宮へ戻ります。\n\nそのあと新京極を抜けて鴨川へ。日が暮れるころの四条大橋や河原を少し歩いて、先斗町・木屋町で晩ごはんにします。朝が早かった日なので、18時ごろから食べ始めると楽です。食後に北へ歩けば、そのまま三条です。\n\n錦市場は、高倉通から寺町通まで東西390mのアーケードです。魚屋、漬物屋、だし巻き卵、湯葉、串にさした焼き魚や天ぷら。少しずつ買って食べるのが楽しい場所ですが、食べながら歩くのは商店街がやめてほしいと呼びかけています。買ったものは、その店の前か店の中で食べてください。イートインの席がある店も多いです。\n\n営業時間は店ごとにちがいます。商店街の公式サイトのお店紹介を見ると、17:00〜18:00に閉まる店が多く、もっと早く閉まる店もあります。17時までに着くと安心です。水曜休みの店が多く、1月1〜3日は閉まっている店が多いです。昼どきはとても混みます。\n\n東の端は錦天満宮（にしきてんまんぐう）。繁華街の真ん中の小さな神社で、20:00まで開いています。\n\nここから夜の街なかへ。新京極を抜けて東へ7分歩くと、鴨川と先斗町（ぽんとちょう）です。先斗町は四条通から三条通まで南北に続く、人がすれちがうのがやっとの細い路地。両側に料理屋や居酒屋、バーが並び、北へ歩けばそのまま三条に出ます。1本西の木屋町通（きやまちどおり）は高瀬川ぞいの飲み屋街で、気軽な店はこちらに多いです。晩ごはんを食べて、もう1軒寄って、21〜22時ごろまで過ごせます。閉まる時間とラストオーダーは店ごとにちがうので、入る前に表の案内で確かめてください。席料（お通し）がつく店もあります。\n\n写真1枚目は2025年11月。\n\nおすすめ訪問時間：16:10〜17:00、そのあと晩ごはん（21〜22時ごろまで）",
-    "en": "Nishiki Market and the evening in town\n\nFrom Ippodo keep going south down Teramachi-dori. It becomes a covered arcade once you cross Oike-dori; pass Sanjo-dori and in about 20 minutes you reach Nishiki Tenmangu and the east end of Nishiki Market. Walk west through the market, trying a little here and there. Come back to Nishiki Tenmangu at the east end at about 17:00.\n\nThen go through Shinkyogoku to the Kamo river. Walk a little by Shijo bridge and the riverbank as it gets dark, and have dinner in Pontocho or Kiyamachi. After an early start, sitting down to eat at about 18:00 is comfortable. Afterwards walk north and you are back at Sanjo.\n\nNishiki Market is a covered arcade running 390 m east to west from Takakura-dori to Teramachi-dori: fishmongers, pickle shops, rolled omelette, yuba, grilled fish and tempura on skewers. Buying a little here and there is the fun of it, but the market association asks people not to eat while walking. Eat what you buy in front of the shop or inside it; many shops have a few seats.\n\nHours differ from shop to shop. Going by the shop pages on the market’s website, many close between 17:00 and 18:00 and some earlier. Arrive by 17:00 to be safe. Many shops close on Wednesdays, and many are closed on 1–3 January. It gets very crowded around lunchtime.\n\nAt the east end is Nishiki Tenmangu, a small shrine in the middle of the shopping streets, open until 20:00.\n\nFrom here, the evening. Go through Shinkyogoku and 7 minutes east you reach the Kamo river and Pontocho, a lane barely wide enough for two people to pass, running north from Shijo-dori to Sanjo-dori. It is lined with restaurants, izakaya and bars, and if you walk north you come out at Sanjo. One street west, Kiyamachi-dori follows the Takase canal and has more casual places. Have dinner, stop somewhere for one more drink, and you can easily stay out until 21:00 or 22:00. Closing times and last orders differ, so check the sign outside before you go in. Some places add a small seating charge (otoshi).\n\nPhoto 1 is from November 2025.\n\nRecommended visit time: 16:10–17:00, then dinner (out until 21:00–22:00)"
+    "ja": "錦市場（にしきいちば）と夜の街なか\n\n一保堂から寺町通をそのまま南へ。御池通を渡るとアーケードになり、三条通を過ぎて約20分で、錦天満宮と錦市場の東の端に着きます。市場を西へ歩いて、気になる店で少しずつ。17時ごろ、東の端の錦天満宮へ戻ります。\n\nそのあと新京極を抜けて鴨川へ。日が暮れるころの四条大橋や河原を少し歩いて、先斗町・木屋町で晩ごはんにします。朝が早かった日なので、18時ごろから食べ始めると楽です。食後に北へ歩けば、そのまま三条です。\n\n錦市場は、高倉通から寺町通まで東西390mのアーケードです。魚屋、漬物屋、だし巻き卵、湯葉、串にさした焼き魚や天ぷら。少しずつ買って食べるのが楽しい場所ですが、食べながら歩くのは商店街がやめてほしいと呼びかけています。買ったものは、その店の前か店の中で食べてください。イートインの席がある店も多いです。\n\n営業時間は店ごとにちがいます。商店街の公式サイトのお店紹介を見ると、17:00〜18:00に閉まる店が多く、もっと早く閉まる店もあります。17時までに着くと安心です。水曜休みの店が多く、1月1〜3日は閉まっている店が多いです。昼どきはとても混みます。\n\n東の端は錦天満宮（にしきてんまんぐう）。繁華街の真ん中の小さな神社で、20:00まで開いています。\n\nここから夜の街なかへ。新京極を抜けて東へ7分歩くと、鴨川と先斗町（ぽんとちょう）です。先斗町は四条通から三条通まで南北に続く、人がすれちがうのがやっとの細い路地。両側に料理屋や居酒屋、バーが並び、北へ歩けばそのまま三条に出ます。1本西の木屋町通（きやまちどおり）は高瀬川ぞいの飲み屋街で、気軽な店はこちらに多いです。晩ごはんを食べて、もう1軒寄って、21〜22時ごろまで過ごせます。閉まる時間とラストオーダーは店ごとにちがうので、入る前に表の案内で確かめてください。席料（お通し）がつく店もあります。\n\n晩ごはんのおすすめは、京都にしかない、値段が手ごろな居酒屋です。三条通の堺町の「アポロプラス（Apollo PLUS）」（錦市場から北へ歩いて約6分）と、烏丸通に近い「隠れ酒場 ともしび」（錦市場の西の入口から歩いて約4分）。どちらも時間と休みは公式の案内が見つからず要確認です（ぐるなびの掲載では、アポロプラスは17:00〜24:00で火曜休み、ともしびは16:00ごろから深夜まで。2026年12月に確認）。\n\n写真1枚目は2025年11月。\n\nおすすめ訪問時間：16:10〜17:00、そのあと晩ごはん（21〜22時ごろまで）",
+    "en": "Nishiki Market and the evening in town\n\nFrom Ippodo keep going south down Teramachi-dori. It becomes a covered arcade once you cross Oike-dori; pass Sanjo-dori and in about 20 minutes you reach Nishiki Tenmangu and the east end of Nishiki Market. Walk west through the market, trying a little here and there. Come back to Nishiki Tenmangu at the east end at about 17:00.\n\nThen go through Shinkyogoku to the Kamo river. Walk a little by Shijo bridge and the riverbank as it gets dark, and have dinner in Pontocho or Kiyamachi. After an early start, sitting down to eat at about 18:00 is comfortable. Afterwards walk north and you are back at Sanjo.\n\nNishiki Market is a covered arcade running 390 m east to west from Takakura-dori to Teramachi-dori: fishmongers, pickle shops, rolled omelette, yuba, grilled fish and tempura on skewers. Buying a little here and there is the fun of it, but the market association asks people not to eat while walking. Eat what you buy in front of the shop or inside it; many shops have a few seats.\n\nHours differ from shop to shop. Going by the shop pages on the market’s website, many close between 17:00 and 18:00 and some earlier. Arrive by 17:00 to be safe. Many shops close on Wednesdays, and many are closed on 1–3 January. It gets very crowded around lunchtime.\n\nAt the east end is Nishiki Tenmangu, a small shrine in the middle of the shopping streets, open until 20:00.\n\nFrom here, the evening. Go through Shinkyogoku and 7 minutes east you reach the Kamo river and Pontocho, a lane barely wide enough for two people to pass, running north from Shijo-dori to Sanjo-dori. It is lined with restaurants, izakaya and bars, and if you walk north you come out at Sanjo. One street west, Kiyamachi-dori follows the Takase canal and has more casual places. Have dinner, stop somewhere for one more drink, and you can easily stay out until 21:00 or 22:00. Closing times and last orders differ, so check the sign outside before you go in. Some places add a small seating charge (otoshi).\n\nFor dinner, two reasonably priced izakaya you will only find in Kyoto: Apollo PLUS on Sanjo-dori at Sakaimachi (about 6 minutes’ walk north of Nishiki Market) and Kakure Sakaba Tomoshibi near Karasuma-dori (about 4 minutes from the market’s west entrance). Hours for both are to be confirmed, as neither has official listings: Gurunavi gives Apollo PLUS as 17:00–24:00, closed Tuesdays, and Tomoshibi as from about 16:00 until late (checked December 2026).\n\nPhoto 1 is from November 2025.\n\nRecommended visit time: 16:10–17:00, then dinner (out until 21:00–22:00)"
    },
    "photos": [
     "nishiki-1.jpg",
