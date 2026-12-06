@@ -187,13 +187,25 @@
   {
    "what": "CAFEtune（ひがしかわ観光協会）",
    "url": "https://www.welcome-higashikawa.jp/members/cafetune/",
-   "saw": "YAMAtune併設、東川町南町2丁目、10:00〜17:00、木曜・不定休あり",
+   "saw": "YAMAtune併設、東川町南町2丁目2-5、10:00〜17:00、木曜・不定休あり。旭岳源水のスペシャルティコーヒー、大雪笹豚のロングソーセージを挟んだ『YAMADOG』が人気（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
    "what": "NATURES Brewing（ひがしかわ観光協会）",
    "url": "https://www.welcome-higashikawa.jp/members/natures-brewing/",
-   "saw": "東川町東町3丁目6-8、15:00〜21:00、月曜・木曜定休、22席",
+   "saw": "東川町東町3丁目6-8、2026年6月開業のブルワリー＆タップルーム、大雪山の地下水で仕込む。15:00〜21:00、月曜・木曜定休、22席（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "on the table（ひがしかわ観光協会）",
+   "url": "https://www.welcome-higashikawa.jp/members/on-the-table/",
+   "saw": "東川町南町1丁目1-6（Less 2F）。喫茶・食堂（鉄鍋ナポリタン、ハンバーグ、ポークジンジャー、グリーンカレー、ハンドドリップのコーヒー）。月〜木11:30〜17:00、金〜日 ランチ11:30〜17:00・酒場17:00〜23:00。定休日 水曜日、第1・3火曜日、不定休あり（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Roaster coaster（ひがしかわ観光協会）",
+   "url": "https://www.welcome-higashikawa.jp/members/roaster-coaster/",
+   "saw": "東川町西町1丁目1-13、TAISETSU COFFEEのフラッグシップ店。薪ストーブ、ブレンド（東川・旭岳・蝦夷など）をフレンチプレスで、クロッフル。10席、正面に「せんとぴゅあ」。10:00〜17:00、定休日 日・月・火・祝日、不定休あり（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
@@ -271,7 +283,31 @@
   {
    "what": "層雲峡の食事（層雲峡観光協会）",
    "url": "https://sounkyo.net/eat/detail.html?content=34",
-   "saw": "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。登山軒 10〜21時（11〜5月は休業）",
+   "saw": "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ご当地ラーメン、強火で16時間煮込んだスープ、大雪山の伏流水で練った加水率の低い麺。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。店の公式サイトでは火・水曜休み、昼は15:30まで。登山軒（旭川ラーメンの老舗の層雲峡支店）10〜21時（11〜5月は休業）（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "ビアグリル・キャニオン（公式サイト）",
+   "url": "http://bg-canyon.com/",
+   "saw": "定休日 毎週火曜日・水曜日（メンテナンスなどで臨時休業あり）。昼11:30〜15:30（オーダーストップ15:00）、夜17:30〜20:30（同20:00）。30席。予約はコース料理（2名から）・松花堂弁当（10名から）だけで、席のみの予約は不可。キャッシュレス決済可。層雲峡渓谷ハンバーグ（上川町産渓谷味豚）、特製スパイシーカレー（トマトベース）、上川町産渓谷味豚のラグー・愛別町の舞茸のパスタ。公共温泉『黒岳の湯』へのリンクあり（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "ともちゃん食堂 黒岳店（層雲峡観光協会）",
+   "url": "https://sounkyo.net/eat/detail.html?content=35",
+   "saw": "オススメは醤油ラーメン。丼・定食・そば・うどん。11:00〜15:30（ロープウェイ整備期間は休み）（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Taisetsu Bakery Café & Bar（公式サイト）",
+   "url": "https://taisetsubakery.com/",
+   "saw": "ホテル大雪 ONSEN & CANYON RESORT 東館1階。Open 8:00〜18:00（時期により変更の可能性あり）。店内で焼くパンは道産の小麦粉・ライ麦、食パンに大雪山系の水。地元上川地方のロースタリーと契約したブレンド、作り置きなしのペーパードリップ。奥に本棚（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Taisetsu Bakery Café & Bar（層雲峡観光協会）",
+   "url": "https://sounkyo.net/eat/detail.html?content=91",
+   "saw": "8:00〜18:00／20:00〜22:30、Tel 01658-5-3211（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
@@ -1210,7 +1246,7 @@
    },
    "blurb": {
     "ja": "旭岳14:55発のバスで途中下車。道の駅とカフェ、ブルワリーを歩いて、17:34発で旭川へ。",
-    "en": "Get off the 14:55 bus here: a roadside market, a café and a brewery on foot, then the 17:34 on to Asahikawa."
+    "en": "Get off the 14:55 bus here: a roadside market, cafés and a brewery on foot, then the 17:34 on to Asahikawa."
    },
    "caution": {
     "ja": "旭川へのいで湯号は道草館17:34発が最後",
@@ -1219,8 +1255,8 @@
    "lat": 43.69724,
    "lng": 142.50879,
    "text": {
-    "ja": "東川町\n\n東川（ひがしかわ）は旭岳のふもとの町で、「写真の町」として知られています。いで湯号が町の真ん中の道の駅「ひがしかわ道草館（みちくさかん）」に止まるので、帰りに途中下車できます。\n\n旭岳14:55発 → 道草館15:34着（1,450円）。町を歩いて、道草館17:34発 → 旭川駅18:33着（1,110円）。17:34発が、旭川へ戻る最後のいで湯号です。\n\n・道の駅ひがしかわ「道草館」：9:00〜17:00（4〜9月は18:00まで）。12月31日〜1月4日は休み。町の店のパンや菓子、米、酒が並び、町の地図（グルメマップ）がもらえます。おにぎりやパンは昼すぎには売り切れることがあります。お手洗いは24時間。\n・CAFEtune：道草館から歩いて5分、YAMAtune 大雪山店に併設のカフェ。10:00〜17:00、木曜と不定休。コーヒーとホットドッグ。\n・NATURES Brewing：クラフトビールの醸造所とタップルーム（東町3丁目）。15:00〜21:00、月・木曜休み。\n\nお昼だけ開けている店（うどん、おむすびなど）は、この時間にはもう閉まっています。\n\n9:15発のバスで来た日は、東川に寄ると温泉に入る時間がありません。温泉も東川も、という日は旭川7:15発で出て、姿見の池→お昼→温泉（12時台から入れるベアモンテか湧駒荘）→14:55発のバスで東川へ。\n\nおすすめ訪問時間：15:34〜17:34",
-    "en": "Higashikawa\n\nHigashikawa is the town at the foot of Asahidake, known in Japan as the “town of photography”. The Ideyu-go stops at the roadside market Higashikawa Michikusa-kan in the middle of town, so you can break the ride back here.\n\nAsahidake 14:55 → Michikusa-kan 15:34 (¥1,450). Walk around town, then Michikusa-kan 17:34 → Asahikawa Station 18:33 (¥1,110). The 17:34 is the last Ideyu-go to Asahikawa.\n\n• Michi-no-Eki Higashikawa “Michikusa-kan”: 9:00–17:00 (to 18:00 April–September), closed 31 December–4 January. Bread and sweets from shops in town, local rice and sake, and a free food map of the town. Rice balls and bread can sell out soon after noon. Toilets open 24 hours.\n• CAFEtune: five minutes’ walk from Michikusa-kan, inside the YAMAtune Daisetsuzan shop. 10:00–17:00, closed Thursdays and some other days. Coffee and hot dogs.\n• NATURES Brewing: a craft brewery with a taproom (Higashimachi 3-chome). 15:00–21:00, closed Mondays and Thursdays.\n\nLunch-only places (udon, rice balls) have already closed by this time of day.\n\nIf you came on the 9:15 bus, stopping in Higashikawa leaves no time for a bath. To do both, leave Asahikawa at 7:15: Sugatami Pond, lunch, a bath (Bear Monte and Yukomanso open around noon), then the 14:55 bus to Higashikawa.\n\nRecommended visit time: 15:34–17:34"
+    "ja": "東川町\n\n東川（ひがしかわ）は旭岳のふもとの町で、「写真の町」として知られています。いで湯号が町の真ん中の道の駅「ひがしかわ道草館（みちくさかん）」に止まるので、帰りに途中下車できます。\n\n旭岳14:55発 → 道草館15:34着（1,450円）。町を歩いて、道草館17:34発 → 旭川駅18:33着（1,110円）。17:34発が、旭川へ戻る最後のいで湯号です。\n\n・道の駅ひがしかわ「道草館」：9:00〜17:00（4〜9月は18:00まで）。12月31日〜1月4日は休み。町の店のパンや菓子、米、酒が並び、町の地図（グルメマップ）がもらえます。おにぎりやパンは昼すぎには売り切れることがあります。お手洗いは24時間。\n・CAFEtune：道草館から歩いて5分、山の道具の店 YAMAtune 大雪山店に併設のカフェ。旭岳の湧き水で淹れるスペシャルティコーヒーと、大雪笹豚の長いソーセージをはさんだ「YAMADOG」がおすすめ。10:00〜17:00、木曜と不定休。\n・Roaster coaster：自家焙煎の「TAISETSU COFFEE」の店。薪ストーブのある10席の小さな店で、「東川」「旭岳」などのブレンドをフレンチプレスで。さくさくのクロッフルといっしょに。町の施設「せんとぴゅあ」の向かいで、道草館から歩いて3分ほど。10:00〜17:00、日・月・火曜と祝日は休み。\n・on the table：道草館のすぐそば、2階にある喫茶と食堂の店。鉄鍋のナポリタンやハンバーグと、ハンドドリップのコーヒー。月〜木は17:00まで、金〜日は17:00から23:00まで酒場になります。水曜と第1・3火曜休み。\n・NATURES Brewing：2026年6月に開いた、大雪山の地下水で仕込むクラフトビールの醸造所とタップルーム（東町3丁目）。15:00〜21:00、月・木曜休み。\n\nお昼だけ開けている店（うどん、おむすびなど）は、この時間にはもう閉まっています。カフェは17:00に閉まるので、着いたら先にカフェへ、そのあとブルワリーで1杯、の順がおすすめです。\n\n9:15発のバスで来た日は、東川に寄ると温泉に入る時間がありません。温泉も東川も、という日は旭川7:15発で出て、姿見の池→お昼→温泉（12時台から入れるベアモンテか湧駒荘）→14:55発のバスで東川へ。\n\nおすすめ訪問時間：15:34〜17:34",
+    "en": "Higashikawa\n\nHigashikawa is the town at the foot of Asahidake, known in Japan as the “town of photography”. The Ideyu-go stops at the roadside market Higashikawa Michikusa-kan in the middle of town, so you can break the ride back here.\n\nAsahidake 14:55 → Michikusa-kan 15:34 (¥1,450). Walk around town, then Michikusa-kan 17:34 → Asahikawa Station 18:33 (¥1,110). The 17:34 is the last Ideyu-go to Asahikawa.\n\n• Michi-no-Eki Higashikawa “Michikusa-kan”: 9:00–17:00 (to 18:00 April–September), closed 31 December–4 January. Bread and sweets from shops in town, local rice and sake, and a free food map of the town. Rice balls and bread can sell out soon after noon. Toilets open 24 hours.\n• CAFEtune: five minutes’ walk from Michikusa-kan, inside the YAMAtune Daisetsuzan outdoor-gear shop. Specialty coffee brewed with Asahidake spring water; try the YAMADOG, a long Taisetsu Sasabuta pork sausage in a bun. 10:00–17:00, closed Thursdays and some other days.\n• Roaster coaster: the flagship of the roaster TAISETSU COFFEE. Ten seats around a wood stove; blends named “Higashikawa” and “Asahidake” in a French press, with a crisp croffle. Opposite the town’s Sentopia building, about 3 minutes’ walk from Michikusa-kan. 10:00–17:00, closed Sundays, Mondays, Tuesdays and holidays.\n• on the table: a café-diner up one floor, right by Michikusa-kan. Iron-pan Napolitan spaghetti, hamburg steak and hand-dripped coffee. Until 17:00 Monday to Thursday; Friday to Sunday it turns into a bar from 17:00 to 23:00. Closed Wednesdays and the 1st and 3rd Tuesdays.\n• NATURES Brewing: a craft brewery and taproom that opened in June 2026, brewing with Daisetsuzan groundwater (Higashimachi 3-chome). 15:00–21:00, closed Mondays and Thursdays.\n\nLunch-only places (udon, rice balls) have already closed by this time of day. The cafés close at 17:00, so go to a café first and finish with a beer at the brewery.\n\nIf you came on the 9:15 bus, stopping in Higashikawa leaves no time for a bath. To do both, leave Asahikawa at 7:15: Sugatami Pond, lunch, a bath (Bear Monte and Yukomanso open around noon), then the 14:55 bus to Higashikawa.\n\nRecommended visit time: 15:34–17:34"
    },
    "gmaps": [
     {
@@ -1240,6 +1276,24 @@
      "lat": 43.69517,
      "lng": 142.51168,
      "url": "https://www.google.com/maps/search/?api=1&query=YAMAtune%20%E5%A4%A7%E9%9B%AA%E5%B1%B1%E5%BA%97%20CAFEtune"
+    },
+    {
+     "label": {
+      "ja": "Roaster coaster",
+      "en": "Roaster coaster"
+     },
+     "lat": 43.69874,
+     "lng": 142.50745,
+     "url": "https://www.google.com/maps/search/?api=1&query=Roaster%20coaster%20%E6%9D%B1%E5%B7%9D%E7%94%BA%E8%A5%BF%E7%94%BA1%E4%B8%81%E7%9B%AE1-13"
+    },
+    {
+     "label": {
+      "ja": "on the table",
+      "en": "on the table"
+     },
+     "lat": 43.69694,
+     "lng": 142.50829,
+     "url": "https://www.google.com/maps/search/?api=1&query=on%20the%20table%20%E6%9D%B1%E5%B7%9D%E7%94%BA%E5%8D%97%E7%94%BA1%E4%B8%81%E7%9B%AE1-6"
     },
     {
      "label": {
@@ -1301,8 +1355,8 @@
      {
       "kind": "hours",
       "text": {
-       "ja": "道草館 9:00〜17:00（4〜9月は18:00まで）／CAFEtune 10:00〜17:00／NATURES Brewing 15:00〜21:00",
-       "en": "Michikusa-kan 9:00–17:00 (to 18:00 Apr–Sep) / CAFEtune 10:00–17:00 / NATURES Brewing 15:00–21:00"
+       "ja": "道草館 9:00〜17:00（4〜9月は18:00まで）／CAFEtune・Roaster coaster 10:00〜17:00／on the table 11:30〜17:00（金〜日は23:00まで）／NATURES Brewing 15:00〜21:00",
+       "en": "Michikusa-kan 9:00–17:00 (to 18:00 Apr–Sep) / CAFEtune, Roaster coaster 10:00–17:00 / on the table 11:30–17:00 (Fri–Sun to 23:00) / NATURES Brewing 15:00–21:00"
       },
       "until": null,
       "from": null
@@ -1310,8 +1364,8 @@
      {
       "kind": "closed",
       "text": {
-       "ja": "道草館 12月31日〜1月4日／CAFEtune 木曜・不定休／NATURES Brewing 月・木曜",
-       "en": "Michikusa-kan 31 Dec–4 Jan / CAFEtune Thursdays and irregular days / NATURES Brewing Mondays and Thursdays"
+       "ja": "道草館 12月31日〜1月4日／CAFEtune 木曜・不定休／Roaster coaster 日・月・火・祝日／on the table 水曜・第1と第3火曜／NATURES Brewing 月・木曜",
+       "en": "Michikusa-kan 31 Dec–4 Jan / CAFEtune Thu and irregular days / Roaster coaster Sun, Mon, Tue, holidays / on the table Wed, 1st & 3rd Tue / NATURES Brewing Mon, Thu"
       },
       "until": null,
       "from": null
@@ -1319,8 +1373,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "ひがしかわ観光協会のページ（道草館・グルメ情報の各店）と、いで湯号の時刻表・運賃表で2026年11月28日に確認しました。",
-     "en": "Checked on the Higashikawa Tourism Association’s pages (Michikusa-kan and each shop) and the Ideyu-go timetable and fare table on 28 November 2026."
+     "ja": "店の時間と休みは、ひがしかわ観光協会のグルメ情報の各店のページで2026年12月6日に、道草館といで湯号の時刻表・運賃表は2026年11月28日に確認しました。支払い方法は書かれていないので、現金も用意してください。",
+     "en": "Shop hours and closing days from each shop’s page on the Higashikawa Tourism Association site (checked 6 December 2026); Michikusa-kan and the Ideyu-go timetable and fares checked 28 November 2026. Payment methods are not stated, so carry some cash."
     },
     "checked": "2026-11-28"
    },

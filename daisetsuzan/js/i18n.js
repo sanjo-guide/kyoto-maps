@@ -259,7 +259,7 @@ window.DAISETSUZAN_I18N = {
             "time": "11:55",
             "area": "温泉街",
             "title": "お昼",
-            "text": "ラーメンの大雪山食堂か、洋食のビアグリル・キャニオン。（写真：Soica2001 / パブリックドメイン）",
+            "text": "上川の豚のハンバーグのビアグリル・キャニオン（火・水曜休み）か、ラーメンの大雪山食堂。（写真：Soica2001 / パブリックドメイン）",
             "photo": [
               "sgai",
               0
@@ -602,7 +602,7 @@ window.DAISETSUZAN_I18N = {
             "time": "11:55",
             "area": "Town",
             "title": "Lunch",
-            "text": "Ramen at Daisetsuzan Shokudo, or Western food at Beer Grill Canyon. (Photo: Soica2001 / public domain)",
+            "text": "A local-pork hamburg steak at Beer Grill Canyon (closed Tue & Wed), or ramen at Daisetsuzan Shokudo. (Photo: Soica2001 / public domain)",
             "photo": [
               "sgai",
               0

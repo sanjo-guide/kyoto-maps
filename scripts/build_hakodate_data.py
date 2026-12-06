@@ -94,6 +94,9 @@ U = dict(
     lp_goryo="https://luckypierrot.jp/shop/goryokaku/", lp_bay="https://luckypierrot.jp/shop/bayarea/", lp_eki="https://luckypierrot.jp/shop/hakodatest/",
     ajisai="https://www.ajisai.tv/shop/",
     yatai="https://www.hakodate-yatai.com/", yatai_faq="https://www.hakodate-yatai.com/faq",
+    y_daibou="https://www.hakodate-yatai.com/shop/daibou", y_yamataichi="https://www.hakodate-yatai.com/shop/yamataichi",
+    ikataro="https://www.ikatarou.jp/honten", cbaby="https://www.hakobura.jp/db/db-food/2009/03/post-79.html",
+    kikuizumi="https://www.sabokikuizumi.com/access", kikuizumi_about="https://www.sabokikuizumi.com/about", kikuizumi_menu="https://www.sabokikuizumi.com/menu",
     railpass="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
     jr_info="https://www3.jrhokkaido.co.jp/webunkou/",
     vacan="https://vacan.com/map/41.7606471,140.7089998,15?areaName=hakodate-city",
@@ -150,8 +153,16 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("トラピスチヌ修道院", U["trap"], "（3・4・10・11月）8:30〜16:30、（5〜9月）8:30〜17:00、（12〜2月）9:00〜16:00。年末年始12月29日〜1月2日休み。無料。「トラピスチヌ入口」バス停から徒歩10分"),
     ("立待岬", U["tachi"], "冬期は車両通行止め、徒歩のみ通行可能。市電「谷地頭」電停から徒歩20分"),
     ("ラッキーピエロ", U["lp_goryo"], "五稜郭公園前店 9:30〜22:00（ラストオーダー21:30）。ベイエリア本店10:00〜21:00（同20:30）、函館駅前店8:00〜22:00（同21:30）"),
-    ("函館麺厨房あじさい", U["ajisai"], "本店（五稜郭町29-22）11:00〜20:25（LO）、第四水曜休み。紅店（豊川町12-7 函館ベイ美食倶楽部）11:00〜21:30（LO）"),
-    ("函館ひかりの屋台 大門横丁", U["yatai_faq"], "26店。営業時間・定休日は店ごとに違う。基本は現金払い。予約は各店へ"),
+    ("函館麺厨房あじさい", U["ajisai"], "本店（五稜郭町29-22）11:00〜20:25（LO）、第四水曜休み（祝祭日の場合翌平日）。紅店（豊川町12-7 函館ベイ美食倶楽部）11:00〜21:30（LO）、第三木曜日休み（2026-12-06確認）"),
+    ("ラッキーピエロ ベイエリア本店", U["lp_bay"], "10:00〜21:00（ラストオーダー20:30）。1987年に第一号店としてオープンした、最も歴史がある店（2026-12-06確認）"),
+    ("炉ばた 大謀（大門横丁の公式サイト）", U["y_daibou"], "南かやべ網元直営店。営業時間17:00〜、定休日 無休（年末・年始除く）、8席、0138-22-3313。活〆真イカ刺（ゴロ付）550円（6月〜12月）、ホッケ・サバ・宗八がれい一夜干し550円〜（2026-12-06確認）"),
+    ("居酒屋 北の台所 ヤマタイチ（大門横丁の公式サイト）", U["y_yamataichi"], "営業時間17:00〜0:00、定休日 月曜日、15席、0138-22-5556。活イカ刺し、旬刺身480円〜(税込528円〜)、自然薯とろろ（2026-12-06確認）"),
+    ("いか太郎 本店（公式サイト）", U["ikataro"], "函館市若松町18-23、函館駅より徒歩5分(350m)。営業時間16:30〜24:00、定休日 不定休、0138-27-2282。いか太郎グループ一号店、活いか、生ラムジンギスカン、個室。グループは函館市内5店舗（2026-12-06確認）"),
+    ("カリフォルニアベイビー（はこぶら）", U["cbaby"], "函館市末広町23-15、市電「末広町」から徒歩5分。利用時間11:00〜21:00、休日 木曜日。1976年に大正時代の郵便局の建物を改装してオープン。おすすめはシスコライス。英語メニュー（2026-12-06確認）"),
+    ("茶房 菊泉（公式サイト・アクセス）", U["kikuizumi"], "営業時間10:00〜17:00（L.O.16:30）、定休日 不定休、北海道函館市元町14-5（2026-12-06確認）"),
+    ("茶房 菊泉（公式サイト・ABOUT）", U["kikuizumi_about"], "1882年（明治15年）創業の酒問屋の主と家族が住んでいた住居。函館市の伝統的建造物（2026-12-06確認）"),
+    ("茶房 菊泉（公式サイト・MENU）", U["kikuizumi_menu"], "自分で焼くおだんごのセット（ドリンク付き）税込1,380円、ぜんざいと最中のセット（ドリンク付き）税込1,030円（2026-12-06確認）"),
+    ("函館ひかりの屋台 大門横丁", U["yatai_faq"], "26店。営業時間・定休日は店ごとに違う。クレジットカード・キャッシュレスは一部の店だけで、基本は現金払い。予約は各店へ直接（2026-12-06確認）"),
 ]]
 
 JR = link("timetable", "JR北海道 運行情報", "JR Hokkaido service status", U["jr_info"])
@@ -334,8 +345,8 @@ S = dict(
         rows=[row("hours", "あじさい本店 11:00〜20:25（ラストオーダー）", "Ajisai main shop 11:00–20:25 (last order)"),
               row("hours", "ラッキーピエロ 五稜郭公園前店 9:30〜22:00（ラストオーダー21:30）", "Lucky Pierrot 9:30–22:00 (last order 21:30)"),
               row("closed", "あじさい本店 第4水曜（祝日なら次の平日）", "Ajisai main shop: fourth Wednesday (next weekday if a holiday)")],
-        tip=T("時間と休みは、それぞれの店の公式サイトで確認しました。値段・支払い方法・英語のメニューがあるかは確認していません（要確認）。混む時間は一般的な目安です。",
-              "Hours and closing days from each shop’s official site. Prices, payment methods and English menus were not checked (please check). Busy times are a general guide.")),
+        tip=T("時間と休みは、それぞれの店の公式サイトで2026年12月6日に確かめ直しました。値段・支払い方法・英語のメニューがあるかは確認していません（要確認）。混む時間は一般的な目安です。",
+              "Hours and closing days from each shop’s official site, checked again on 6 December 2026. Prices, payment methods and English menus were not checked (please check). Busy times are a general guide.")),
 
     hachiman=dict(
         name=T("八幡坂（はちまんざか）と元町の坂", "Hachiman-zaka and the Motomachi slopes"), kind=T("坂道・町歩き", "Slopes, old town"),
@@ -385,18 +396,22 @@ S = dict(
         caution=T("聖堂の中は撮影できません。日曜は13:00から。12月25日〜2月末は中に入れません", "No photos inside. Sundays from 13:00. No visits inside from 25 December to the end of February"),
         body=T("1860年に、日本で最初の正教会の聖堂が建てられた場所です。今も毎週お祈りが行われている教会なので、中では静かに。聖堂の中の撮影はできません。拝観のときに献金（大人200円）をお願いされます。\n\n"
                "外から見るだけでも来る価値があります。大三坂を上ると、カトリック元町教会のとがった塔、その先にハリストス正教会、すぐ近くに聖ヨハネ教会があります。チャチャ登りという細い坂を少し上ると、3つの教会の屋根と港がいっしょに見えます。\n\n"
+               "坂の途中でひと休みするなら、教会から歩いて3分ほどの日和坂（ひよりざか）にある「茶房 菊泉（きくいずみ）」へ。1882年創業の酒問屋の主人の一家が住んだ家で、函館市の伝統的建造物です。自分で焼くおだんごのセット（飲み物つき1,380円）や、ぜんざいと最中のセット（同1,030円）を。10:00〜17:00（ラストオーダー16:30）、不定休。\n\n"
                "ロープウェイの山麓駅まで、ここから歩いて5分です。",
                "This is where Japan’s first Orthodox church was built, in 1860. Services are still held here every week, so be quiet inside. Photography inside is not allowed. Visitors are asked for a donation (¥200 for adults).\n\n"
                "It is worth coming just for the outside. Climbing Daisan-zaka you pass the pointed tower of the Motomachi Catholic Church, then the Orthodox church, with St. John’s Church close by. A little way up the narrow lane called Chacha-nobori you see the roofs of all three with the harbour beyond.\n\n"
+               "For a break on the slopes, Sabo Kikuizumi is about 3 minutes’ walk away on Hiyori-zaka: the house where the family of a sake wholesaler founded in 1882 lived, now a city-listed historic building. Grill your own dango (set with a drink ¥1,380) or have zenzai sweet bean soup with a monaka wafer (set ¥1,030). 10:00–17:00 (last order 16:30), irregular closing days.\n\n"
                "The ropeway’s lower station is 5 minutes on foot from here."),
         gmaps=[gm("函館ハリストス正教会", "Hakodate Orthodox Church", 41.762844, 140.712212, "函館ハリストス正教会"),
-               gm("カトリック元町教会", "Motomachi Catholic Church", 41.763257, 140.713160, "カトリック元町教会 函館")],
-        links=[link("official", "函館ハリストス正教会（拝観の案内）", "Hakodate Orthodox Church (visiting)", U["haris"])],
+               gm("カトリック元町教会", "Motomachi Catholic Church", 41.763257, 140.713160, "カトリック元町教会 函館"),
+               gm("茶房 菊泉", "Sabo Kikuizumi", 41.764269, 140.710906, "茶房 菊泉 函館 元町")],
+        links=[link("official", "函館ハリストス正教会（拝観の案内）", "Hakodate Orthodox Church (visiting)", U["haris"]),
+               link("official", "茶房 菊泉（営業時間）", "Sabo Kikuizumi (hours, Japanese)", U["kikuizumi"])],
         rows=[row("hours", "拝観 月〜金 10:00〜17:00（11・12・3月は16:00まで）、土 10:00〜16:00、日 13:00〜16:00", "Visits: Mon–Fri 10:00–17:00 (until 16:00 in Nov, Dec, Mar), Sat 10:00–16:00, Sun 13:00–16:00"),
               row("fee", "拝観献金 大人200円、中学生100円", "Donation: adults ¥200, ages 12–15 ¥100"),
               row("closed", "12月25日〜2月末は拝観休止。行事やお葬式のときも入れません", "No visits 25 Dec–end of Feb, nor during church events and funerals")],
-        tip=T("函館ハリストス正教会の公式サイトで確認しました。ほかの2つの教会の中の見学は確認していません（要確認）。",
-              "From the church’s official site. Whether the other two churches can be visited inside was not checked (please check).")),
+        tip=T("函館ハリストス正教会の公式サイトで確認しました。ほかの2つの教会の中の見学は確認していません（要確認）。茶房 菊泉の時間・値段・建物の説明は店の公式サイトで2026年12月6日に確認しました（支払い方法は要確認）。",
+              "From the church’s official site. Whether the other two churches can be visited inside was not checked (please check). Sabo Kikuizumi’s hours, prices and history from its own website, checked 6 December 2026 (payment methods not checked).")),
 
     ropeway=dict(
         name=T("函館山（はこだてやま）ロープウェイと夜景", "Mt. Hakodate Ropeway and the night view"), kind=T("夜景・ロープウェイ", "Night view, ropeway"),
@@ -476,37 +491,52 @@ S = dict(
 
     yuhan=dict(
         name=T("晩ごはん：ベイエリアと大門横丁（だいもんよこちょう）", "Dinner: the bay area and Daimon Yokocho"), kind=T("晩ごはん", "Dinner"),
-        blurb=T("赤レンガ倉庫のまわりか、函館駅から歩いて5分の屋台の横丁で。",
-                "Around the warehouses, or in the lane of small food stalls 5 minutes’ walk from the station."),
+        blurb=T("赤レンガ倉庫のまわりの函館の洋食か、函館駅から歩いて5分の屋台の横丁で地元の魚を。",
+                "Hakodate’s own Western-style diner food by the warehouses, or local fish in the lane of small stalls 5 minutes from the station."),
         lat=41.772393, lng=140.730001,
-        caution=T("大門横丁は基本は現金です", "Daimon Yokocho is mostly cash only"),
+        caution=T("大門横丁は基本は現金。小さな店は電話で席を聞いてから", "Daimon Yokocho is mostly cash only; phone the small stalls first"),
         body=T("【ベイエリア（赤レンガ倉庫のまわり）】\n"
+               "・カリフォルニアベイビー：大正時代の郵便局の建物で、1976年から続く洋食の店。名物は、山盛りのバターライスにソーセージをのせ、ミートソースをたっぷりかけた「シスコライス」。量が多いので、おなかをすかせて行ってください。11:00〜21:00、木曜休み。赤レンガ倉庫から歩いてすぐで、英語のメニューがあります。\n"
                "・函館ビヤホール（金森赤レンガ倉庫の中）：21:30まで（ラストオーダー21:00）。\n"
-               "・函館麺厨房あじさい 紅（くれない）店：塩ラーメン。11:00〜21:30（ラストオーダー）。\n"
-               "・ラッキーピエロ ベイエリア本店：10:00〜21:00（ラストオーダー20:30）。\n\n"
+               "・函館麺厨房あじさい 紅（くれない）店：函館の塩ラーメン。11:00〜21:30（ラストオーダー）、第3木曜休み。\n"
+               "・ラッキーピエロ ベイエリア本店：函館のハンバーガーの店の1号店（1987年）。10:00〜21:00（ラストオーダー20:30）。\n\n"
                "【函館駅の近く】\n"
-               "・函館ひかりの屋台 大門横丁：小さな店が26軒並ぶ屋台の横丁。カウンターだけの店が多く、1〜2人で入りやすい場所です。海鮮、ラーメン、焼き鳥、ジンギスカンなど。時間と休みは店ごとに違い、支払いは基本は現金です。公式サイトに店ごとの案内があります。\n"
+               "・函館ひかりの屋台 大門横丁：小さな店が26軒並ぶ屋台の横丁。カウンターだけの店が多く、1〜2人で入りやすい場所です。時間と休みは店ごとに違い、支払いは基本は現金。地元の魚で飲むなら、この2軒がおすすめです。\n"
+               "　- 炉ばた 大謀（だいぼう）：南かやべの網元が直営する8席の炉ばた。自家製の一夜干し（ホッケ・サバなど550円から）と、6〜12月は活〆の真イカの刺身（550円）。17:00から、年末年始のほかは無休。電話 0138-22-3313。\n"
+               "　- 居酒屋 北の台所 ヤマタイチ：活イカの刺身や、その日の刺身（528円から）と、自然薯のとろろ。15席。17:00〜24:00、月曜休み。電話 0138-22-5556。\n"
+               "・いか太郎 本店：駅から歩いて5分（若松町）。函館に5店を出す地元の居酒屋で、活いかと刺身の盛り合わせが看板。テーブルと個室があり、3人以上でも入りやすい店です。16:30〜24:00、不定休。電話 0138-27-2282。\n"
                "・ラッキーピエロ 函館駅前店：8:00〜22:00（ラストオーダー21:30）。遅くなった日に。\n\n"
-               "イカは函館の名物ですが、とれない日・時期があります。店で聞いてください。\n\n"
+               "大門横丁の店は席が少ないので、2人以上なら電話で空きを聞いてから行くと確実です。イカは函館の名物ですが、とれない日・時期があります。店で聞いてください。\n\n"
                "ベイエリアから駅へは、市電「十字街」から6分（最終22:40発）。歩くと15〜20分です。",
                "[Bay area, around the warehouses]\n"
+               "· California Baby: a Western-style diner open since 1976 in a Taisho-era former post office. The dish to order is Sisco Rice: a mound of butter rice topped with sausages and plenty of meat sauce. Portions are big, so come hungry. 11:00–21:00, closed Thursdays. A short walk from the warehouses; English menu available.\n"
                "· Hakodate Beer Hall (inside the Kanemori warehouses): until 21:30 (last order 21:00).\n"
-               "· Hakodate Menchubo Ajisai, Kurenai branch: shio ramen. 11:00–21:30 (last order).\n"
-               "· Lucky Pierrot Bay Area main shop: 10:00–21:00 (last order 20:30).\n\n"
+               "· Hakodate Menchubo Ajisai, Kurenai branch: Hakodate shio ramen. 11:00–21:30 (last order), closed on the third Thursday.\n"
+               "· Lucky Pierrot Bay Area: the first branch (1987) of Hakodate’s own burger chain. 10:00–21:00 (last order 20:30).\n\n"
                "[Near Hakodate Station]\n"
-               "· Hakodate Hikari no Yatai Daimon Yokocho: a lane of 26 tiny food stalls. Most are counter-only, so easy for one or two people. Seafood, ramen, grilled chicken, grilled lamb and more. Hours and days off differ by stall and payment is mostly cash. The official site lists each stall.\n"
+               "· Hakodate Hikari no Yatai Daimon Yokocho: a lane of 26 tiny food stalls. Most are counter-only, so easy for one or two people. Hours and days off differ by stall and payment is mostly cash. For local fish and a drink, try these two.\n"
+               "  - Robata Daibou: an 8-seat grill run by a fishing family from Minami-Kayabe. Their own overnight-dried fish (hokke, mackerel and more, from ¥550) and, June to December, freshly killed squid sashimi (¥550). From 17:00, open daily except over New Year. Tel 0138-22-3313.\n"
+               "  - Izakaya Kita no Daidokoro Yamataichi: live squid and the day’s sashimi (from ¥528), and grated wild yam (jinenjo). 15 seats. 17:00–24:00, closed Mondays. Tel 0138-22-5556.\n"
+               "· Ikataro main shop: 5 minutes’ walk from the station (Wakamatsu-cho). A local izakaya group with five shops in Hakodate, known for live squid and big sashimi platters. Tables and private rooms, so easier for groups of three or more. 16:30–24:00, irregular days off. Tel 0138-27-2282.\n"
                "· Lucky Pierrot Hakodate-ekimae: 8:00–22:00 (last order 21:30). Useful on a late night.\n\n"
-               "Squid is Hakodate’s speciality, but there are days and seasons with no catch. Ask at the restaurant.\n\n"
+               "The Daimon Yokocho stalls are small: for two or more people, phone first to check for seats. Squid is Hakodate’s speciality, but there are days and seasons with no catch. Ask at the restaurant.\n\n"
                "From the bay to the station: 6 minutes by tram from Jujigai (last tram 22:40), or 15–20 minutes on foot."),
-        gmaps=[gm("大門横丁", "Daimon Yokocho", 41.772393, 140.730001, "函館ひかりの屋台 大門横丁"),
+        gmaps=[gm("カリフォルニアベイビー", "California Baby", 41.765979, 140.714623, "カリフォルニアベイビー 函館"),
                gm("金森赤レンガ倉庫（函館ビヤホール）", "Kanemori warehouses (Beer Hall)", 41.766306, 140.716843, "函館ビヤホール"),
-               gm("ラッキーピエロ ベイエリア本店", "Lucky Pierrot Bay Area", 41.765794, 140.714894, "ラッキーピエロ ベイエリア本店")],
-        links=[link("official", "函館ひかりの屋台 大門横丁", "Daimon Yokocho (official)", U["yatai"]),
+               gm("ラッキーピエロ ベイエリア本店", "Lucky Pierrot Bay Area", 41.765794, 140.714894, "ラッキーピエロ ベイエリア本店"),
+               gm("大門横丁（大謀・ヤマタイチ）", "Daimon Yokocho (Daibou, Yamataichi)", 41.772393, 140.730001, "函館ひかりの屋台 大門横丁"),
+               gm("いか太郎 本店", "Ikataro main shop", 41.772498, 140.729701, "勇旬 いか太郎 本店 函館")],
+        links=[link("info", "カリフォルニアベイビー（はこぶら）", "California Baby (Hakodate city tourism site)", U["cbaby"]),
+               link("official", "函館ひかりの屋台 大門横丁", "Daimon Yokocho (official)", U["yatai"]),
+               link("official", "炉ばた 大謀（大門横丁）", "Robata Daibou (Japanese)", U["y_daibou"]),
+               link("official", "居酒屋 北の台所 ヤマタイチ（大門横丁）", "Yamataichi (Japanese)", U["y_yamataichi"]),
+               link("official", "いか太郎 本店", "Ikataro main shop (Japanese)", U["ikataro"]),
                link("official", "函館麺厨房あじさい（店舗）", "Ajisai (shops)", U["ajisai"]),
                link("official", "ラッキーピエロ ベイエリア本店", "Lucky Pierrot Bay Area", U["lp_bay"])],
-        rows=[row("hours", "函館ビヤホール 21:30まで（ラストオーダー21:00）。あじさい紅店 21:30ラストオーダー。大門横丁は店ごと", "Beer Hall until 21:30 (last order 21:00). Ajisai Kurenai last order 21:30. Daimon Yokocho varies by stall")],
-        tip=T("時間は、それぞれの公式サイトで確認しました。値段・英語のメニュー・カードが使えるかは確認していません（要確認）。",
-              "Hours from each official site. Prices, English menus and card payment were not checked (please check).")),
+        rows=[row("hours", "カリフォルニアベイビー 11:00〜21:00（木曜休み）／函館ビヤホール 21:30まで（LO21:00）／あじさい紅店 LO21:30（第3木曜休み）", "California Baby 11:00–21:00 (closed Thu) / Beer Hall until 21:30 (LO 21:00) / Ajisai Kurenai LO 21:30 (closed 3rd Thu)"),
+              row("hours", "大門横丁：大謀 17:00から（無休）／ヤマタイチ 17:00〜24:00（月曜休み）。駅の近く：いか太郎本店 16:30〜24:00（不定休）", "Daimon Yokocho: Daibou from 17:00 (open daily) / Yamataichi 17:00–24:00 (closed Mon). Near the station: Ikataro 16:30–24:00 (irregular days off)")],
+        tip=T("時間・休み・値段は、大門横丁の公式サイトの店のページ、いか太郎・あじさい・ラッキーピエロの公式サイト、函館市の観光サイト「はこぶら」（カリフォルニアベイビー）で2026年12月6日に確認しました。カードが使えるかは公式に書かれていない店が多いので、現金を用意してください。",
+              "Hours, closing days and prices from Daimon Yokocho’s official stall pages, the websites of Ikataro, Ajisai and Lucky Pierrot, and the city’s tourism site Hakobura (California Baby), checked 6 December 2026. Most do not state whether they take cards, so carry cash.")),
 
     kaeri=dict(
         name=T("函館駅から札幌へ", "Back to Sapporo from Hakodate Station"), kind=T("駅・帰り", "Station, return"),
@@ -626,8 +656,8 @@ EARLY = dict(
             notices=[N_HARIS_WINTER],
             time=(VIS, "9:40〜10:20", "9:40–10:20")),
         kanemori=dict(
-            pre=T("大三坂を下って10分。店は9:30から開いています。朝から歩いたので、ここで座って休みます。11:15に出て、十字街の電停へ5分。",
-                  "Ten minutes down Daisan-zaka. Shops open at 9:30. After a morning on foot, sit down here for a while. Leave at 11:15 for the Jujigai stop, 5 minutes away."),
+            pre=T("大三坂を下って10分。店は9:30から開いています。朝から歩いたので、ここで座って休みます。坂の途中の茶房 菊泉（10:00から。教会のスポットに案内）でひと休みしてから下りてくるのもおすすめです。11:15に出て、十字街の電停へ5分。",
+                  "Ten minutes down Daisan-zaka. Shops open at 9:30. After a morning on foot, sit down here for a while; or stop on the way down at Sabo Kikuizumi, which opens at 10:00 (see the churches stop). Leave at 11:15 for the Jujigai stop, 5 minutes away."),
             notices=[N_XMAS],
             time=(VIS, "10:30〜11:15", "10:30–11:15")),
         hiru=dict(

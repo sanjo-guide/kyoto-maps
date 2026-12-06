@@ -274,15 +274,63 @@
    "checked": "2026-11-28"
   },
   {
-   "what": "ナマステ 美瑛店",
-   "url": "https://namaste-hokkaido.com/biei/",
-   "saw": "通し営業 11:00–21:30、L.O. 21:00、定休日なし",
+   "what": "美瑛カレーうどん（北海道新聞、2025年12月3日）",
+   "url": "https://www.hokkaido-np.co.jp/article/1247564/",
+   "saw": "美瑛のご当地グルメ「美瑛カレーうどん」が誕生20年。特産小麦や豚肉、野菜など町産食材を使う。写真の説明にKOERU（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
-   "what": "和牛焼肉・火鍋 GIO（観光協会）",
-   "url": "https://www.biei-hokkaido.jp/ja/facility/gio",
-   "saw": "12:00〜15:30、16:30〜20:00、月曜休み。美瑛駅から歩いて約2分",
+   "what": "ファミリーレストラン だいまる（公式サイト）",
+   "url": "https://daimaru-biei.wixsite.com/daimaru/access",
+   "saw": "美瑛町中町1丁目7-2。11:00〜15:00、17:00〜19:30、毎週水曜定休（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "だいまる メニュー（公式サイト）",
+   "url": "https://daimaru-biei.wixsite.com/daimaru/menus",
+   "saw": "美瑛カレーうどん（美瑛牛乳付）900円、新・美瑛カレーうどん＜焼き麺＞950円、美瑛豚生姜焼き定食880円、美瑛豚丼800円など（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "ファミリーレストラン だいまる（観光協会）",
+   "url": "https://www.biei-hokkaido.jp/ja/facility/daimaru",
+   "saw": "美瑛駅より約500m（徒歩7分）。11:00〜15:00、定休日 水・木。うどんは美瑛産小麦「きたほなみ」「春よ恋」をブレンドした「香麦」、豚肉は全て美瑛産（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "駅の見えるレストラン＆カフェ KOERU（公式サイト）",
+   "url": "https://biei-koeru.jp/content/restaurant/",
+   "saw": "Lunch 11:00-14:30、Cafe 15:00-17:00、Dinner 17:30-20:00 Lo。毎週火曜日・年末年始・不定休あり。美瑛カレーうどん（つけ麺）・（焼き麺）各1,200円。地場産の食材（美瑛産・上川管内産・北海道産）。美瑛豚の丼・定食、夜は焼き物・ジンギスカン・焼き魚など（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "KOERU（観光協会）",
+   "url": "https://www.biei-hokkaido.jp/ja/facility/koeru",
+   "saw": "JR美瑛駅より徒歩3分、美瑛カレーうどん提供店、クレジットカード利用可（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "洋食とCafe じゅんぺい（公式サイト）",
+   "url": "https://youshokutocafejyunpei.com/",
+   "saw": "ランチ11:00〜15:00（売り切れ次第終了の可能性有り）、日曜営業、定休日 月曜日。一番人気は海老丼。美瑛駅より徒歩約10分（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "焼肉処 匠味屋（公式サイト）",
+   "url": "https://takumiya358.com",
+   "saw": "美瑛町本町1-7-1、駅から歩いて約1分。ランチ11:00〜14:30、ディナー17:00〜23:00、水曜日定休。VISA・マスター・JCB・PayPay（電子マネー不可）。美瑛和牛ヤザワビーフ・ふらの和牛・美瑛豚、お米は美瑛町のななつぼし（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "匠味屋（観光協会）",
+   "url": "https://www.biei-hokkaido.jp/ja/facility/takumiya",
+   "saw": "ディナー17:00〜23:00（L.O.22:30）、水曜日。びえい熟和牛1000円〜、びえいジャージー牛800円〜、道産ホルモン455円（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "丘のまちのちゅうか屋さん ちゃい（観光協会）",
+   "url": "https://www.biei-hokkaido.jp/ja/facility/cyai",
+   "saw": "美瑛町旭町1丁目1-4、JR美瑛駅より徒歩約8分。ランチ11:00〜14:00（L.O）、ディナー17:30〜20:00（L.O19:30）。定休日 日曜日・月曜日（月曜日が祝日の場合はランチのみ営業）。おすすめ：四川風マーボー丼・五目あんかけ焼きそば・エビチリ・酢豚・坦坦麺（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
@@ -1052,16 +1100,43 @@
     "en": "Town · Shop"
    },
    "blurb": {
-    "ja": "駅から歩いて3分、大正時代の石の倉庫を使った道の駅。食堂は14:30ラストオーダーです。",
-    "en": "Three minutes from the station, a roadside station in a stone warehouse from the 1910s. The canteen takes last orders at 14:30."
+    "ja": "お昼は町の名物「美瑛カレーうどん」か、エビフライの海老丼。駅から歩いて3分の、大正時代の石の倉庫の道の駅でおみやげも。",
+    "en": "Lunch on the town’s own curry udon or a fried-prawn rice bowl, and souvenirs at a roadside station in a 1910s stone warehouse, three minutes from the station."
    },
    "lat": 43.59228,
    "lng": 142.46397,
    "text": {
-    "ja": "美瑛の町：丘のくらと四季の塔\n\n美馬牛16:18発で美瑛16:25着（320円）。道の駅「丘のくら」は6〜8月は18:00まで、5月・9〜10月は17:00までなので、先にみやげを見てから、四季の塔か晩ごはんへ。\n\n1917年に建った美瑛軟石の豆の倉庫を、道の駅にした建物です。中の「香麦（こうばく）食堂」が11:00から14:30ラストオーダー。売店には美瑛だけのみやげが並びます。\n\nほかに駅の近くで昼に開いている店は、インド・ネパールカレーの「ナマステ 美瑛店」（歩いて5分、11:00〜21:30の通し営業）、「和牛焼肉・火鍋 GIO」（歩いて2分、12:00〜15:30、月曜休み）。観光協会の「飲食」のページに一覧があります。\n\n時間が余ったら、役場の横の「四季の塔」へ（駅から歩いて8分）。高さ32.4mの塔で、いちばん上から美瑛の町と丘を見渡せます。開いている時間は公式のページに書かれていないので、役場（0166-92-1111）か案内所で確かめてください。\n\nおすすめ訪問時間：16:30〜17:15",
-    "en": "Biei town: Okanokura and the tower\n\nThe 16:18 from Bibaushi reaches Biei at 16:25 (¥320). Okanokura closes at 18:00 from June to August and 17:00 in May, September and October, so shop there first, then go on to the tower or dinner.\n\nA 1917 bean warehouse of Biei soft stone, now a roadside station. Its canteen, Kobaku Shokudo, is open from 11:00 with last orders at 14:30. The shop stocks Biei-only souvenirs.\n\nOther places near the station open at lunchtime: Namaste Biei for Indian and Nepalese curry (5 minutes’ walk, open straight through 11:00–21:30) and GIO for wagyu barbecue and hotpot (2 minutes, 12:00–15:30, closed Mondays). The tourism association’s “eat” page lists more.\n\nWith time to spare, walk 8 minutes to Shiki-no-To, the 32.4-metre tower beside the town hall, for a view over the town and the hills from the top. Its opening hours are not on the official page, so ask the town hall (0166-92-1111) or the tourist office.\n\nRecommended visit time: 16:30–17:15"
+    "ja": "美瑛の町：丘のくらと四季の塔\n\n美馬牛16:18発で美瑛16:25着（320円）。道の駅「丘のくら」は6〜8月は18:00まで、5月・9〜10月は17:00までなので、先にみやげを見てから、四季の塔か晩ごはんへ。\n\nお昼は、町の名物「美瑛カレーうどん」がおすすめです。町でとれた小麦・豚肉・野菜を使うご当地料理で、うどんをカレーにつけて食べる「つけ麺」と、焼いた「焼き麺」があります。\n\n・ファミリーレストラン だいまる：駅から歩いて7分。うどんの粉は美瑛産の小麦の「香麦（こうばく）」、豚肉も美瑛産です。美瑛カレーうどん（美瑛牛乳つき）900円、美瑛豚の定食や丼も1,000円前後。11:00〜15:00、水曜休み（店の公式サイト。観光協会のページでは水・木曜休みなので、木曜に行くなら電話 0166-92-3114 で確かめてください）。\n・駅の見えるレストラン KOERU（こえる）：駅の裏口からすぐ。美瑛カレーうどんは、つけ麺と焼き麺（各1,200円）。美瑛豚の豚丼やカツ丼も。11:00〜14:30、火曜休み。カードが使えます。\n・洋食とCafe じゅんぺい：名物は、揚げたてのエビフライをのせた海老丼。11:00〜15:00（売り切れたら終わり）、月曜休み。駅から歩いて10分で、昼どきは並ぶことがあります。\n\n13:45のバスに乗る日は、駅に近いKOERUか、道の駅「丘のくら」の香麦食堂（11:00〜14:30ラストオーダー）が安心です。\n\n道の駅びえい「丘のくら」は、1917年に建った美瑛軟石の豆の倉庫を使った建物です。売店には、町の工房の木工品や焼き物など、ここでしか買えないみやげが並びます。\n\n時間が余ったら、役場の横の「四季の塔」へ（駅から歩いて8分）。高さ32.4mの塔で、いちばん上から美瑛の町と丘を見渡せます。開いている時間は公式のページに書かれていないので、役場（0166-92-1111）か案内所で確かめてください。\n\nおすすめ訪問時間：16:30〜17:15",
+    "en": "Biei town: Okanokura and the tower\n\nThe 16:18 from Bibaushi reaches Biei at 16:25 (¥320). Okanokura closes at 18:00 from June to August and 17:00 in May, September and October, so shop there first, then go on to the tower or dinner.\n\nFor lunch, try the town’s own dish, Biei curry udon: local wheat, pork and vegetables, served either as noodles you dip into the curry (tsuke-men) or as grilled noodles (yaki-men).\n\n• Daimaru (family restaurant): 7 minutes’ walk from the station. The noodles are made from Biei wheat (“Kobaku”) and the pork is from Biei too. Biei curry udon with a bottle of Biei milk ¥900; Biei pork set meals and rice bowls around ¥1,000. 11:00–15:00, closed Wednesdays (the shop’s own site; the tourism association lists Wednesdays and Thursdays, so phone 0166-92-3114 before going on a Thursday).\n• KOERU (“the restaurant with a view of the station”): just outside the station’s back exit. Curry udon as tsuke-men or yaki-men (¥1,200 each), plus Biei pork rice bowls. 11:00–14:30, closed Tuesdays. Cards accepted.\n• Junpei (Western food and café): known for its ebi-don, freshly fried prawns on rice. 11:00–15:00 (closes when sold out), closed Mondays. 10 minutes’ walk from the station; expect a queue around noon.\n\nIf you are catching the 13:45 bus, KOERU or Kobaku Shokudo inside Okanokura (11:00, last orders 14:30) are the safe choices.\n\nOkanokura is a 1917 bean warehouse of Biei soft stone, now a roadside station. Its shop has things you can only buy here, such as woodwork and pottery from workshops in town.\n\nWith time to spare, walk 8 minutes to Shiki-no-To, the 32.4-metre tower beside the town hall, for a view over the town and the hills from the top. Its opening hours are not on the official page, so ask the town hall (0166-92-1111) or the tourist office.\n\nRecommended visit time: 16:30–17:15"
    },
    "gmaps": [
+    {
+     "label": {
+      "ja": "ファミリーレストラン だいまる",
+      "en": "Daimaru"
+     },
+     "lat": 43.5934,
+     "lng": 142.46661,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%81%A0%E3%81%84%E3%81%BE%E3%82%8B%20%E7%BE%8E%E7%91%9B"
+    },
+    {
+     "label": {
+      "ja": "駅の見えるレストラン KOERU",
+      "en": "KOERU"
+     },
+     "lat": 43.5903,
+     "lng": 142.4605,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%A7%85%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20KOERU%20%E7%BE%8E%E7%91%9B"
+    },
+    {
+     "label": {
+      "ja": "洋食とCafe じゅんぺい",
+      "en": "Junpei"
+     },
+     "lat": 43.58932,
+     "lng": 142.46815,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%8B%E9%A3%9F%E3%81%A8Cafe%20%E3%81%98%E3%82%85%E3%82%93%E3%81%BA%E3%81%84%20%E7%BE%8E%E7%91%9B"
+    },
     {
      "label": {
       "ja": "道の駅びえい「丘のくら」",
@@ -1085,23 +1160,45 @@
     {
      "kind": "official",
      "label": {
+      "ja": "だいまる（営業時間・メニュー）",
+      "en": "Daimaru (hours and menu, Japanese)"
+     },
+     "url": {
+      "ja": "https://daimaru-biei.wixsite.com/daimaru/access",
+      "en": "https://daimaru-biei.wixsite.com/daimaru/access"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "KOERU（レストランのメニュー）",
+      "en": "KOERU restaurant menu (Japanese)"
+     },
+     "url": {
+      "ja": "https://biei-koeru.jp/content/restaurant/",
+      "en": "https://biei-koeru.jp/content/restaurant/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "洋食とCafe じゅんぺい",
+      "en": "Junpei (Japanese)"
+     },
+     "url": {
+      "ja": "https://youshokutocafejyunpei.com/",
+      "en": "https://youshokutocafejyunpei.com/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
       "ja": "丘のくら（観光協会）",
       "en": "Okanokura (Japanese)"
      },
      "url": {
       "ja": "https://www.biei-hokkaido.jp/ja/facility/okanokura",
       "en": "https://www.biei-hokkaido.jp/ja/facility/okanokura"
-     }
-    },
-    {
-     "kind": "official",
-     "label": {
-      "ja": "ナマステ 美瑛店",
-      "en": "Namaste Biei"
-     },
-     "url": {
-      "ja": "https://namaste-hokkaido.com/biei/",
-      "en": "https://namaste-hokkaido.com/biei/"
      }
     },
     {
@@ -1122,6 +1219,15 @@
      {
       "kind": "hours",
       "text": {
+       "ja": "だいまる 11:00〜15:00（水曜休み）／KOERU 11:00〜14:30（火曜休み）／じゅんぺい 11:00〜15:00（月曜休み）",
+       "en": "Daimaru 11:00–15:00 (closed Wed) / KOERU 11:00–14:30 (closed Tue) / Junpei 11:00–15:00 (closed Mon)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
        "ja": "丘のくら 6〜8月9:00〜18:00、3〜5月・9〜11月9:00〜17:00、12〜2月10:00〜17:00。香麦食堂11:00〜14:30（ラストオーダー）",
        "en": "Okanokura: Jun–Aug 9:00–18:00, Mar–May and Sep–Nov 9:00–17:00, Dec–Feb 10:00–17:00. Kobaku Shokudo 11:00–14:30 (last orders)"
       },
@@ -1131,8 +1237,8 @@
      {
       "kind": "closed",
       "text": {
-       "ja": "12月31日・1月1日・1月7日。12月30日は10:00〜12:00",
-       "en": "31 December, 1 January, 7 January. 30 December 10:00–12:00 only"
+       "ja": "丘のくら 12月31日・1月1日・1月7日。12月30日は10:00〜12:00",
+       "en": "Okanokura: 31 December, 1 January, 7 January. 30 December 10:00–12:00 only"
       },
       "until": null,
       "from": null
@@ -1149,8 +1255,8 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "美瑛町観光協会の施設のページとナマステの公式サイトで確認しました（2026年11月28日）。四季の塔の時間は公式で確かめられませんでした。",
-     "en": "Checked on the Biei Tourism Association’s facility pages and Namaste’s official site on 28 November 2026. The tower’s hours could not be confirmed."
+     "ja": "店の時間・休み・値段は、だいまる・KOERU・じゅんぺいの公式サイトと美瑛町観光協会の店のページで2026年12月6日に確認しました（だいまるは公式サイトと観光協会で休みの日が違います）。カードが使えると書いているのはKOERUだけです。四季の塔の時間は公式で確かめられませんでした。",
+     "en": "Hours, closing days and prices from the websites of Daimaru, KOERU and Junpei and the Biei Tourism Association’s shop pages, checked 6 December 2026 (Daimaru’s closing days differ between its site and the association’s page). Only KOERU states that it takes cards. The tower’s hours could not be confirmed."
     },
     "checked": "2026-11-28"
    },
@@ -1207,8 +1313,8 @@
    "lat": 43.59096,
    "lng": 142.461225,
    "text": {
-    "ja": "美瑛駅：晩ごはんと帰りの電車\n\n17:15ごろから晩ごはん。18:40発で旭川19:13着。まっすぐ帰るなら17:39発（旭川18:19着）。\n\n美瑛から旭川への電車は、夕方からは17:39、18:05、18:40、19:54、最終が21:19発です（平日・土曜とも。旭川まで30〜40分、680円）。\n\n駅の近くで夜に開いている店：インド・ネパールカレーの「ナマステ 美瑛店」（歩いて5分、11:00〜21:30、ラストオーダー21:00、定休日なし）、「和牛焼肉・火鍋 GIO」（歩いて2分、16:30〜20:00、月曜休み）。夜の時間を公式に確かめられた店は多くないので、遅くなる日は旭川に戻ってから食べるほうが店を選べます。\n\n札幌へ帰る人は、旭川からの特急の時刻を先に乗換案内で確かめておいてください。\n\nおすすめ出発時間：18:40（旭川19:13着）",
-    "en": "Biei Station: dinner and the train back\n\nDinner from about 17:15, then the 18:40 (Asahikawa 19:13). To go straight back, take the 17:39 (Asahikawa 18:19).\n\nEvening trains from Biei to Asahikawa leave at 17:39, 18:05, 18:40, 19:54 and, last, 21:19 (weekdays and Saturdays; 30–40 minutes, ¥680).\n\nOpen in the evening near the station: Namaste Biei for Indian and Nepalese curry (5 minutes’ walk, 11:00–21:30, last orders 21:00, no closing day) and GIO for wagyu barbecue and hotpot (2 minutes, 16:30–20:00, closed Mondays). Few other places could be confirmed as open in the evening, so on a late day you will have more choice back in Asahikawa.\n\nHeading back to Sapporo? Check the limited-express times from Asahikawa in a route planner beforehand.\n\nRecommended departure time: 18:40 (Asahikawa 19:13)"
+    "ja": "美瑛駅：晩ごはんと帰りの電車\n\n17:15ごろから晩ごはん。18:40発で旭川19:13着。まっすぐ帰るなら17:39発（旭川18:19着）。\n\n美瑛から旭川への電車は、夕方からは17:39、18:05、18:40、19:54、最終が21:19発です（平日・土曜とも。旭川まで30〜40分、680円）。\n\n駅の近くで夜に開いている、この町の店：\n・駅の見えるレストラン KOERU（こえる）：駅の裏口からすぐで、電車の時間まで落ち着いていられます。夜は17:30〜20:00（ラストオーダー）、火曜休み。美瑛カレーうどんのほか、美瑛豚の焼き物やジンギスカン、焼き魚など居酒屋のような品も。カードが使えます。\n・焼肉処 匠味屋（たくみや）：駅から歩いて1分の焼肉店。美瑛の和牛「びえい熟和牛」やジャージー牛、美瑛豚を、美瑛産のお米といっしょに。17:00〜23:00、水曜休み。カードとPayPayが使えます。\n・丘のまちのちゅうか屋さん ちゃい：駅から歩いて8分の、町の中華料理店。四川風のマーボー丼、五目あんかけ焼きそば、エビチリがおすすめ。夜は17:30〜20:00（ラストオーダー19:30）、日・月曜休み。\nお昼のスポットの「だいまる」も、店の公式サイトでは夜17:00〜19:30に開いています（観光協会のページでは昼だけなので、夜は電話で確かめてから）。\n\n予約は電話で（KOERU・匠味屋・ちゃいは予約を受けると観光協会のページにあります）。土日の夜は、昼のうちに聞いておくと安心です。\n\n札幌へ帰る人は、旭川からの特急の時刻を先に乗換案内で確かめておいてください。\n\nおすすめ出発時間：18:40（旭川19:13着）",
+    "en": "Biei Station: dinner and the train back\n\nDinner from about 17:15, then the 18:40 (Asahikawa 19:13). To go straight back, take the 17:39 (Asahikawa 18:19).\n\nEvening trains from Biei to Asahikawa leave at 17:39, 18:05, 18:40, 19:54 and, last, 21:19 (weekdays and Saturdays; 30–40 minutes, ¥680).\n\nLocal places open in the evening near the station:\n• KOERU: just outside the station’s back exit, so you can sit until your train. Evenings 17:30–20:00 (last orders), closed Tuesdays. Biei curry udon, plus izakaya-style dishes such as grilled Biei pork, jingisukan (grilled lamb) and grilled fish. Cards accepted.\n• Takumiya: a yakiniku (grill-your-own beef) restaurant a minute from the station. Biei’s own wagyu, “Biei Juku Wagyu”, Jersey beef and Biei pork, with Biei rice. 17:00–23:00, closed Wednesdays. Cards and PayPay accepted.\n• Chai: the town’s Chinese restaurant, 8 minutes’ walk. Try the Sichuan-style mapo rice bowl, the gomoku ankake fried noodles or the chilli prawns. Evenings 17:30–20:00 (last orders 19:30), closed Sundays and Mondays.\nDaimaru, from the lunch stop, also lists evening hours (17:00–19:30) on its own site; the tourism association lists lunch only, so phone first.\n\nBookings are by phone (the tourism association lists KOERU, Takumiya and Chai as taking reservations). On weekend evenings, call during the day.\n\nHeading back to Sapporo? Check the limited-express times from Asahikawa in a route planner beforehand.\n\nRecommended departure time: 18:40 (Asahikawa 19:13)"
    },
    "gmaps": [
     {
@@ -1236,23 +1342,34 @@
     {
      "kind": "official",
      "label": {
-      "ja": "ナマステ 美瑛店",
-      "en": "Namaste Biei"
+      "ja": "KOERU（レストランのメニュー）",
+      "en": "KOERU restaurant menu (Japanese)"
      },
      "url": {
-      "ja": "https://namaste-hokkaido.com/biei/",
-      "en": "https://namaste-hokkaido.com/biei/"
+      "ja": "https://biei-koeru.jp/content/restaurant/",
+      "en": "https://biei-koeru.jp/content/restaurant/"
+     }
+    },
+    {
+     "kind": "official",
+     "label": {
+      "ja": "焼肉処 匠味屋",
+      "en": "Takumiya (Japanese)"
+     },
+     "url": {
+      "ja": "https://takumiya358.com",
+      "en": "https://takumiya358.com"
      }
     },
     {
      "kind": "info",
      "label": {
-      "ja": "和牛焼肉・火鍋 GIO（観光協会）",
-      "en": "GIO (Japanese)"
+      "ja": "ちゃい（観光協会）",
+      "en": "Chai (Japanese)"
      },
      "url": {
-      "ja": "https://www.biei-hokkaido.jp/ja/facility/gio",
-      "en": "https://www.biei-hokkaido.jp/ja/facility/gio"
+      "ja": "https://www.biei-hokkaido.jp/ja/facility/cyai",
+      "en": "https://www.biei-hokkaido.jp/ja/facility/cyai"
      }
     }
    ],
@@ -1276,12 +1393,21 @@
       },
       "until": null,
       "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "夜：KOERU 17:30〜20:00LO（火曜休み）／匠味屋 17:00〜23:00（水曜休み）／ちゃい 17:30〜20:00（LO19:30、日・月曜休み）",
+       "en": "Evenings: KOERU 17:30–20:00 LO (closed Tue) / Takumiya 17:00–23:00 (closed Wed) / Chai 17:30–20:00 (LO 19:30, closed Sun & Mon)"
+      },
+      "until": null,
+      "from": null
      }
     ],
     "cash": false,
     "tip": {
-     "ja": "JRは乗換案内で2026年12月3日（木）・5日（土）のダイヤを、店の時間はナマステの公式サイトと美瑛町観光協会のページで確認しました（2026年11月28日）。",
-     "en": "Train times are from a route planner for 3 and 5 December 2026; shop hours from Namaste’s official site and the Biei Tourism Association, checked 28 November 2026."
+     "ja": "JRは乗換案内で2026年12月3日（木）・5日（土）のダイヤを2026年11月28日に、店の時間と休みはKOERU・匠味屋・だいまるの公式サイトと美瑛町観光協会の店のページで2026年12月6日に確認しました。カードが使えると書いているのはKOERUと匠味屋です。",
+     "en": "Train times from a route planner for 3 and 5 December 2026 (checked 28 November 2026). Restaurant hours and closing days from the websites of KOERU, Takumiya and Daimaru and the Biei Tourism Association’s shop pages, checked 6 December 2026. KOERU and Takumiya state that they take cards."
     },
     "checked": "2026-11-28"
    },

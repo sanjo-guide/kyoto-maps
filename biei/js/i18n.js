@@ -114,7 +114,7 @@ window.BIEI_I18N = {
       "late": {
         "kicker": "旭川から日帰り（雪のない季節：4月下旬〜10月）",
         "h1": "自転車で丘の木を回り、午後は青い池と、同じ青い色の川に落ちる滝。",
-        "lead": "車がなくても回れる美瑛の1日です。旭川9:38の電車で美瑛へ。駅前で電動自転車を借りて、パッチワークの路の丘と木を回ります。石の倉庫の道の駅でお昼を食べ、13:45のバスで白金青い池へ。同じ青い色の川に落ちる白ひげの滝を見て、白金温泉に入り、美瑛の町で晩ごはん。18:40の電車で旭川19:13着です。",
+        "lead": "車がなくても回れる美瑛の1日です。旭川9:38の電車で美瑛へ。駅前で電動自転車を借りて、パッチワークの路の丘と木を回ります。町で名物の美瑛カレーうどんを食べ、13:45のバスで白金青い池へ。同じ青い色の川に落ちる白ひげの滝を見て、白金温泉に入り、美瑛の町で晩ごはん。18:40の電車で旭川19:13着です。",
         "favName": "白金 青い池",
         "favText": "立ち枯れのカラマツと青い水。（写真：MaedaAkihiko / CC BY-SA 4.0）",
         "favPhoto": [
@@ -166,8 +166,8 @@ window.BIEI_I18N = {
           {
             "time": "12:40",
             "area": "美瑛駅前",
-            "title": "石の倉庫の道の駅でお昼",
-            "text": "食堂は14:30ラストオーダー。（写真：Route275 / CC BY-SA 3.0）",
+            "title": "町でお昼：美瑛カレーうどん",
+            "text": "名物のカレーうどんか、エビフライの海老丼。13:45のバスに乗るので、駅に近い店が安心。写真は道の駅「丘のくら」。（写真：Route275 / CC BY-SA 3.0）",
             "photo": [
               "machi",
               0
@@ -279,8 +279,8 @@ window.BIEI_I18N = {
           {
             "time": "11:50",
             "area": "美瑛駅前",
-            "title": "石の倉庫の道の駅でお昼",
-            "text": "13:45のバスまで町で過ごします。（写真：Route275 / CC BY-SA 3.0）",
+            "title": "町でお昼：美瑛カレーうどん",
+            "text": "名物のカレーうどんを食べて、13:45のバスまで町で過ごします。写真は道の駅「丘のくら」。（写真：Route275 / CC BY-SA 3.0）",
             "photo": [
               "machi",
               0
@@ -583,7 +583,7 @@ window.BIEI_I18N = {
       "late": {
         "kicker": "A day trip from Asahikawa (snow-free season: late April–October)",
         "h1": "Hill trees by e-bike, then the Blue Pond and a waterfall dropping into a river of the same blue.",
-        "lead": "A day in Biei without a car. Take the 9:38 train from Asahikawa, rent an e-bike by the station and ride to the trees and lookouts of Patchwork Road. Lunch at the stone-warehouse roadside station, then the 13:45 bus to the Shirogane Blue Pond. See Shirahige Falls dropping into a river of the same blue, soak at Shirogane Onsen and have dinner in Biei before the 18:40 train (Asahikawa 19:13).",
+        "lead": "A day in Biei without a car. Take the 9:38 train from Asahikawa, rent an e-bike by the station and ride to the trees and lookouts of Patchwork Road. Lunch on Biei curry udon in town, then the 13:45 bus to the Shirogane Blue Pond. See Shirahige Falls dropping into a river of the same blue, soak at Shirogane Onsen and have dinner in Biei before the 18:40 train (Asahikawa 19:13).",
         "favName": "Shirogane Blue Pond",
         "favText": "Dead larch trunks standing in blue water. (Photo: MaedaAkihiko / CC BY-SA 4.0)",
         "favPhoto": [
@@ -635,8 +635,8 @@ window.BIEI_I18N = {
           {
             "time": "12:40",
             "area": "Biei Station",
-            "title": "Lunch at the stone-warehouse roadside station",
-            "text": "Canteen last orders 14:30. (Photo: Route275 / CC BY-SA 3.0)",
+            "title": "Lunch in town: Biei curry udon",
+            "text": "The town’s curry udon or a fried-prawn rice bowl. You take the 13:45 bus, so a place near the station is safest. Photo: Okanokura roadside station. (Photo: Route275 / CC BY-SA 3.0)",
             "photo": [
               "machi",
               0
@@ -748,8 +748,8 @@ window.BIEI_I18N = {
           {
             "time": "11:50",
             "area": "Biei Station",
-            "title": "Lunch at the stone-warehouse roadside station",
-            "text": "Stay in town until the 13:45 bus. (Photo: Route275 / CC BY-SA 3.0)",
+            "title": "Lunch in town: Biei curry udon",
+            "text": "Curry udon for lunch, then time in town until the 13:45 bus. Photo: Okanokura roadside station. (Photo: Route275 / CC BY-SA 3.0)",
             "photo": [
               "machi",
               0

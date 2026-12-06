@@ -212,13 +212,25 @@
   {
    "what": "CAFEtune（ひがしかわ観光協会）",
    "url": "https://www.welcome-higashikawa.jp/members/cafetune/",
-   "saw": "YAMAtune併設、東川町南町2丁目、10:00〜17:00、木曜・不定休あり",
+   "saw": "YAMAtune併設、東川町南町2丁目2-5、10:00〜17:00、木曜・不定休あり。旭岳源水のスペシャルティコーヒー、大雪笹豚のロングソーセージを挟んだ『YAMADOG』が人気（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
    "what": "NATURES Brewing（ひがしかわ観光協会）",
    "url": "https://www.welcome-higashikawa.jp/members/natures-brewing/",
-   "saw": "東川町東町3丁目6-8、15:00〜21:00、月曜・木曜定休、22席",
+   "saw": "東川町東町3丁目6-8、2026年6月開業のブルワリー＆タップルーム、大雪山の地下水で仕込む。15:00〜21:00、月曜・木曜定休、22席（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "on the table（ひがしかわ観光協会）",
+   "url": "https://www.welcome-higashikawa.jp/members/on-the-table/",
+   "saw": "東川町南町1丁目1-6（Less 2F）。喫茶・食堂（鉄鍋ナポリタン、ハンバーグ、ポークジンジャー、グリーンカレー、ハンドドリップのコーヒー）。月〜木11:30〜17:00、金〜日 ランチ11:30〜17:00・酒場17:00〜23:00。定休日 水曜日、第1・3火曜日、不定休あり（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Roaster coaster（ひがしかわ観光協会）",
+   "url": "https://www.welcome-higashikawa.jp/members/roaster-coaster/",
+   "saw": "東川町西町1丁目1-13、TAISETSU COFFEEのフラッグシップ店。薪ストーブ、ブレンド（東川・旭岳・蝦夷など）をフレンチプレスで、クロッフル。10席、正面に「せんとぴゅあ」。10:00〜17:00、定休日 日・月・火・祝日、不定休あり（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
@@ -296,7 +308,31 @@
   {
    "what": "層雲峡の食事（層雲峡観光協会）",
    "url": "https://sounkyo.net/eat/detail.html?content=34",
-   "saw": "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。登山軒 10〜21時（11〜5月は休業）",
+   "saw": "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ご当地ラーメン、強火で16時間煮込んだスープ、大雪山の伏流水で練った加水率の低い麺。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。店の公式サイトでは火・水曜休み、昼は15:30まで。登山軒（旭川ラーメンの老舗の層雲峡支店）10〜21時（11〜5月は休業）（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "ビアグリル・キャニオン（公式サイト）",
+   "url": "http://bg-canyon.com/",
+   "saw": "定休日 毎週火曜日・水曜日（メンテナンスなどで臨時休業あり）。昼11:30〜15:30（オーダーストップ15:00）、夜17:30〜20:30（同20:00）。30席。予約はコース料理（2名から）・松花堂弁当（10名から）だけで、席のみの予約は不可。キャッシュレス決済可。層雲峡渓谷ハンバーグ（上川町産渓谷味豚）、特製スパイシーカレー（トマトベース）、上川町産渓谷味豚のラグー・愛別町の舞茸のパスタ。公共温泉『黒岳の湯』へのリンクあり（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "ともちゃん食堂 黒岳店（層雲峡観光協会）",
+   "url": "https://sounkyo.net/eat/detail.html?content=35",
+   "saw": "オススメは醤油ラーメン。丼・定食・そば・うどん。11:00〜15:30（ロープウェイ整備期間は休み）（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Taisetsu Bakery Café & Bar（公式サイト）",
+   "url": "https://taisetsubakery.com/",
+   "saw": "ホテル大雪 ONSEN & CANYON RESORT 東館1階。Open 8:00〜18:00（時期により変更の可能性あり）。店内で焼くパンは道産の小麦粉・ライ麦、食パンに大雪山系の水。地元上川地方のロースタリーと契約したブレンド、作り置きなしのペーパードリップ。奥に本棚（2026-12-06確認）",
+   "checked": "2026-11-28"
+  },
+  {
+   "what": "Taisetsu Bakery Café & Bar（層雲峡観光協会）",
+   "url": "https://sounkyo.net/eat/detail.html?content=91",
+   "saw": "8:00〜18:00／20:00〜22:30、Tel 01658-5-3211（2026-12-06確認）",
    "checked": "2026-11-28"
   },
   {
@@ -535,14 +571,14 @@
     "en": "The bus drops you in the middle of town. Have lunch, then see the day’s conditions at the Visitor Center."
    },
    "caution": {
-    "ja": "冬は開いている店が少ない。ビジターセンターは11〜5月の月曜休み",
-    "en": "Few places open in winter. Visitor Center closed Mondays, Nov–May"
+    "ja": "冬は店が少ない。ビアグリル・キャニオンは火・水曜休み。ビジターセンターは11〜5月の月曜休み",
+    "en": "Few places open in winter. Beer Grill Canyon closed Tue & Wed. Visitor Center closed Mondays, Nov–May"
    },
    "lat": 43.72614,
    "lng": 142.94823,
    "text": {
-    "ja": "層雲峡温泉街（お昼とビジターセンター）\n\nバスターミナルを出ると、坂道の両側にホテルと店が並ぶ小さな温泉街です。歩いて5分ほどで端まで行けて、ロープウェイの駅は坂のいちばん上にあります。\n\nお昼は、次のどちらかで。\n・大雪山食堂：ラーメンの店。11:00〜15:00と17:30〜20:30、不定休。バスターミナルから歩いて2〜3分。\n・ビアグリル・キャニオン：洋食とイタリア料理。11:30〜15:00と17:30〜20:00、水曜休み。\nロープウェイで上がった5合目の駅にも「ともちゃん食堂」（11:00〜15:30、不定休）があります。ラーメンの「登山軒」は11月〜5月は休業です。冬は開いている店が少ないので、旭川駅で軽い食べ物を買っておくと安心です。\n\n層雲峡ビジターセンター：ロープウェイの駅の手前。大雪山の地形や動物の展示と、その日の山と遊歩道の情報があります。9:00〜17:00、無料。6〜10月は無休、11〜5月は月曜休み（祝日なら翌日）、12月31日〜1月5日は休み。\n\n荷物：黒岳ロープウェイの層雲峡駅にコインロッカーがあります（大きさと数は要確認）。\n\nおすすめ訪問時間：11:55〜12:35（お昼）。ビジターセンターはロープウェイのあと",
-    "en": "Sounkyo Onsen town: lunch & Visitor Center\n\nOutside the bus terminal is a small hot-spring town: one sloping street lined with hotels and shops. It takes about five minutes to walk from end to end, and the ropeway station is at the top of the slope.\n\nFor lunch, choose one of these.\n• Daisetsuzan Shokudo: ramen. 11:00–15:00 and 17:30–20:30, irregular closing days. Two or three minutes’ walk from the bus terminal.\n• Beer Grill Canyon: Western and Italian dishes. 11:30–15:00 and 17:30–20:00, closed Wednesdays.\nThere is also Tomo-chan Shokudo (11:00–15:30, irregular closing days) in the ropeway’s fifth-station building. The ramen shop Tozanken is closed from November to May. Few places open in winter, so it is wise to bring something light from Asahikawa Station.\n\nSounkyo Visitor Center: just below the ropeway station. Exhibits on the geology and wildlife of Daisetsuzan, and today’s information on the mountain and trails. 9:00–17:00, free. Open daily June–October; closed Mondays November–May (the next day if Monday is a holiday) and 31 December–5 January.\n\nLuggage: there are coin lockers in the ropeway’s Sounkyo Station (sizes and number: please check).\n\nRecommended visit time: 11:55–12:35 for lunch; the Visitor Center after the ropeway"
+    "ja": "層雲峡温泉街（お昼とビジターセンター）\n\nバスターミナルを出ると、坂道の両側にホテルと店が並ぶ小さな温泉街です。歩いて5分ほどで端まで行けて、ロープウェイの駅は坂のいちばん上にあります。\n\nお昼は、次のどちらかで。\n・ビアグリル・キャニオン：日帰り温泉「黒岳の湯」の建物にある、層雲峡の洋食とイタリア料理の店。おすすめは、上川町のブランド豚「渓谷味豚（けいこくみとん）」を使った層雲峡渓谷ハンバーグと、トマトの酸味がきいたスパイシーなカレー。パスタは上川町の豚のラグーや、となりの愛別町の舞茸のソースで。11:30〜15:30（ラストオーダー15:00）、夜は17:30〜20:30（同20:00）。火・水曜休み。カードやスマートフォンの決済が使えます。席だけの予約はできないので、そのまま行きます。\n・大雪山食堂：この土地のラーメンの店。16時間煮込んだスープに、大雪山の伏流水で打った麺。11:00〜15:00と17:30〜20:30、不定休。バスターミナルから歩いて2〜3分。キャニオンが休みの火・水曜はこちらへ。\nロープウェイで上がった5合目の駅にも「ともちゃん食堂」（11:00〜15:30、不定休。観光協会のおすすめはしょうゆラーメン）があります。旭川ラーメンの老舗「登山軒」の層雲峡の店は、11月〜5月は休業です。冬は開いている店が少ないので、旭川駅で軽い食べ物を買っておくと安心です。\n\nコーヒーとパンなら、ホテル大雪の東館1階の「Taisetsu Bakery Café & Bar」（8:00〜18:00、時期により変わります）。店で焼く道産小麦のパンと、上川のロースターと組んだブレンドを、一杯ずつペーパードリップで。木の枠で組んだ明るい店で、奥に本棚があります。帰りの17:00のバスを待つあいだにも使えます。\n\n層雲峡ビジターセンター：ロープウェイの駅の手前。大雪山の地形や動物の展示と、その日の山と遊歩道の情報があります。9:00〜17:00、無料。6〜10月は無休、11〜5月は月曜休み（祝日なら翌日）、12月31日〜1月5日は休み。\n\n荷物：黒岳ロープウェイの層雲峡駅にコインロッカーがあります（大きさと数は要確認）。\n\nおすすめ訪問時間：11:55〜12:35（お昼）。ビジターセンターはロープウェイのあと",
+    "en": "Sounkyo Onsen town: lunch & Visitor Center\n\nOutside the bus terminal is a small hot-spring town: one sloping street lined with hotels and shops. It takes about five minutes to walk from end to end, and the ropeway station is at the top of the slope.\n\nFor lunch, choose one of these.\n• Beer Grill Canyon: Sounkyo’s own Western and Italian restaurant, in the building of the Kurodake-no-Yu day bath. Order the Sounkyo Keikoku hamburg steak, made with Kamikawa’s branded pork “Keikoku Miton”, or the spicy, tomato-sharp curry. The pasta comes with a ragù of Kamikawa pork or maitake mushrooms from neighbouring Aibetsu. 11:30–15:30 (last orders 15:00) and 17:30–20:30 (last orders 20:00). Closed Tuesdays and Wednesdays. Cards and phone payments accepted. They do not take table-only bookings, so just walk in.\n• Daisetsuzan Shokudo: the town’s own ramen shop. The broth simmers for 16 hours; the noodles are made with Daisetsuzan spring water. 11:00–15:00 and 17:30–20:30, irregular closing days. Two or three minutes’ walk from the bus terminal. Go here on Tuesdays and Wednesdays, when Canyon is closed.\nThere is also Tomo-chan Shokudo (11:00–15:30, irregular closing days; the tourist association recommends the soy-sauce ramen) in the ropeway’s fifth-station building. The Sounkyo branch of Tozanken, an old Asahikawa ramen house, is closed from November to May. Few places open in winter, so it is wise to bring something light from Asahikawa Station.\n\nFor coffee and bread: Taisetsu Bakery Café & Bar, ground floor of Hotel Taisetsu’s east wing (8:00–18:00; hours change with the season). Bread baked in-house from Hokkaido flour, and a blend made with a Kamikawa roaster, paper-dripped cup by cup. A bright, timber-framed room with bookshelves at the back; also a good place to wait for the 17:00 bus home.\n\nSounkyo Visitor Center: just below the ropeway station. Exhibits on the geology and wildlife of Daisetsuzan, and today’s information on the mountain and trails. 9:00–17:00, free. Open daily June–October; closed Mondays November–May (the next day if Monday is a holiday) and 31 December–5 January.\n\nLuggage: there are coin lockers in the ropeway’s Sounkyo Station (sizes and number: please check).\n\nRecommended visit time: 11:55–12:35 for lunch; the Visitor Center after the ropeway"
    },
    "gmaps": [
     {
@@ -574,6 +610,15 @@
     },
     {
      "label": {
+      "ja": "Taisetsu Bakery Café & Bar",
+      "en": "Taisetsu Bakery Café & Bar"
+     },
+     "lat": 43.72528,
+     "lng": 142.95093,
+     "url": "https://www.google.com/maps/search/?api=1&query=Taisetsu%20Bakery%20Cafe%20%26%20Bar%20%E5%B1%A4%E9%9B%B2%E5%B3%A1"
+    },
+    {
+     "label": {
       "ja": "層雲峡ビジターセンター",
       "en": "Sounkyo Visitor Center"
      },
@@ -595,6 +640,17 @@
      }
     },
     {
+     "kind": "official",
+     "label": {
+      "ja": "ビアグリル・キャニオン（料理と営業時間）",
+      "en": "Beer Grill Canyon (menu and hours, Japanese)"
+     },
+     "url": {
+      "ja": "http://bg-canyon.com/",
+      "en": "http://bg-canyon.com/"
+     }
+    },
+    {
      "kind": "info",
      "label": {
       "ja": "大雪山食堂（層雲峡観光協会）",
@@ -606,14 +662,14 @@
      }
     },
     {
-     "kind": "info",
+     "kind": "official",
      "label": {
-      "ja": "ビアグリル・キャニオン（層雲峡観光協会）",
-      "en": "Beer Grill Canyon (Japanese)"
+      "ja": "Taisetsu Bakery Café & Bar",
+      "en": "Taisetsu Bakery Café & Bar (Japanese)"
      },
      "url": {
-      "ja": "https://sounkyo.net/eat/detail.html?content=32",
-      "en": "https://sounkyo.net/eat/detail.html?content=32"
+      "ja": "https://taisetsubakery.com/",
+      "en": "https://taisetsubakery.com/"
      }
     },
     {
@@ -634,8 +690,17 @@
      {
       "kind": "food",
       "text": {
-       "ja": "大雪山食堂 11:00〜15:00・17:30〜20:30（不定休）／ビアグリル・キャニオン 11:30〜15:00・17:30〜20:00（水曜休み）",
-       "en": "Daisetsuzan Shokudo 11:00–15:00, 17:30–20:30 (irregular days off) / Beer Grill Canyon 11:30–15:00, 17:30–20:00 (closed Wed)"
+       "ja": "ビアグリル・キャニオン 11:30〜15:30（LO15:00）・17:30〜20:30（LO20:00）、火・水曜休み／大雪山食堂 11:00〜15:00・17:30〜20:30、不定休",
+       "en": "Beer Grill Canyon 11:30–15:30 (LO 15:00), 17:30–20:30 (LO 20:00), closed Tue & Wed / Daisetsuzan Shokudo 11:00–15:00, 17:30–20:30, irregular days off"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "food",
+      "text": {
+       "ja": "Taisetsu Bakery Café & Bar 8:00〜18:00（時期により変更）",
+       "en": "Taisetsu Bakery Café & Bar 8:00–18:00 (varies by season)"
       },
       "until": null,
       "from": null
@@ -661,8 +726,8 @@
     ],
     "cash": true,
     "tip": {
-     "ja": "店の時間は層雲峡観光協会の各店のページ、ビジターセンターは公式サイトで2026年11月28日に確認しました。店の支払い方法は書かれていないので、現金を用意してください。",
-     "en": "Restaurant hours from the Sounkyo Tourist Association’s pages, the Visitor Center from its own site; checked on 28 November 2026. Payment methods are not stated, so bring cash."
+     "ja": "ビアグリル・キャニオンとTaisetsu Bakeryは各店の公式サイト、大雪山食堂とともちゃん食堂は層雲峡観光協会の店のページで2026年12月6日に、ビジターセンターは公式サイトで2026年11月28日に確認しました。カードが使えると書いているのはビアグリル・キャニオンだけなので、ほかの店のために現金を用意してください。",
+     "en": "Beer Grill Canyon and Taisetsu Bakery from their own websites, Daisetsuzan Shokudo and Tomo-chan Shokudo from the Sounkyo Tourist Association’s pages (checked 6 December 2026); the Visitor Center from its own site (28 November 2026). Only Beer Grill Canyon states that it takes cards, so carry cash for the others."
     },
     "checked": "2026-11-28"
    },
@@ -1343,8 +1408,8 @@
    "lat": 43.728,
    "lng": 142.95,
    "text": {
-    "ja": "層雲峡温泉氷瀑まつり\n\n氷瀑（ひょうばく）まつりは、石狩川のそばの会場に、水を凍らせて作った氷の建物やトンネルが並ぶ冬のまつりです。夜は色のついた光で照らされます。第52回は2027年1月23日（土）〜3月7日（日）。平日は17:00〜21:30、土日祝は11:00〜21:30（最終入場21:15）。協力金1,000円。バスターミナルから歩いて5分です。\n\n土日祝：明るいうちから入れます。お風呂のあと16:00ごろに入って、17:00のバスで旭川へ帰れます。\n\n平日と、暗くなってからゆっくり見たい日：17:00のバスには乗らず、18:55発のバスで上川へ（19:25着、890円）。上川20:24発の普通列車で旭川21:22着（1,380円）。晩ごはんは、まつりの前後に温泉街で（大雪山食堂は17:30〜20:30、ビアグリル・キャニオンは17:30〜20:00で水曜休み）。18:55のバスに乗り遅れると、その日のうちに旭川へ戻る方法はタクシーだけになります。\n\n会場はとても寒いので、暖かい服と、滑り止めのついた靴で（公式の案内）。会場の休憩所で、手袋と靴の滑り止めを売っています。\n\nおすすめ訪問時間：土日祝 16:00〜16:50／平日 17:00〜18:45",
-    "en": "Sounkyo Ice Fall Festival\n\nThe Hyobaku (Ice Fall) Festival fills a site beside the Ishikari river with buildings and tunnels made by freezing water, lit in colour after dark. The 52nd festival runs from Saturday 23 January to Sunday 7 March 2027: 17:00–21:30 on weekdays, 11:00–21:30 at weekends and on holidays (last entry 21:15). Entry is a ¥1,000 contribution. Five minutes’ walk from the bus terminal.\n\nWeekends and holidays: it is open in daylight. Go in at about 16:00 after your bath and still catch the 17:00 bus to Asahikawa.\n\nWeekdays, or to see it properly after dark: skip the 17:00 bus and take the 18:55 to Kamikawa (19:25, ¥890), then the 20:24 local train to Asahikawa (21:22, ¥1,380). Eat in the town before or after the festival (Daisetsuzan Shokudo 17:30–20:30; Beer Grill Canyon 17:30–20:00, closed Wednesdays). If you miss the 18:55 bus, a taxi is the only way back to Asahikawa that night.\n\nIt is very cold at the site: the organisers ask for warm clothes and shoes with a good grip. Gloves and slip-on ice grips are sold at the rest hut on site.\n\nRecommended visit time: Weekends/holidays 16:00–16:50 / weekdays 17:00–18:45"
+    "ja": "層雲峡温泉氷瀑まつり\n\n氷瀑（ひょうばく）まつりは、石狩川のそばの会場に、水を凍らせて作った氷の建物やトンネルが並ぶ冬のまつりです。夜は色のついた光で照らされます。第52回は2027年1月23日（土）〜3月7日（日）。平日は17:00〜21:30、土日祝は11:00〜21:30（最終入場21:15）。協力金1,000円。バスターミナルから歩いて5分です。\n\n土日祝：明るいうちから入れます。お風呂のあと16:00ごろに入って、17:00のバスで旭川へ帰れます。\n\n平日と、暗くなってからゆっくり見たい日：17:00のバスには乗らず、18:55発のバスで上川へ（19:25着、890円）。上川20:24発の普通列車で旭川21:22着（1,380円）。晩ごはんは、まつりの前後に温泉街で（ビアグリル・キャニオンは17:30〜20:30・ラストオーダー20:00で火・水曜休み、大雪山食堂は17:30〜20:30）。18:55のバスに乗り遅れると、その日のうちに旭川へ戻る方法はタクシーだけになります。\n\n会場はとても寒いので、暖かい服と、滑り止めのついた靴で（公式の案内）。会場の休憩所で、手袋と靴の滑り止めを売っています。\n\nおすすめ訪問時間：土日祝 16:00〜16:50／平日 17:00〜18:45",
+    "en": "Sounkyo Ice Fall Festival\n\nThe Hyobaku (Ice Fall) Festival fills a site beside the Ishikari river with buildings and tunnels made by freezing water, lit in colour after dark. The 52nd festival runs from Saturday 23 January to Sunday 7 March 2027: 17:00–21:30 on weekdays, 11:00–21:30 at weekends and on holidays (last entry 21:15). Entry is a ¥1,000 contribution. Five minutes’ walk from the bus terminal.\n\nWeekends and holidays: it is open in daylight. Go in at about 16:00 after your bath and still catch the 17:00 bus to Asahikawa.\n\nWeekdays, or to see it properly after dark: skip the 17:00 bus and take the 18:55 to Kamikawa (19:25, ¥890), then the 20:24 local train to Asahikawa (21:22, ¥1,380). Eat in the town before or after the festival (Beer Grill Canyon 17:30–20:30, last orders 20:00, closed Tuesdays and Wednesdays; Daisetsuzan Shokudo 17:30–20:30). If you miss the 18:55 bus, a taxi is the only way back to Asahikawa that night.\n\nIt is very cold at the site: the organisers ask for warm clothes and shoes with a good grip. Gloves and slip-on ice grips are sold at the rest hut on site.\n\nRecommended visit time: Weekends/holidays 16:00–16:50 / weekdays 17:00–18:45"
    },
    "gmaps": [
     {

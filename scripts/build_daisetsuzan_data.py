@@ -103,6 +103,9 @@ U = dict(
     sk_vc="https://sounkyovc.net/aboutus", sk_vc_en="https://sounkyovc.net/en",
     sk_yu="https://sounkyo.net/stay/detail.html?content=25",
     sk_canyon="https://sounkyo.net/eat/detail.html?content=32", sk_shokudo="https://sounkyo.net/eat/detail.html?content=34",
+    canyon="http://bg-canyon.com/", tbk="https://taisetsubakery.com/", sk_tbk="https://sounkyo.net/eat/detail.html?content=91",
+    sk_tomo="https://sounkyo.net/eat/detail.html?content=35",
+    onthetable="https://www.welcome-higashikawa.jp/members/on-the-table/", roaster="https://www.welcome-higashikawa.jp/members/roaster-coaster/",
     sk_tozanken="https://sounkyo.net/eat/detail.html?content=75",
     hyobaku="https://sounkyo.net/hyoubaku/", hyobaku_access="https://sounkyo.net/hyoubaku/access/",
     sun="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s0012.html",
@@ -124,8 +127,10 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("ホテルベアモンテの日帰り入浴", U["bear"], "12:30〜19:00（最終受付18:00）、大人1,140円・小人570円、フェイスタオル110円・バスタオル220円。タトゥーの記載なし"),
     ("湧駒荘の日帰り入浴", U["yukoman"], "別館「神々の湯」、受付12:00〜18:00（19:00までの営業）、大人1,200円・小学生600円。バスタオル貸出300円、フェイスタオル販売200円。タトゥーの記載なし"),
     ("道の駅ひがしかわ「道草館」", U["michikusa"], "9:00〜18:00（4〜9月）、9:00〜17:00（10〜3月）、休館日は年末年始（12/31〜1/4）、お手洗いは24時間"),
-    ("CAFEtune（ひがしかわ観光協会）", U["tune"], "YAMAtune併設、東川町南町2丁目、10:00〜17:00、木曜・不定休あり"),
-    ("NATURES Brewing（ひがしかわ観光協会）", U["natures"], "東川町東町3丁目6-8、15:00〜21:00、月曜・木曜定休、22席"),
+    ("CAFEtune（ひがしかわ観光協会）", U["tune"], "YAMAtune併設、東川町南町2丁目2-5、10:00〜17:00、木曜・不定休あり。旭岳源水のスペシャルティコーヒー、大雪笹豚のロングソーセージを挟んだ『YAMADOG』が人気（2026-12-06確認）"),
+    ("NATURES Brewing（ひがしかわ観光協会）", U["natures"], "東川町東町3丁目6-8、2026年6月開業のブルワリー＆タップルーム、大雪山の地下水で仕込む。15:00〜21:00、月曜・木曜定休、22席（2026-12-06確認）"),
+    ("on the table（ひがしかわ観光協会）", U["onthetable"], "東川町南町1丁目1-6（Less 2F）。喫茶・食堂（鉄鍋ナポリタン、ハンバーグ、ポークジンジャー、グリーンカレー、ハンドドリップのコーヒー）。月〜木11:30〜17:00、金〜日 ランチ11:30〜17:00・酒場17:00〜23:00。定休日 水曜日、第1・3火曜日、不定休あり（2026-12-06確認）"),
+    ("Roaster coaster（ひがしかわ観光協会）", U["roaster"], "東川町西町1丁目1-13、TAISETSU COFFEEのフラッグシップ店。薪ストーブ、ブレンド（東川・旭岳・蝦夷など）をフレンチプレスで、クロッフル。10席、正面に「せんとぴゅあ」。10:00〜17:00、定休日 日・月・火・祝日、不定休あり（2026-12-06確認）"),
     ("道北バス 層雲峡・上川線の時刻・運賃", U["dohoku"], "2026年7月1日改正。旭川駅前（のりば8）6:55→層雲峡8:54、9:55→11:54、10:55→12:54。層雲峡14:40→旭川駅前16:35、17:00→18:55。層雲峡18:55→上川森のテラス バスタッチ19:25（上川止まり）。層雲峡〜旭川2,140円、上川〜層雲峡890円、層雲峡〜滝見台220円。層雲峡12:50→滝見台13:09→大函入口13:15、大函入口13:43→滝見台13:49→層雲峡14:00は7月1日〜10月31日の運行"),
     ("道北バスのタッチ決済", U["dohoku_touch"], "対象路線に「その他（白金線、層雲峡線、空港線等の路線バスの一部）」"),
     ("JR 上川→旭川（木曜）", q("上川", "旭川", D1, "19:25"), "上川20:24発の普通→旭川21:22着、21:04発の特別快速大雪→21:44着、1,380円"),
@@ -138,7 +143,11 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("大函（層雲峡観光協会）", U["sk_obako"], "層雲峡温泉より北見方面へ約6km。小函遊歩道は落石の危険があるため通行禁止。通年、無料"),
     ("層雲峡ビジターセンター", U["sk_vc"], "9時〜17時。6〜10月無休、11〜5月は月曜休み（祝日の場合は翌日）、年末年始12月31日〜1月5日休み"),
     ("黒岳の湯（層雲峡観光協会）", U["sk_yu"], "5月1日〜10月31日 10時〜22時（最終受付21時30分）、11月1日〜4月30日 11時〜21時30分（最終受付21時）、12月31日〜1月3日 11時〜18時。無休（メンテナンス休館あり）。大人800円・子ども400円。タトゥーの記載なし"),
-    ("層雲峡の食事（層雲峡観光協会）", U["sk_shokudo"], "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。登山軒 10〜21時（11〜5月は休業）"),
+    ("層雲峡の食事（層雲峡観光協会）", U["sk_shokudo"], "大雪山食堂 11:00〜15:00、17:30〜20:30、不定休。ご当地ラーメン、強火で16時間煮込んだスープ、大雪山の伏流水で練った加水率の低い麺。ビアグリル・キャニオン 11:30〜15:00、17:30〜20:00（水曜定休）。店の公式サイトでは火・水曜休み、昼は15:30まで。登山軒（旭川ラーメンの老舗の層雲峡支店）10〜21時（11〜5月は休業）（2026-12-06確認）"),
+    ("ビアグリル・キャニオン（公式サイト）", U["canyon"], "定休日 毎週火曜日・水曜日（メンテナンスなどで臨時休業あり）。昼11:30〜15:30（オーダーストップ15:00）、夜17:30〜20:30（同20:00）。30席。予約はコース料理（2名から）・松花堂弁当（10名から）だけで、席のみの予約は不可。キャッシュレス決済可。層雲峡渓谷ハンバーグ（上川町産渓谷味豚）、特製スパイシーカレー（トマトベース）、上川町産渓谷味豚のラグー・愛別町の舞茸のパスタ。公共温泉『黒岳の湯』へのリンクあり（2026-12-06確認）"),
+    ("ともちゃん食堂 黒岳店（層雲峡観光協会）", U["sk_tomo"], "オススメは醤油ラーメン。丼・定食・そば・うどん。11:00〜15:30（ロープウェイ整備期間は休み）（2026-12-06確認）"),
+    ("Taisetsu Bakery Café & Bar（公式サイト）", U["tbk"], "ホテル大雪 ONSEN & CANYON RESORT 東館1階。Open 8:00〜18:00（時期により変更の可能性あり）。店内で焼くパンは道産の小麦粉・ライ麦、食パンに大雪山系の水。地元上川地方のロースタリーと契約したブレンド、作り置きなしのペーパードリップ。奥に本棚（2026-12-06確認）"),
+    ("Taisetsu Bakery Café & Bar（層雲峡観光協会）", U["sk_tbk"], "8:00〜18:00／20:00〜22:30、Tel 01658-5-3211（2026-12-06確認）"),
     ("層雲峡温泉氷瀑まつり", U["hyobaku"], "第52回 2027年1月23日（土）〜3月7日（日）。平日17:00〜21:30、土日祝11:00〜21:30（最終入場21:15）。協力金1,000円。暖かい服と滑り止めのついた靴で。会場内休憩所で手袋・滑り止めを販売"),
     ("氷瀑まつりの会場への行き方", U["hyobaku_access"], "層雲峡温泉で下車後、徒歩5分"),
     ("日の入り（札幌、12月）", U["sun"], "12月の日の入りは16時ごろ"),
@@ -336,34 +345,40 @@ ASAHIDAKE = [
     dict(
         id="higashikawa", name=T("東川町", "Higashikawa"), kind=T("帰り道の町", "Town on the way back"),
         blurb=T("旭岳14:55発のバスで途中下車。道の駅とカフェ、ブルワリーを歩いて、17:34発で旭川へ。",
-                "Get off the 14:55 bus here: a roadside market, a café and a brewery on foot, then the 17:34 on to Asahikawa."),
+                "Get off the 14:55 bus here: a roadside market, cafés and a brewery on foot, then the 17:34 on to Asahikawa."),
         caution=T("旭川へのいで湯号は道草館17:34発が最後", "Last Ideyu-go to Asahikawa leaves Michikusa-kan at 17:34"),
         lat=43.69724, lng=142.50879,
         text=T("東川（ひがしかわ）は旭岳のふもとの町で、「写真の町」として知られています。いで湯号が町の真ん中の道の駅「ひがしかわ道草館（みちくさかん）」に止まるので、帰りに途中下車できます。\n\n"
                "旭岳14:55発 → 道草館15:34着（1,450円）。町を歩いて、道草館17:34発 → 旭川駅18:33着（1,110円）。17:34発が、旭川へ戻る最後のいで湯号です。\n\n"
                "・道の駅ひがしかわ「道草館」：9:00〜17:00（4〜9月は18:00まで）。12月31日〜1月4日は休み。町の店のパンや菓子、米、酒が並び、町の地図（グルメマップ）がもらえます。おにぎりやパンは昼すぎには売り切れることがあります。お手洗いは24時間。\n"
-               "・CAFEtune：道草館から歩いて5分、YAMAtune 大雪山店に併設のカフェ。10:00〜17:00、木曜と不定休。コーヒーとホットドッグ。\n"
-               "・NATURES Brewing：クラフトビールの醸造所とタップルーム（東町3丁目）。15:00〜21:00、月・木曜休み。\n\n"
-               "お昼だけ開けている店（うどん、おむすびなど）は、この時間にはもう閉まっています。\n\n"
+               "・CAFEtune：道草館から歩いて5分、山の道具の店 YAMAtune 大雪山店に併設のカフェ。旭岳の湧き水で淹れるスペシャルティコーヒーと、大雪笹豚の長いソーセージをはさんだ「YAMADOG」がおすすめ。10:00〜17:00、木曜と不定休。\n"
+               "・Roaster coaster：自家焙煎の「TAISETSU COFFEE」の店。薪ストーブのある10席の小さな店で、「東川」「旭岳」などのブレンドをフレンチプレスで。さくさくのクロッフルといっしょに。町の施設「せんとぴゅあ」の向かいで、道草館から歩いて3分ほど。10:00〜17:00、日・月・火曜と祝日は休み。\n"
+               "・on the table：道草館のすぐそば、2階にある喫茶と食堂の店。鉄鍋のナポリタンやハンバーグと、ハンドドリップのコーヒー。月〜木は17:00まで、金〜日は17:00から23:00まで酒場になります。水曜と第1・3火曜休み。\n"
+               "・NATURES Brewing：2026年6月に開いた、大雪山の地下水で仕込むクラフトビールの醸造所とタップルーム（東町3丁目）。15:00〜21:00、月・木曜休み。\n\n"
+               "お昼だけ開けている店（うどん、おむすびなど）は、この時間にはもう閉まっています。カフェは17:00に閉まるので、着いたら先にカフェへ、そのあとブルワリーで1杯、の順がおすすめです。\n\n"
                "9:15発のバスで来た日は、東川に寄ると温泉に入る時間がありません。温泉も東川も、という日は旭川7:15発で出て、姿見の池→お昼→温泉（12時台から入れるベアモンテか湧駒荘）→14:55発のバスで東川へ。",
                "Higashikawa is the town at the foot of Asahidake, known in Japan as the “town of photography”. The Ideyu-go stops at the roadside market Higashikawa Michikusa-kan in the middle of town, so you can break the ride back here.\n\n"
                "Asahidake 14:55 → Michikusa-kan 15:34 (¥1,450). Walk around town, then Michikusa-kan 17:34 → Asahikawa Station 18:33 (¥1,110). The 17:34 is the last Ideyu-go to Asahikawa.\n\n"
                "• Michi-no-Eki Higashikawa “Michikusa-kan”: 9:00–17:00 (to 18:00 April–September), closed 31 December–4 January. Bread and sweets from shops in town, local rice and sake, and a free food map of the town. Rice balls and bread can sell out soon after noon. Toilets open 24 hours.\n"
-               "• CAFEtune: five minutes’ walk from Michikusa-kan, inside the YAMAtune Daisetsuzan shop. 10:00–17:00, closed Thursdays and some other days. Coffee and hot dogs.\n"
-               "• NATURES Brewing: a craft brewery with a taproom (Higashimachi 3-chome). 15:00–21:00, closed Mondays and Thursdays.\n\n"
-               "Lunch-only places (udon, rice balls) have already closed by this time of day.\n\n"
+               "• CAFEtune: five minutes’ walk from Michikusa-kan, inside the YAMAtune Daisetsuzan outdoor-gear shop. Specialty coffee brewed with Asahidake spring water; try the YAMADOG, a long Taisetsu Sasabuta pork sausage in a bun. 10:00–17:00, closed Thursdays and some other days.\n"
+               "• Roaster coaster: the flagship of the roaster TAISETSU COFFEE. Ten seats around a wood stove; blends named “Higashikawa” and “Asahidake” in a French press, with a crisp croffle. Opposite the town’s Sentopia building, about 3 minutes’ walk from Michikusa-kan. 10:00–17:00, closed Sundays, Mondays, Tuesdays and holidays.\n"
+               "• on the table: a café-diner up one floor, right by Michikusa-kan. Iron-pan Napolitan spaghetti, hamburg steak and hand-dripped coffee. Until 17:00 Monday to Thursday; Friday to Sunday it turns into a bar from 17:00 to 23:00. Closed Wednesdays and the 1st and 3rd Tuesdays.\n"
+               "• NATURES Brewing: a craft brewery and taproom that opened in June 2026, brewing with Daisetsuzan groundwater (Higashimachi 3-chome). 15:00–21:00, closed Mondays and Thursdays.\n\n"
+               "Lunch-only places (udon, rice balls) have already closed by this time of day. The cafés close at 17:00, so go to a café first and finish with a beer at the brewery.\n\n"
                "If you came on the 9:15 bus, stopping in Higashikawa leaves no time for a bath. To do both, leave Asahikawa at 7:15: Sugatami Pond, lunch, a bath (Bear Monte and Yukomanso open around noon), then the 14:55 bus to Higashikawa."),
         gmaps=[gm("道の駅ひがしかわ「道草館」", "Higashikawa Michikusa-kan", 43.69724, 142.50879, "道の駅ひがしかわ 道草館"),
                gm("CAFEtune（YAMAtune 大雪山店）", "CAFEtune (YAMAtune)", 43.69517, 142.51168, "YAMAtune 大雪山店 CAFEtune"),
+               gm("Roaster coaster", "Roaster coaster", 43.69874, 142.50745, "Roaster coaster 東川町西町1丁目1-13"),
+               gm("on the table", "on the table", 43.69694, 142.50829, "on the table 東川町南町1丁目1-6"),
                gm("NATURES Brewing", "NATURES Brewing", 43.69724, 142.50879, "NATURES Brewing 東川町東町3丁目6-8")],
         links=[link("info", "道の駅ひがしかわ「道草館」", "Michikusa-kan (Japanese)", U["michikusa"]),
                link("info", "東川のグルメ情報（ひがしかわ観光協会）", "Places to eat in Higashikawa (Japanese)", U["hk_gourmet"]), IDEYU],
         rows=[row("bus", "旭岳14:55 → 道草館15:34、1,450円。道草館17:34 → 旭川駅18:33、1,110円（最終）", "Asahidake 14:55 → Michikusa-kan 15:34, ¥1,450. Michikusa-kan 17:34 → Asahikawa Station 18:33, ¥1,110 (last bus)"),
-              row("hours", "道草館 9:00〜17:00（4〜9月は18:00まで）／CAFEtune 10:00〜17:00／NATURES Brewing 15:00〜21:00", "Michikusa-kan 9:00–17:00 (to 18:00 Apr–Sep) / CAFEtune 10:00–17:00 / NATURES Brewing 15:00–21:00"),
-              row("closed", "道草館 12月31日〜1月4日／CAFEtune 木曜・不定休／NATURES Brewing 月・木曜", "Michikusa-kan 31 Dec–4 Jan / CAFEtune Thursdays and irregular days / NATURES Brewing Mondays and Thursdays")],
+              row("hours", "道草館 9:00〜17:00（4〜9月は18:00まで）／CAFEtune・Roaster coaster 10:00〜17:00／on the table 11:30〜17:00（金〜日は23:00まで）／NATURES Brewing 15:00〜21:00", "Michikusa-kan 9:00–17:00 (to 18:00 Apr–Sep) / CAFEtune, Roaster coaster 10:00–17:00 / on the table 11:30–17:00 (Fri–Sun to 23:00) / NATURES Brewing 15:00–21:00"),
+              row("closed", "道草館 12月31日〜1月4日／CAFEtune 木曜・不定休／Roaster coaster 日・月・火・祝日／on the table 水曜・第1と第3火曜／NATURES Brewing 月・木曜", "Michikusa-kan 31 Dec–4 Jan / CAFEtune Thu and irregular days / Roaster coaster Sun, Mon, Tue, holidays / on the table Wed, 1st & 3rd Tue / NATURES Brewing Mon, Thu")],
         notices=[],
-        tip=T("ひがしかわ観光協会のページ（道草館・グルメ情報の各店）と、いで湯号の時刻表・運賃表で2026年11月28日に確認しました。",
-              "Checked on the Higashikawa Tourism Association’s pages (Michikusa-kan and each shop) and the Ideyu-go timetable and fare table on 28 November 2026."),
+        tip=T("店の時間と休みは、ひがしかわ観光協会のグルメ情報の各店のページで2026年12月6日に、道草館といで湯号の時刻表・運賃表は2026年11月28日に確認しました。支払い方法は書かれていないので、現金も用意してください。",
+              "Shop hours and closing days from each shop’s page on the Higashikawa Tourism Association site (checked 6 December 2026); Michikusa-kan and the Ideyu-go timetable and fares checked 28 November 2026. Payment methods are not stated, so carry some cash."),
         time=(VIS, "15:34〜17:34", "15:34–17:34")),
 ]
 
@@ -407,36 +422,41 @@ SOUNKYO = [
         id="sgai", name=T("層雲峡温泉街（お昼とビジターセンター）", "Sounkyo Onsen town: lunch & Visitor Center"), kind=T("温泉街・お昼", "Town & lunch"),
         blurb=T("バスを降りると、もう温泉街の中。お昼を食べて、ビジターセンターで山と谷の様子を見ます。",
                 "The bus drops you in the middle of town. Have lunch, then see the day’s conditions at the Visitor Center."),
-        caution=T("冬は開いている店が少ない。ビジターセンターは11〜5月の月曜休み", "Few places open in winter. Visitor Center closed Mondays, Nov–May"),
+        caution=T("冬は店が少ない。ビアグリル・キャニオンは火・水曜休み。ビジターセンターは11〜5月の月曜休み", "Few places open in winter. Beer Grill Canyon closed Tue & Wed. Visitor Center closed Mondays, Nov–May"),
         lat=43.72614, lng=142.94823,
         text=T("バスターミナルを出ると、坂道の両側にホテルと店が並ぶ小さな温泉街です。歩いて5分ほどで端まで行けて、ロープウェイの駅は坂のいちばん上にあります。\n\n"
                "お昼は、次のどちらかで。\n"
-               "・大雪山食堂：ラーメンの店。11:00〜15:00と17:30〜20:30、不定休。バスターミナルから歩いて2〜3分。\n"
-               "・ビアグリル・キャニオン：洋食とイタリア料理。11:30〜15:00と17:30〜20:00、水曜休み。\n"
-               "ロープウェイで上がった5合目の駅にも「ともちゃん食堂」（11:00〜15:30、不定休）があります。ラーメンの「登山軒」は11月〜5月は休業です。冬は開いている店が少ないので、旭川駅で軽い食べ物を買っておくと安心です。\n\n"
+               "・ビアグリル・キャニオン：日帰り温泉「黒岳の湯」の建物にある、層雲峡の洋食とイタリア料理の店。おすすめは、上川町のブランド豚「渓谷味豚（けいこくみとん）」を使った層雲峡渓谷ハンバーグと、トマトの酸味がきいたスパイシーなカレー。パスタは上川町の豚のラグーや、となりの愛別町の舞茸のソースで。11:30〜15:30（ラストオーダー15:00）、夜は17:30〜20:30（同20:00）。火・水曜休み。カードやスマートフォンの決済が使えます。席だけの予約はできないので、そのまま行きます。\n"
+               "・大雪山食堂：この土地のラーメンの店。16時間煮込んだスープに、大雪山の伏流水で打った麺。11:00〜15:00と17:30〜20:30、不定休。バスターミナルから歩いて2〜3分。キャニオンが休みの火・水曜はこちらへ。\n"
+               "ロープウェイで上がった5合目の駅にも「ともちゃん食堂」（11:00〜15:30、不定休。観光協会のおすすめはしょうゆラーメン）があります。旭川ラーメンの老舗「登山軒」の層雲峡の店は、11月〜5月は休業です。冬は開いている店が少ないので、旭川駅で軽い食べ物を買っておくと安心です。\n\n"
+               "コーヒーとパンなら、ホテル大雪の東館1階の「Taisetsu Bakery Café & Bar」（8:00〜18:00、時期により変わります）。店で焼く道産小麦のパンと、上川のロースターと組んだブレンドを、一杯ずつペーパードリップで。木の枠で組んだ明るい店で、奥に本棚があります。帰りの17:00のバスを待つあいだにも使えます。\n\n"
                "層雲峡ビジターセンター：ロープウェイの駅の手前。大雪山の地形や動物の展示と、その日の山と遊歩道の情報があります。9:00〜17:00、無料。6〜10月は無休、11〜5月は月曜休み（祝日なら翌日）、12月31日〜1月5日は休み。\n\n"
                "荷物：黒岳ロープウェイの層雲峡駅にコインロッカーがあります（大きさと数は要確認）。",
                "Outside the bus terminal is a small hot-spring town: one sloping street lined with hotels and shops. It takes about five minutes to walk from end to end, and the ropeway station is at the top of the slope.\n\n"
                "For lunch, choose one of these.\n"
-               "• Daisetsuzan Shokudo: ramen. 11:00–15:00 and 17:30–20:30, irregular closing days. Two or three minutes’ walk from the bus terminal.\n"
-               "• Beer Grill Canyon: Western and Italian dishes. 11:30–15:00 and 17:30–20:00, closed Wednesdays.\n"
-               "There is also Tomo-chan Shokudo (11:00–15:30, irregular closing days) in the ropeway’s fifth-station building. The ramen shop Tozanken is closed from November to May. Few places open in winter, so it is wise to bring something light from Asahikawa Station.\n\n"
+               "• Beer Grill Canyon: Sounkyo’s own Western and Italian restaurant, in the building of the Kurodake-no-Yu day bath. Order the Sounkyo Keikoku hamburg steak, made with Kamikawa’s branded pork “Keikoku Miton”, or the spicy, tomato-sharp curry. The pasta comes with a ragù of Kamikawa pork or maitake mushrooms from neighbouring Aibetsu. 11:30–15:30 (last orders 15:00) and 17:30–20:30 (last orders 20:00). Closed Tuesdays and Wednesdays. Cards and phone payments accepted. They do not take table-only bookings, so just walk in.\n"
+               "• Daisetsuzan Shokudo: the town’s own ramen shop. The broth simmers for 16 hours; the noodles are made with Daisetsuzan spring water. 11:00–15:00 and 17:30–20:30, irregular closing days. Two or three minutes’ walk from the bus terminal. Go here on Tuesdays and Wednesdays, when Canyon is closed.\n"
+               "There is also Tomo-chan Shokudo (11:00–15:30, irregular closing days; the tourist association recommends the soy-sauce ramen) in the ropeway’s fifth-station building. The Sounkyo branch of Tozanken, an old Asahikawa ramen house, is closed from November to May. Few places open in winter, so it is wise to bring something light from Asahikawa Station.\n\n"
+               "For coffee and bread: Taisetsu Bakery Café & Bar, ground floor of Hotel Taisetsu’s east wing (8:00–18:00; hours change with the season). Bread baked in-house from Hokkaido flour, and a blend made with a Kamikawa roaster, paper-dripped cup by cup. A bright, timber-framed room with bookshelves at the back; also a good place to wait for the 17:00 bus home.\n\n"
                "Sounkyo Visitor Center: just below the ropeway station. Exhibits on the geology and wildlife of Daisetsuzan, and today’s information on the mountain and trails. 9:00–17:00, free. Open daily June–October; closed Mondays November–May (the next day if Monday is a holiday) and 31 December–5 January.\n\n"
                "Luggage: there are coin lockers in the ropeway’s Sounkyo Station (sizes and number: please check)."),
         gmaps=[gm("層雲峡バスターミナル", "Sounkyo Bus Terminal", 43.72614, 142.94823, "層雲峡バスターミナル"),
                gm("大雪山食堂", "Daisetsuzan Shokudo", 43.72664, 142.94671, "大雪山食堂 層雲峡"),
                gm("ビアグリル・キャニオン", "Beer Grill Canyon", 43.72614, 142.94823, "ビアグリル キャニオン 層雲峡"),
+               gm("Taisetsu Bakery Café & Bar", "Taisetsu Bakery Café & Bar", 43.72528, 142.95093, "Taisetsu Bakery Cafe & Bar 層雲峡"),
                gm("層雲峡ビジターセンター", "Sounkyo Visitor Center", 43.72477, 142.94634, "層雲峡ビジターセンター")],
         links=[link("info", "層雲峡ビジターセンター", "Sounkyo Visitor Center", U["sk_vc"], U["sk_vc_en"]),
+               link("official", "ビアグリル・キャニオン（料理と営業時間）", "Beer Grill Canyon (menu and hours, Japanese)", U["canyon"]),
                link("info", "大雪山食堂（層雲峡観光協会）", "Daisetsuzan Shokudo (Japanese)", U["sk_shokudo"]),
-               link("info", "ビアグリル・キャニオン（層雲峡観光協会）", "Beer Grill Canyon (Japanese)", U["sk_canyon"]), SK],
-        rows=[row("food", "大雪山食堂 11:00〜15:00・17:30〜20:30（不定休）／ビアグリル・キャニオン 11:30〜15:00・17:30〜20:00（水曜休み）", "Daisetsuzan Shokudo 11:00–15:00, 17:30–20:30 (irregular days off) / Beer Grill Canyon 11:30–15:00, 17:30–20:00 (closed Wed)"),
+               link("official", "Taisetsu Bakery Café & Bar", "Taisetsu Bakery Café & Bar (Japanese)", U["tbk"]), SK],
+        rows=[row("food", "ビアグリル・キャニオン 11:30〜15:30（LO15:00）・17:30〜20:30（LO20:00）、火・水曜休み／大雪山食堂 11:00〜15:00・17:30〜20:30、不定休", "Beer Grill Canyon 11:30–15:30 (LO 15:00), 17:30–20:30 (LO 20:00), closed Tue & Wed / Daisetsuzan Shokudo 11:00–15:00, 17:30–20:30, irregular days off"),
+              row("food", "Taisetsu Bakery Café & Bar 8:00〜18:00（時期により変更）", "Taisetsu Bakery Café & Bar 8:00–18:00 (varies by season)"),
               row("hours", "ビジターセンター 9:00〜17:00、無料", "Visitor Center 9:00–17:00, free"),
               row("closed", "ビジターセンター：11〜5月は月曜（祝日なら翌日）、12月31日〜1月5日。6〜10月は無休", "Visitor Center: Mondays Nov–May (next day if a holiday), 31 Dec–5 Jan. Open daily Jun–Oct")],
         notices=[],
         cash=True,
-        tip=T("店の時間は層雲峡観光協会の各店のページ、ビジターセンターは公式サイトで2026年11月28日に確認しました。店の支払い方法は書かれていないので、現金を用意してください。",
-              "Restaurant hours from the Sounkyo Tourist Association’s pages, the Visitor Center from its own site; checked on 28 November 2026. Payment methods are not stated, so bring cash."),
+        tip=T("ビアグリル・キャニオンとTaisetsu Bakeryは各店の公式サイト、大雪山食堂とともちゃん食堂は層雲峡観光協会の店のページで2026年12月6日に、ビジターセンターは公式サイトで2026年11月28日に確認しました。カードが使えると書いているのはビアグリル・キャニオンだけなので、ほかの店のために現金を用意してください。",
+              "Beer Grill Canyon and Taisetsu Bakery from their own websites, Daisetsuzan Shokudo and Tomo-chan Shokudo from the Sounkyo Tourist Association’s pages (checked 6 December 2026); the Visitor Center from its own site (28 November 2026). Only Beer Grill Canyon states that it takes cards, so carry cash for the others."),
         time=(VIS, "11:55〜12:35（お昼）。ビジターセンターはロープウェイのあと", "11:55–12:35 for lunch; the Visitor Center after the ropeway")),
 
     dict(
@@ -550,11 +570,11 @@ SOUNKYO = [
         lat=43.72800, lng=142.95000,
         text=T("氷瀑（ひょうばく）まつりは、石狩川のそばの会場に、水を凍らせて作った氷の建物やトンネルが並ぶ冬のまつりです。夜は色のついた光で照らされます。第52回は2027年1月23日（土）〜3月7日（日）。平日は17:00〜21:30、土日祝は11:00〜21:30（最終入場21:15）。協力金1,000円。バスターミナルから歩いて5分です。\n\n"
                "土日祝：明るいうちから入れます。お風呂のあと16:00ごろに入って、17:00のバスで旭川へ帰れます。\n\n"
-               "平日と、暗くなってからゆっくり見たい日：17:00のバスには乗らず、18:55発のバスで上川へ（19:25着、890円）。上川20:24発の普通列車で旭川21:22着（1,380円）。晩ごはんは、まつりの前後に温泉街で（大雪山食堂は17:30〜20:30、ビアグリル・キャニオンは17:30〜20:00で水曜休み）。18:55のバスに乗り遅れると、その日のうちに旭川へ戻る方法はタクシーだけになります。\n\n"
+               "平日と、暗くなってからゆっくり見たい日：17:00のバスには乗らず、18:55発のバスで上川へ（19:25着、890円）。上川20:24発の普通列車で旭川21:22着（1,380円）。晩ごはんは、まつりの前後に温泉街で（ビアグリル・キャニオンは17:30〜20:30・ラストオーダー20:00で火・水曜休み、大雪山食堂は17:30〜20:30）。18:55のバスに乗り遅れると、その日のうちに旭川へ戻る方法はタクシーだけになります。\n\n"
                "会場はとても寒いので、暖かい服と、滑り止めのついた靴で（公式の案内）。会場の休憩所で、手袋と靴の滑り止めを売っています。",
                "The Hyobaku (Ice Fall) Festival fills a site beside the Ishikari river with buildings and tunnels made by freezing water, lit in colour after dark. The 52nd festival runs from Saturday 23 January to Sunday 7 March 2027: 17:00–21:30 on weekdays, 11:00–21:30 at weekends and on holidays (last entry 21:15). Entry is a ¥1,000 contribution. Five minutes’ walk from the bus terminal.\n\n"
                "Weekends and holidays: it is open in daylight. Go in at about 16:00 after your bath and still catch the 17:00 bus to Asahikawa.\n\n"
-               "Weekdays, or to see it properly after dark: skip the 17:00 bus and take the 18:55 to Kamikawa (19:25, ¥890), then the 20:24 local train to Asahikawa (21:22, ¥1,380). Eat in the town before or after the festival (Daisetsuzan Shokudo 17:30–20:30; Beer Grill Canyon 17:30–20:00, closed Wednesdays). If you miss the 18:55 bus, a taxi is the only way back to Asahikawa that night.\n\n"
+               "Weekdays, or to see it properly after dark: skip the 17:00 bus and take the 18:55 to Kamikawa (19:25, ¥890), then the 20:24 local train to Asahikawa (21:22, ¥1,380). Eat in the town before or after the festival (Beer Grill Canyon 17:30–20:30, last orders 20:00, closed Tuesdays and Wednesdays; Daisetsuzan Shokudo 17:30–20:30). If you miss the 18:55 bus, a taxi is the only way back to Asahikawa that night.\n\n"
                "It is very cold at the site: the organisers ask for warm clothes and shoes with a good grip. Gloves and slip-on ice grips are sold at the rest hut on site."),
         gmaps=[gm("氷瀑まつりの会場", "Ice Fall Festival site", 43.72800, 142.95000, "層雲峡温泉 氷瀑まつり 会場")],
         links=[link("official", "層雲峡温泉氷瀑まつり", "Sounkyo Ice Fall Festival", U["hyobaku"]), DOHOKU],

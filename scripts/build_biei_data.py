@@ -90,7 +90,11 @@ U = dict(
     park="https://www.biei-hotelparkhills.com/daytrip/", rin="https://www.shirogane-kankou.com/spa/", yuyu="https://www.shiroganeonsen.com/spa/",
     hoyou="https://town.biei.hokkaido.jp/facility/hoyou.html",
     kura=f"{BK}/facility/okanokura", tower=f"{BK}/facility/shiki-no-tou-tower", meal=f"{BK}/meal",
-    namaste="https://namaste-hokkaido.com/biei/", gio=f"{BK}/facility/gio",
+    koeru="https://biei-koeru.jp/content/restaurant/", daimaru="https://daimaru-biei.wixsite.com/daimaru/access",
+    daimaru_menu="https://daimaru-biei.wixsite.com/daimaru/menus", junpei="https://youshokutocafejyunpei.com/",
+    takumi="https://takumiya358.com", bk_daimaru=f"{BK}/facility/daimaru", bk_koeru=f"{BK}/facility/koeru",
+    bk_junpei=f"{BK}/facility/junpei", bk_chai=f"{BK}/facility/cyai", bk_kurae=f"{BK}/facility/uoten", bk_takumi=f"{BK}/facility/takumiya",
+    doshin_udon="https://www.hokkaido-np.co.jp/article/1247564/",
     cruise=f"{BK}/cruise", faq=f"{BK}/faq", about=f"{BK}/about-us", manner=f"{BK}/bieikankou-manner110",
     hokusei=f"{BK}/facility/hokusei-no-oka", kenmary=f"{BK}/facility/ken-merry-tree", seven=f"{BK}/facility/seven-stars-tree",
     en="https://www.biei-hokkaido.jp/en/",
@@ -138,8 +142,16 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
     ("ホテルパークヒルズ 日帰り", U["park"], "日帰り入浴11:00〜21:00、大人1,530円。お食事・入浴セット1,970円（昼食11:30〜LO13:40）。フェイスタオル220円、バスタオル貸出330円。タトゥーの記載なし"),
     ("国民保養センター", U["hoyou"], "休館を続ける（令和8年度中に今後を決める）"),
     ("道の駅びえい「丘のくら」", U["kura"], "6〜8月 9:00〜18:00、3〜5月・9〜11月 9:00〜17:00、12〜2月 10:00〜17:00。香麦食堂11:00〜14:30(LO)。休み：12月31日・1月1日・1月7日、12月30日は10:00〜12:00"),
-    ("ナマステ 美瑛店", U["namaste"], "通し営業 11:00–21:30、L.O. 21:00、定休日なし"),
-    ("和牛焼肉・火鍋 GIO（観光協会）", U["gio"], "12:00〜15:30、16:30〜20:00、月曜休み。美瑛駅から歩いて約2分"),
+    ("美瑛カレーうどん（北海道新聞、2025年12月3日）", U["doshin_udon"], "美瑛のご当地グルメ「美瑛カレーうどん」が誕生20年。特産小麦や豚肉、野菜など町産食材を使う。写真の説明にKOERU（2026-12-06確認）"),
+    ("ファミリーレストラン だいまる（公式サイト）", U["daimaru"], "美瑛町中町1丁目7-2。11:00〜15:00、17:00〜19:30、毎週水曜定休（2026-12-06確認）"),
+    ("だいまる メニュー（公式サイト）", U["daimaru_menu"], "美瑛カレーうどん（美瑛牛乳付）900円、新・美瑛カレーうどん＜焼き麺＞950円、美瑛豚生姜焼き定食880円、美瑛豚丼800円など（2026-12-06確認）"),
+    ("ファミリーレストラン だいまる（観光協会）", U["bk_daimaru"], "美瑛駅より約500m（徒歩7分）。11:00〜15:00、定休日 水・木。うどんは美瑛産小麦「きたほなみ」「春よ恋」をブレンドした「香麦」、豚肉は全て美瑛産（2026-12-06確認）"),
+    ("駅の見えるレストラン＆カフェ KOERU（公式サイト）", U["koeru"], "Lunch 11:00-14:30、Cafe 15:00-17:00、Dinner 17:30-20:00 Lo。毎週火曜日・年末年始・不定休あり。美瑛カレーうどん（つけ麺）・（焼き麺）各1,200円。地場産の食材（美瑛産・上川管内産・北海道産）。美瑛豚の丼・定食、夜は焼き物・ジンギスカン・焼き魚など（2026-12-06確認）"),
+    ("KOERU（観光協会）", U["bk_koeru"], "JR美瑛駅より徒歩3分、美瑛カレーうどん提供店、クレジットカード利用可（2026-12-06確認）"),
+    ("洋食とCafe じゅんぺい（公式サイト）", U["junpei"], "ランチ11:00〜15:00（売り切れ次第終了の可能性有り）、日曜営業、定休日 月曜日。一番人気は海老丼。美瑛駅より徒歩約10分（2026-12-06確認）"),
+    ("焼肉処 匠味屋（公式サイト）", U["takumi"], "美瑛町本町1-7-1、駅から歩いて約1分。ランチ11:00〜14:30、ディナー17:00〜23:00、水曜日定休。VISA・マスター・JCB・PayPay（電子マネー不可）。美瑛和牛ヤザワビーフ・ふらの和牛・美瑛豚、お米は美瑛町のななつぼし（2026-12-06確認）"),
+    ("匠味屋（観光協会）", U["bk_takumi"], "ディナー17:00〜23:00（L.O.22:30）、水曜日。びえい熟和牛1000円〜、びえいジャージー牛800円〜、道産ホルモン455円（2026-12-06確認）"),
+    ("丘のまちのちゅうか屋さん ちゃい（観光協会）", U["bk_chai"], "美瑛町旭町1丁目1-4、JR美瑛駅より徒歩約8分。ランチ11:00〜14:00（L.O）、ディナー17:30〜20:00（L.O19:30）。定休日 日曜日・月曜日（月曜日が祝日の場合はランチのみ営業）。おすすめ：四川風マーボー丼・五目あんかけ焼きそば・エビチリ・酢豚・坦坦麺（2026-12-06確認）"),
     ("美瑛のめぐり方（観光協会）", U["cruise"], "駅前の貸自転車：松浦商店・寺島商会・スギモト・びえいのガイド・BIEI HILLS。電動自転車は1kmあたり4〜5分。タクシーは美瑛ハイヤー 0166-92-1181（貸切時間制）。町内にレンタカー店はない"),
     ("よくある質問（観光協会）", U["faq"], "12〜3月は最低気温が−15℃を下回る。手荷物は四季の情報館（コインロッカー、大きな荷物1個1,000円）とホテルラヴニール"),
     ("北西の丘展望公園", U["hokusei"], "美瑛駅から2.5km。展望台は雪の時期は閉鎖。案内所は5〜9月。無料"),
@@ -346,23 +358,38 @@ S = dict(
         tip=T("美瑛町観光協会のページで確認しました（2026年11月28日）。距離は OpenStreetMap の道のデータから。",
               "Checked on the Biei Tourism Association’s page on 28 November 2026. Distances are from OpenStreetMap road data.")),
     machi=dict(
-        name=T("道の駅びえい「丘のくら」でお昼", "Lunch at Okanokura roadside station"), kind=T("お昼・みやげ", "Lunch · Shop"),
-        blurb=T("駅から歩いて3分、大正時代の石の倉庫を使った道の駅。食堂は14:30ラストオーダーです。",
-                "Three minutes from the station, a roadside station in a stone warehouse from the 1910s. The canteen takes last orders at 14:30."),
+        name=T("美瑛の町でお昼（カレーうどんと丘のくら）", "Lunch in Biei town: curry udon & Okanokura"), kind=T("お昼・みやげ", "Lunch · Shop"),
+        blurb=T("お昼は町の名物「美瑛カレーうどん」か、エビフライの海老丼。駅から歩いて3分の、大正時代の石の倉庫の道の駅でおみやげも。",
+                "Lunch on the town’s own curry udon or a fried-prawn rice bowl, and souvenirs at a roadside station in a 1910s stone warehouse, three minutes from the station."),
         lat=43.59228, lng=142.46397,
-        body=T("1917年に建った美瑛軟石の豆の倉庫を、道の駅にした建物です。中の「香麦（こうばく）食堂」が11:00から14:30ラストオーダー。売店には美瑛だけのみやげが並びます。\n\n"
-               "ほかに駅の近くで昼に開いている店は、インド・ネパールカレーの「ナマステ 美瑛店」（歩いて5分、11:00〜21:30の通し営業）、「和牛焼肉・火鍋 GIO」（歩いて2分、12:00〜15:30、月曜休み）。観光協会の「飲食」のページに一覧があります。\n\n"
+        body=T("お昼は、町の名物「美瑛カレーうどん」がおすすめです。町でとれた小麦・豚肉・野菜を使うご当地料理で、うどんをカレーにつけて食べる「つけ麺」と、焼いた「焼き麺」があります。\n\n"
+               "・ファミリーレストラン だいまる：駅から歩いて7分。うどんの粉は美瑛産の小麦の「香麦（こうばく）」、豚肉も美瑛産です。美瑛カレーうどん（美瑛牛乳つき）900円、美瑛豚の定食や丼も1,000円前後。11:00〜15:00、水曜休み（店の公式サイト。観光協会のページでは水・木曜休みなので、木曜に行くなら電話 0166-92-3114 で確かめてください）。\n"
+               "・駅の見えるレストラン KOERU（こえる）：駅の裏口からすぐ。美瑛カレーうどんは、つけ麺と焼き麺（各1,200円）。美瑛豚の豚丼やカツ丼も。11:00〜14:30、火曜休み。カードが使えます。\n"
+               "・洋食とCafe じゅんぺい：名物は、揚げたてのエビフライをのせた海老丼。11:00〜15:00（売り切れたら終わり）、月曜休み。駅から歩いて10分で、昼どきは並ぶことがあります。\n\n"
+               "13:45のバスに乗る日は、駅に近いKOERUか、道の駅「丘のくら」の香麦食堂（11:00〜14:30ラストオーダー）が安心です。\n\n"
+               "道の駅びえい「丘のくら」は、1917年に建った美瑛軟石の豆の倉庫を使った建物です。売店には、町の工房の木工品や焼き物など、ここでしか買えないみやげが並びます。\n\n"
                "時間が余ったら、役場の横の「四季の塔」へ（駅から歩いて8分）。高さ32.4mの塔で、いちばん上から美瑛の町と丘を見渡せます。開いている時間は公式のページに書かれていないので、役場（0166-92-1111）か案内所で確かめてください。",
-               "A 1917 bean warehouse of Biei soft stone, now a roadside station. Its canteen, Kobaku Shokudo, is open from 11:00 with last orders at 14:30. The shop stocks Biei-only souvenirs.\n\n"
-               "Other places near the station open at lunchtime: Namaste Biei for Indian and Nepalese curry (5 minutes’ walk, open straight through 11:00–21:30) and GIO for wagyu barbecue and hotpot (2 minutes, 12:00–15:30, closed Mondays). The tourism association’s “eat” page lists more.\n\n"
+               "For lunch, try the town’s own dish, Biei curry udon: local wheat, pork and vegetables, served either as noodles you dip into the curry (tsuke-men) or as grilled noodles (yaki-men).\n\n"
+               "• Daimaru (family restaurant): 7 minutes’ walk from the station. The noodles are made from Biei wheat (“Kobaku”) and the pork is from Biei too. Biei curry udon with a bottle of Biei milk ¥900; Biei pork set meals and rice bowls around ¥1,000. 11:00–15:00, closed Wednesdays (the shop’s own site; the tourism association lists Wednesdays and Thursdays, so phone 0166-92-3114 before going on a Thursday).\n"
+               "• KOERU (“the restaurant with a view of the station”): just outside the station’s back exit. Curry udon as tsuke-men or yaki-men (¥1,200 each), plus Biei pork rice bowls. 11:00–14:30, closed Tuesdays. Cards accepted.\n"
+               "• Junpei (Western food and café): known for its ebi-don, freshly fried prawns on rice. 11:00–15:00 (closes when sold out), closed Mondays. 10 minutes’ walk from the station; expect a queue around noon.\n\n"
+               "If you are catching the 13:45 bus, KOERU or Kobaku Shokudo inside Okanokura (11:00, last orders 14:30) are the safe choices.\n\n"
+               "Okanokura is a 1917 bean warehouse of Biei soft stone, now a roadside station. Its shop has things you can only buy here, such as woodwork and pottery from workshops in town.\n\n"
                "With time to spare, walk 8 minutes to Shiki-no-To, the 32.4-metre tower beside the town hall, for a view over the town and the hills from the top. Its opening hours are not on the official page, so ask the town hall (0166-92-1111) or the tourist office."),
-        gmaps=[gm("道の駅びえい「丘のくら」", "Okanokura roadside station", 43.59228, 142.46397, "道の駅びえい 丘のくら"), gm("四季の塔", "Shiki-no-To tower", 43.58821, 142.46694, "四季の塔 美瑛町役場")],
-        links=[link("official", "丘のくら（観光協会）", "Okanokura (Japanese)", U["kura"]), link("official", "ナマステ 美瑛店", "Namaste Biei", U["namaste"]), link("info", "美瑛の飲食店（観光協会）", "Places to eat in Biei (Japanese)", U["meal"])],
-        rows=[row("hours", "丘のくら 6〜8月9:00〜18:00、3〜5月・9〜11月9:00〜17:00、12〜2月10:00〜17:00。香麦食堂11:00〜14:30（ラストオーダー）", "Okanokura: Jun–Aug 9:00–18:00, Mar–May and Sep–Nov 9:00–17:00, Dec–Feb 10:00–17:00. Kobaku Shokudo 11:00–14:30 (last orders)"),
-              row("closed", "12月31日・1月1日・1月7日。12月30日は10:00〜12:00", "31 December, 1 January, 7 January. 30 December 10:00–12:00 only"),
+        gmaps=[gm("ファミリーレストラン だいまる", "Daimaru", 43.59340, 142.46661, "ファミリーレストラン だいまる 美瑛"),
+               gm("駅の見えるレストラン KOERU", "KOERU", 43.59030, 142.46050, "駅の見えるレストラン KOERU 美瑛"),
+               gm("洋食とCafe じゅんぺい", "Junpei", 43.58932, 142.46815, "洋食とCafe じゅんぺい 美瑛"),
+               gm("道の駅びえい「丘のくら」", "Okanokura roadside station", 43.59228, 142.46397, "道の駅びえい 丘のくら"), gm("四季の塔", "Shiki-no-To tower", 43.58821, 142.46694, "四季の塔 美瑛町役場")],
+        links=[link("official", "だいまる（営業時間・メニュー）", "Daimaru (hours and menu, Japanese)", U["daimaru"]),
+               link("official", "KOERU（レストランのメニュー）", "KOERU restaurant menu (Japanese)", U["koeru"]),
+               link("official", "洋食とCafe じゅんぺい", "Junpei (Japanese)", U["junpei"]),
+               link("official", "丘のくら（観光協会）", "Okanokura (Japanese)", U["kura"]), link("info", "美瑛の飲食店（観光協会）", "Places to eat in Biei (Japanese)", U["meal"])],
+        rows=[row("hours", "だいまる 11:00〜15:00（水曜休み）／KOERU 11:00〜14:30（火曜休み）／じゅんぺい 11:00〜15:00（月曜休み）", "Daimaru 11:00–15:00 (closed Wed) / KOERU 11:00–14:30 (closed Tue) / Junpei 11:00–15:00 (closed Mon)"),
+              row("hours", "丘のくら 6〜8月9:00〜18:00、3〜5月・9〜11月9:00〜17:00、12〜2月10:00〜17:00。香麦食堂11:00〜14:30（ラストオーダー）", "Okanokura: Jun–Aug 9:00–18:00, Mar–May and Sep–Nov 9:00–17:00, Dec–Feb 10:00–17:00. Kobaku Shokudo 11:00–14:30 (last orders)"),
+              row("closed", "丘のくら 12月31日・1月1日・1月7日。12月30日は10:00〜12:00", "Okanokura: 31 December, 1 January, 7 January. 30 December 10:00–12:00 only"),
               row("hours", "四季の塔の開いている時間は要確認", "Shiki-no-To tower hours: not confirmed (please check)")],
-        tip=T("美瑛町観光協会の施設のページとナマステの公式サイトで確認しました（2026年11月28日）。四季の塔の時間は公式で確かめられませんでした。",
-              "Checked on the Biei Tourism Association’s facility pages and Namaste’s official site on 28 November 2026. The tower’s hours could not be confirmed.")),
+        tip=T("店の時間・休み・値段は、だいまる・KOERU・じゅんぺいの公式サイトと美瑛町観光協会の店のページで2026年12月6日に確認しました（だいまるは公式サイトと観光協会で休みの日が違います）。カードが使えると書いているのはKOERUだけです。四季の塔の時間は公式で確かめられませんでした。",
+              "Hours, closing days and prices from the websites of Daimaru, KOERU and Junpei and the Biei Tourism Association’s shop pages, checked 6 December 2026 (Daimaru’s closing days differ between its site and the association’s page). Only KOERU states that it takes cards. The tower’s hours could not be confirmed.")),
     pond=dict(
         name=T("白金 青い池", "Shirogane Blue Pond"), kind=T("池", "Pond"),
         blurb=T("立ち枯れのカラマツが並ぶ青い池。冬は雪の下になり、夜のライトアップで見ます。",
@@ -435,17 +462,30 @@ S = dict(
                 "Trains to Asahikawa leave at 18:40, 19:54 and, last, 21:19, leaving time to eat near the station first."),
         lat=43.59096, lng=142.461225,
         body=T("美瑛から旭川への電車は、夕方からは17:39、18:05、18:40、19:54、最終が21:19発です（平日・土曜とも。旭川まで30〜40分、680円）。\n\n"
-               "駅の近くで夜に開いている店：インド・ネパールカレーの「ナマステ 美瑛店」（歩いて5分、11:00〜21:30、ラストオーダー21:00、定休日なし）、「和牛焼肉・火鍋 GIO」（歩いて2分、16:30〜20:00、月曜休み）。夜の時間を公式に確かめられた店は多くないので、遅くなる日は旭川に戻ってから食べるほうが店を選べます。\n\n"
+               "駅の近くで夜に開いている、この町の店：\n"
+               "・駅の見えるレストラン KOERU（こえる）：駅の裏口からすぐで、電車の時間まで落ち着いていられます。夜は17:30〜20:00（ラストオーダー）、火曜休み。美瑛カレーうどんのほか、美瑛豚の焼き物やジンギスカン、焼き魚など居酒屋のような品も。カードが使えます。\n"
+               "・焼肉処 匠味屋（たくみや）：駅から歩いて1分の焼肉店。美瑛の和牛「びえい熟和牛」やジャージー牛、美瑛豚を、美瑛産のお米といっしょに。17:00〜23:00、水曜休み。カードとPayPayが使えます。\n"
+               "・丘のまちのちゅうか屋さん ちゃい：駅から歩いて8分の、町の中華料理店。四川風のマーボー丼、五目あんかけ焼きそば、エビチリがおすすめ。夜は17:30〜20:00（ラストオーダー19:30）、日・月曜休み。\n"
+               "お昼のスポットの「だいまる」も、店の公式サイトでは夜17:00〜19:30に開いています（観光協会のページでは昼だけなので、夜は電話で確かめてから）。\n\n"
+               "予約は電話で（KOERU・匠味屋・ちゃいは予約を受けると観光協会のページにあります）。土日の夜は、昼のうちに聞いておくと安心です。\n\n"
                "札幌へ帰る人は、旭川からの特急の時刻を先に乗換案内で確かめておいてください。",
                "Evening trains from Biei to Asahikawa leave at 17:39, 18:05, 18:40, 19:54 and, last, 21:19 (weekdays and Saturdays; 30–40 minutes, ¥680).\n\n"
-               "Open in the evening near the station: Namaste Biei for Indian and Nepalese curry (5 minutes’ walk, 11:00–21:30, last orders 21:00, no closing day) and GIO for wagyu barbecue and hotpot (2 minutes, 16:30–20:00, closed Mondays). Few other places could be confirmed as open in the evening, so on a late day you will have more choice back in Asahikawa.\n\n"
+               "Local places open in the evening near the station:\n"
+               "• KOERU: just outside the station’s back exit, so you can sit until your train. Evenings 17:30–20:00 (last orders), closed Tuesdays. Biei curry udon, plus izakaya-style dishes such as grilled Biei pork, jingisukan (grilled lamb) and grilled fish. Cards accepted.\n"
+               "• Takumiya: a yakiniku (grill-your-own beef) restaurant a minute from the station. Biei’s own wagyu, “Biei Juku Wagyu”, Jersey beef and Biei pork, with Biei rice. 17:00–23:00, closed Wednesdays. Cards and PayPay accepted.\n"
+               "• Chai: the town’s Chinese restaurant, 8 minutes’ walk. Try the Sichuan-style mapo rice bowl, the gomoku ankake fried noodles or the chilli prawns. Evenings 17:30–20:00 (last orders 19:30), closed Sundays and Mondays.\n"
+               "Daimaru, from the lunch stop, also lists evening hours (17:00–19:30) on its own site; the tourism association lists lunch only, so phone first.\n\n"
+               "Bookings are by phone (the tourism association lists KOERU, Takumiya and Chai as taking reservations). On weekend evenings, call during the day.\n\n"
                "Heading back to Sapporo? Check the limited-express times from Asahikawa in a route planner beforehand."),
         gmaps=[gm("JR美瑛駅", "JR Biei Station", 43.59096, 142.461225, "JR美瑛駅")],
-        links=[JR, link("official", "ナマステ 美瑛店", "Namaste Biei", U["namaste"]), link("info", "和牛焼肉・火鍋 GIO（観光協会）", "GIO (Japanese)", U["gio"])],
+        links=[JR, link("official", "KOERU（レストランのメニュー）", "KOERU restaurant menu (Japanese)", U["koeru"]),
+               link("official", "焼肉処 匠味屋", "Takumiya (Japanese)", U["takumi"]),
+               link("info", "ちゃい（観光協会）", "Chai (Japanese)", U["bk_chai"])],
         rows=[row("train", "美瑛→旭川 17:39→18:19、18:05→18:37、18:40→19:13、19:54→20:27、最終21:19→21:47（平日・土曜とも）", "Biei → Asahikawa 17:39→18:19, 18:05→18:37, 18:40→19:13, 19:54→20:27, last 21:19→21:47 (weekdays and Saturdays)"),
-              row("fee", "JR 美瑛→旭川680円", "JR Biei → Asahikawa ¥680")],
-        tip=T("JRは乗換案内で2026年12月3日（木）・5日（土）のダイヤを、店の時間はナマステの公式サイトと美瑛町観光協会のページで確認しました（2026年11月28日）。",
-              "Train times are from a route planner for 3 and 5 December 2026; shop hours from Namaste’s official site and the Biei Tourism Association, checked 28 November 2026.")),
+              row("fee", "JR 美瑛→旭川680円", "JR Biei → Asahikawa ¥680"),
+              row("hours", "夜：KOERU 17:30〜20:00LO（火曜休み）／匠味屋 17:00〜23:00（水曜休み）／ちゃい 17:30〜20:00（LO19:30、日・月曜休み）", "Evenings: KOERU 17:30–20:00 LO (closed Tue) / Takumiya 17:00–23:00 (closed Wed) / Chai 17:30–20:00 (LO 19:30, closed Sun & Mon)")],
+        tip=T("JRは乗換案内で2026年12月3日（木）・5日（土）のダイヤを2026年11月28日に、店の時間と休みはKOERU・匠味屋・だいまるの公式サイトと美瑛町観光協会の店のページで2026年12月6日に確認しました。カードが使えると書いているのはKOERUと匠味屋です。",
+              "Train times from a route planner for 3 and 5 December 2026 (checked 28 November 2026). Restaurant hours and closing days from the websites of KOERU, Takumiya and Daimaru and the Biei Tourism Association’s shop pages, checked 6 December 2026. KOERU and Takumiya state that they take cards.")),
     tomita=dict(
         name=T("ファーム富田（中富良野）", "Farm Tomita (Nakafurano)"), kind=T("花畑", "Flower farm"),
         blurb=T("富良野のラベンダーを広めた農園。斜面いっぱいの花畑と、ラベンダーの製品の店やカフェがあります。",
@@ -649,7 +689,7 @@ for C in (LATE, EARLY, FURANO):
     if C is LATE:
         sections = [{"first": 1, "last": N["eki"], "area": T("旭川→美瑛", "Asahikawa → Biei"), "title": T("9:38の電車で美瑛へ", "The 9:38 train to Biei")},
                     {"first": N["hokusei"], "last": N["seven"], "area": T("美瑛・パッチワークの路", "Biei · Patchwork Road"), "title": T("電動自転車で丘を回る", "The hills by e-bike")},
-                    {"first": N["machi"], "last": N["machi"], "area": T("美瑛・駅前", "Biei · station"), "title": T("石の倉庫の道の駅でお昼", "Lunch at the stone-warehouse roadside station")},
+                    {"first": N["machi"], "last": N["machi"], "area": T("美瑛・駅前", "Biei · station"), "title": T("美瑛カレーうどんでお昼", "Lunch: Biei curry udon")},
                     {"first": N["pond"], "last": N["onsen"], "area": T("白金", "Shirogane"), "title": T("13:45のバスで青い池、滝、温泉", "The 13:45 bus to the pond, the falls and a hot spring")},
                     {"first": N["kaeri"], "last": N["kaeri"], "area": T("美瑛・夜", "Biei · evening"), "title": T("晩ごはんと18:40の電車", "Dinner and the 18:40 train")}]
         hints = [
@@ -662,7 +702,7 @@ for C in (LATE, EARLY, FURANO):
             h("falls", {"none": ns("pond")}, "青い池に寄らない日は、美瑛駅前13:45発のバスでそのまま白金温泉へ（14:11着）。温泉にゆっくり入れます。",
               "Leaving out the pond? Stay on the 13:45 bus to Shirogane Onsen (14:11) and take your time in the bath."),
         ]
-        note = "「雪のない季節（4月下旬〜10月）」。旭川9:38→美瑛10:12。電動自転車で北西の丘→ケンとメリーの木→セブンスターの木→丘のくらでお昼→13:45のバスで青い池→15:07のバスで白金温泉（白ひげの滝・日帰り入浴）→16:32のバスで美瑛→晩ごはん→美瑛18:40発（旭川19:13着）。"
+        note = "「雪のない季節（4月下旬〜10月）」。旭川9:38→美瑛10:12。電動自転車で北西の丘→ケンとメリーの木→セブンスターの木→町でお昼（美瑛カレーうどんなど）→13:45のバスで青い池→15:07のバスで白金温泉（白ひげの滝・日帰り入浴）→16:32のバスで美瑛→晩ごはん→美瑛18:40発（旭川19:13着）。"
     elif C is EARLY:
         sections = [{"first": 1, "last": N["eki"], "area": T("旭川→美瑛", "Asahikawa → Biei"), "title": T("9:38の電車で美瑛へ", "The 9:38 train to Biei")},
                     {"first": N["xmas"], "last": N["machi"], "area": T("美瑛・丘と駅前", "Biei · hills and station"), "title": T("雪の丘の1本の木と、町でお昼", "A lone tree on a snowy hill, then lunch in town")},
@@ -676,7 +716,7 @@ for C in (LATE, EARLY, FURANO):
             h("pond", {"none": ns("onsen")}, "温泉に入らない日は、滝のあと、日帰り入浴のある宿のロビーや食事処が使えるかを聞いてみてください（外で16:32のバスを待つのは寒すぎます）。または美瑛駅前14:45発のバスで来れば、白金温泉15:11着で待つ時間が短くなります。",
               "Not bathing? After the falls, ask whether one of the hotels will let you use its lobby or café; it is too cold to wait outdoors for the 16:32 bus. Or come on the 14:45 bus from Biei Station (Shirogane Onsen 15:11) to shorten the wait."),
         ]
-        note = "「冬（11月〜4月中旬）」。旭川9:38→美瑛10:12。クリスマスツリーライナー10:45〜11:45（12月1日〜2月28日・予約制）→丘のくらでお昼→13:45のバスで白金温泉（白ひげの滝・日帰り入浴）→16:32のバスで青い池のライトアップ→最終18:05のバスで美瑛18:30→美瑛18:40発（旭川19:13着）。"
+        note = "「冬（11月〜4月中旬）」。旭川9:38→美瑛10:12。クリスマスツリーライナー10:45〜11:45（12月1日〜2月28日・予約制）→町でお昼（美瑛カレーうどんなど）→13:45のバスで白金温泉（白ひげの滝・日帰り入浴）→16:32のバスで青い池のライトアップ→最終18:05のバスで美瑛18:30→美瑛18:40発（旭川19:13着）。"
     else:
         auto[str(N["bibaushi"])] = {"any": ns("shikisai")}
         sections = [{"first": 1, "last": N["tomita"], "area": T("旭川→中富良野", "Asahikawa → Nakafurano"), "title": T("9:38の電車でファーム富田へ、園内でお昼", "The 9:38 train to Farm Tomita, lunch on site")},
