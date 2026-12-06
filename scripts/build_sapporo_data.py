@@ -151,6 +151,7 @@ U = dict(
     nakajima="https://www.sapporo-park.or.jp/nakajima/",
     jogai="https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
     jogai_official="https://www.jyogaishijyo.com/", jogai_shops="https://www.jyogaishijyo.com/?page_id=12", jogai_faq="https://www.jyogaishijyo.com/?page_id=22",
+    ippo="https://www.instagram.com/ippoippo_coffee/", ippo_post="https://www.instagram.com/p/DgePskNut5T/",
     jogai_meshiya="https://www.jyogaishijyo.com/?page_id=225", jogai_kikusui="https://www.jyogaishijyo.com/?page_id=239", jogai_umeedo="https://www.jyogaishijyo.com/?page_id=219",
     sun12="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s0012.html",
     sun1="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0001.html",
@@ -296,6 +297,8 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
      "北11条西23丁目1-1、011-644-1350。お食事処は朝7:30より、鮨処は朝10:00より。営業時間 11:00〜14:00（同じページ内で書き方が違う）、水曜休み。日替り定食680円、ほっけ焼定食・刺身定食。松にぎり（生10ヶ）2,000円、水生ちらし1,500円"),
     ("札幌場外市場 公式サイト うめぇ堂・なまらうめぇ堂", U["jogai_umeedo"],
      "北11条西22-1-26 根室かに市場内、011-640-2333。7:00〜16:00、無休。根室の食材の海鮮日替丼（カニの鉄砲汁付）、三色丼など。店頭で選んだカニ・ホタテ・ホッケを焼き物・刺身に"),
+    ("ippo ippo 公式Instagram（プロフィールと2026年12月2日の投稿）", U["ippo_post"],
+     "市場の中の自家焙煎コーヒースタンド。Drip/Cafe Latte/Matcha Latte など。7:30-15:00、木曜休（冬期水曜は7:30-12:00、12月も毎週水曜7:30-12:00＝焙煎のため）。〜9:30 朝コーヒー。年末年始 12/31・1/1・1/2 休み。休みの日はほぼ毎回 takanna_coffee が同じ場所で間借り営業（12/31〜1/2はなし）。所在地 北11条西22丁目1-26（Googleマップ）、ラーメン店とくいちの隣。評判は Google の口コミで確認（2026-12-06）"),
     ("西11丁目 → 二十四軒 昼", q("西11丁目", "二十四軒", "2026/12/08", "12:05"), "平日12:09→12:16、12:16→12:23（7分、250円）。土曜（12/12）は12:08→12:16、12:15→12:23"),
     ("二十四軒 → 西11丁目 昼", q("二十四軒", "西11丁目", "2026/12/08", "13:35"), "平日13:40→13:47、13:47→13:54。土曜は13:39→13:46、13:46→13:53"),
     ("中島公園 → 大通 夕方", q("中島公園", "大通", "2026/12/08", "15:30"), "15:31→15:35、15:38→15:42（4分、210円）。土曜は15:38→15:41"),
@@ -403,6 +406,9 @@ def spots(c):
                  "• Kikusui (diner and sushi counter): set meals at market prices — the daily set at ¥680, grilled hokke or sashimi sets — and, next door, nigiri (ten pieces ¥2,000) and chirashi from ¥1,500. Per the market’s site the diner opens at 7:30 and the sushi counter at 10:00, closing around 14:00; closed Wednesdays (011-644-1350).")
     J_UMEEDO = ("・うめぇ堂：根室の食材を中心にした海鮮丼の店。カニ・キングサーモン・ウニ・イクラをたっぷりのせた日替丼（カニの鉄砲汁つき）がおすすめです。店先で選んだカニやホタテ、ほっけを焼いたり刺身にしたりもしてくれます。7:00〜16:00、無休（011-640-2333）。",
                 "• Umeedo: seafood bowls built on produce from Nemuro. Try the daily bowl piled with crab, king salmon, sea urchin and salmon roe, served with crab miso soup. They will also grill or slice the crab, scallops or hokke you pick at the counter. 7:00–16:00, open every day (011-640-2333).")
+    # 市場の中のコーヒースタンド（2026-12-06 店の公式Instagramで時間と休みを確認。評判は Google の口コミで確認し、ページには数字を書かない）
+    J_IPPO = ("・ippo ippo（イッポ イッポ）：市場の中の小さなコーヒースタンド。豆を自分の店で焙煎していて、好みの味を伝えるとドリップの豆を選んでくれます。カフェラテや抹茶ラテも。ラーメン店「とくいち」の隣にあります。持ち帰りのスタンドで、店の前に椅子が少し置いてあります。7:30〜15:00、木曜休み。冬の水曜は焙煎のため12:00まで（2026年12月も毎週水曜）。12/31〜1/2は休み。9:30までは「朝コーヒー」があります。木曜は、同じ場所で別のコーヒー屋（takanna coffee）が開くことが多いです。",
+              "• ippo ippo: a tiny coffee stand inside the market that roasts its own beans. Tell them how you like your coffee and they will pick a bean for your pour-over; there are café lattes and matcha lattes too. It is next to the ramen shop Tokuichi. Takeaway only, with a few chairs out front. 7:30–15:00, closed Thursdays; in winter it closes at 12:00 on Wednesdays to roast (every Wednesday in December 2026 as well). Closed 31 Dec–2 Jan. There is a “morning coffee” offer until 9:30. On Thursdays another coffee stand, takanna coffee, often opens in the same spot.")
     S_JOGAI = dict(
         id="jogai", name=T("札幌市中央卸売市場 場外市場（じょうがいしじょう）", "Sapporo Central Wholesale Market Curb Market"),
         kind=T("市場・朝ごはん", "Market & breakfast") if E else T("市場・お昼", "Market & lunch"),
@@ -418,6 +424,7 @@ def spots(c):
                if E else
                "資料館から歩いて5分の地下鉄東西線「西11丁目」駅から、二十四軒（にじゅうよんけん）駅まで7分（平日12:09発→12:16着、土曜は12:08発、250円）。7番出口を出て北西へまっすぐ8分ほど歩き、12:25ごろに着きます。\n\n"
                "お昼におすすめの食堂（市場の公式サイトで時間と献立を確かめた店）：\n" + J_KIKUSUI[0] + "\n" + J_UMEEDO[0] + "\n" + J_MESHIYA[0] + "\n\n")
+            + ("朝ごはんのあとのコーヒーは、市場の中のスタンドで：\n" if E else "食べたあとのコーヒーは、市場の中のスタンドで（13:30ごろに市場を出られるように）：\n") + J_IPPO[0] + "\n\n"
             + "食堂のメニューは、ほとんどが日本語だけです（市場の公式サイトのよくある質問）。カードが使える店と使えない店があるので、現金も用意しておきましょう。買った魚は店から国内に送ってもらえます。\n\n"
             + ("食べ終わったら、二十四軒駅から地下鉄で大通へ戻り、南北線に乗り換えて「北12条」へ。北海道大学の正門までは歩いて10分ほどです。"
                if E else
@@ -428,23 +435,27 @@ def spots(c):
                if E else
                "From Nishi 11-chome station on the Tozai line, five minutes’ walk from the Archive Museum, it is seven minutes to Nijuyonken (weekdays 12:09 → 12:16, Saturdays 12:08; ¥250). From Exit 7 walk about eight minutes straight to the north-west and you arrive at about 12:25.\n\n"
                "Diners we recommend for lunch (hours and menus checked on the market’s official site):\n" + J_KIKUSUI[1] + "\n" + J_UMEEDO[1] + "\n" + J_MESHIYA[1] + "\n\n")
+            + ("For coffee after breakfast, there is a stand inside the market:\n" if E else "For coffee after lunch, there is a stand inside the market (leave the market by about 13:30):\n") + J_IPPO[1] + "\n\n"
             + "Menus in the diners are almost all in Japanese only (the market’s own FAQ says so). Some shops take cards and some do not, so carry cash. Shops will ship what you buy anywhere in Japan.\n\n"
             + ("Afterwards, ride the subway from Nijuyonken back to Odori and change to the Namboku line for Kita 12-jo; the university’s main gate is about ten minutes’ walk from there."
                if E else
                "Afterwards walk back to Nijuyonken and take the 13:40 (Saturdays 13:39) to Nishi 11-chome (13:47). The western end of Tanukikoji (7-chome) is about seven minutes’ walk from there.")),
         gmaps=[gm("場外市場", "Curb Market", 43.07033, 141.31750, "札幌市中央卸売市場 場外市場"),
+               gm("ippo ippo（コーヒー）", "ippo ippo (coffee)", 43.07051, 141.32025, "ippo ippo 札幌市中央区北11条西22丁目1-26"),
                gm("地下鉄 二十四軒駅", "Nijuyonken Station", 43.07048, 141.32851, "札幌市営地下鉄 二十四軒駅")],
         links=[link("official", "札幌場外市場 公式サイト", "Sapporo Curb Market official site (Japanese)", U["jogai_official"]),
                link("info", "お店の紹介（食堂の時間と献立）", "Shops (diners’ hours and menus; Japanese)", U["jogai_shops"]),
-               link("info", "場外市場（札幌市の観光サイト）", "Curb Market (Sapporo’s official tourism site)", U["jogai"]), L_SUBWAY],
+               link("info", "場外市場（札幌市の観光サイト）", "Curb Market (Sapporo’s official tourism site)", U["jogai"]),
+               link("info", "ippo ippo（公式Instagram）", "ippo ippo (official Instagram)", U["ippo"]), L_SUBWAY],
         notices=[N_JOGAI_CHECK, N_WINTER],
         rows=[row("hours", "市場は6:00〜17:00、年中無休（15時ごろから閉めはじめる店が多い）", "Market 06:00–17:00, open every day (many shops start closing around 15:00)"),
               row("hours", "食堂：めし屋7:00〜（水曜休み）、菊水7:30〜14:00ごろ（水曜休み）、うめぇ堂7:00〜16:00（無休）", "Diners: Meshiya from 7:00 (closed Wed), Kikusui 7:30 to about 14:00 (closed Wed), Umeedo 7:00–16:00 (open daily)"),
+              row("hours", "コーヒーの ippo ippo：7:30〜15:00、木曜休み（冬の水曜は12:00まで）", "ippo ippo (coffee): 7:30–15:00, closed Thursdays (closes 12:00 on winter Wednesdays)"),
               row("walk", "地下鉄東西線「二十四軒」駅から徒歩約8分", "About 8 minutes’ walk from Nijuyonken Station (Tozai line)")]
              + ([] if E else [row("train", "西11丁目 12:09 → 二十四軒 12:16（平日。土曜は12:08発）。帰りは二十四軒 13:40 → 西11丁目 13:47（土曜は13:39発）。7分・250円", "Nishi 11-chome 12:09 → Nijuyonken 12:16 (weekdays; 12:08 on Saturdays). Back: Nijuyonken 13:40 → Nishi 11-chome 13:47 (13:39 on Saturdays). 7 min, ¥250")])
              + [row("pay", "カードが使えない店があります（めし屋は現金だけの案内）", "Some shops take cash only (Meshiya is listed as cash only)")],
-        tip=T("市場と食堂の時間・献立・値段は場外市場の公式サイト（お店の紹介・よくある質問）、地下鉄の時刻は乗換案内（2026年12月8日・12日のダイヤ）で、2026年12月6日に確認しました。めし屋の閉店時間は案内によって違います。",
-              "Market and diner hours, menus and prices are from the Curb Market’s official site (shop pages and FAQ), and subway times from a route planner for 8 and 12 December 2026, all checked on 6 December 2026. Meshiya’s closing time differs between listings."),
+        tip=T("市場と食堂の時間・献立・値段は場外市場の公式サイト（お店の紹介・よくある質問）、ippo ippo の時間と休みは店の公式Instagram、地下鉄の時刻は乗換案内（2026年12月8日・12日のダイヤ）で、2026年12月6日に確認しました。めし屋の閉店時間は案内によって違います。",
+              "Market and diner hours, menus and prices are from the Curb Market’s official site (shop pages and FAQ), ippo ippo’s hours from its official Instagram, and subway times from a route planner for 8 and 12 December 2026, all checked on 6 December 2026. Meshiya’s closing time differs between listings."),
         time=(VIS, "7:30〜8:40（朝ごはん）", "7:30–8:40 (breakfast)") if E else (VIS, "12:25〜13:30（お昼）", "12:25–13:30 (lunch)"),
         verified=True, photos=W("jogai"))
     S_HOKUDAI = dict(
