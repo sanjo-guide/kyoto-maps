@@ -221,9 +221,51 @@
    "checked": "2026-11-29"
   },
   {
-   "what": "札幌市中央卸売市場 場外市場（札幌市の観光サイト。市場の公式サイトは見つからなかった）",
+   "what": "札幌市中央卸売市場 場外市場（札幌市の観光サイト）",
    "url": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
    "saw": "営業時間 6:00〜15:00、大型店舗は6:00〜17:00。無休。鮮魚店・青果店・乾物店など約60店舗。問い合わせは場外市場商店街振興組合 011-621-7044",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト よくある質問",
+   "url": "https://www.jyogaishijyo.com/?page_id=22",
+   "saw": "お店は早朝6時から17時まで、15時以降徐々に閉めはじめる。年中無休（営業時間・休日は各店舗により異なる）。カード払いできる店とできない店がある。メニューは日本語のお店がほとんど。食堂は15時くらいで閉じるところが多い。即日配送で全国へ（2026-12-06確認）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト 定食めし屋",
+   "url": "https://www.jyogaishijyo.com/?page_id=225",
+   "saw": "北11条西22丁目1-26、011-615-5354。7:00〜15:00、水曜休み。海鮮四品丼（7:00〜11:00）2,000円、海鮮丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。食べログ（2026/04更新）では7:00〜13:00・カード等不可・12席",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト 鮨処菊水＆お食事菊水食堂",
+   "url": "https://www.jyogaishijyo.com/?page_id=239",
+   "saw": "北11条西23丁目1-1、011-644-1350。お食事処は朝7:30より、鮨処は朝10:00より。営業時間 11:00〜14:00（同じページ内で書き方が違う）、水曜休み。日替り定食680円、ほっけ焼定食・刺身定食。松にぎり（生10ヶ）2,000円、水生ちらし1,500円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト うめぇ堂・なまらうめぇ堂",
+   "url": "https://www.jyogaishijyo.com/?page_id=219",
+   "saw": "北11条西22-1-26 根室かに市場内、011-640-2333。7:00〜16:00、無休。根室の食材の海鮮日替丼（カニの鉄砲汁付）、三色丼など。店頭で選んだカニ・ホタテ・ホッケを焼き物・刺身に",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "西11丁目 → 二十四軒 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%BB%92&y=2026&m=12&d=08&hh=12&m1=0&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E8%A5%BF11%E4%B8%81%E7%9B%AE",
+   "saw": "平日12:09→12:16、12:16→12:23（7分、250円）。土曜（12/12）は12:08→12:16、12:15→12:23",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "二十四軒 → 西11丁目 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E8%A5%BF11%E4%B8%81%E7%9B%AE&y=2026&m=12&d=08&hh=13&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%BB%92",
+   "saw": "平日13:40→13:47、13:47→13:54。土曜は13:39→13:46、13:46→13:53",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中島公園 → 大通 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=08&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "saw": "15:31→15:35、15:38→15:42（4分、210円）。土曜は15:38→15:41",
    "checked": "2026-11-29"
   },
   {
@@ -509,8 +551,8 @@
     "en": "Market & breakfast"
    },
    "blurb": {
-    "ja": "朝6時から。海鮮丼で1日を始める場所。",
-    "en": "Open from 06:00: a seafood bowl to start the day."
+    "ja": "朝6時から。市場の食堂で海鮮丼の朝ごはん。",
+    "en": "Open from 06:00: a seafood bowl at a market diner to start the day."
    },
    "caution": {
     "ja": "昼すぎに閉める店があります",
@@ -519,8 +561,8 @@
    "lat": 43.07033,
    "lng": 141.3175,
    "text": {
-    "ja": "札幌市中央卸売市場 場外市場（じょうがいしじょう）\n\n札幌市中央卸売市場のすぐ横にある、鮮魚店・青果店・乾物店など約60店の市場です。朝6時から開いていて、カニ・ウニ・イクラ・ホタテが氷の上に並びます。市場の中と周りには食堂があり、朝から海鮮丼を出す店が多いです。\n\n二十四軒（にじゅうよんけん）駅の7番出口から歩いて8分ほど。地下鉄の出口を出て、北西へまっすぐです。\n\n買った魚を送ってもらうこともできます。店によって時間が違い、昼すぎに閉める店もあるので、朝のうちに行くのが確実です。食堂は8時前から開いている店が多く、7:30に着けば席が選べます。\n\n食べ終わったら、二十四軒駅から地下鉄で大通へ戻り、南北線に乗り換えて「北12条」へ。北海道大学の正門までは歩いて10分ほどです。\n\nおすすめ訪問時間：7:30〜8:40（朝ごはん）",
-    "en": "Sapporo Central Wholesale Market Curb Market\n\nAbout sixty shops — fishmongers, greengrocers, dried-goods sellers — alongside Sapporo’s central wholesale market. It opens at 06:00, with crab, sea urchin, salmon roe and scallops laid out on ice, and the restaurants in and around it serve seafood rice bowls from early morning.\n\nIt is about an eight-minute walk from Exit 7 of Nijuyonken subway station: out of the exit and straight to the north-west.\n\nShops will ship what you buy. Hours vary and some close in the early afternoon, so the morning is the safe time. Most of the restaurants open before 08:00; arrive at 07:30 and you can pick your table.\n\nAfterwards, ride the subway from Nijuyonken back to Odori and change to the Namboku line for Kita 12-jo; the university’s main gate is about ten minutes’ walk from there.\n\nRecommended visit time: 7:30–8:40 (breakfast)"
+    "ja": "札幌市中央卸売市場 場外市場（じょうがいしじょう）\n\n札幌市中央卸売市場のすぐ隣に、鮮魚・青果・乾物などの店が約60軒並ぶ市場です。どの店も隣の市場から毎日仕入れていて、カニ・ウニ・イクラ・ホタテが氷の上に並びます。観光客だけでなく地元の人も買いに来る市場で、市場の中に食堂がいくつもあります。年中無休で、朝6時から17時まで（15時ごろから少しずつ閉まります）。\n\n二十四軒（にじゅうよんけん）駅の7番出口から歩いて8分ほど。地下鉄の出口を出て、北西へまっすぐです。食堂は朝7時ごろから開く店が多く、7:30に着けば席が選べます。\n\n朝ごはんにおすすめの食堂（市場の公式サイトで時間と献立を確かめた店）：\n・定食めし屋：道産・国産の食材にこだわる、12席の小さな食堂。海鮮丼2,000円、朝7:00〜11:00だけの海鮮四品丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。水曜休み。閉店は市場の公式サイトでは15:00、ほかの案内では13:00とあるので、昼に行くなら電話で（011-615-5354）。カードは使えないという案内があります。\n・お食事処 菊水・鮨処 菊水：日替り定食680円、ほっけ焼定食、刺身定食など、市場の食堂らしい手ごろな定食がそろいます。となりの鮨処では握り（松10貫2,000円）やちらし（1,500円から）も。公式サイトの案内では、お食事処は朝7:30から、鮨処は10:00から、閉店は14:00ごろ。水曜休み（電話 011-644-1350）。\n・うめぇ堂：根室の食材を中心にした海鮮丼の店。カニ・キングサーモン・ウニ・イクラをたっぷりのせた日替丼（カニの鉄砲汁つき）がおすすめです。店先で選んだカニやホタテ、ほっけを焼いたり刺身にしたりもしてくれます。7:00〜16:00、無休（011-640-2333）。\n\n食堂のメニューは、ほとんどが日本語だけです（市場の公式サイトのよくある質問）。カードが使える店と使えない店があるので、現金も用意しておきましょう。買った魚は店から国内に送ってもらえます。\n\n食べ終わったら、二十四軒駅から地下鉄で大通へ戻り、南北線に乗り換えて「北12条」へ。北海道大学の正門までは歩いて10分ほどです。\n\nおすすめ訪問時間：7:30〜8:40（朝ごはん）",
+    "en": "Sapporo Central Wholesale Market Curb Market\n\nAbout sixty shops — fishmongers, greengrocers, dried-goods sellers — right next to Sapporo’s central wholesale market, which stocks them fresh every day: crab, sea urchin, salmon roe and scallops laid out on ice. Locals shop here as well as visitors, and there are several diners inside the market. It is open every day, 06:00–17:00 (shops start closing from about 15:00).\n\nIt is about an eight-minute walk from Exit 7 of Nijuyonken subway station: out of the exit and straight to the north-west. Most diners open around 07:00; arrive at 07:30 and you can pick your table.\n\nDiners we recommend for breakfast (hours and menus checked on the market’s official site):\n• Teishoku Meshiya: a tiny 12-seat diner that sticks to Hokkaido and Japanese ingredients. Seafood bowl ¥2,000, a four-topping seafood bowl served only 7:00–11:00 (¥2,000), herb-fed pork bowl set ¥1,100, salt ramen ¥900. Closed Wednesdays. The market’s site says it closes at 15:00, other listings say 13:00, so phone ahead for a midday visit (011-615-5354). It is listed as not taking cards.\n• Kikusui (diner and sushi counter): set meals at market prices — the daily set at ¥680, grilled hokke or sashimi sets — and, next door, nigiri (ten pieces ¥2,000) and chirashi from ¥1,500. Per the market’s site the diner opens at 7:30 and the sushi counter at 10:00, closing around 14:00; closed Wednesdays (011-644-1350).\n• Umeedo: seafood bowls built on produce from Nemuro. Try the daily bowl piled with crab, king salmon, sea urchin and salmon roe, served with crab miso soup. They will also grill or slice the crab, scallops or hokke you pick at the counter. 7:00–16:00, open every day (011-640-2333).\n\nMenus in the diners are almost all in Japanese only (the market’s own FAQ says so). Some shops take cards and some do not, so carry cash. Shops will ship what you buy anywhere in Japan.\n\nAfterwards, ride the subway from Nijuyonken back to Odori and change to the Namboku line for Kita 12-jo; the university’s main gate is about ten minutes’ walk from there.\n\nRecommended visit time: 7:30–8:40 (breakfast)"
    },
    "gmaps": [
     {
@@ -543,6 +585,28 @@
     }
    ],
    "links": [
+    {
+     "kind": "official",
+     "label": {
+      "ja": "札幌場外市場 公式サイト",
+      "en": "Sapporo Curb Market official site (Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jyogaishijyo.com/",
+      "en": "https://www.jyogaishijyo.com/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "お店の紹介（食堂の時間と献立）",
+      "en": "Shops (diners’ hours and menus; Japanese)"
+     },
+     "url": {
+      "ja": "https://www.jyogaishijyo.com/?page_id=12",
+      "en": "https://www.jyogaishijyo.com/?page_id=12"
+     }
+    },
     {
      "kind": "info",
      "label": {
@@ -573,12 +637,12 @@
       "en": "Opening hours vary from shop to shop"
      },
      "text": {
-      "ja": "場外市場には公式のホームページがなく、札幌市の観光サイトには6:00〜15:00（大型店は6:00〜17:00）・無休と出ています。店によって時間が違い、昼すぎに閉める店もあります。朝のうちに行くのが確実です。",
-      "en": "The Curb Market has no official website; the city’s tourism site gives 6:00–15:00 (larger shops 6:00–17:00) and says it is open every day. Individual shops differ and some close early in the afternoon, so the morning is the safe time to go."
+      "ja": "市場の公式サイトでは、6:00〜17:00・年中無休で、15時ごろから少しずつ閉まります。食堂の時間は店ごとに違い、14時ごろに閉める店もあります。お昼は13時半ごろまでに入るのが確実です。",
+      "en": "Per the market’s official site it is open 06:00–17:00 every day and starts closing from about 15:00. Each diner keeps its own hours and some close around 14:00, so for lunch get in by about 13:30."
      },
      "from": null,
      "to": null,
-     "url": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/"
+     "url": "https://www.jyogaishijyo.com/?page_id=22"
     },
     {
      "head": {
@@ -598,8 +662,17 @@
      {
       "kind": "hours",
       "text": {
-       "ja": "6:00〜15:00（大型店は6:00〜17:00）、無休。店によって違います",
-       "en": "6:00–15:00 (larger shops to 17:00), open every day; hours vary by shop"
+       "ja": "市場は6:00〜17:00、年中無休（15時ごろから閉めはじめる店が多い）",
+       "en": "Market 06:00–17:00, open every day (many shops start closing around 15:00)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "hours",
+      "text": {
+       "ja": "食堂：めし屋7:00〜（水曜休み）、菊水7:30〜14:00ごろ（水曜休み）、うめぇ堂7:00〜16:00（無休）",
+       "en": "Diners: Meshiya from 7:00 (closed Wed), Kikusui 7:30 to about 14:00 (closed Wed), Umeedo 7:00–16:00 (open daily)"
       },
       "until": null,
       "from": null
@@ -616,8 +689,8 @@
      {
       "kind": "pay",
       "text": {
-       "ja": "現金だけの店があります",
-       "en": "Some shops take cash only"
+       "ja": "カードが使えない店があります（めし屋は現金だけの案内）",
+       "en": "Some shops take cash only (Meshiya is listed as cash only)"
       },
       "until": null,
       "from": null
@@ -625,11 +698,10 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "場外市場には公式のホームページがなく、時間は札幌市の観光サイトの情報です（要確認）。値段は店によって違います。",
-     "en": "The market has no official website, so the hours come from the city’s tourism site and should be checked. Prices vary by shop."
+     "ja": "市場と食堂の時間・献立・値段は場外市場の公式サイト（お店の紹介・よくある質問）、地下鉄の時刻は乗換案内（2026年12月8日・12日のダイヤ）で、2026年12月6日に確認しました。めし屋の閉店時間は案内によって違います。",
+     "en": "Market and diner hours, menus and prices are from the Curb Market’s official site (shop pages and FAQ), and subway times from a route planner for 8 and 12 December 2026, all checked on 6 December 2026. Meshiya’s closing time differs between listings."
     },
-    "checked": "2026-11-29",
-    "verified": false
+    "checked": "2026-11-29"
    },
    "photos": [
     {

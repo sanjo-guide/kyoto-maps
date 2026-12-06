@@ -1,7 +1,7 @@
 {
  "id": "sapporo",
  "course": "late",
- "_note": "札幌の街なかで1日（sapporo/ のページ専用。形は eizan-line.json と同じ）。9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→二条市場でお昼→狸小路→中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。写真は Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）と、オーナーの写真（<id>-<番号>.jpg、2026-12-05 から）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_data.py で作る（直接直さない）。",
+ "_note": "札幌の街なかで1日（sapporo/ のページ専用。形は eizan-line.json と同じ）。9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→（地下鉄）場外市場でお昼→狸小路→中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。2026-12-06 にお昼を二条市場から場外市場に替えた（二条市場は狸小路の中で案内）。写真は Wikimedia Commons（一覧は scripts/sapporo_web_photos.json）と、オーナーの写真（<id>-<番号>.jpg、2026-12-05 から）。info.checked と sources.checked は確認した日、sources.saw はそのページで見た内容、info.verified=false は公式サイトで確認できなかった情報がある（要確認）。このファイルは scripts/build_sapporo_data.py で作る（直接直さない）。",
  "sections": [
   {
    "first": 1,
@@ -23,8 +23,8 @@
     "en": "Lunch & afternoon"
    },
    "title": {
-    "ja": "二条市場で海鮮、狸小路、中島公園と豊平館",
-    "en": "Seafood at Nijo Market, Tanukikoji, Nakajima Park and Hoheikan"
+    "ja": "場外市場の食堂でお昼、狸小路、中島公園と豊平館",
+    "en": "Lunch at a Curb Market diner, Tanukikoji, Nakajima Park and Hoheikan"
    }
   },
   {
@@ -83,8 +83,8 @@
      ]
     },
     "text": {
-     "ja": "北大を入れる日は、9:15に出て北大の正門へ（札幌駅北口から徒歩10分）。ポプラ並木と総合博物館（10:00開館・月曜休館）を見て、赤れんが庁舎は11:10ごろ。時計台の10:30の巻き上げ実演には間に合いません。資料館を外すと、二条市場のお昼が12:45ごろになります。",
-     "en": "With the university, leave at 9:15 for its main gate (10 minutes from the station’s north exit). See the poplar avenue and the museum (opens 10:00, closed Mondays) and reach the Red Brick Office at about 11:10 — too late for the Clock Tower’s 10:30 winding. Drop the Archive Museum and lunch at Nijo Market falls at about 12:45."
+     "ja": "北大を入れる日は、9:15に出て北大の正門へ（札幌駅北口から徒歩10分）。ポプラ並木と総合博物館（10:00開館・月曜休館）を見て、赤れんが庁舎は11:10ごろ。時計台の10:30の巻き上げ実演には間に合いません。資料館を外して、時計台のあと大通駅から地下鉄東西線で二十四軒へ行けば、場外市場のお昼は12:45ごろです。",
+     "en": "With the university, leave at 9:15 for its main gate (10 minutes from the station’s north exit). See the poplar avenue and the museum (opens 10:00, closed Mondays) and reach the Red Brick Office at about 11:10 — too late for the Clock Tower’s 10:30 winding. Drop the Archive Museum and take the Tozai line from Odori to Nijuyonken after the Clock Tower, and lunch at the Curb Market is at about 12:45."
     }
    },
    {
@@ -98,8 +98,8 @@
      ]
     },
     "text": {
-     "ja": "北大と資料館の両方を入れると、二条市場のお昼が13:40ごろ、中島公園が15:20ごろになって、テレビ塔の日の入り（12月は16時ごろ）がぎりぎりです。どちらか1つにするのがおすすめです。",
-     "en": "With both the university and the Archive Museum, lunch slips to about 13:40 and Nakajima Park to about 15:20, which leaves the TV Tower sunset (around 16:00 in December) very tight. Choose one of the two."
+     "ja": "北大と資料館の両方を入れると、場外市場に着くのが13:30ごろになり、食堂が閉まりはじめる時間にかかります。どちらか1つにするのがおすすめです。",
+     "en": "With both the university and the Archive Museum you reach the Curb Market at about 13:30, just as the diners start closing. Choose one of the two."
     }
    },
    {
@@ -110,8 +110,20 @@
      ]
     },
     "text": {
-     "ja": "資料館に寄らない日は、時計台のあと大通公園を東へ歩いて、二条市場に11:45ごろ。12時台の行列の前に入れます。午後は狸小路と中島公園をゆっくり回れます。",
-     "en": "Without the Archive Museum, walk east from the Clock Tower and reach Nijo Market at about 11:45, ahead of the noon queues. The afternoon in Tanukikoji and Nakajima Park can then be taken slowly."
+     "ja": "資料館に寄らない日は、時計台のあと大通駅から地下鉄東西線で二十四軒へ（約10分）。場外市場に11:30ごろ着いて、12時台の混む前にお昼にできます。午後は狸小路と中島公園をゆっくり回れます。",
+     "en": "Without the Archive Museum, take the Tozai line from Odori to Nijuyonken after the Clock Tower (about 10 minutes). You reach the Curb Market at about 11:30, ahead of the noon crowd, and can take the afternoon in Tanukikoji and Nakajima Park slowly."
+    }
+   },
+   {
+    "spot": 6,
+    "rule": {
+     "none": [
+      6
+     ]
+    },
+    "text": {
+     "ja": "場外市場に行かない日は、資料館のあと西11丁目から地下鉄東西線で2駅の「バスセンター前」へ。街なかの二条市場（だいたい7時〜17時）で海鮮丼のお昼にして、狸小路を東から西へ歩けます。",
+     "en": "Without the Curb Market, ride the Tozai line two stops from Nishi 11-chome to Bus Center-mae after the Archive Museum, have a seafood-bowl lunch at Nijo Market in the city centre (roughly 07:00–17:00), and walk Tanukikoji from east to west."
     }
    },
    {
@@ -122,8 +134,8 @@
      ]
     },
     "text": {
-     "ja": "中島公園に行かない日は、午後に1時間ほど空きます。赤れんが庁舎の八角塔観覧（1,200円）に戻るか、狸小路の西の端まで歩いて、16時前にテレビ塔へ。",
-     "en": "Without Nakajima Park you gain about an hour in the afternoon: go back for the Red Brick Office’s tower tour (¥1,200), or walk Tanukikoji to its western end, and be at the TV Tower before 16:00."
+     "ja": "中島公園に行かない日は、午後に1時間ほど空きます。赤れんが庁舎の八角塔観覧（1,200円）に戻るか、二条市場をゆっくり見て、16時前にテレビ塔へ。",
+     "en": "Without Nakajima Park you gain about an hour in the afternoon: go back for the Red Brick Office’s tower tour (¥1,200), or take your time in Nijo Market, and be at the TV Tower before 16:00."
     }
    },
    {
@@ -233,9 +245,51 @@
    "checked": "2026-11-29"
   },
   {
-   "what": "札幌市中央卸売市場 場外市場（札幌市の観光サイト。市場の公式サイトは見つからなかった）",
+   "what": "札幌市中央卸売市場 場外市場（札幌市の観光サイト）",
    "url": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
    "saw": "営業時間 6:00〜15:00、大型店舗は6:00〜17:00。無休。鮮魚店・青果店・乾物店など約60店舗。問い合わせは場外市場商店街振興組合 011-621-7044",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト よくある質問",
+   "url": "https://www.jyogaishijyo.com/?page_id=22",
+   "saw": "お店は早朝6時から17時まで、15時以降徐々に閉めはじめる。年中無休（営業時間・休日は各店舗により異なる）。カード払いできる店とできない店がある。メニューは日本語のお店がほとんど。食堂は15時くらいで閉じるところが多い。即日配送で全国へ（2026-12-06確認）",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト 定食めし屋",
+   "url": "https://www.jyogaishijyo.com/?page_id=225",
+   "saw": "北11条西22丁目1-26、011-615-5354。7:00〜15:00、水曜休み。海鮮四品丼（7:00〜11:00）2,000円、海鮮丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。食べログ（2026/04更新）では7:00〜13:00・カード等不可・12席",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト 鮨処菊水＆お食事菊水食堂",
+   "url": "https://www.jyogaishijyo.com/?page_id=239",
+   "saw": "北11条西23丁目1-1、011-644-1350。お食事処は朝7:30より、鮨処は朝10:00より。営業時間 11:00〜14:00（同じページ内で書き方が違う）、水曜休み。日替り定食680円、ほっけ焼定食・刺身定食。松にぎり（生10ヶ）2,000円、水生ちらし1,500円",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "札幌場外市場 公式サイト うめぇ堂・なまらうめぇ堂",
+   "url": "https://www.jyogaishijyo.com/?page_id=219",
+   "saw": "北11条西22-1-26 根室かに市場内、011-640-2333。7:00〜16:00、無休。根室の食材の海鮮日替丼（カニの鉄砲汁付）、三色丼など。店頭で選んだカニ・ホタテ・ホッケを焼き物・刺身に",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "西11丁目 → 二十四軒 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%BB%92&y=2026&m=12&d=08&hh=12&m1=0&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E8%A5%BF11%E4%B8%81%E7%9B%AE",
+   "saw": "平日12:09→12:16、12:16→12:23（7分、250円）。土曜（12/12）は12:08→12:16、12:15→12:23",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "二十四軒 → 西11丁目 昼",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E8%A5%BF11%E4%B8%81%E7%9B%AE&y=2026&m=12&d=08&hh=13&m1=3&m2=5&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%BB%92",
+   "saw": "平日13:40→13:47、13:47→13:54。土曜は13:39→13:46、13:46→13:53",
+   "checked": "2026-11-29"
+  },
+  {
+   "what": "中島公園 → 大通 夕方",
+   "url": "https://transit.yahoo.co.jp/search/result?to=%E5%A4%A7%E9%80%9A&y=2026&m=12&d=08&hh=15&m1=3&m2=0&type=1&ticket=ic&expkind=1&shin=1&ex=1&lb=1&al=0&hb=1&sr=0&s=0&userpass=0&ws=3&from=%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "saw": "15:31→15:35、15:38→15:42（4分、210円）。土曜は15:38→15:41",
    "checked": "2026-11-29"
   },
   {
@@ -1108,8 +1162,8 @@
    "lat": 43.05853,
    "lng": 141.33747,
    "text": {
-    "ja": "札幌市資料館（旧札幌控訴院）\n\n大通公園を西の端（西13丁目）まで歩いた先に建つ、1926年の軟石の建物です。もとは控訴院（いまの高等裁判所）で、国の重要文化財。中に当時の刑事法廷がそのまま残っていて、無料で見られます。法服を貸し出していて、着て座ることもできます。\n\n開館は9:00〜19:00、入館無料、月曜休館（祝日のときは翌平日）。年末年始は12月29日〜1月3日が休みです。\n\n時計台から大通公園に出て、公園の中を西へ20分ほど。噴水、花壇（夏）、雪像の会場（2月）と、丁目ごとに景色が変わります。冬は除雪された真ん中の道を歩きます。\n\n帰りは地下鉄東西線「西11丁目」駅から「バスセンター前」駅まで2駅（210円）。二条市場は駅から歩いて5分ほどです。\n\nおすすめ訪問時間：11:25〜12:05",
-    "en": "Sapporo City Archive Museum (the former Court of Appeals)\n\nAt the far west end of Odori Park (Nishi 13-chome) stands this 1926 building of local soft stone. It was the Court of Appeals — today’s High Court — and is an Important Cultural Property. The old criminal courtroom survives inside and can be seen free of charge; judges’ robes are lent out, and you may sit in them.\n\nOpen 9:00–19:00, free, closed on Mondays (the next weekday if Monday is a public holiday) and from 29 December to 3 January.\n\nFrom the Clock Tower, step into Odori Park and walk about twenty minutes west through it: fountains, flower beds in summer and the snow sculpture site in February change from block to block. In winter keep to the cleared path down the middle.\n\nFor the way back, ride the Tozai line two stops from Nishi 11-chome to Bus Center-mae (¥210); Nijo Market is about five minutes’ walk from there.\n\nRecommended visit time: 11:25–12:05"
+    "ja": "札幌市資料館（旧札幌控訴院）\n\n大通公園を西の端（西13丁目）まで歩いた先に建つ、1926年の軟石の建物です。もとは控訴院（いまの高等裁判所）で、国の重要文化財。中に当時の刑事法廷がそのまま残っていて、無料で見られます。法服を貸し出していて、着て座ることもできます。\n\n開館は9:00〜19:00、入館無料、月曜休館（祝日のときは翌平日）。年末年始は12月29日〜1月3日が休みです。\n\n時計台から大通公園に出て、公園の中を西へ20分ほど。噴水、花壇（夏）、雪像の会場（2月）と、丁目ごとに景色が変わります。冬は除雪された真ん中の道を歩きます。\n\nお昼は場外市場へ。資料館から歩いて5分の地下鉄東西線「西11丁目」駅から、二十四軒駅まで7分です（12:09発。土曜は12:08発）。\n\nおすすめ訪問時間：11:25〜12:00",
+    "en": "Sapporo City Archive Museum (the former Court of Appeals)\n\nAt the far west end of Odori Park (Nishi 13-chome) stands this 1926 building of local soft stone. It was the Court of Appeals — today’s High Court — and is an Important Cultural Property. The old criminal courtroom survives inside and can be seen free of charge; judges’ robes are lent out, and you may sit in them.\n\nOpen 9:00–19:00, free, closed on Mondays (the next weekday if Monday is a public holiday) and from 29 December to 3 January.\n\nFrom the Clock Tower, step into Odori Park and walk about twenty minutes west through it: fountains, flower beds in summer and the snow sculpture site in February change from block to block. In winter keep to the cleared path down the middle.\n\nLunch is at the Curb Market: from Nishi 11-chome on the Tozai line, five minutes’ walk away, it is seven minutes to Nijuyonken (12:09; 12:08 on Saturdays).\n\nRecommended visit time: 11:25–12:00"
    },
    "gmaps": [
     {
@@ -1199,8 +1253,8 @@
      {
       "kind": "train",
       "text": {
-       "ja": "西11丁目 → バスセンター前（地下鉄東西線、2駅・210円）",
-       "en": "Nishi 11-chome → Bus Center-mae (Tozai line, two stops, ¥210)"
+       "ja": "西11丁目 12:09 → 二十四軒 12:16（地下鉄東西線、7分・250円。土曜は12:08発）",
+       "en": "Nishi 11-chome 12:09 → Nijuyonken 12:16 (Tozai line, 7 min, ¥250; 12:08 on Saturdays)"
       },
       "until": null,
       "from": null
@@ -1250,65 +1304,109 @@
   },
   {
    "no": 6,
-   "id": "nijo",
+   "id": "jogai",
    "name": {
-    "ja": "二条市場（にじょういちば）",
-    "en": "Nijo Market"
+    "ja": "札幌市中央卸売市場 場外市場（じょうがいしじょう）",
+    "en": "Sapporo Central Wholesale Market Curb Market"
    },
    "kind": {
     "ja": "市場・お昼",
     "en": "Market & lunch"
    },
    "blurb": {
-    "ja": "街なかで海鮮丼のお昼。狸小路から徒歩1分。",
-    "en": "A seafood-bowl lunch in the centre of town, a minute from Tanukikoji."
+    "ja": "お昼は市場の食堂で。隣の中央卸売市場から仕入れる店が約60軒。",
+    "en": "Lunch at a market diner, among some sixty stalls stocked from the wholesale market next door."
    },
    "caution": {
-    "ja": "店によって時間が違います（だいたい7時〜17時）",
-    "en": "Hours vary by shop (roughly 07:00–17:00)"
+    "ja": "食堂は14〜15時ごろから閉まりはじめます",
+    "en": "The diners start closing around 14:00–15:00"
    },
-   "lat": 43.05694,
-   "lng": 141.35736,
+   "lat": 43.07033,
+   "lng": 141.3175,
    "text": {
-    "ja": "二条市場（にじょういちば）\n\n創成川の東側、南3条東1〜2丁目のアーケードに並ぶ市場です。明治のはじめ、石狩浜の漁師が石狩川をさかのぼってこのあたりで魚を売ったのが始まりといわれ、125年以上「札幌市民の台所」と呼ばれてきました。\n\nカニ・ウニ・イクラ・ホタテが氷の上に並び、その場で食べられる店と、海鮮丼の食堂、土産物店が軒を連ねています。公式の店舗情報では、営業時間は店によって違い、だいたい朝7時ごろから夜17時ごろまで、年中無休です。\n\n大通公園からは歩いて10分ほど、狸小路商店街の1丁目からは徒歩1分。地下鉄なら「バスセンター前」駅が近いです。\n\nお昼は12時台が混みます。少し待つのがいやなら、資料館を外して11:45に着く回り方もあります（下の「あなたのルートでは」）。値段は店によって違い、現金だけの店もあります。\n\nおすすめ訪問時間：12:20〜13:20（お昼）",
-    "en": "Nijo Market\n\nA market under an arcade on the east side of Sosei River, at Minami 3-jo Higashi 1–2 chome. The story goes that fishermen from the Ishikari coast came up the river in early Meiji times and sold their catch here; for more than 125 years it has been called “Sapporo’s kitchen”.\n\nCrab, sea urchin, salmon roe and scallops lie on the ice, with stalls that will serve them on the spot, restaurants doing seafood rice bowls, and souvenir shops. The market’s own shop listing says hours vary by shop, roughly 07:00 to 17:00, open every day.\n\nIt is about ten minutes’ walk from Odori Park and one minute from 1-chome of the Tanukikoji arcade; the nearest subway station is Bus Center-mae.\n\nNoon is the busy hour. If you would rather not queue, drop the Archive Museum and arrive at about 11:45 (see “On your route” below). Prices differ from shop to shop, and some take cash only.\n\nRecommended visit time: 12:20–13:20 (lunch)"
+    "ja": "札幌市中央卸売市場 場外市場（じょうがいしじょう）\n\n札幌市中央卸売市場のすぐ隣に、鮮魚・青果・乾物などの店が約60軒並ぶ市場です。どの店も隣の市場から毎日仕入れていて、カニ・ウニ・イクラ・ホタテが氷の上に並びます。観光客だけでなく地元の人も買いに来る市場で、市場の中に食堂がいくつもあります。年中無休で、朝6時から17時まで（15時ごろから少しずつ閉まります）。\n\n資料館から歩いて5分の地下鉄東西線「西11丁目」駅から、二十四軒（にじゅうよんけん）駅まで7分（平日12:09発→12:16着、土曜は12:08発、250円）。7番出口を出て北西へまっすぐ8分ほど歩き、12:25ごろに着きます。\n\nお昼におすすめの食堂（市場の公式サイトで時間と献立を確かめた店）：\n・お食事処 菊水・鮨処 菊水：日替り定食680円、ほっけ焼定食、刺身定食など、市場の食堂らしい手ごろな定食がそろいます。となりの鮨処では握り（松10貫2,000円）やちらし（1,500円から）も。公式サイトの案内では、お食事処は朝7:30から、鮨処は10:00から、閉店は14:00ごろ。水曜休み（電話 011-644-1350）。\n・うめぇ堂：根室の食材を中心にした海鮮丼の店。カニ・キングサーモン・ウニ・イクラをたっぷりのせた日替丼（カニの鉄砲汁つき）がおすすめです。店先で選んだカニやホタテ、ほっけを焼いたり刺身にしたりもしてくれます。7:00〜16:00、無休（011-640-2333）。\n・定食めし屋：道産・国産の食材にこだわる、12席の小さな食堂。海鮮丼2,000円、朝7:00〜11:00だけの海鮮四品丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。水曜休み。閉店は市場の公式サイトでは15:00、ほかの案内では13:00とあるので、昼に行くなら電話で（011-615-5354）。カードは使えないという案内があります。\n\n食堂のメニューは、ほとんどが日本語だけです（市場の公式サイトのよくある質問）。カードが使える店と使えない店があるので、現金も用意しておきましょう。買った魚は店から国内に送ってもらえます。\n\n食べ終わったら二十四軒駅へ戻り、13:40発（土曜は13:39発）で西11丁目へ（13:47着）。狸小路の西の端（7丁目）まで歩いて7分ほどです。\n\nおすすめ訪問時間：12:25〜13:30（お昼）",
+    "en": "Sapporo Central Wholesale Market Curb Market\n\nAbout sixty shops — fishmongers, greengrocers, dried-goods sellers — right next to Sapporo’s central wholesale market, which stocks them fresh every day: crab, sea urchin, salmon roe and scallops laid out on ice. Locals shop here as well as visitors, and there are several diners inside the market. It is open every day, 06:00–17:00 (shops start closing from about 15:00).\n\nFrom Nishi 11-chome station on the Tozai line, five minutes’ walk from the Archive Museum, it is seven minutes to Nijuyonken (weekdays 12:09 → 12:16, Saturdays 12:08; ¥250). From Exit 7 walk about eight minutes straight to the north-west and you arrive at about 12:25.\n\nDiners we recommend for lunch (hours and menus checked on the market’s official site):\n• Kikusui (diner and sushi counter): set meals at market prices — the daily set at ¥680, grilled hokke or sashimi sets — and, next door, nigiri (ten pieces ¥2,000) and chirashi from ¥1,500. Per the market’s site the diner opens at 7:30 and the sushi counter at 10:00, closing around 14:00; closed Wednesdays (011-644-1350).\n• Umeedo: seafood bowls built on produce from Nemuro. Try the daily bowl piled with crab, king salmon, sea urchin and salmon roe, served with crab miso soup. They will also grill or slice the crab, scallops or hokke you pick at the counter. 7:00–16:00, open every day (011-640-2333).\n• Teishoku Meshiya: a tiny 12-seat diner that sticks to Hokkaido and Japanese ingredients. Seafood bowl ¥2,000, a four-topping seafood bowl served only 7:00–11:00 (¥2,000), herb-fed pork bowl set ¥1,100, salt ramen ¥900. Closed Wednesdays. The market’s site says it closes at 15:00, other listings say 13:00, so phone ahead for a midday visit (011-615-5354). It is listed as not taking cards.\n\nMenus in the diners are almost all in Japanese only (the market’s own FAQ says so). Some shops take cards and some do not, so carry cash. Shops will ship what you buy anywhere in Japan.\n\nAfterwards walk back to Nijuyonken and take the 13:40 (Saturdays 13:39) to Nishi 11-chome (13:47). The western end of Tanukikoji (7-chome) is about seven minutes’ walk from there.\n\nRecommended visit time: 12:25–13:30 (lunch)"
    },
    "gmaps": [
     {
      "label": {
-      "ja": "二条市場",
-      "en": "Nijo Market"
+      "ja": "場外市場",
+      "en": "Curb Market"
      },
-     "lat": 43.05694,
-     "lng": 141.35736,
-     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4"
+     "lat": 43.07033,
+     "lng": 141.3175,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8D%B8%E5%A3%B2%E5%B8%82%E5%A0%B4%20%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4"
+    },
+    {
+     "label": {
+      "ja": "地下鉄 二十四軒駅",
+      "en": "Nijuyonken Station"
+     },
+     "lat": 43.07048,
+     "lng": 141.32851,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%96%B6%E5%9C%B0%E4%B8%8B%E9%89%84%20%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%BB%92%E9%A7%85"
     }
    ],
    "links": [
     {
      "kind": "official",
      "label": {
-      "ja": "札幌二条市場 公式サイト",
-      "en": "Nijo Market official site"
+      "ja": "札幌場外市場 公式サイト",
+      "en": "Sapporo Curb Market official site (Japanese)"
      },
      "url": {
-      "ja": "https://nijomarket.com/",
-      "en": "https://nijomarket.com/en/top_en/"
+      "ja": "https://www.jyogaishijyo.com/",
+      "en": "https://www.jyogaishijyo.com/"
      }
     },
     {
      "kind": "info",
      "label": {
-      "ja": "店舗情報・営業時間",
-      "en": "Shops and hours"
+      "ja": "お店の紹介（食堂の時間と献立）",
+      "en": "Shops (diners’ hours and menus; Japanese)"
      },
      "url": {
-      "ja": "https://nijomarket.com/about",
-      "en": "https://nijomarket.com/about"
+      "ja": "https://www.jyogaishijyo.com/?page_id=12",
+      "en": "https://www.jyogaishijyo.com/?page_id=12"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "場外市場（札幌市の観光サイト）",
+      "en": "Curb Market (Sapporo’s official tourism site)"
+     },
+     "url": {
+      "ja": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
+      "en": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/"
+     }
+    },
+    {
+     "kind": "info",
+     "label": {
+      "ja": "札幌市交通局 乗車料金",
+      "en": "Sapporo subway and tram fares (city website)"
+     },
+     "url": {
+      "ja": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html",
+      "en": "https://www.city.sapporo.jp/st/s107/77494.html"
      }
     }
    ],
    "notices": [
+    {
+     "head": {
+      "ja": "店ごとに時間が違います",
+      "en": "Opening hours vary from shop to shop"
+     },
+     "text": {
+      "ja": "市場の公式サイトでは、6:00〜17:00・年中無休で、15時ごろから少しずつ閉まります。食堂の時間は店ごとに違い、14時ごろに閉める店もあります。お昼は13時半ごろまでに入るのが確実です。",
+      "en": "Per the market’s official site it is open 06:00–17:00 every day and starts closing from about 15:00. Each diner keeps its own hours and some close around 14:00, so for lunch get in by about 13:30."
+     },
+     "from": null,
+     "to": null,
+     "url": "https://www.jyogaishijyo.com/?page_id=22"
+    },
     {
      "head": {
       "ja": "冬は、歩道が凍ります",
@@ -1327,17 +1425,17 @@
      {
       "kind": "hours",
       "text": {
-       "ja": "だいたい7:00〜17:00（店によって違います）、年中無休",
-       "en": "Roughly 7:00–17:00 (varies by shop), open every day"
+       "ja": "市場は6:00〜17:00、年中無休（15時ごろから閉めはじめる店が多い）",
+       "en": "Market 06:00–17:00, open every day (many shops start closing around 15:00)"
       },
       "until": null,
       "from": null
      },
      {
-      "kind": "pay",
+      "kind": "hours",
       "text": {
-       "ja": "現金だけの店があります",
-       "en": "Some shops take cash only"
+       "ja": "食堂：めし屋7:00〜（水曜休み）、菊水7:30〜14:00ごろ（水曜休み）、うめぇ堂7:00〜16:00（無休）",
+       "en": "Diners: Meshiya from 7:00 (closed Wed), Kikusui 7:30 to about 14:00 (closed Wed), Umeedo 7:00–16:00 (open daily)"
       },
       "until": null,
       "from": null
@@ -1345,8 +1443,26 @@
      {
       "kind": "walk",
       "text": {
-       "ja": "地下鉄東西線「バスセンター前」駅から徒歩約5分、狸小路1丁目から徒歩約1分",
-       "en": "About 5 minutes’ walk from Bus Center-mae Station, 1 minute from Tanukikoji 1-chome"
+       "ja": "地下鉄東西線「二十四軒」駅から徒歩約8分",
+       "en": "About 8 minutes’ walk from Nijuyonken Station (Tozai line)"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "train",
+      "text": {
+       "ja": "西11丁目 12:09 → 二十四軒 12:16（平日。土曜は12:08発）。帰りは二十四軒 13:40 → 西11丁目 13:47（土曜は13:39発）。7分・250円",
+       "en": "Nishi 11-chome 12:09 → Nijuyonken 12:16 (weekdays; 12:08 on Saturdays). Back: Nijuyonken 13:40 → Nishi 11-chome 13:47 (13:39 on Saturdays). 7 min, ¥250"
+      },
+      "until": null,
+      "from": null
+     },
+     {
+      "kind": "pay",
+      "text": {
+       "ja": "カードが使えない店があります（めし屋は現金だけの案内）",
+       "en": "Some shops take cash only (Meshiya is listed as cash only)"
       },
       "until": null,
       "from": null
@@ -1354,34 +1470,18 @@
     ],
     "cash": false,
     "tip": {
-     "ja": "営業時間と場所は公式サイトの店舗情報で確認しました。店ごとの時間と値段は公式には出ていません。",
-     "en": "The hours and location are from the market’s official shop listing. Individual shops’ hours and prices are not published officially."
+     "ja": "市場と食堂の時間・献立・値段は場外市場の公式サイト（お店の紹介・よくある質問）、地下鉄の時刻は乗換案内（2026年12月8日・12日のダイヤ）で、2026年12月6日に確認しました。めし屋の閉店時間は案内によって違います。",
+     "en": "Market and diner hours, menus and prices are from the Curb Market’s official site (shop pages and FAQ), and subway times from a route planner for 8 and 12 December 2026, all checked on 6 December 2026. Meshiya’s closing time differs between listings."
     },
     "checked": "2026-11-29"
    },
    "photos": [
     {
-     "file": "nijo-w1.jpg",
+     "file": "jogai-w1.jpg",
      "credit": {
-      "author": "Wing1990hk",
-      "license": "CC BY 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Nijo_fish_Market_2014.jpg"
-     }
-    },
-    {
-     "file": "nijo-w2.jpg",
-     "credit": {
-      "author": "K. Takeda",
+      "author": "Toshihiro Matsui",
       "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B42.JPG"
-     }
-    },
-    {
-     "file": "nijo-w3.jpg",
-     "credit": {
-      "author": "K. Takeda",
-      "license": "CC BY-SA 3.0",
-      "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B41.JPG"
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4_-_panoramio.jpg"
      }
     }
    ]
@@ -1408,8 +1508,8 @@
    "lat": 43.05638,
    "lng": 141.35322,
    "text": {
-    "ja": "狸小路商店街（たぬきこうじしょうてんがい）\n\n明治6年（1873年）から「狸小路」と呼ばれてきた、北海道でいちばん古い商店街のひとつ。2026年で153年になりました。7ブロック・総延長約900mの全蓋（ぜんがい）アーケードに、約200軒が並びます。屋根が交差する道路の上まで続いているので、雪の日も雨の日もぬれずに歩けます。\n\n二条市場でお昼を食べたら、1丁目から西へ歩いて抜けます。土産物、ドラッグストア、古着、食べ物の店が並んでいて、寒い日や雪の日の「歩ける場所」としても役に立ちます。\n\n東の端は二条市場のすぐそば、西の端は地下鉄東西線「西11丁目」駅のあたり。南へ1本入るとすすきので、中島公園までは南へ歩いて15分ほど（地下鉄なら「すすきの」から1駅）です。\n\n店ごとに定休日と時間が違います。このマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針のため）。\n\nおすすめ訪問時間：13:20〜13:50",
-    "en": "Tanukikoji shopping arcade\n\nOne of Hokkaido’s oldest shopping streets, known as Tanukikoji since 1873 — 153 years old in 2026. Seven blocks, about 900 m in all, are fully roofed over, with some two hundred shops. The roof carries on over the cross streets, so you stay dry through snow and rain.\n\nAfter lunch at Nijo Market, walk it from 1-chome westwards: souvenirs, drugstores, vintage clothing and food side by side, and on a cold or snowy day simply somewhere you can walk.\n\nThe eastern end is right by Nijo Market and the western end near Nishi 11-chome subway station. One street south is Susukino, and Nakajima Park is a fifteen-minute walk further south (or one stop on the subway from Susukino).\n\nEach shop keeps its own hours and closing days. This map does not name individual restaurants here, since it only names places whose hours could be checked on an official site.\n\nRecommended visit time: 13:20–13:50"
+    "ja": "狸小路商店街（たぬきこうじしょうてんがい）\n\n明治6年（1873年）から「狸小路」と呼ばれてきた、北海道でいちばん古い商店街のひとつ。2026年で153年になりました。7ブロック・総延長約900mの全蓋（ぜんがい）アーケードに、約200軒が並びます。屋根が交差する道路の上まで続いているので、雪の日も雨の日もぬれずに歩けます。\n\n場外市場から地下鉄で西11丁目に戻ったら、西の端の7丁目から東へ歩いて抜けます。土産物、ドラッグストア、古着、食べ物の店が並んでいて、寒い日や雪の日の「歩ける場所」としても役に立ちます。6丁目の西の角には、晩ごはんにおすすめの海鮮居酒屋「瑠玖＆魚平」（最後の番号で紹介）。東の端の1丁目を出てすぐが二条市場で、カニや干物の店を通りがかりに見ていくこともできます（だいたい17時ごろまで）。\n\n東の端は二条市場のすぐそば、西の端は地下鉄東西線「西11丁目」駅のあたり。南へ1本入るとすすきので、中島公園までは南へ歩いて15分ほど（地下鉄なら「すすきの」から1駅）です。\n\n店ごとに定休日と時間が違います。このマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針のため）。\n\nおすすめ訪問時間：13:55〜14:35",
+    "en": "Tanukikoji shopping arcade\n\nOne of Hokkaido’s oldest shopping streets, known as Tanukikoji since 1873 — 153 years old in 2026. Seven blocks, about 900 m in all, are fully roofed over, with some two hundred shops. The roof carries on over the cross streets, so you stay dry through snow and rain.\n\nBack from the Curb Market by subway at Nishi 11-chome, walk it from the western end (7-chome) eastwards: souvenirs, drugstores, vintage clothing and food side by side, and on a cold or snowy day simply somewhere you can walk. On the west corner of 6-chome is Ruku & Uohei, the seafood izakaya we recommend for dinner (see the last stop). Just past 1-chome at the eastern end is Nijo Market, where you can browse the crab and dried-fish stalls on the way (until about 17:00).\n\nThe eastern end is right by Nijo Market and the western end near Nishi 11-chome subway station. One street south is Susukino, and Nakajima Park is a fifteen-minute walk further south (or one stop on the subway from Susukino).\n\nEach shop keeps its own hours and closing days. This map does not name individual restaurants here, since it only names places whose hours could be checked on an official site.\n\nRecommended visit time: 13:55–14:35"
    },
    "gmaps": [
     {
@@ -1561,8 +1661,8 @@
    "lat": 43.04629,
    "lng": 141.35258,
    "text": {
-    "ja": "中島公園（なかじまこうえん）と豊平館（ほうへいかん）\n\nすすきのの南に広がる、池と並木の公園です。地下鉄南北線「中島公園」駅の出口がすぐ目の前で、すすきのからは1駅、歩いても15分ほど。秋は池のまわりが紅葉し、冬は雪の公園になります。\n\n公園の中に建つ豊平館は、開拓使が直営の洋風ホテルとして1880年（明治13年）に建てたもので、木造のホテルとしては国内でいちばん古い建物です。白い壁を縁どる群青色は「ウルトラマリン・ブルー」と呼ばれる色。明治・大正・昭和の3代の天皇が訪れました。もとは大通の近く（北1条西1丁目）にあり、1958年にここへ移されています。国の重要文化財。\n\n中は2階の広間とシャンデリア、天井の漆喰の飾り（紅葉や牡丹の模様）が見どころです。観覧料は一般350円、開館は9:00〜17:00（入館16:30まで）。毎月第2火曜日が休館（2026年12月は8日）で、第4金曜日などは20:00まで開いています。\n\n見終わったら、地下鉄南北線で「中島公園」から「大通」まで2駅（210円）。日の入りの前にテレビ塔へ向かいます。\n\nおすすめ訪問時間：14:10〜15:20",
-    "en": "Nakajima Park & Hoheikan\n\nA park of ponds and tree-lined paths just south of Susukino. Exit Nakajima-koen station on the Namboku subway line and you are at the gate: one stop from Susukino, or about fifteen minutes on foot. The trees round the pond turn in autumn, and in winter it is a park of snow.\n\nIn the park stands Hoheikan, built in 1880 by the Hokkaido Development Commission as a Western-style hotel it ran itself — the oldest surviving wooden hotel building in Japan. The blue that edges its white walls is known as ultramarine. Three emperors, of the Meiji, Taisho and Showa eras, stayed or visited here. It first stood near Odori (Kita 1 Nishi 1) and was moved here in 1958. It is an Important Cultural Property.\n\nInside, look for the upstairs hall with its chandeliers and the plaster ceiling roses moulded with maple leaves and peonies. Admission is ¥350; it is open 9:00–17:00 (last entry 16:30), closed on the second Tuesday of each month (8 December in 2026), and open until 20:00 on the fourth Friday and a few other days.\n\nAfterwards ride the Namboku line two stops from Nakajima-koen to Odori (¥210) and head for the TV Tower before sunset.\n\nRecommended visit time: 14:10–15:20"
+    "ja": "中島公園（なかじまこうえん）と豊平館（ほうへいかん）\n\nすすきのの南に広がる、池と並木の公園です。地下鉄南北線「中島公園」駅の出口がすぐ目の前で、すすきのからは1駅、歩いても15分ほど。秋は池のまわりが紅葉し、冬は雪の公園になります。\n\n公園の中に建つ豊平館は、開拓使が直営の洋風ホテルとして1880年（明治13年）に建てたもので、木造のホテルとしては国内でいちばん古い建物です。白い壁を縁どる群青色は「ウルトラマリン・ブルー」と呼ばれる色。明治・大正・昭和の3代の天皇が訪れました。もとは大通の近く（北1条西1丁目）にあり、1958年にここへ移されています。国の重要文化財。\n\n中は2階の広間とシャンデリア、天井の漆喰の飾り（紅葉や牡丹の模様）が見どころです。観覧料は一般350円、開館は9:00〜17:00（入館16:30まで）。毎月第2火曜日が休館（2026年12月は8日）で、第4金曜日などは20:00まで開いています。\n\n見終わったら、地下鉄南北線で「中島公園」から「大通」まで2駅（210円）。日の入りの前にテレビ塔へ向かいます。\n\nおすすめ訪問時間：14:50〜15:35",
+    "en": "Nakajima Park & Hoheikan\n\nA park of ponds and tree-lined paths just south of Susukino. Exit Nakajima-koen station on the Namboku subway line and you are at the gate: one stop from Susukino, or about fifteen minutes on foot. The trees round the pond turn in autumn, and in winter it is a park of snow.\n\nIn the park stands Hoheikan, built in 1880 by the Hokkaido Development Commission as a Western-style hotel it ran itself — the oldest surviving wooden hotel building in Japan. The blue that edges its white walls is known as ultramarine. Three emperors, of the Meiji, Taisho and Showa eras, stayed or visited here. It first stood near Odori (Kita 1 Nishi 1) and was moved here in 1958. It is an Important Cultural Property.\n\nInside, look for the upstairs hall with its chandeliers and the plaster ceiling roses moulded with maple leaves and peonies. Admission is ¥350; it is open 9:00–17:00 (last entry 16:30), closed on the second Tuesday of each month (8 December in 2026), and open until 20:00 on the fourth Friday and a few other days.\n\nAfterwards ride the Namboku line two stops from Nakajima-koen to Odori (¥210) and head for the TV Tower before sunset.\n\nRecommended visit time: 14:50–15:35"
    },
    "gmaps": [
     {
@@ -1764,8 +1864,8 @@
    "lat": 43.061,
    "lng": 141.3565,
    "text": {
-    "ja": "大通公園（おおどおりこうえん）・さっぽろテレビ塔\n\n1.5kmの細長い公園が、街を東西に貫いています。東の端に立つのがさっぽろテレビ塔（1957年）。展望台は地上90mで、エレベーターで60秒。9:00から22:00まで開いています（展望最終入場21:50）。入場は大人1,200円、小中学生600円。\n\nこのマップでは、日の入りの少し前に上がります。12月の日の入りは16時ごろ。西へまっすぐ伸びる公園の向こうに空の色が変わっていき、街の明かりが一つずつ点いていくのを、ガラス越しに暖かいところで見られます。1月は20分ほど、2月は1時間ほど遅く着く回り方に。夏は日の入りが19時ごろなので、晩ごはんのあとに上がるほうが夜景になります。\n\n下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。公園の西側を南北に横切る駅前通の並木も、大通会場と同じ11月20日から光っていて、こちらは2月11日まで。赤れんが庁舎の前の北3条広場（アカプラ）は3月14日までです。2月4日〜11日は雪まつりの雪像が並びます。\n\n地下では「チカホ」（札幌駅前通地下歩行空間）が札幌駅まで、さっぽろ地下街がすすきのまで続いています。時計台との共通入場券もあります（金額は公式サイトで確かめてください）。\n\nおすすめ訪問時間：15:40〜17:30（日の入りとイルミネーション）",
-    "en": "Odori Park & the Sapporo TV Tower\n\nA ribbon of park 1.5 km long cuts the city from east to west, with the Sapporo TV Tower (1957) at its eastern end. The observatory is 90 m up, 60 seconds by lift, and open 9:00–22:00 (last entry 21:50). Adults ¥1,200, school students ¥600.\n\nThis map has you go up shortly before sunset, which in December is around 16:00. The sky changes colour beyond the long straight park and the city lights come on one by one, all seen from behind glass in the warm. In January arrive about 20 minutes later, in February about an hour later. In summer the sun sets around 19:00, so go up after dinner for the night view.\n\nThen step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. The trees along Ekimae-dori, the avenue that crosses the park’s western end on its way south from the station, are lit from the same day, 20 November, and stay lit until 11 February; Akapura, the square in front of the Red Brick Office, until 14 March. From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\nUnderground, the Chi-Ka-Ho walkway runs to Sapporo Station and the Aurora Town arcade to Susukino. There is also a combined ticket with the Clock Tower; check the price on the official pages.\n\nRecommended visit time: 15:40–17:30 (sunset and the illumination)"
+    "ja": "大通公園（おおどおりこうえん）・さっぽろテレビ塔\n\n1.5kmの細長い公園が、街を東西に貫いています。東の端に立つのがさっぽろテレビ塔（1957年）。展望台は地上90mで、エレベーターで60秒。9:00から22:00まで開いています（展望最終入場21:50）。入場は大人1,200円、小中学生600円。\n\nこのマップでは、日の入りの少し前に上がります。12月の日の入りは16時ごろ。西へまっすぐ伸びる公園の向こうに空の色が変わっていき、街の明かりが一つずつ点いていくのを、ガラス越しに暖かいところで見られます。1月は20分ほど、2月は1時間ほど遅く着く回り方に。夏は日の入りが19時ごろなので、晩ごはんのあとに上がるほうが夜景になります。\n\n下りたら公園へ。11月20日から12月25日までは「さっぽろホワイトイルミネーション」の大通会場（16:30〜22:00）で、西2丁目には「ミュンヘン・クリスマス市 in Sapporo」（11:00〜21:00）の小屋が並びます。ホットワインのカップは中身とは別に代金がかかり、返すと戻る仕組みの店が多いです。公園の西側を南北に横切る駅前通の並木も、大通会場と同じ11月20日から光っていて、こちらは2月11日まで。赤れんが庁舎の前の北3条広場（アカプラ）は3月14日までです。2月4日〜11日は雪まつりの雪像が並びます。\n\n地下では「チカホ」（札幌駅前通地下歩行空間）が札幌駅まで、さっぽろ地下街がすすきのまで続いています。時計台との共通入場券もあります（金額は公式サイトで確かめてください）。\n\nおすすめ訪問時間：15:50〜17:30（日の入りとイルミネーション）",
+    "en": "Odori Park & the Sapporo TV Tower\n\nA ribbon of park 1.5 km long cuts the city from east to west, with the Sapporo TV Tower (1957) at its eastern end. The observatory is 90 m up, 60 seconds by lift, and open 9:00–22:00 (last entry 21:50). Adults ¥1,200, school students ¥600.\n\nThis map has you go up shortly before sunset, which in December is around 16:00. The sky changes colour beyond the long straight park and the city lights come on one by one, all seen from behind glass in the warm. In January arrive about 20 minutes later, in February about an hour later. In summer the sun sets around 19:00, so go up after dinner for the night view.\n\nThen step down into the park. From 20 November to 25 December it is the Odori site of the Sapporo White Illumination (16:30–22:00), and the huts of the Munich Christmas Market fill Nishi 2-chome (11:00–21:00). Mulled wine usually comes with a deposit on the cup, refunded when you bring it back. The trees along Ekimae-dori, the avenue that crosses the park’s western end on its way south from the station, are lit from the same day, 20 November, and stay lit until 11 February; Akapura, the square in front of the Red Brick Office, until 14 March. From 4 to 11 February the snow sculptures of the Snow Festival stand in the park.\n\nUnderground, the Chi-Ka-Ho walkway runs to Sapporo Station and the Aurora Town arcade to Susukino. There is also a combined ticket with the Clock Tower; check the price on the official pages.\n\nRecommended visit time: 15:50–17:30 (sunset and the illumination)"
    },
    "gmaps": [
     {

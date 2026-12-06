@@ -17,10 +17,10 @@ import os, runpy
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = dict(
-    id='sapporo', i18n='SAPPORO_I18N', count=10, data_v=5, bump=104, keyv='-b',
-    head='札幌の街なか（時計台・赤れんが庁舎・大通公園・二条市場・中島公園）',
-    title='札幌の街なかで1日｜時計台・赤れんが庁舎・大通公園・二条市場 Central Sapporo MAP',
-    desc='札幌駅〜大通〜すすきののホテルから歩いて回る1日。赤れんが庁舎、時計台の10:30の巻き上げ実演、大通公園を西の端の資料館まで、二条市場の海鮮丼、狸小路、中島公園の豊平館、テレビ塔で日の入りとイルミネーション、夜はすすきの。朝7時に出る場外市場と北海道大学のコースも。冬の歩き方、ICカード、イルミネーションと雪まつりの日程つき。A walking day in central Sapporo from a hotel by the station, Odori or Susukino: the Red Brick Office, the Clock Tower’s 10:30 winding, Odori Park to the Archive Museum, seafood at Nijo Market, Tanukikoji, Hoheikan in Nakajima Park, sunset and the illuminations from the TV Tower, and Susukino at night, with an early course for the Curb Market and Hokkaido University.',
+    id='sapporo', i18n='SAPPORO_I18N', count=10, data_v=6, bump=105, keyv='-c',
+    head='札幌の街なか（時計台・赤れんが庁舎・大通公園・場外市場・中島公園）',
+    title='札幌の街なかで1日｜時計台・赤れんが庁舎・大通公園・場外市場 Central Sapporo MAP',
+    desc='札幌駅〜大通〜すすきののホテルから歩いて回る1日。赤れんが庁舎、時計台の10:30の巻き上げ実演、大通公園を西の端の資料館まで、地下鉄で場外市場の食堂のお昼、狸小路、中島公園の豊平館、テレビ塔で日の入りとイルミネーション、夜はすすきの。朝7時に出て場外市場の朝ごはんと北海道大学を回るコースも。冬の歩き方、ICカード、イルミネーションと雪まつりの日程つき。A walking day in central Sapporo from a hotel by the station, Odori or Susukino: the Red Brick Office, the Clock Tower’s 10:30 winding, Odori Park to the Archive Museum, lunch at a Curb Market diner, Tanukikoji, Hoheikan in Nakajima Park, sunset and the illuminations from the TV Tower, and Susukino at night, with an early course for breakfast at the Curb Market and Hokkaido University.',
     main='札幌の街なか', alt='Central Sapporo', sub='札幌 Sapporo City MAP')
 runpy.run_path(os.path.join(R, 'scripts', 'sync_higashiyama.py'), init_globals={'CFG': CFG})
 

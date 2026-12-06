@@ -8,7 +8,7 @@
 window.SAPPORO_I18N = {
   "ja": {
     "htmlLang": "ja",
-    "docTitle": "札幌の街なかで1日 時計台・赤れんが庁舎・大通公園・二条市場 Central Sapporo MAP",
+    "docTitle": "札幌の街なかで1日 時計台・赤れんが庁舎・大通公園・場外市場 Central Sapporo MAP",
     "titleMain": "札幌の街なか",
     "titleSub": "Central Sapporo",
     "howto": "使い方",
@@ -118,7 +118,7 @@ window.SAPPORO_I18N = {
       "late": {
         "kicker": "札幌の街なかで1日（9〜10時発：9:15にホテルを出る）",
         "h1": "雪の中の赤れんがと、手で巻かれる明治の時計。夕暮れはテレビ塔から、光りはじめる大通公園を見下ろす。",
-        "lead": "1888年の赤れんが庁舎、1日1回だけ手で巻かれる時計台の時計、西へまっすぐ1.5km続く大通公園。お昼は二条市場で海鮮丼を食べて、屋根のかかった狸小路を抜け、中島公園の白と群青の洋館・豊平館へ。日が暮れるころにテレビ塔の展望台に上がって、街に明かりが点いていくのを見たら、夜はすすきので味噌ラーメンかジンギスカン。札幌駅・大通・すすきののホテルを9:15に出て、ほとんど歩きで回れる1日です。",
+        "lead": "1888年の赤れんが庁舎、1日1回だけ手で巻かれる時計台の時計、西へまっすぐ1.5km続く大通公園。お昼は地下鉄で場外市場へ行き、隣の中央卸売市場から仕入れる市場の食堂で海鮮丼か定食。街へ戻って屋根のかかった狸小路を抜け、中島公園の白と群青の洋館・豊平館へ。日が暮れるころにテレビ塔の展望台に上がって、街に明かりが点いていくのを見たら、夜はすすきので味噌ラーメンかジンギスカン。札幌駅・大通・すすきののホテルを9:15に出て、ほとんど歩きで回れる1日です。",
         "favName": "テレビ塔から見る日の入り",
         "favText": "地上90mの展望台から、西へ伸びる大通公園の向こうに日が沈み、街の明かりが点いていきます。12月の日の入りは16時ごろ。11月20日〜12月25日は、下りると公園のイルミネーションです。",
         "favPhoto": [
@@ -129,6 +129,7 @@ window.SAPPORO_I18N = {
           "赤れんが庁舎は8:45〜21:00（入館300円）。11月15日と12月29日〜1月3日は休館です",
           "時計台は8:45〜17:10（350円）、1月1日〜3日休館。10:30に時計の巻き上げ実演。中は暖房が効ききれないので、上着は着たまま",
           "札幌市資料館（無料）は月曜休館。豊平館（350円）は毎月第2火曜日が休館（2026年12月は8日）",
+          "場外市場の食堂は14〜15時ごろから閉まりはじめます。メニューはほとんど日本語だけで、現金だけの店もあります",
           "テレビ塔の展望台は9:00〜22:00（1,200円）。2027年1月1日は終日休業",
           "地下鉄・市電・市内のバスは Suica・Kitaca などのICカードで乗れます。この日はほとんど歩きで、地下鉄は2〜3回",
           "12月から3月は歩道が凍ります。溝のある冬靴か滑り止めを。札幌駅から大通・すすきのは地下街でつながっています",
@@ -178,19 +179,19 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "12:20",
-            "area": "二条市場",
-            "title": "市場で海鮮丼のお昼",
-            "text": "地下鉄東西線で2駅戻って、創成川の東の市場へ。",
+            "time": "12:25",
+            "area": "場外市場",
+            "title": "市場の食堂で海鮮丼か定食",
+            "text": "西11丁目から地下鉄で7分。隣の中央卸売市場から仕入れる店が約60軒。",
             "photo": [
-              "nijo",
+              "jogai",
               0
             ]
           },
           {
-            "time": "13:20",
+            "time": "13:55",
             "area": "狸小路",
-            "title": "約900mのアーケードを西へ",
+            "title": "約900mのアーケードを東へ",
             "text": "雪の日でもぬれずに歩ける、明治からの商店街。",
             "photo": [
               "tanukikoji",
@@ -198,7 +199,7 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "14:10",
+            "time": "14:50",
             "area": "中島公園・豊平館",
             "title": "白と群青の、1880年のホテル",
             "text": "開拓使が建てた洋風ホテル。2階の広間とシャンデリア。",
@@ -208,7 +209,7 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "15:40",
+            "time": "15:50",
             "area": "さっぽろテレビ塔",
             "title": "日の入りと、点いていく街の明かり",
             "text": "12月は16時ごろが日の入り。下りたらイルミネーションへ。",
@@ -221,7 +222,7 @@ window.SAPPORO_I18N = {
             "time": "17:45",
             "area": "すすきの",
             "title": "味噌ラーメンか、ジンギスカン",
-            "text": "ラーメン横丁には17軒ほど。札幌駅までは地下鉄で11分、終電は0時すぎです。",
+            "text": "ラーメン横丁には17軒ほど。札幌駅までは地下鉄で4分、終電は0時すぎです。",
             "photo": [
               "susukino",
               0
@@ -373,7 +374,7 @@ window.SAPPORO_I18N = {
             "time": "17:45",
             "area": "すすきの",
             "title": "味噌ラーメンか、ジンギスカン",
-            "text": "札幌駅までは地下鉄で11分、終電は0時すぎです。",
+            "text": "札幌駅までは地下鉄で4分、終電は0時すぎです。",
             "photo": [
               "susukino",
               0
@@ -424,7 +425,7 @@ window.SAPPORO_I18N = {
   },
   "en": {
     "htmlLang": "en",
-    "docTitle": "A day in central Sapporo — the Clock Tower, the Red Brick Office, Odori Park and Nijo Market",
+    "docTitle": "A day in central Sapporo — the Clock Tower, the Red Brick Office, Odori Park and the Curb Market",
     "titleMain": "Central Sapporo",
     "titleSub": "札幌の街なか",
     "howto": "How to use",
@@ -534,7 +535,7 @@ window.SAPPORO_I18N = {
       "late": {
         "kicker": "A day in central Sapporo (leave your hotel at 9:15)",
         "h1": "Red brick in the snow and a Meiji clock wound by hand. At dusk, look down from the TV Tower as Odori Park lights up.",
-        "lead": "The 1888 Red Brick Office, the Clock Tower whose clock is wound by hand once a day, and Odori Park running dead straight for 1.5 km to the west. Lunch on a seafood bowl at Nijo Market, walk the roofed Tanukikoji arcade and on to Hoheikan, a white-and-ultramarine Western hotel of 1880 in Nakajima Park. As the sun goes down, ride up the TV Tower to watch the city’s lights come on, then finish with miso ramen or grilled lamb in Susukino. Leave your hotel by the station, Odori or Susukino at 9:15 and almost all of it is on foot.",
+        "lead": "The 1888 Red Brick Office, the Clock Tower whose clock is wound by hand once a day, and Odori Park running dead straight for 1.5 km to the west. Take the subway out to the Curb Market for a seafood bowl or set meal at a market diner stocked from the wholesale market next door, then back in town walk the roofed Tanukikoji arcade and on to Hoheikan, a white-and-ultramarine Western hotel of 1880 in Nakajima Park. As the sun goes down, ride up the TV Tower to watch the city’s lights come on, then finish with miso ramen or grilled lamb in Susukino. Leave your hotel by the station, Odori or Susukino at 9:15 and almost all of it is on foot.",
         "favName": "Sunset from the TV Tower",
         "favText": "From the 90 m observatory the sun sets beyond the long line of Odori Park and the city lights come on one by one. In December the sun sets around 16:00; from 20 November to 25 December the park below is lit up for the illumination.",
         "favPhoto": [
@@ -545,6 +546,7 @@ window.SAPPORO_I18N = {
           "The Red Brick Office is open 8:45–21:00 (¥300); closed on 15 November and 29 December – 3 January",
           "The Clock Tower is open 8:45–17:10 (¥350), closed 1–3 January; the clock is wound at 10:30. The heating cannot keep up in winter, so keep your coat on",
           "The Sapporo City Archive Museum (free) closes on Mondays; Hoheikan (¥350) closes on the second Tuesday of each month (8 December in 2026)",
+          "The Curb Market diners start closing around 14:00–15:00. Menus are almost all in Japanese, and some take cash only",
           "The TV Tower observatory is open 9:00–22:00 (¥1,200); closed all day on 1 January 2027",
           "The subway, tram and city buses take Suica, Kitaca and other IC cards. Today is mostly on foot, with two or three subway rides",
           "From December to March the pavements turn to ice: wear winter boots with a deep tread or clip-on grips. An underground walkway links Sapporo Station, Odori and Susukino",
@@ -594,19 +596,19 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "12:20",
-            "area": "Nijo Market",
-            "title": "A seafood-bowl lunch at the market",
-            "text": "Two stops back on the Tozai line to the market east of the Sosei River.",
+            "time": "12:25",
+            "area": "Curb Market",
+            "title": "A seafood bowl or set meal at a market diner",
+            "text": "Seven minutes by subway from Nishi 11-chome; some sixty stalls stocked from the wholesale market next door.",
             "photo": [
-              "nijo",
+              "jogai",
               0
             ]
           },
           {
-            "time": "13:20",
+            "time": "13:55",
             "area": "Tanukikoji",
-            "title": "West along 900 m of arcade",
+            "title": "East along 900 m of arcade",
             "text": "A shopping street since 1873, roofed so you stay dry in the snow.",
             "photo": [
               "tanukikoji",
@@ -614,7 +616,7 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "14:10",
+            "time": "14:50",
             "area": "Nakajima Park & Hoheikan",
             "title": "A white-and-ultramarine hotel of 1880",
             "text": "Built by the Hokkaido Development Commission; the upstairs hall and its chandeliers.",
@@ -624,7 +626,7 @@ window.SAPPORO_I18N = {
             ]
           },
           {
-            "time": "15:40",
+            "time": "15:50",
             "area": "Sapporo TV Tower",
             "title": "Sunset, and the city lights coming on",
             "text": "In December the sun sets around 16:00. Then down to the illumination.",
@@ -637,7 +639,7 @@ window.SAPPORO_I18N = {
             "time": "17:45",
             "area": "Susukino",
             "title": "Miso ramen or grilled lamb",
-            "text": "About seventeen shops in the ramen alley. Sapporo Station is 11 minutes by subway, with trains until after midnight.",
+            "text": "About seventeen shops in the ramen alley. Sapporo Station is 4 minutes by subway, with trains until after midnight.",
             "photo": [
               "susukino",
               0
@@ -789,7 +791,7 @@ window.SAPPORO_I18N = {
             "time": "17:45",
             "area": "Susukino",
             "title": "Miso ramen or grilled lamb",
-            "text": "Sapporo Station is 11 minutes by subway, with trains until after midnight.",
+            "text": "Sapporo Station is 4 minutes by subway, with trains until after midnight.",
             "photo": [
               "susukino",
               0

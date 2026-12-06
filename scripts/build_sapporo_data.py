@@ -3,7 +3,7 @@
 
 使い方: python3 scripts/build_sapporo_data.py   （そのあと python3 scripts/sync_sapporo.py）
 - data/routes/sapporo.json … 9〜10時発（9:15に出る。最初に開く）10か所
-    赤れんが庁舎→時計台（10:30の巻き上げ実演）→大通公園を西へ→札幌市資料館→二条市場でお昼→狸小路→
+    赤れんが庁舎→時計台（10:30の巻き上げ実演）→大通公園を西へ→札幌市資料館→（地下鉄）場外市場でお昼→狸小路→
     中島公園と豊平館→テレビ塔で日の入り・大通のイルミネーション→すすきの。北海道大学は選んだ日だけ（2番）
 - data/routes/sapporo-early.json … 朝いちばん（7:00に出る）10か所
     場外市場で朝ごはん→北海道大学→赤れんが庁舎→時計台→狸小路でお昼（二条市場は選んだ日だけ）→中島公園と豊平館→
@@ -150,6 +150,8 @@ U = dict(
     hoheikan="https://www.s-hoheikan.jp/",
     nakajima="https://www.sapporo-park.or.jp/nakajima/",
     jogai="https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
+    jogai_official="https://www.jyogaishijyo.com/", jogai_shops="https://www.jyogaishijyo.com/?page_id=12", jogai_faq="https://www.jyogaishijyo.com/?page_id=22",
+    jogai_meshiya="https://www.jyogaishijyo.com/?page_id=225", jogai_kikusui="https://www.jyogaishijyo.com/?page_id=239", jogai_umeedo="https://www.jyogaishijyo.com/?page_id=219",
     sun12="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s0012.html",
     sun1="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0001.html",
     sun2="https://eco.mtk.nao.ac.jp/koyomi/dni/2027/s0002.html",
@@ -284,8 +286,19 @@ SOURCES = [dict(what=a, url=b, saw=c, checked=CHECKED) for a, b, c in [
      "開館時間 10:00〜17:00。休館日 月曜（祝日は開館し、翌平日は休館）。入館料 無料。約300万点の標本・資料を保管し、一部を公開"),
     ("札幌市資料館（旧札幌控訴院庁舎） 入館案内・アクセス", U["shiryokan"],
      "開館時間 9:00〜19:00。休館日 月曜日（祝日にあたる場合は翌平日）、年末年始（12月29日〜1月3日）。入館料 無料。おおば比呂司記念室は11月1日〜3月31日が9:00〜18:00（最終入室17:40）"),
-    ("札幌市中央卸売市場 場外市場（札幌市の観光サイト。市場の公式サイトは見つからなかった）", U["jogai"],
+    ("札幌市中央卸売市場 場外市場（札幌市の観光サイト）", U["jogai"],
      "営業時間 6:00〜15:00、大型店舗は6:00〜17:00。無休。鮮魚店・青果店・乾物店など約60店舗。問い合わせは場外市場商店街振興組合 011-621-7044"),
+    ("札幌場外市場 公式サイト よくある質問", U["jogai_faq"],
+     "お店は早朝6時から17時まで、15時以降徐々に閉めはじめる。年中無休（営業時間・休日は各店舗により異なる）。カード払いできる店とできない店がある。メニューは日本語のお店がほとんど。食堂は15時くらいで閉じるところが多い。即日配送で全国へ（2026-12-06確認）"),
+    ("札幌場外市場 公式サイト 定食めし屋", U["jogai_meshiya"],
+     "北11条西22丁目1-26、011-615-5354。7:00〜15:00、水曜休み。海鮮四品丼（7:00〜11:00）2,000円、海鮮丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。食べログ（2026/04更新）では7:00〜13:00・カード等不可・12席"),
+    ("札幌場外市場 公式サイト 鮨処菊水＆お食事菊水食堂", U["jogai_kikusui"],
+     "北11条西23丁目1-1、011-644-1350。お食事処は朝7:30より、鮨処は朝10:00より。営業時間 11:00〜14:00（同じページ内で書き方が違う）、水曜休み。日替り定食680円、ほっけ焼定食・刺身定食。松にぎり（生10ヶ）2,000円、水生ちらし1,500円"),
+    ("札幌場外市場 公式サイト うめぇ堂・なまらうめぇ堂", U["jogai_umeedo"],
+     "北11条西22-1-26 根室かに市場内、011-640-2333。7:00〜16:00、無休。根室の食材の海鮮日替丼（カニの鉄砲汁付）、三色丼など。店頭で選んだカニ・ホタテ・ホッケを焼き物・刺身に"),
+    ("西11丁目 → 二十四軒 昼", q("西11丁目", "二十四軒", "2026/12/08", "12:05"), "平日12:09→12:16、12:16→12:23（7分、250円）。土曜（12/12）は12:08→12:16、12:15→12:23"),
+    ("二十四軒 → 西11丁目 昼", q("二十四軒", "西11丁目", "2026/12/08", "13:35"), "平日13:40→13:47、13:47→13:54。土曜は13:39→13:46、13:46→13:53"),
+    ("中島公園 → 大通 夕方", q("中島公園", "大通", "2026/12/08", "15:30"), "15:31→15:35、15:38→15:42（4分、210円）。土曜は15:38→15:41"),
     ("大通 → 二十四軒 平日の朝", q("大通", "二十四軒", "2026/12/03", "07:10"),
      "7:13→7:22（9分、250円）、7:17→7:26"),
     ("西11丁目 → バスセンター前 平日", q("西11丁目", "バスセンター前", "2026/12/03", "12:05"),
@@ -333,9 +346,9 @@ N_MON = notice(
     None)
 N_JOGAI_CHECK = notice(
     "店ごとに時間が違います", "Opening hours vary from shop to shop",
-    "場外市場には公式のホームページがなく、札幌市の観光サイトには6:00〜15:00（大型店は6:00〜17:00）・無休と出ています。店によって時間が違い、昼すぎに閉める店もあります。朝のうちに行くのが確実です。",
-    "The Curb Market has no official website; the city’s tourism site gives 6:00–15:00 (larger shops 6:00–17:00) and says it is open every day. Individual shops differ and some close early in the afternoon, so the morning is the safe time to go.",
-    U["jogai"])
+    "市場の公式サイトでは、6:00〜17:00・年中無休で、15時ごろから少しずつ閉まります。食堂の時間は店ごとに違い、14時ごろに閉める店もあります。お昼は13時半ごろまでに入るのが確実です。",
+    "Per the market’s official site it is open 06:00–17:00 every day and starts closing from about 15:00. Each diner keeps its own hours and some close around 14:00, so for lunch get in by about 13:30.",
+    U["jogai_faq"])
 N_HOHEIKAN = notice(
     "毎月第2火曜日と、12月29日〜1月3日は休館", "Closed on the second Tuesday of the month and 29 December – 3 January",
     "豊平館は第2火曜日が休み（祝休日のときは直後の平日）。2026年12月は8日です。毎月第4金曜日などは20:00まで開いています（12月は25日）。中島公園そのものは、いつでも歩けます。",
@@ -383,33 +396,57 @@ def spots(c):
         time=(DEP, "7:00（朝の市場に合わせる日）", "7:00 (to catch the morning market)") if E else (DEP, "9:15（ホテルを出る時間）", "9:15 (leave your hotel)"),
         photos=W("eki"))
 
+    # 場外市場の食堂（2026-12-06 場外市場の公式サイトの「お店の紹介」で時間と献立を確認。評判は食べログで確認し、ページには数字を書かない）
+    J_MESHIYA = ("・定食めし屋：道産・国産の食材にこだわる、12席の小さな食堂。海鮮丼2,000円、朝7:00〜11:00だけの海鮮四品丼2,000円、ハーブ豚の豚丼定食1,100円、塩ラーメン900円。水曜休み。閉店は市場の公式サイトでは15:00、ほかの案内では13:00とあるので、昼に行くなら電話で（011-615-5354）。カードは使えないという案内があります。",
+                 "• Teishoku Meshiya: a tiny 12-seat diner that sticks to Hokkaido and Japanese ingredients. Seafood bowl ¥2,000, a four-topping seafood bowl served only 7:00–11:00 (¥2,000), herb-fed pork bowl set ¥1,100, salt ramen ¥900. Closed Wednesdays. The market’s site says it closes at 15:00, other listings say 13:00, so phone ahead for a midday visit (011-615-5354). It is listed as not taking cards.")
+    J_KIKUSUI = ("・お食事処 菊水・鮨処 菊水：日替り定食680円、ほっけ焼定食、刺身定食など、市場の食堂らしい手ごろな定食がそろいます。となりの鮨処では握り（松10貫2,000円）やちらし（1,500円から）も。公式サイトの案内では、お食事処は朝7:30から、鮨処は10:00から、閉店は14:00ごろ。水曜休み（電話 011-644-1350）。",
+                 "• Kikusui (diner and sushi counter): set meals at market prices — the daily set at ¥680, grilled hokke or sashimi sets — and, next door, nigiri (ten pieces ¥2,000) and chirashi from ¥1,500. Per the market’s site the diner opens at 7:30 and the sushi counter at 10:00, closing around 14:00; closed Wednesdays (011-644-1350).")
+    J_UMEEDO = ("・うめぇ堂：根室の食材を中心にした海鮮丼の店。カニ・キングサーモン・ウニ・イクラをたっぷりのせた日替丼（カニの鉄砲汁つき）がおすすめです。店先で選んだカニやホタテ、ほっけを焼いたり刺身にしたりもしてくれます。7:00〜16:00、無休（011-640-2333）。",
+                "• Umeedo: seafood bowls built on produce from Nemuro. Try the daily bowl piled with crab, king salmon, sea urchin and salmon roe, served with crab miso soup. They will also grill or slice the crab, scallops or hokke you pick at the counter. 7:00–16:00, open every day (011-640-2333).")
     S_JOGAI = dict(
         id="jogai", name=T("札幌市中央卸売市場 場外市場（じょうがいしじょう）", "Sapporo Central Wholesale Market Curb Market"),
-        kind=T("市場・朝ごはん", "Market & breakfast"),
-        blurb=T("朝6時から。海鮮丼で1日を始める場所。", "Open from 06:00: a seafood bowl to start the day."),
-        caution=T("昼すぎに閉める店があります", "Some shops close in the early afternoon"),
+        kind=T("市場・朝ごはん", "Market & breakfast") if E else T("市場・お昼", "Market & lunch"),
+        blurb=T("朝6時から。市場の食堂で海鮮丼の朝ごはん。", "Open from 06:00: a seafood bowl at a market diner to start the day.") if E else
+              T("お昼は市場の食堂で。隣の中央卸売市場から仕入れる店が約60軒。", "Lunch at a market diner, among some sixty stalls stocked from the wholesale market next door."),
+        caution=T("昼すぎに閉める店があります", "Some shops close in the early afternoon") if E else
+                T("食堂は14〜15時ごろから閉まりはじめます", "The diners start closing around 14:00–15:00"),
         lat=43.07033, lng=141.31750,
         body=T(
-            "札幌市中央卸売市場のすぐ横にある、鮮魚店・青果店・乾物店など約60店の市場です。朝6時から開いていて、カニ・ウニ・イクラ・ホタテが氷の上に並びます。市場の中と周りには食堂があり、朝から海鮮丼を出す店が多いです。\n\n"
-            "二十四軒（にじゅうよんけん）駅の7番出口から歩いて8分ほど。地下鉄の出口を出て、北西へまっすぐです。\n\n"
-            "買った魚を送ってもらうこともできます。店によって時間が違い、昼すぎに閉める店もあるので、朝のうちに行くのが確実です。食堂は8時前から開いている店が多く、7:30に着けば席が選べます。\n\n"
-            "食べ終わったら、二十四軒駅から地下鉄で大通へ戻り、南北線に乗り換えて「北12条」へ。北海道大学の正門までは歩いて10分ほどです。",
-            "About sixty shops — fishmongers, greengrocers, dried-goods sellers — alongside Sapporo’s central wholesale market. It opens at 06:00, with crab, sea urchin, salmon roe and scallops laid out on ice, and the restaurants in and around it serve seafood rice bowls from early morning.\n\n"
-            "It is about an eight-minute walk from Exit 7 of Nijuyonken subway station: out of the exit and straight to the north-west.\n\n"
-            "Shops will ship what you buy. Hours vary and some close in the early afternoon, so the morning is the safe time. Most of the restaurants open before 08:00; arrive at 07:30 and you can pick your table.\n\n"
-            "Afterwards, ride the subway from Nijuyonken back to Odori and change to the Namboku line for Kita 12-jo; the university’s main gate is about ten minutes’ walk from there."),
+            "札幌市中央卸売市場のすぐ隣に、鮮魚・青果・乾物などの店が約60軒並ぶ市場です。どの店も隣の市場から毎日仕入れていて、カニ・ウニ・イクラ・ホタテが氷の上に並びます。観光客だけでなく地元の人も買いに来る市場で、市場の中に食堂がいくつもあります。年中無休で、朝6時から17時まで（15時ごろから少しずつ閉まります）。\n\n"
+            + ("二十四軒（にじゅうよんけん）駅の7番出口から歩いて8分ほど。地下鉄の出口を出て、北西へまっすぐです。食堂は朝7時ごろから開く店が多く、7:30に着けば席が選べます。\n\n"
+               "朝ごはんにおすすめの食堂（市場の公式サイトで時間と献立を確かめた店）：\n" + J_MESHIYA[0] + "\n" + J_KIKUSUI[0] + "\n" + J_UMEEDO[0] + "\n\n"
+               if E else
+               "資料館から歩いて5分の地下鉄東西線「西11丁目」駅から、二十四軒（にじゅうよんけん）駅まで7分（平日12:09発→12:16着、土曜は12:08発、250円）。7番出口を出て北西へまっすぐ8分ほど歩き、12:25ごろに着きます。\n\n"
+               "お昼におすすめの食堂（市場の公式サイトで時間と献立を確かめた店）：\n" + J_KIKUSUI[0] + "\n" + J_UMEEDO[0] + "\n" + J_MESHIYA[0] + "\n\n")
+            + "食堂のメニューは、ほとんどが日本語だけです（市場の公式サイトのよくある質問）。カードが使える店と使えない店があるので、現金も用意しておきましょう。買った魚は店から国内に送ってもらえます。\n\n"
+            + ("食べ終わったら、二十四軒駅から地下鉄で大通へ戻り、南北線に乗り換えて「北12条」へ。北海道大学の正門までは歩いて10分ほどです。"
+               if E else
+               "食べ終わったら二十四軒駅へ戻り、13:40発（土曜は13:39発）で西11丁目へ（13:47着）。狸小路の西の端（7丁目）まで歩いて7分ほどです。"),
+            "About sixty shops — fishmongers, greengrocers, dried-goods sellers — right next to Sapporo’s central wholesale market, which stocks them fresh every day: crab, sea urchin, salmon roe and scallops laid out on ice. Locals shop here as well as visitors, and there are several diners inside the market. It is open every day, 06:00–17:00 (shops start closing from about 15:00).\n\n"
+            + ("It is about an eight-minute walk from Exit 7 of Nijuyonken subway station: out of the exit and straight to the north-west. Most diners open around 07:00; arrive at 07:30 and you can pick your table.\n\n"
+               "Diners we recommend for breakfast (hours and menus checked on the market’s official site):\n" + J_MESHIYA[1] + "\n" + J_KIKUSUI[1] + "\n" + J_UMEEDO[1] + "\n\n"
+               if E else
+               "From Nishi 11-chome station on the Tozai line, five minutes’ walk from the Archive Museum, it is seven minutes to Nijuyonken (weekdays 12:09 → 12:16, Saturdays 12:08; ¥250). From Exit 7 walk about eight minutes straight to the north-west and you arrive at about 12:25.\n\n"
+               "Diners we recommend for lunch (hours and menus checked on the market’s official site):\n" + J_KIKUSUI[1] + "\n" + J_UMEEDO[1] + "\n" + J_MESHIYA[1] + "\n\n")
+            + "Menus in the diners are almost all in Japanese only (the market’s own FAQ says so). Some shops take cards and some do not, so carry cash. Shops will ship what you buy anywhere in Japan.\n\n"
+            + ("Afterwards, ride the subway from Nijuyonken back to Odori and change to the Namboku line for Kita 12-jo; the university’s main gate is about ten minutes’ walk from there."
+               if E else
+               "Afterwards walk back to Nijuyonken and take the 13:40 (Saturdays 13:39) to Nishi 11-chome (13:47). The western end of Tanukikoji (7-chome) is about seven minutes’ walk from there.")),
         gmaps=[gm("場外市場", "Curb Market", 43.07033, 141.31750, "札幌市中央卸売市場 場外市場"),
                gm("地下鉄 二十四軒駅", "Nijuyonken Station", 43.07048, 141.32851, "札幌市営地下鉄 二十四軒駅")],
-        links=[link("info", "場外市場（札幌市の観光サイト）", "Curb Market (Sapporo’s official tourism site)", U["jogai"]), L_SUBWAY],
+        links=[link("official", "札幌場外市場 公式サイト", "Sapporo Curb Market official site (Japanese)", U["jogai_official"]),
+               link("info", "お店の紹介（食堂の時間と献立）", "Shops (diners’ hours and menus; Japanese)", U["jogai_shops"]),
+               link("info", "場外市場（札幌市の観光サイト）", "Curb Market (Sapporo’s official tourism site)", U["jogai"]), L_SUBWAY],
         notices=[N_JOGAI_CHECK, N_WINTER],
-        rows=[row("hours", "6:00〜15:00（大型店は6:00〜17:00）、無休。店によって違います", "6:00–15:00 (larger shops to 17:00), open every day; hours vary by shop"),
-              row("walk", "地下鉄東西線「二十四軒」駅から徒歩約8分", "About 8 minutes’ walk from Nijuyonken Station (Tozai line)"),
-              row("pay", "現金だけの店があります", "Some shops take cash only")],
-        tip=T("場外市場には公式のホームページがなく、時間は札幌市の観光サイトの情報です（要確認）。値段は店によって違います。",
-              "The market has no official website, so the hours come from the city’s tourism site and should be checked. Prices vary by shop."),
-        time=(VIS, "7:30〜8:40（朝ごはん）", "7:30–8:40 (breakfast)"),
-        verified=False, photos=W("jogai"))
-
+        rows=[row("hours", "市場は6:00〜17:00、年中無休（15時ごろから閉めはじめる店が多い）", "Market 06:00–17:00, open every day (many shops start closing around 15:00)"),
+              row("hours", "食堂：めし屋7:00〜（水曜休み）、菊水7:30〜14:00ごろ（水曜休み）、うめぇ堂7:00〜16:00（無休）", "Diners: Meshiya from 7:00 (closed Wed), Kikusui 7:30 to about 14:00 (closed Wed), Umeedo 7:00–16:00 (open daily)"),
+              row("walk", "地下鉄東西線「二十四軒」駅から徒歩約8分", "About 8 minutes’ walk from Nijuyonken Station (Tozai line)")]
+             + ([] if E else [row("train", "西11丁目 12:09 → 二十四軒 12:16（平日。土曜は12:08発）。帰りは二十四軒 13:40 → 西11丁目 13:47（土曜は13:39発）。7分・250円", "Nishi 11-chome 12:09 → Nijuyonken 12:16 (weekdays; 12:08 on Saturdays). Back: Nijuyonken 13:40 → Nishi 11-chome 13:47 (13:39 on Saturdays). 7 min, ¥250")])
+             + [row("pay", "カードが使えない店があります（めし屋は現金だけの案内）", "Some shops take cash only (Meshiya is listed as cash only)")],
+        tip=T("市場と食堂の時間・献立・値段は場外市場の公式サイト（お店の紹介・よくある質問）、地下鉄の時刻は乗換案内（2026年12月8日・12日のダイヤ）で、2026年12月6日に確認しました。めし屋の閉店時間は案内によって違います。",
+              "Market and diner hours, menus and prices are from the Curb Market’s official site (shop pages and FAQ), and subway times from a route planner for 8 and 12 December 2026, all checked on 6 December 2026. Meshiya’s closing time differs between listings."),
+        time=(VIS, "7:30〜8:40（朝ごはん）", "7:30–8:40 (breakfast)") if E else (VIS, "12:25〜13:30（お昼）", "12:25–13:30 (lunch)"),
+        verified=True, photos=W("jogai"))
     S_HOKUDAI = dict(
         id="hokudai", name=T("北海道大学（ほっかいどうだいがく） 札幌キャンパス", "Hokkaido University, Sapporo campus"),
         kind=T("大学の構内・並木道", "University campus & tree-lined avenues"),
@@ -513,11 +550,11 @@ def spots(c):
             "大通公園を西の端（西13丁目）まで歩いた先に建つ、1926年の軟石の建物です。もとは控訴院（いまの高等裁判所）で、国の重要文化財。中に当時の刑事法廷がそのまま残っていて、無料で見られます。法服を貸し出していて、着て座ることもできます。\n\n"
             "開館は9:00〜19:00、入館無料、月曜休館（祝日のときは翌平日）。年末年始は12月29日〜1月3日が休みです。\n\n"
             "時計台から大通公園に出て、公園の中を西へ20分ほど。噴水、花壇（夏）、雪像の会場（2月）と、丁目ごとに景色が変わります。冬は除雪された真ん中の道を歩きます。\n\n"
-            "帰りは地下鉄東西線「西11丁目」駅から「バスセンター前」駅まで2駅（210円）。二条市場は駅から歩いて5分ほどです。",
+            "お昼は場外市場へ。資料館から歩いて5分の地下鉄東西線「西11丁目」駅から、二十四軒駅まで7分です（12:09発。土曜は12:08発）。",
             "At the far west end of Odori Park (Nishi 13-chome) stands this 1926 building of local soft stone. It was the Court of Appeals — today’s High Court — and is an Important Cultural Property. The old criminal courtroom survives inside and can be seen free of charge; judges’ robes are lent out, and you may sit in them.\n\n"
             "Open 9:00–19:00, free, closed on Mondays (the next weekday if Monday is a public holiday) and from 29 December to 3 January.\n\n"
             "From the Clock Tower, step into Odori Park and walk about twenty minutes west through it: fountains, flower beds in summer and the snow sculpture site in February change from block to block. In winter keep to the cleared path down the middle.\n\n"
-            "For the way back, ride the Tozai line two stops from Nishi 11-chome to Bus Center-mae (¥210); Nijo Market is about five minutes’ walk from there."),
+            "Lunch is at the Curb Market: from Nishi 11-chome on the Tozai line, five minutes’ walk away, it is seven minutes to Nijuyonken (12:09; 12:08 on Saturdays)."),
         gmaps=[gm("札幌市資料館", "Sapporo City Archive Museum", 43.05853, 141.33747, "札幌市資料館"),
                gm("地下鉄 西11丁目駅", "Nishi 11-chome Station", 43.05872, 141.34139, "札幌市営地下鉄 西11丁目駅")],
         links=[link("official", "札幌市資料館 入館案内", "Sapporo City Archive Museum (visitor information)", U["shiryokan"])],
@@ -526,10 +563,10 @@ def spots(c):
               row("closed", "月曜日（祝日にあたる場合は翌平日）、12月29日〜1月3日", "Mondays (the next weekday if Monday is a holiday) and 29 December – 3 January"),
               row("fee", "入館無料", "Free"),
               row("walk", "時計台から大通公園を西へ徒歩約20分。地下鉄東西線「西11丁目」駅から徒歩約5分", "About 20 minutes’ walk west through Odori Park from the Clock Tower; 5 minutes from Nishi 11-chome Station"),
-              row("train", "西11丁目 → バスセンター前（地下鉄東西線、2駅・210円）", "Nishi 11-chome → Bus Center-mae (Tozai line, two stops, ¥210)")],
+              row("train", "西11丁目 12:09 → 二十四軒 12:16（地下鉄東西線、7分・250円。土曜は12:08発）", "Nishi 11-chome 12:09 → Nijuyonken 12:16 (Tozai line, 7 min, ¥250; 12:08 on Saturdays)")],
         tip=T("開館時間・休館日・入館無料は公式サイトの入館案内で確認しました。刑事法廷展示室の個別の見学時間は公式サイトに書かれていません。",
               "Hours, closing days and free admission are from the official visitor information. The site does not give separate hours for the courtroom room itself."),
-        time=(VIS, "11:25〜12:05", "11:25–12:05"),
+        time=(VIS, "11:25〜12:00", "11:25–12:00"),
         photos=W("shiryokan"))
 
     S_NIJO = dict(
@@ -575,13 +612,13 @@ def spots(c):
             "明治6年（1873年）から「狸小路」と呼ばれてきた、北海道でいちばん古い商店街のひとつ。2026年で153年になりました。7ブロック・総延長約900mの全蓋（ぜんがい）アーケードに、約200軒が並びます。屋根が交差する道路の上まで続いているので、雪の日も雨の日もぬれずに歩けます。\n\n"
             + ("このコースでは、ここでお昼にします。味噌ラーメン、スープカレー（札幌で生まれた料理）、海鮮、ジンギスカンなど、たいていのものがこの一帯にあります。昼どきは混むので、12時前か13時すぎが入りやすいです。\n\n"
                if E else
-               "二条市場でお昼を食べたら、1丁目から西へ歩いて抜けます。土産物、ドラッグストア、古着、食べ物の店が並んでいて、寒い日や雪の日の「歩ける場所」としても役に立ちます。\n\n")
+               "場外市場から地下鉄で西11丁目に戻ったら、西の端の7丁目から東へ歩いて抜けます。土産物、ドラッグストア、古着、食べ物の店が並んでいて、寒い日や雪の日の「歩ける場所」としても役に立ちます。6丁目の西の角には、晩ごはんにおすすめの海鮮居酒屋「瑠玖＆魚平」（最後の番号で紹介）。東の端の1丁目を出てすぐが二条市場で、カニや干物の店を通りがかりに見ていくこともできます（だいたい17時ごろまで）。\n\n")
             + "東の端は二条市場のすぐそば、西の端は地下鉄東西線「西11丁目」駅のあたり。南へ1本入るとすすきので、中島公園までは南へ歩いて15分ほど（地下鉄なら「すすきの」から1駅）です。\n\n"
             "店ごとに定休日と時間が違います。このマップでは個別の店名は挙げていません（公式サイトで時間を確かめられた店だけを載せる方針のため）。",
             "One of Hokkaido’s oldest shopping streets, known as Tanukikoji since 1873 — 153 years old in 2026. Seven blocks, about 900 m in all, are fully roofed over, with some two hundred shops. The roof carries on over the cross streets, so you stay dry through snow and rain.\n\n"
             + ("This is where this course stops for lunch. Miso ramen, soup curry (a Sapporo invention), seafood, grilled lamb: most of it is somewhere in these blocks. It fills up at noon, so before 12:00 or after 13:00 is easier.\n\n"
                if E else
-               "After lunch at Nijo Market, walk it from 1-chome westwards: souvenirs, drugstores, vintage clothing and food side by side, and on a cold or snowy day simply somewhere you can walk.\n\n")
+               "Back from the Curb Market by subway at Nishi 11-chome, walk it from the western end (7-chome) eastwards: souvenirs, drugstores, vintage clothing and food side by side, and on a cold or snowy day simply somewhere you can walk. On the west corner of 6-chome is Ruku & Uohei, the seafood izakaya we recommend for dinner (see the last stop). Just past 1-chome at the eastern end is Nijo Market, where you can browse the crab and dried-fish stalls on the way (until about 17:00).\n\n")
             + "The eastern end is right by Nijo Market and the western end near Nishi 11-chome subway station. One street south is Susukino, and Nakajima Park is a fifteen-minute walk further south (or one stop on the subway from Susukino).\n\n"
             "Each shop keeps its own hours and closing days. This map does not name individual restaurants here, since it only names places whose hours could be checked on an official site."),
         gmaps=[gm("狸小路3丁目", "Tanukikoji 3-chome", 43.05638, 141.35322, "狸小路商店街 3丁目"),
@@ -595,7 +632,7 @@ def spots(c):
               row("pay", "小さな店は現金だけのところがあります", "Smaller shops may take cash only")],
         tip=T("商店街の長さ・店舗数・歴史は公式サイトで確認しました。個別の店の時間は公式に一覧がないので、このマップでは店名を挙げていません。",
               "The arcade’s length, number of shops and history are from its official site. There is no official list of individual shops’ hours, so none are named here."),
-        time=(VIS, "12:50〜13:50（お昼）", "12:50–13:50 (lunch)") if E else (VIS, "13:20〜13:50", "13:20–13:50"),
+        time=(VIS, "12:50〜13:50（お昼）", "12:50–13:50 (lunch)") if E else (VIS, "13:55〜14:35", "13:55–14:35"),
         photos=W("tanukikoji"))
 
     S_NAKAJIMA = dict(
@@ -626,7 +663,7 @@ def spots(c):
               row("train", "中島公園 → 大通（地下鉄南北線、2駅・210円）", "Nakajima-koen → Odori (Namboku line, two stops, ¥210)")],
         tip=T("豊平館の時間・休館日・料金・歴史は公式サイトで確認しました。",
               "Hoheikan’s hours, closing days, prices and history are from its official site."),
-        time=(VIS, "14:35〜15:30", "14:35–15:30") if E else (VIS, "14:10〜15:20", "14:10–15:20"),
+        time=(VIS, "14:35〜15:30", "14:35–15:30") if E else (VIS, "14:50〜15:35", "14:50–15:35"),
         photos=W("nakajima"))
 
     S_ODORI = dict(
@@ -661,7 +698,7 @@ def spots(c):
         tip=T("テレビ塔の時間・料金・休業日は公式サイト、イルミネーションと雪まつりの日程は札幌市の観光サイトの公式ガイドブックと雪まつり公式サイト、日の入りは国立天文台で確認しました。",
               "The TV Tower’s hours, prices and closing day are from its official site; the illumination and Snow Festival dates from the city’s official guidebook and the festival’s own site; sunset times from the National Astronomical Observatory."),
         time=(VIS, "15:45〜17:30（日の入りとイルミネーション）", "15:45–17:30 (sunset and the illumination)") if E else
-             (VIS, "15:40〜17:30（日の入りとイルミネーション）", "15:40–17:30 (sunset and the illumination)"),
+             (VIS, "15:50〜17:30（日の入りとイルミネーション）", "15:50–17:30 (sunset and the illumination)"),
         photos=W("odori"))
 
     S_SUSUKINO = susukino_spot(
@@ -670,7 +707,7 @@ def spots(c):
         "Susukino is about ten minutes’ walk south of Odori Park, and dinner here ends the day. The night view from Mt. Moiwa is on the “Maruyama, Okurayama and the Mt. Moiwa night view” map, and grilled lamb in a Meiji red-brick beer hall on the “Moerenuma Park and Sapporo Beer” map.")
 
     if c == "late":
-        return [S_EKI, S_HOKUDAI, S_AKARENGA, S_TOKEIDAI, S_SHIRYOKAN, S_NIJO, S_TANUKI, S_NAKAJIMA, S_ODORI, S_SUSUKINO]
+        return [S_EKI, S_HOKUDAI, S_AKARENGA, S_TOKEIDAI, S_SHIRYOKAN, S_JOGAI, S_TANUKI, S_NAKAJIMA, S_ODORI, S_SUSUKINO]
     return [S_EKI, S_JOGAI, S_HOKUDAI, S_AKARENGA, S_TOKEIDAI, S_NIJO, S_TANUKI, S_NAKAJIMA, S_ODORI, S_SUSUKINO]
 
 
@@ -681,20 +718,23 @@ def build(c):
     h = lambda sid, rule, ja, en: {"spot": N[sid], "rule": rule, "text": T(ja, en)}
 
     if c == "late":
-        default = ns("akarenga", "tokeidai", "shiryokan", "nijo", "tanukikoji", "nakajima", "odori")
+        default = ns("akarenga", "tokeidai", "shiryokan", "jogai", "tanukikoji", "nakajima", "odori")
         hints = [
             h("hokudai", {"any": ns("hokudai")},
-              "北大を入れる日は、9:15に出て北大の正門へ（札幌駅北口から徒歩10分）。ポプラ並木と総合博物館（10:00開館・月曜休館）を見て、赤れんが庁舎は11:10ごろ。時計台の10:30の巻き上げ実演には間に合いません。資料館を外すと、二条市場のお昼が12:45ごろになります。",
-              "With the university, leave at 9:15 for its main gate (10 minutes from the station’s north exit). See the poplar avenue and the museum (opens 10:00, closed Mondays) and reach the Red Brick Office at about 11:10 — too late for the Clock Tower’s 10:30 winding. Drop the Archive Museum and lunch at Nijo Market falls at about 12:45."),
+              "北大を入れる日は、9:15に出て北大の正門へ（札幌駅北口から徒歩10分）。ポプラ並木と総合博物館（10:00開館・月曜休館）を見て、赤れんが庁舎は11:10ごろ。時計台の10:30の巻き上げ実演には間に合いません。資料館を外して、時計台のあと大通駅から地下鉄東西線で二十四軒へ行けば、場外市場のお昼は12:45ごろです。",
+              "With the university, leave at 9:15 for its main gate (10 minutes from the station’s north exit). See the poplar avenue and the museum (opens 10:00, closed Mondays) and reach the Red Brick Office at about 11:10 — too late for the Clock Tower’s 10:30 winding. Drop the Archive Museum and take the Tozai line from Odori to Nijuyonken after the Clock Tower, and lunch at the Curb Market is at about 12:45."),
             h("hokudai", {"any": ns("hokudai"), "andAny": ns("shiryokan")},
-              "北大と資料館の両方を入れると、二条市場のお昼が13:40ごろ、中島公園が15:20ごろになって、テレビ塔の日の入り（12月は16時ごろ）がぎりぎりです。どちらか1つにするのがおすすめです。",
-              "With both the university and the Archive Museum, lunch slips to about 13:40 and Nakajima Park to about 15:20, which leaves the TV Tower sunset (around 16:00 in December) very tight. Choose one of the two."),
+              "北大と資料館の両方を入れると、場外市場に着くのが13:30ごろになり、食堂が閉まりはじめる時間にかかります。どちらか1つにするのがおすすめです。",
+              "With both the university and the Archive Museum you reach the Curb Market at about 13:30, just as the diners start closing. Choose one of the two."),
             h("shiryokan", {"none": ns("shiryokan")},
-              "資料館に寄らない日は、時計台のあと大通公園を東へ歩いて、二条市場に11:45ごろ。12時台の行列の前に入れます。午後は狸小路と中島公園をゆっくり回れます。",
-              "Without the Archive Museum, walk east from the Clock Tower and reach Nijo Market at about 11:45, ahead of the noon queues. The afternoon in Tanukikoji and Nakajima Park can then be taken slowly."),
+              "資料館に寄らない日は、時計台のあと大通駅から地下鉄東西線で二十四軒へ（約10分）。場外市場に11:30ごろ着いて、12時台の混む前にお昼にできます。午後は狸小路と中島公園をゆっくり回れます。",
+              "Without the Archive Museum, take the Tozai line from Odori to Nijuyonken after the Clock Tower (about 10 minutes). You reach the Curb Market at about 11:30, ahead of the noon crowd, and can take the afternoon in Tanukikoji and Nakajima Park slowly."),
+            h("jogai", {"none": ns("jogai")},
+              "場外市場に行かない日は、資料館のあと西11丁目から地下鉄東西線で2駅の「バスセンター前」へ。街なかの二条市場（だいたい7時〜17時）で海鮮丼のお昼にして、狸小路を東から西へ歩けます。",
+              "Without the Curb Market, ride the Tozai line two stops from Nishi 11-chome to Bus Center-mae after the Archive Museum, have a seafood-bowl lunch at Nijo Market in the city centre (roughly 07:00–17:00), and walk Tanukikoji from east to west."),
             h("nakajima", {"none": ns("nakajima")},
-              "中島公園に行かない日は、午後に1時間ほど空きます。赤れんが庁舎の八角塔観覧（1,200円）に戻るか、狸小路の西の端まで歩いて、16時前にテレビ塔へ。",
-              "Without Nakajima Park you gain about an hour in the afternoon: go back for the Red Brick Office’s tower tour (¥1,200), or walk Tanukikoji to its western end, and be at the TV Tower before 16:00."),
+              "中島公園に行かない日は、午後に1時間ほど空きます。赤れんが庁舎の八角塔観覧（1,200円）に戻るか、二条市場をゆっくり見て、16時前にテレビ塔へ。",
+              "Without Nakajima Park you gain about an hour in the afternoon: go back for the Red Brick Office’s tower tour (¥1,200), or take your time in Nijo Market, and be at the TV Tower before 16:00."),
             h("odori", {"none": ns("odori")},
               "テレビ塔に上がらない日も、大通公園のイルミネーション（12月25日まで、16:30〜22:00）は歩いて見られます。山の上から夜景を見るなら「円山・大倉山と藻岩山の夜景」のマップへ。",
               "Even without the TV Tower you can walk through the Odori illumination (until 25 December, 16:30–22:00). For a night view from a mountain top, see the “Maruyama, Okurayama and Mt. Moiwa” map."),
@@ -703,13 +743,13 @@ def build(c):
             {"first": 1, "last": 5, "area": T("午前（街の真ん中から西へ）", "Morning · centre and west"),
              "title": T("赤れんが庁舎、時計台の巻き上げ実演、大通公園を資料館まで", "The Red Brick Office, the Clock Tower’s winding, and Odori Park to the Archive Museum")},
             {"first": 6, "last": 8, "area": T("お昼と午後", "Lunch & afternoon"),
-             "title": T("二条市場で海鮮、狸小路、中島公園と豊平館", "Seafood at Nijo Market, Tanukikoji, Nakajima Park and Hoheikan")},
+             "title": T("場外市場の食堂でお昼、狸小路、中島公園と豊平館", "Lunch at a Curb Market diner, Tanukikoji, Nakajima Park and Hoheikan")},
             {"first": 9, "last": 10, "area": T("夕方と夜", "Dusk & evening"),
              "title": T("テレビ塔で日の入り、大通のイルミネーション、すすきの", "Sunset from the TV Tower, the Odori lights, and Susukino")},
         ]
         focus = {"first": 1, "last": 10}
-        note = ("9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→二条市場でお昼→狸小路→"
-                "中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。")
+        note = ("9〜10時発（9:15にホテルを出る）。赤れんが庁舎→時計台→大通公園を西へ→札幌市資料館→（地下鉄）場外市場でお昼→狸小路→"
+                "中島公園と豊平館→テレビ塔で日の入り→すすきの。北海道大学は選んだ日だけ。2026-12-06 にお昼を二条市場から場外市場に替えた（二条市場は狸小路の中で案内）。")
     else:
         default = ns("jogai", "hokudai", "akarenga", "tokeidai", "tanukikoji", "nakajima", "odori")
         hints = [
